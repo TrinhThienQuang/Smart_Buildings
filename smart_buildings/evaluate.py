@@ -18,10 +18,13 @@ from __future__ import annotations
 
 import argparse
 import glob
+import hashlib
 import json
+import subprocess
 import sys
 import time
 from collections.abc import Iterable, Mapping, Sequence
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import (
     Any,
@@ -534,20 +537,35 @@ def validate_action(action: Mapping[str, Any], action_spec) -> dict[str, np.ndar
 
 
 def run_policy(
-    env, tracker: SimulationTracker, policy: Any, num_steps: int
+    env, tracker: SimulationTracker, policy: Any, num_steps: int,
+    *, rollout_records: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
-    """Run one policy using SimulationTracker and return compact metrics."""
+    """Run a policy, optionally recording pre-action inputs and sent commands."""
     tracker.reset()
     obs = tracker.last_obs
     step_times: list[float] = []
 
     for _ in range(num_steps):
+        observation = np.asarray(obs).copy() if rollout_records is not None else None
         raw_action = get_policy_action(policy, obs)
         action = validate_action(raw_action, env.action_spec())
+        if rollout_records is not None:
+            # Copy before step: policies/environments can reuse or mutate arrays.
+            continuous_action = action["continuous_action"].copy()
+            discrete_action = action["discrete_action"].copy()
 
         t0 = time.time()
-        obs, _, terminated, truncated, _ = tracker.step(action)
+        obs, reward, terminated, truncated, _ = tracker.step(action)
         step_times.append(time.time() - t0)
+        if rollout_records is not None:
+            rollout_records.append({
+                "observation": observation,
+                "continuous_action": continuous_action,
+                "discrete_action": discrete_action,
+                "reward": float(reward),
+                "terminated": bool(terminated),
+                "truncated": bool(truncated),
+            })
 
         if terminated or truncated:
             break
@@ -559,6 +577,76 @@ def run_policy(
         "mean_reward": float(np.mean(rewards)) if rewards else 0.0,
         "seconds_per_step": float(np.mean(step_times)) if step_times else 0.0,
     }
+
+
+def _rollout_json_default(value: Any) -> Any:
+    """Convert numeric metadata without enabling pickled object arrays."""
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.generic):
+        return value.item()
+    raise TypeError(f"Unsupported rollout metadata type: {type(value).__name__}")
+
+
+def get_source_revision() -> dict[str, Any]:
+    """Best-effort provenance; uploaded Kaggle source may have no .git directory."""
+    try:
+        commit = subprocess.run(
+            ["git", "rev-parse", "HEAD"], cwd=PROJECT_ROOT,
+            capture_output=True, text=True, check=True, timeout=5,
+        ).stdout.strip()
+        status = subprocess.run(
+            ["git", "status", "--porcelain"], cwd=PROJECT_ROOT,
+            capture_output=True, text=True, check=True, timeout=5,
+        ).stdout.strip()
+        return {"git_commit": commit, "git_dirty": bool(status)}
+    except (OSError, subprocess.SubprocessError):
+        return {"git_commit": None, "git_dirty": None}
+
+
+def save_rollout(
+    records: Sequence[Mapping[str, Any]], policy_dir: Path, metadata: Mapping[str, Any]
+) -> None:
+    """Validate and save one episode as numeric NPZ plus a JSON schema/manifest."""
+    building = metadata["building_metadata"]
+    count = len(records)
+    arrays: dict[str, np.ndarray] = {}
+    columns = (
+        ("observations", "observation", len(building["observation_field_names"]), None),
+        ("continuous_actions", "continuous_action", building["n_continuous_action"], np.float32),
+        ("discrete_actions", "discrete_action", building["n_discrete_action"], np.int32),
+    )
+    for name, field, width, dtype in columns:
+        values = (np.asarray([record[field] for record in records]) if count
+                  else np.empty((0, width), dtype=dtype or np.float32))
+        if values.shape != (count, width) or not np.isfinite(values).all():
+            raise ValueError(f"Invalid {name}: expected finite shape {(count, width)}")
+        if name == "continuous_actions" and ((values < -1) | (values > 1)).any():
+            raise ValueError("Continuous rollout commands must be in [-1, 1]")
+        if name == "discrete_actions" and not np.isin(values, [0, 1]).all():
+            raise ValueError("Discrete rollout commands must be 0 or 1")
+        arrays[name] = values.astype(dtype) if dtype is not None else values
+
+    arrays["rewards"] = np.asarray([r["reward"] for r in records], dtype=np.float64)
+    if arrays["rewards"].shape != (count,) or not np.isfinite(arrays["rewards"]).all():
+        raise ValueError("Rollout rewards must be finite scalars")
+    arrays["step"] = np.arange(count, dtype=np.int64)
+    arrays["terminated"] = np.asarray([r["terminated"] for r in records], dtype=bool)
+    arrays["truncated"] = np.asarray([r["truncated"] for r in records], dtype=bool)
+
+    manifest = dict(metadata)
+    manifest.update({
+        "num_steps": count,
+        "arrays": {name: {"shape": list(a.shape), "dtype": str(a.dtype)}
+                   for name, a in arrays.items()},
+    })
+    # Serialize before writing either file so invalid data/metadata leaves no export.
+    manifest_json = json.dumps(
+        manifest, indent=2, default=_rollout_json_default, allow_nan=False
+    )
+    policy_dir.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(policy_dir / "rollout.npz", **arrays)
+    (policy_dir / "rollout_metadata.json").write_text(manifest_json + "\n", encoding="utf-8")
 
 
 def save_data(
@@ -685,6 +773,7 @@ def evaluate_policy_for_config(
     policy_class: type[Any],
     num_steps: int,
     save_video: bool = False,
+    save_rollouts: bool = False,
 ) -> dict[str, Any]:
     """Evaluate one policy on one generated config directory."""
     gin_config_path = input_dir / "config.gin"
@@ -708,7 +797,47 @@ def evaluate_policy_for_config(
     policy = initialize_policy(policy_class, building_meta_data, action_spec)
     policy_name = get_policy_name(policy, policy_key)
 
-    compact_summary = run_policy(env, tracker, policy, num_steps)
+    rollout_records = [] if save_rollouts else None
+    compact_summary = run_policy(
+        env, tracker, policy, num_steps, rollout_records=rollout_records
+    )
+    if rollout_records is not None:
+        metadata_keys = (
+            "observation_field_names", "n_discrete_action", "n_continuous_action",
+            "temp_indices", "pressure_indices", "water_indices", "recirculation_indices",
+            "zone_action_indices", "zone_temp_indices", "ahu_zone_assignments",
+            "observation_normalization_metadata", "action_normalization_metadata",
+        )
+        action_fields: dict[str, list[dict[str, str]]] = {
+            "continuous_actions": [], "discrete_actions": [],
+        }
+        for device, field in env._device_action_tuples:
+            key = "discrete_actions" if "run_command" in field else "continuous_actions"
+            action_fields[key].append({"device": str(device), "setpoint": str(field)})
+        metadata = {
+            "schema_version": 1,
+            "created_at_utc": datetime.now(timezone.utc).isoformat(),
+            "building": input_dir.parent.name,
+            "weather": input_dir.name,
+            "episode_id": f"{input_dir.parent.name}/{input_dir.name}/{policy_name}",
+            "policy_key": policy_key,
+            "policy_name": policy_name,
+            "requested_steps": num_steps,
+            "stopped_by_step_limit": not rollout_records or not (
+                rollout_records[-1]["terminated"] or rollout_records[-1]["truncated"]
+            ),
+            "alignment": "observations[t] -> sent actions[t] -> rewards[t]",
+            "action_semantics": "Validated normalized commands, before simulator actuator floors",
+            "building_metadata": {key: building_meta_data[key] for key in metadata_keys},
+            "action_fields": action_fields,
+            "source": {
+                **get_source_revision(),
+                "evaluate_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+                "config_gin_sha256": hashlib.sha256(gin_config_path.read_bytes()).hexdigest(),
+            },
+        }
+        save_rollout(rollout_records, scenario_results_dir / policy_name, metadata)
+        print(f"Saved {len(rollout_records)} rollout samples")
 
     if save_video:
         video_path = scenario_results_dir / policy_name / "simulation.mp4"
@@ -743,6 +872,7 @@ def evaluate_config_dir(
     policy_keys: Iterable[str],
     num_steps: int,
     save_video: bool = False,
+    save_rollouts: bool = False,
 ) -> dict[str, Any]:
     """Evaluate selected policies on one generated scenario directory."""
     print("\n" + "=" * 80)
@@ -767,6 +897,7 @@ def evaluate_config_dir(
             policy_class=POLICY_MAP[policy_key],
             num_steps=num_steps,
             save_video=save_video,
+            save_rollouts=save_rollouts,
         )
         all_summaries[policy_key] = summary
         print(f"Total reward: {summary['total_reward']:.2f}")
@@ -828,6 +959,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
         ),
     )
     parser.add_argument(
+        "--save-rollouts",
+        action="store_true",
+        help="Save aligned observation/action/reward arrays and metadata for training",
+    )
+    parser.add_argument(
         "--save-video",
         action="store_true",
         help="Save simulation video for each policy run",
@@ -874,6 +1010,7 @@ def main(argv: Sequence[str] | None = None) -> None:
             policy_keys=args.policies,
             num_steps=args.steps,
             save_video=args.save_video,
+            save_rollouts=args.save_rollouts,
         )
 
     print("\n" + "=" * 60)

@@ -180,6 +180,74 @@ This writes `smart_buildings/results/<building>/<weather>/<policy>/summary.json`
 
 ## Generating more training data
 
+### Export observation/action rollouts
+
+Pass `--save-rollouts` to evaluate and collect training data in the same run.
+Recording is off by default and does not change the policy or reward calculation.
+Use a fresh results directory for each dataset version: reusing one overwrites
+matching outputs, and a run without recording does not delete older rollout files.
+
+```bash
+# Small pipeline check; 288 steps is not a full training/evaluation episode.
+python -m smart_buildings.evaluate --policies pid_water \
+    --buildings building_train_1 --weathers fairbanks_1 --steps 288 \
+    --save-rollouts --results-dir results/collect_smoke
+```
+
+Each scenario/policy directory receives two additional files:
+
+- `rollout.npz`: numeric arrays, readable without pickle.
+- `rollout_metadata.json`: schema version, array shapes/dtypes, building/weather,
+  policy, requested/actual step counts, observation names, action device ordering,
+  zone/AHU assignments, normalization constants and best-effort source provenance.
+  `git_commit` and `git_dirty` are `null` if Git is unavailable (e.g. uploaded source
+  on Kaggle); hashes of the evaluator and scenario Gin config are also recorded.
+  A dirty Git revision does not identify an exact source snapshot: retain the
+  source used to generate the dataset separately.
+
+For `T` executed steps, arrays are:
+
+| Key | Shape | Meaning |
+| --- | --- | --- |
+| `observations` | `(T, observation_size)` | Copy of the policy input before action |
+| `continuous_actions` | `(T, continuous_action_size)` | Validated float32 commands in `[-1, 1]` |
+| `discrete_actions` | `(T, discrete_action_size)` | Validated int32 commands in `{0, 1}` |
+| `rewards` | `(T,)` | Float64 reward after the corresponding action |
+| `step` | `(T,)` | Zero-based episode step |
+| `terminated`, `truncated` | `(T,)` | Environment completion flags after action |
+
+The step limit itself does not set the environment's `truncated` flag;
+`stopped_by_step_limit` in metadata distinguishes that case. Next observations
+are not stored. Commands are captured before the simulator applies actuator
+floors, so they may differ from actuator positions observed at the next step.
+
+```python
+import json
+from pathlib import Path
+import numpy as np
+
+episode = Path("results/collect_smoke/building_train_1/fairbanks_1/pid_water")
+metadata = json.loads((episode / "rollout_metadata.json").read_text(encoding="utf-8"))
+with np.load(episode / "rollout.npz", allow_pickle=False) as rollout:
+    observations = rollout["observations"]
+    continuous_actions = rollout["continuous_actions"]
+
+# Resolve sensor/action columns using metadata; widths vary across buildings.
+field_names = metadata["building_metadata"]["observation_field_names"]
+zone_actions = metadata["building_metadata"]["zone_action_indices"]
+```
+
+On Kaggle use `--results-dir /kaggle/working/collected`, save the notebook version
+with its output, then attach that output to a training notebook. This option
+collects data; it does not train a model or submit a policy. The team's split is
+in `configs/local_cv_splits.yaml`: collect training data from buildings 1, 2, 4,
+5 and reserve 7, 8 for validation. The evaluator does not read that split file
+automatically, so pass the appropriate `--buildings` filters. Building/weather
+identifiers in metadata are for auditing, not inference features. Only merge
+episodes after extracting a consistent per-zone feature schema.
+
+### Generate additional buildings
+
 Building generation is procedural, so you can sample as many additional
 buildings and scenarios as you like during development (the held-out evaluation
 buildings come from the same generator and ranges).
