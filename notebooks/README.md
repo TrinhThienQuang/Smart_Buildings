@@ -1,0 +1,182 @@
+# Kaggle collection and training notebooks
+
+`02_collect.ipynb` collects teacher observation/action/reward data with the new
+evaluator. It does not train a model or submit to the competition.
+
+## Files to use
+
+- Notebook: `notebooks/02_collect.ipynb`.
+- Source ZIP: `artifacts/kaggle/smart-buildings-source-56de23f.zip` (generated,
+  ignored by Git, approximately 1.9 MB).
+- Source revision: `56de23fcbaa20c066c1687a8954694f1ddead1b7`.
+
+Rebuild the source package from the repo root with:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/build_kaggle_source.py
+```
+
+The script uses committed runtime files from that revision, not working-tree
+changes, and adds a manifest with every file's SHA-256. It also writes a ZIP
+checksum sidecar. If the output already exists, it refuses to overwrite it;
+choose another `--output` path to rebuild. For a future source revision, use
+`--revision <full-commit>` and update `EXPECTED_SOURCE_COMMIT` in the notebook.
+
+## First run on Kaggle
+
+1. Create a Kaggle Dataset from the source ZIP. A private dataset can be used for
+   team development; share it with the other members as needed.
+2. Create a Kaggle Notebook and import/upload `02_collect.ipynb`.
+3. Choose CPU and attach the source Dataset with **Add Input**. The notebook finds
+   either the ZIP or its extracted folder under `/kaggle/input`. If several source
+   copies are attached, set `SOURCE_INPUT` to the exact ZIP or source folder path.
+4. Leave `RUN_FULL_COLLECTION = False` for the first run. The evaluator uses
+   Python 3.12 and exact dependency pins from `pyproject.toml`. A Kaggle Python
+   3.13 kernel is supported by calling a separate 3.12 environment. For first
+   setup, enable Internet for development, set `INSTALL_DEPENDENCIES = True`,
+   and run from the beginning. If Internet is locked, complete Kaggle's
+   **Get phone verified** first. The notebook uses uv to create/install the
+   runtime (bootstrapping uv into a temporary folder if needed). It keeps this
+   runtime and caches outside `/kaggle/working`, without replacing kernel packages.
+   A pre-existing Python 3.12 environment with matching packages can be supplied
+   as `RUNTIME_PYTHON` with installation disabled. A matching 3.12 kernel can
+   also run directly with installation disabled.
+5. Run all cells. Check the 288-step smoke output, source commit, array shapes,
+   occupancy and action variation. The notebook validates ranges, finiteness,
+   metadata, hashes, reward alignment and episode completeness.
+6. Save a notebook version with its output. **Save & Run All** executes a fresh
+   run and saves the resulting files; this is not a leaderboard submission.
+
+An interactive rerun reuses an existing episode only after validating that its
+entire source snapshot, scenario, policy, horizon and data are consistent.
+`collection_source.json` and the copied source manifest bind the output folder
+to that source snapshot; they are never replaced to relabel existing episodes.
+Incomplete output
+raises an error; use a new `DATASET_VERSION` instead of mixing or overwriting it.
+
+## Full train collection
+
+After the smoke check succeeds:
+
+```python
+DATASET_VERSION = 'rollouts-v1-full'
+RUN_FULL_COLLECTION = True
+```
+
+The default `TRAIN_PAIRS` are `building_train_1/fairbanks_1` and
+`building_train_1/phoenix_5`, each at 8640 steps. They are a small cold/hot starter
+set, not all 20 train scenarios. Extend the list using the supplied scenario
+pairs in `configs/local_cv_splits.yaml`; only buildings 1, 2, 4, 5 are allowed.
+Buildings 7, 8 are reserved for validation and rejected by the collection helper.
+
+The output is under `/kaggle/working/<DATASET_VERSION>/`:
+
+```text
+collection_manifest.json
+collection_source.json
+collection_environment.json
+source_manifest.json
+smoke/<building>/<weather>/pid_water/rollout.npz
+smoke/<building>/<weather>/pid_water/rollout_metadata.json
+train/<building>/<weather>/pid_water/rollout.npz
+train/<building>/<weather>/pid_water/rollout_metadata.json
+```
+
+`train/` only exists when full collection runs. The manifest records the source
+commit, evaluator environment and verified episode directories. It records the
+kernel's inspection environment separately. Reusing output with a different
+evaluator environment is rejected; choose a new `DATASET_VERSION`.
+Environment identity covers Python and direct dependency pins; transitive
+distribution versions are not locked or compared.
+Smoke-only output has
+`purpose: smoke-only`; it is useful for checking the next notebook's data loader,
+not for assessing controller quality. In the current local 288-step sample,
+occupancy is zero for the entire episode.
+
+## Team handoff
+
+One member uploads/versions the shared source; the others reuse that same source
+Dataset. Save and share the collection notebook's output, then attach it as an
+Input in the training notebooks. Dataset sharing and notebook sharing are
+separate settings. Select the same input version explicitly when comparing runs.
+
+Training notebooks should read `collection_manifest.json`, select the `train`
+episodes, and create a consistent per-zone feature schema using each episode's
+metadata. Keep smoke data separate. Source changes, dataset changes and model
+experiments are distinct versions; record all three in the experiment log.
+
+Official references: [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks),
+[Kaggle Datasets](https://www.kaggle.com/docs/datasets),
+[uv Python environments](https://docs.astral.sh/uv/pip/environments/).
+
+## Updating an already imported notebook after a Python 3.13 error
+
+Re-import the updated `notebooks/02_collect.ipynb` via **File > Import Notebook**.
+Keep the existing source Dataset attached; it does not need a new upload.
+Enable Internet, set `INSTALL_DEPENDENCIES = True`, leave full collection disabled,
+and Run All. Expected logs include `Evaluator import OK` and `Evaluator Python:
+3.12.x` even when the notebook kernel is 3.13. A setup failure does not mean
+collection succeeded. Save & Run All starts a fresh session, so retain the setup
+flag for saved runs that need to rebuild their temporary environment.
+
+## Notebook 03: train baseline dùng chung
+
+Import `03_train_baseline.ipynb` vào một notebook Kaggle mới, chọn CPU. Dùng
+**Add Input** gắn đúng **output/version của notebook02** có
+`rollouts-v1-full/collection_manifest.json`, `purpose: train-starter` và các
+episode train 8640 bước. Dataset ZIP source đơn lẻ chưa chứa dữ liệu để train.
+
+Giữ cấu hình mặc định rồi Run All. Phần train dùng NumPy sẵn trong kernel,
+bao gồm Python 3.13; không gọi simulator, không cần Internet hoặc cài Python3.12.
+Nếu gắn nhiều phiên bản dataset, đặt `DATASET_INPUT` tới chính thư mục chứa
+`collection_manifest.json`. Dùng `EXPERIMENT_ID` mới cho mỗi lần thử trong cùng
+phiên; khi output đã có, notebook yêu cầu tên mới để bảo vệ kết quả.
+
+Baseline đầu tiên là Ridge học damper/reheat theo từng zone, có cùng 18 feature
+cho các building khác số phòng. Sensor/action được chọn bằng metadata, nhiệt độ
+được giải chuẩn hóa sang đơn vị vật lý. AHU/pump và các switch giữ `pid_water`.
+Không đưa building/weather/zone ID hoặc reward vào feature.
+
+Mỗi episode chia theo thời gian: 80% đầu cho fit, bỏ 288 bước trước mốc chia,
+20% cuối cho kiểm tra bắt chước. Mọi zone cùng timestep ở cùng phần. Scaler và
+model chỉ fit trên phần train. Bản đầu không refit trên phần validation; model
+export chính là model được đo metric. MAE/MSE action chỉ là diagnostic trong
+building train, chưa phải chất lượng điều khiển trên building holdout.
+
+Output dưới `/kaggle/working/<EXPERIMENT_ID>/`:
+
+```text
+zone_ridge.npz             # weights, scaler, schema; không dùng pickle
+learned_zone_policy.py    # feature + model inference + hybrid policy
+feature_schema.json
+training_report.json      # input/code hashes, split, config, metric, versions
+validate_policy.py
+```
+
+Notebook nạp lại NPZ và kiểm tra prediction giống model vừa train. Lưu bằng
+Save Version > Save & Run All; mỗi thành viên copy notebook train, chọn cùng
+input version/split rồi thử các feature hoặc phương pháp khác.
+
+Muốn đo controller trong simulator, dùng `EXPERIMENT_ID` mới và đặt
+`RUN_SIMULATOR_VALIDATION = True`, bật Internet và
+`INSTALL_DEPENDENCIES = True` nếu cần thiết lập runtime3.12. Source đầy đủ đã có
+trong output notebook02; cũng có thể gắn Dataset source và chỉ định `SOURCE_INPUT`.
+Mặc định so sánh với pid_water trên building7/fairbanks7 và building8/phoenix4,
+8640 bước mỗi policy/scenario. Các building này không được dùng fit model.
+Source phải khớp dataset và artifact phải khớp hash trong training report.
+
+Metric theo `score_leaderboard.py` là mean absolute per-scenario mean reward:
+**càng thấp càng tốt**. Báo cáo `full_holdout_subset` chỉ là tập con validation,
+không phải điểm leaderboard chính thức. Đổi số bước ngắn sẽ ghi `smoke_only` và
+không kết luận model tốt hơn. Kết quả nằm ở `simulator_validation/` cùng CSV,
+report và log; fallback PID được đếm rõ.
+
+Rebuild notebook từ các module đã kiểm thử:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/build_training_notebook.py
+```
+
+Notebook chứa sẵn các module cần thiết; người dùng Kaggle chỉ cần import file
+ipynb. Hai episode building1 là dataset khởi đầu. Thu thêm building2/4/5 bằng
+notebook02 khi cần tăng độ đa dạng. Notebook submission là bước tiếp theo.
