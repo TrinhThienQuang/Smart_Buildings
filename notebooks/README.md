@@ -122,9 +122,16 @@ flag for saved runs that need to rebuild their temporary environment.
 ## Notebook 03: train baseline dùng chung
 
 Import `03_train_baseline.ipynb` vào một notebook Kaggle mới, chọn CPU. Dùng
-**Add Input** gắn đúng **output/version của notebook02** có
-`rollouts-v1-full/collection_manifest.json`, `purpose: train-starter` và các
-episode train 8640 bước. Dataset ZIP source đơn lẻ chưa chứa dữ liệu để train.
+**Add Input** gắn đúng **một nguồn rollout train** (hỗ trợ cả hai định dạng):
+- Output/version của notebook `02_collect` có `collection_manifest.json` và
+  `purpose: train-starter` (ví dụ `rollouts-v1-full`), **hoặc**
+- Thư mục rollout trực tiếp từ `evaluate.py --save-rollouts` (ví dụ
+  `exp-quang-collect-rollouts/collected_train` gồm đủ 20 kịch bản train thuộc
+  buildings `1, 2, 4, 5`; bộ đọc vẫn tự động chặn nếu lọt `building_train_7`/`8`).
+
+Dataset ZIP source đơn lẻ chưa chứa dữ liệu để train, nhưng cần gắn thêm khi bật
+`RUN_SIMULATOR_VALIDATION = True` cùng với thư mục `collected_train` không nhúng
+sẵn source.
 
 Giữ cấu hình mặc định rồi Run All. Phần train dùng NumPy sẵn trong kernel,
 bao gồm Python 3.13; không gọi simulator, không cần Internet hoặc cài Python3.12.
@@ -179,4 +186,24 @@ Rebuild notebook từ các module đã kiểm thử:
 
 Notebook chứa sẵn các module cần thiết; người dùng Kaggle chỉ cần import file
 ipynb. Hai episode building1 là dataset khởi đầu. Thu thêm building2/4/5 bằng
-notebook02 khi cần tăng độ đa dạng. Notebook submission là bước tiếp theo.
+notebook02 khi cần tăng độ đa dạng.
+
+## Notebook 04: đóng gói submission độc lập (`04_submission.ipynb`)
+
+`notebooks/04_submission.ipynb` là notebook submission **thuần NumPy** (độc lập,
+không cần cài `smart_buildings` hay bật Internet) được sinh tự động từ mã nguồn
+đã kiểm thử (`pid.py`, `pid_plus.py`, `zone_baseline.py`), khớp trực tiếp giao
+diện `smart_buildings_inference_server.Policy`.
+
+Sinh lại sau khi sửa model/controller:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/build_submission_policy.py
+```
+
+Cách đưa lên Kaggle Submission Notebook:
+
+1. Mở notebook mẫu cuộc thi trên Kaggle → **File → Import Notebook** chọn `notebooks/04_submission.ipynb`.
+2. Bấm **Add Input**, gắn output của notebook `03_train_baseline` (ví dụ `Ridge Baseline` chứa `zone_ridge.npz`) cùng dataset cuộc thi `Smart Buildings Competition`.
+3. Kiểm tra `EXPECTED_MODEL_SHA256` khớp bản model muốn nộp (hoặc đặt `None` nếu chỉ gắn 1 version).
+4. Bắt buộc tắt **Internet: Off**, chạy **Run All** kiểm tra kịch bản công khai, sau đó **Save Version → Save & Run All → Submit**.
