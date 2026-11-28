@@ -41,7 +41,9 @@ def main():
             raise ValueError('Missing/unsafe validation scenario')
         configs.append(config)
     training = json.loads((model_dir / 'training_report.json').read_text(encoding='utf-8'))
-    if digest(source / 'source_manifest.json') != training['source_manifest_sha256']:
+    actual_source_sha = digest(source / 'source_manifest.json')
+    expected_source_sha = training.get('source_manifest_sha256')
+    if expected_source_sha is not None and actual_source_sha != expected_source_sha:
         raise ValueError('Validation source differs from collected dataset')
     source_manifest = json.loads((source / 'source_manifest.json').read_text(encoding='utf-8'))
     for relative, expected in source_manifest['files'].items():
@@ -92,7 +94,8 @@ def main():
               'metric': 'mean_absolute_per_scenario_mean_reward', 'lower_is_better': True,
               'leaderboard_submission': False, 'steps_per_episode': args.steps,
               'seed': args.seed, 'scenarios': pairs, 'scores': scores, 'rows': rows,
-              'source_manifest_sha256': training['source_manifest_sha256'],
+              'source_manifest_sha256': actual_source_sha,
+              'dataset_format': training.get('dataset_format', 'collection_manifest'),
               'model_sha256': digest(model_dir / 'zone_ridge.npz')}
     # A short smoke can only demonstrate execution, never quality improvement.
     report['candidate_better_on_this_subset'] = (

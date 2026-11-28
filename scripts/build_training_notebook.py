@@ -21,18 +21,17 @@ def build_notebook():
     md('''
     # 03 — Train baseline ML từ rollout pid_water
 
-    **Input:** output đầy đủ của notebook `02_collect`, ví dụ `rollouts-v1-full`.
+    **Input:** Hỗ trợ cả 2 định dạng rollout train (chỉ nhận buildings `1, 2, 4, 5`; từ chối buildings `7, 8`):
+    - Output của notebook `02_collect` có `collection_manifest.json` (vd `rollouts-v1-full`), **hoặc**
+    - Thư mục rollout trực tiếp từ `evaluate.py --save-rollouts` (vd `exp-quang-collect-rollouts/collected_train` gồm 20 kịch bản train).
+
     **Output:** model Ridge, scaler, schema, controller và báo cáo thí nghiệm.
 
     1. Import notebook này vào Kaggle, chọn **CPU**.
-    2. **Add Input → Notebook Output**: chọn đúng phiên bản `02_collect` có
-       `purpose: train-starter` và các episode 8640 bước. Chia sẻ quyền notebook02
-       và nguồn dữ liệu với thành viên. Không chỉ gắn Dataset ZIP source.
-    3. Giữ cấu hình mặc định, **Run All**: train bằng NumPy sẵn trong kernel,
-       không cần cài package/Python khác hoặc bật Internet để train.
-    4. Mỗi thí nghiệm dùng `EXPERIMENT_ID` mới; lưu bằng **Save Version → Save & Run All**.
-    5. Tùy chọn bật validation simulator sau khi train; phần này cần source và
-       Python 3.12 riêng như notebook02. Đây chưa phải notebook submission.
+    2. **Add Input → Notebook Output**: gắn đúng một nguồn dữ liệu train (`exp-quang-collect-rollouts` hoặc `02_collect`). Nếu gắn nhiều dataset cùng lúc, đặt rõ `DATASET_INPUT`.
+    3. Giữ `RUN_SIMULATOR_VALIDATION = False` để train nhanh bằng NumPy sẵn trong kernel (**Internet: Off**).
+    4. Mỗi thí nghiệm dùng `EXPERIMENT_ID` mới (vd `ridge-zone-v2-val10`); lưu bằng **Save Version → Save & Run All**.
+    5. Khi bật `RUN_SIMULATOR_VALIDATION = True`: bật **Internet: On**, `INSTALL_DEPENDENCIES = True`, và gắn thêm Dataset source `smart-buildings-source-56de23f.zip` (nếu dữ liệu train là `collected_train` không kèm sẵn source). Đây chưa phải notebook submission.
 
     Baseline học **damper và reheat theo zone**. AHU, pump và các action rời rạc
     tiếp tục do `pid_water` điều khiển. Model này là controller kết hợp.
@@ -55,21 +54,30 @@ def build_notebook():
 
     INPUT_ROOT = Path('/kaggle/input')
     WORK_ROOT = Path('/kaggle/working')
-    DATASET_INPUT = None  # Hoặc Path('/kaggle/input/.../rollouts-v1-full')
+    DATASET_INPUT = None  # None: tự tìm; hoặc chỉ định Path('/kaggle/input/.../collected_train')
     EXPECTED_SOURCE_COMMIT = '56de23fcbaa20c066c1687a8954694f1ddead1b7'
     EXPECTED_EPISODE_STEPS = 8640
-    EXPERIMENT_ID = 'ridge-zone-v1'
+    EXPERIMENT_ID = 'ridge-zone-v2'
     TRAIN_FRACTION = 0.8
     PURGE_STEPS = 288  # Bỏ 1 ngày trước đoạn validation; không chia ngẫu nhiên các zone
     STEP_STRIDE = 1
     RIDGE_ALPHA = 1.0
 
     RUN_SIMULATOR_VALIDATION = False
-    SOURCE_INPUT = None  # Tự tìm bản source đã giải nén trong output notebook02
+    SOURCE_INPUT = None  # Tự tìm source ZIP / source_manifest.json trong /kaggle/input
     INSTALL_DEPENDENCIES = False  # Chỉ dùng khi bật simulator validation
     RUNTIME_PYTHON = None
     RUNTIME_ROOT = Path(tempfile.gettempdir()) / 'smart-buildings-py312-56de23f'
-    VALIDATION_PAIRS = [('building_train_7', 'fairbanks_7'), ('building_train_8', 'phoenix_4')]
+    HOLDOUT_2_PAIRS = [('building_train_7', 'fairbanks_7'), ('building_train_8', 'phoenix_4')]
+    HOLDOUT_10_PAIRS = [
+        ('building_train_7', 'atlanta_8'), ('building_train_7', 'denver_5'),
+        ('building_train_7', 'fairbanks_7'), ('building_train_7', 'phoenix_3'),
+        ('building_train_7', 'singapore_6'),
+        ('building_train_8', 'atlanta_1'), ('building_train_8', 'denver_6'),
+        ('building_train_8', 'fairbanks_8'), ('building_train_8', 'phoenix_4'),
+        ('building_train_8', 'singapore_7'),
+    ]
+    VALIDATION_PAIRS = HOLDOUT_10_PAIRS  # Đổi thành HOLDOUT_2_PAIRS nếu muốn kiểm tra nhanh 2 kịch bản
     VALIDATION_STEPS = 8640
     SIMULATION_SEED = 42
 
@@ -101,7 +109,10 @@ def build_notebook():
     Encoder, RidgeModel = policy_api['ZoneFeatureEncoder'], policy_api['RidgeModel']
     FEATURE_NAMES, TARGET_FIELDS = policy_api['FEATURE_NAMES'], policy_api['TARGET_FIELDS']
     print('Dataset:', DATASET_ROOT)
+    print('Dataset format:', manifest.get('format', 'collection_manifest'), '| Episodes:', len(episodes))
     print('Source commit:', manifest['source_commit'])
+    if manifest.get('collector_evaluate_sha256'):
+        print('Collector evaluate.py SHA-256:', manifest['collector_evaluate_sha256'])
     for episode in episodes:
         print(episode['entry']['building'], episode['entry']['weather'],
               'steps:', len(episode['observations']), 'occupancy_max:', episode['occupancy_max'])
@@ -139,7 +150,7 @@ def build_notebook():
             'occupancy_max': episode['occupancy_max'], 'file_hashes': episode['file_hashes']})
     X_train, Y_train = np.concatenate(fit_x), np.concatenate(fit_y)
     X_valid, Y_valid = np.concatenate(val_x), np.concatenate(val_y)
-    del fit_x, fit_y, val_x, val_y, features, targets
+    del fit_x, fit_y, val_x, val_y, features, targets, episodes
     print('Fit X/y:', X_train.shape, Y_train.shape)
     print('Temporal validation X/y:', X_valid.shape, Y_valid.shape)
     print('Fit action range:', Y_train.min(axis=0), Y_train.max(axis=0))
@@ -189,9 +200,14 @@ def build_notebook():
               'plant_controller': 'pid_water', 'learned_scope': 'zone_damper_and_reheat',
               'action_bounds': [-1, 1]}
     (OUTPUT_DIR / 'feature_schema.json').write_text(json.dumps(schema, indent=2), encoding='utf-8')
+    manifest_file = DATASET_ROOT / 'collection_manifest.json'
+    collection_manifest_sha256 = dataset_api['sha256'](manifest_file) if manifest_file.is_file() else None
     training_report = {'schema_version': 1, 'experiment_id': EXPERIMENT_ID, 'model': 'numpy_ridge_zone',
+        'dataset_format': manifest.get('format', 'collection_manifest'),
+        'dataset_root': str(DATASET_ROOT),
         'source_commit': manifest['source_commit'], 'source_manifest_sha256': manifest['source_manifest_sha256'],
-        'collection_manifest_sha256': dataset_api['sha256'](DATASET_ROOT / 'collection_manifest.json'),
+        'collector_evaluate_sha256': manifest.get('collector_evaluate_sha256'),
+        'collection_manifest_sha256': collection_manifest_sha256,
         'dataset_version': manifest['dataset_version'], 'feature_schema': schema,
         'configuration': {'alpha': RIDGE_ALPHA, 'train_fraction': TRAIN_FRACTION, 'purge_steps': PURGE_STEPS,
                           'step_stride': STEP_STRIDE, 'refit_on_validation': False},
