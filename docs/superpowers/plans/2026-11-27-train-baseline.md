@@ -55,3 +55,17 @@ or source during optional simulation; output provenance and artifact reload.
 - Generated notebook exactly matches the embedded modules/runner. All code
   parses, no saved execution outputs, and git diff --check passes. No deferred
   review findings. No Git commit/push/upload/submission performed.
+
+## Kaggle run status — 2026-11-28
+
+- User screenshot shows Kaggle Version 2 (`ridge-zone-v1-val2`) still running
+  after 26 minutes with the original two simulator-validation pairs.
+- The notebook draft is configured for `EXPERIMENT_ID = 'ridge-zone-v1-val10'`
+  and ten `VALIDATION_PAIRS`; the Save Version dialog is set to **Save & Run All
+  (Commit)** and names the next run Version 3.
+- The screenshot shows the dialog before its **Save** button is activated, so
+  Version 3 submission and execution are not yet confirmed. No simulator result
+  or metric from either live run is available in the evidence so far.
+- The intended validation horizon remains 8640 steps per scenario. Expanding
+  from two to ten pairs increases the simulator-validation workload; record
+  results only after the run completes and its report/CSV outputs are available.
