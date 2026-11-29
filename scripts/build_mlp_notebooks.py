@@ -51,8 +51,10 @@ def _notebook(cells: list[dict]) -> dict:
 
 
 def build_train_notebook() -> dict:
-    # Strip module docstring header for cleaner inline embedding inside notebook
-    core_code = ZONE_MLP_SRC.split("from __future__ import annotations", 1)[1].lstrip()
+    # Keep `from __future__ import annotations` so forward return hints stay lazy.
+    core_code = "from __future__ import annotations\n\n" + ZONE_MLP_SRC.split(
+        "from __future__ import annotations", 1
+    )[1].lstrip()
 
     params_code = """from pathlib import Path
 import json
@@ -312,7 +314,9 @@ def build_submission_notebook() -> dict:
         + ZONE_MLP_SRC[cls_start:]
     )
 
-    config_and_helpers = f"""import sys
+    config_and_helpers = f"""from __future__ import annotations
+
+import sys
 from pathlib import Path
 
 COMP_DIR = Path("/kaggle/input/competitions/neurips-2026-smart-buildings")

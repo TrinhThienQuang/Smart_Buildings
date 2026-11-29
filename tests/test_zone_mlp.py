@@ -211,6 +211,12 @@ class ZoneMLPTests(unittest.TestCase):
             self.assertEqual(nb["nbformat"], 4)
             self.assertGreaterEqual(len(nb["cells"]), 3)
 
+        # Verify embedded core cells execute cleanly without NameError (e.g. forward refs)
+        train_nb = json.loads((ROOT / "notebooks" / "05_train_mlp.ipynb").read_text(encoding="utf-8"))
+        exec("".join(train_nb["cells"][2]["source"]), {})
+        sub_nb = json.loads((ROOT / "notebooks" / "06_submission_mlp.ipynb").read_text(encoding="utf-8"))
+        exec("".join(sub_nb["cells"][1]["source"]), {})
+
 
 if __name__ == "__main__":
     unittest.main()
