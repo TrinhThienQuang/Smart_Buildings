@@ -66,18 +66,19 @@ INPUT_ROOT = Path("/kaggle/input")
 WORK_ROOT = Path("/kaggle/working")
 DATASET_INPUT = None  # Để None để tự tìm collected_train trong /kaggle/input
 
-# Cấu hình thử nghiệm MLP (đổi FEATURE_VERSION = "zone-v2" để thử đặc trưng lịch sử ΔT + AHU)
-EXPERIMENT_ID = "mlp-zone-v1"
-FEATURE_VERSION = "zone-v1"  # "zone-v1" (18 feat giống Ridge) | "zone-v2" (26 feat có ΔT + AHU)
+# Cấu hình thử nghiệm MLP v2 (zone-v2 = 18 feat gốc + 8 feat lịch sử ΔT & AHU)
+EXPERIMENT_ID = "mlp-zone-v2"
+FEATURE_VERSION = "zone-v2"  # "zone-v1" (18 feat giống Ridge) | "zone-v2" (26 feat có ΔT + AHU)
+USE_UPGRADED_PLANT = True    # Bật Sensor Band + Worst Zone + Tắt bơm nước nóng khi chỉ làm lạnh
 EXPECTED_EPISODE_STEPS = 8640
 TRAIN_FRACTION = 0.8
 PURGE_STEPS = 288
-STEP_STRIDE = 1
+STEP_STRIDE = 2              # Stride=2 (~4.25M dòng) chạy nhanh cả trên CPU lẫn GPU
 
 # Siêu tham số PyTorch Residual MLP
-HIDDEN_DIM = 128
+HIDDEN_DIM = 96
 NUM_BLOCKS = 2
-EPOCHS = 12
+EPOCHS = 10
 BATCH_SIZE = 8192
 LEARNING_RATE = 2e-3
 WEIGHT_DECAY = 1e-4
@@ -261,7 +262,14 @@ print(f"model_sha256 = {model_sha}")"""
 
     class CandidateMLPPolicy(LearnedZoneMLPPolicy):
         def __init__(self, building_meta_data, action_spec):
-            super().__init__(building_meta_data, action_spec, model_path=model_path.resolve())
+            super().__init__(
+                building_meta_data,
+                action_spec,
+                model_path=model_path.resolve(),
+                use_upgraded_plant=USE_UPGRADED_PLANT,
+            )
+
+    UpgradedTeacherCls = _get_upgraded_teacher_class()
 
     val_out = (OUTPUT_DIR / "simulator_validation").resolve()
     val_out.mkdir(parents=True, exist_ok=True)
@@ -272,19 +280,23 @@ print(f"model_sha256 = {model_sha}")"""
         os.chdir(COMP_DIR)
         for building, weather in VALIDATION_PAIRS:
             cfg_dir = COMP_DIR / "smart_buildings" / "training_scenarios" / building / weather
-            for p_key, p_cls in [("pid_water", PIDWaterResetPolicy), ("mlp_zone", CandidateMLPPolicy)]:
+            for p_key, p_cls in [
+                ("pid_water", PIDWaterResetPolicy),
+                ("pid_water_upgraded", UpgradedTeacherCls),
+                ("mlp_zone_v2", CandidateMLPPolicy),
+            ]:
                 summary = sb_evaluate.evaluate_policy_for_config(
                     val_out / building / weather, cfg_dir, p_key, p_cls, VALIDATION_STEPS
                 )
                 mae = abs(float(summary["total_reward"]) / VALIDATION_STEPS)
                 rows.append({"building": building, "weather": weather, "policy": p_key, "mae": mae})
-                print(f"{building}/{weather} | {p_key:10s} | MAE={mae:.5f}")
+                print(f"{building}/{weather} | {p_key:18s} | MAE={mae:.5f}")
     finally:
         os.chdir(prev_cwd)
 
-    for p_key in ("pid_water", "mlp_zone"):
+    for p_key in ("pid_water", "pid_water_upgraded", "mlp_zone_v2"):
         mean_mae = float(np.mean([r["mae"] for r in rows if r["policy"] == p_key]))
-        print(f"==> MEAN {p_key:10s}: {mean_mae:.5f}")"""
+        print(f"==> MEAN {p_key:18s}: {mean_mae:.5f}")"""
 
     cells = [
         _md_cell(
@@ -305,9 +317,9 @@ print(f"model_sha256 = {model_sha}")"""
 
 
 def build_submission_notebook() -> dict:
-    # Keep pure-NumPy inference portion only (strip torch trainer for clean submission)
+    # Keep pure-NumPy inference portion + upgraded plant wrapper (strip torch trainer)
     inference_src = ZONE_MLP_SRC.split("def train_mlp_torch(", 1)[0]
-    cls_start = ZONE_MLP_SRC.index("class LearnedZoneMLPPolicy:")
+    cls_start = ZONE_MLP_SRC.index("_UPGRADED_TEACHER_CLS")
     inference_src = (
         inference_src.split("from __future__ import annotations", 1)[1].lstrip()
         + "\n"
@@ -329,6 +341,7 @@ for p in (str(COMP_DIR), str(EVAL_DIR)):
 
 MODEL_PATH: str | Path | None = None
 EXPECTED_MODEL_SHA256: str | None = None  # Dán SHA-256 từ training_report.json để khóa phiên bản
+USE_UPGRADED_PLANT: bool = True           # Bật Sensor Band + Worst Zone + Tắt bơm khi không sưởi
 INPUT_ROOT = Path("/kaggle/input")
 
 
@@ -360,6 +373,7 @@ class TransferPolicy(Policy):
             building_meta_data=building_meta_data,
             action_spec=action_spec,
             model_path=model_path,
+            use_upgraded_plant=USE_UPGRADED_PLANT,
         )
         print(
             f"Loaded MLP artifact: {model_path} | feature_version={self._controller.model.feature_version} | "

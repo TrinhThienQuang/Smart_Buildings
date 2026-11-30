@@ -591,8 +591,86 @@ def train_mlp_torch(
     }
 
 
+_UPGRADED_TEACHER_CLS: type[Any] | None = None
+
+
+def _get_upgraded_teacher_class() -> type[Any]:
+    """Lazily build upgraded PIDWaterResetPolicy with sensor band, worst-zone, and pump fix."""
+    global _UPGRADED_TEACHER_CLS
+    if _UPGRADED_TEACHER_CLS is not None:
+        return _UPGRADED_TEACHER_CLS
+
+    from smart_buildings.baselines.pid_plus import PIDWaterResetPolicy
+
+    class UpgradedPIDWaterPolicy(PIDWaterResetPolicy):
+        """PIDWaterResetPolicy with sensor comfort bands, worst-zone AHU, and heating-only pump."""
+
+        USE_SENSOR_BAND = True
+        USE_WORST_ZONE = True
+
+        @property
+        def name(self) -> str:
+            return "pid_water_upgraded"
+
+        def get_action(self, obs: np.ndarray) -> dict[str, np.ndarray]:
+            action = super().get_action(obs)
+            return apply_heating_only_pump_fix(self.metadata, action)
+
+    _UPGRADED_TEACHER_CLS = UpgradedPIDWaterPolicy
+    return _UPGRADED_TEACHER_CLS
+
+
+def apply_heating_only_pump_fix(
+    building_meta_data: dict[str, Any],
+    action: dict[str, np.ndarray],
+) -> dict[str, np.ndarray]:
+    """Disable hot-water pump and boiler demand when no zone or AHU requests heat."""
+    continuous = np.asarray(action["continuous_action"], dtype=np.float32).copy()
+    discrete = np.asarray(action["discrete_action"], dtype=np.int32).copy()
+
+    reheat_indices = [
+        slots["reheat_valve_percentage_command"]
+        for slots in building_meta_data.get("zone_action_indices", {}).values()
+        if "reheat_valve_percentage_command" in slots
+    ]
+    any_zone_reheating = bool(
+        reheat_indices and np.any(continuous[reheat_indices] > -0.99)
+    )
+
+    water_indices = list(building_meta_data.get("water_indices", []))
+    water_temp_idx = water_indices[0] if water_indices else None
+    temp_indices = list(building_meta_data.get("temp_indices", []))
+    pressure_indices = list(building_meta_data.get("pressure_indices", []))
+    water_pressure_idx = (
+        pressure_indices[-1]
+        if len(pressure_indices) > len(temp_indices)
+        else (water_indices[1] if len(water_indices) > 1 else None)
+    )
+    water_discrete_idx = len(discrete) - 1 if len(discrete) > 0 else None
+
+    ahu_heating = bool(
+        water_temp_idx is not None and continuous[water_temp_idx] > -0.99
+    )
+    needs_hot_water = any_zone_reheating or ahu_heating
+
+    if not needs_hot_water:
+        if water_temp_idx is not None:
+            continuous[water_temp_idx] = -1.0
+        if water_pressure_idx is not None:
+            continuous[water_pressure_idx] = -1.0
+        if water_discrete_idx is not None and 0 <= water_discrete_idx < len(discrete):
+            discrete[water_discrete_idx] = 0
+    else:
+        if water_pressure_idx is not None:
+            continuous[water_pressure_idx] = 1.0
+        if water_discrete_idx is not None and 0 <= water_discrete_idx < len(discrete):
+            discrete[water_discrete_idx] = 1
+
+    return {"continuous_action": continuous, "discrete_action": discrete}
+
+
 class LearnedZoneMLPPolicy:
-    """Drop-in zone controller: Residual MLP controls damper/reheat, pid_water controls plant."""
+    """Drop-in zone controller: Residual MLP controls damper/reheat, PID controls plant."""
 
     name = "mlp_zone"
 
@@ -601,10 +679,13 @@ class LearnedZoneMLPPolicy:
         building_meta_data: dict[str, Any],
         action_spec: Any,
         model_path: str | Path | None = None,
+        use_upgraded_plant: bool = True,
     ) -> None:
         from smart_buildings.baselines.pid_plus import PIDWaterResetPolicy
 
-        self.teacher = PIDWaterResetPolicy(building_meta_data, action_spec)
+        teacher_cls = _get_upgraded_teacher_class() if use_upgraded_plant else PIDWaterResetPolicy
+        self.use_upgraded_plant = bool(use_upgraded_plant)
+        self.teacher = teacher_cls(building_meta_data, action_spec)
         self.model = MLPNumpyModel.load(model_path or Path(__file__).with_name("zone_mlp.npz"))
         self.encoder = ZoneMLPFeatureEncoder(
             building_meta_data, feature_version=self.model.feature_version
@@ -624,8 +705,11 @@ class LearnedZoneMLPPolicy:
 
         continuous = np.asarray(baseline["continuous_action"], dtype=np.float32).copy()
         continuous[self.encoder.action_indices] = pred.astype(np.float32)
-        self.prediction_steps += 1
-        return {
+        out = {
             "continuous_action": np.clip(continuous, -1.0, 1.0),
             "discrete_action": np.asarray(baseline["discrete_action"], dtype=np.int32).copy(),
         }
+        if self.use_upgraded_plant:
+            out = apply_heating_only_pump_fix(self.teacher.metadata, out)
+        self.prediction_steps += 1
+        return out

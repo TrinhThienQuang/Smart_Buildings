@@ -15,6 +15,8 @@ from smart_buildings.learning.zone_mlp import (
     LearnedZoneMLPPolicy,
     MLPNumpyModel,
     ZoneMLPFeatureEncoder,
+    _get_upgraded_teacher_class,
+    apply_heating_only_pump_fix,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,9 +215,40 @@ class ZoneMLPTests(unittest.TestCase):
 
         # Verify embedded core cells execute cleanly without NameError (e.g. forward refs)
         train_nb = json.loads((ROOT / "notebooks" / "05_train_mlp.ipynb").read_text(encoding="utf-8"))
-        exec("".join(train_nb["cells"][2]["source"]), {})
+        ns_train: dict = {}
+        exec("".join(train_nb["cells"][2]["source"]), ns_train)
+        self.assertIn("apply_heating_only_pump_fix", ns_train)
         sub_nb = json.loads((ROOT / "notebooks" / "06_submission_mlp.ipynb").read_text(encoding="utf-8"))
-        exec("".join(sub_nb["cells"][1]["source"]), {})
+        ns_sub: dict = {}
+        exec("".join(sub_nb["cells"][1]["source"]), ns_sub)
+        self.assertIn("apply_heating_only_pump_fix", ns_sub)
+
+    def test_upgraded_teacher_and_heating_only_pump_fix(self) -> None:
+        upgraded_cls = _get_upgraded_teacher_class()
+        self.assertTrue(upgraded_cls.USE_SENSOR_BAND)
+        self.assertTrue(upgraded_cls.USE_WORST_ZONE)
+
+        # Cooling only: all reheat closed (-1.0) and water_temp == -1.0 -> pump turned OFF
+        n_cont = self.meta_small["n_continuous_action"]
+        n_disc = self.meta_small["n_discrete_action"]
+        cooling_action = {
+            "continuous_action": np.full(n_cont, -1.0, dtype=np.float32),
+            "discrete_action": np.ones(n_disc, dtype=np.int32),
+        }
+        fixed_cool = apply_heating_only_pump_fix(self.meta_small, cooling_action)
+        self.assertEqual(int(fixed_cool["discrete_action"][-1]), 0)
+        self.assertAlmostEqual(float(fixed_cool["continuous_action"][self.meta_small["pressure_indices"][-1]]), -1.0)
+
+        # One zone opens reheat valve (> -0.99) -> pump kept ON
+        heating_action = {
+            "continuous_action": np.full(n_cont, -1.0, dtype=np.float32),
+            "discrete_action": np.zeros(n_disc, dtype=np.int32),
+        }
+        vav1_reheat = self.meta_small["zone_action_indices"]["VAV_1"]["reheat_valve_percentage_command"]
+        heating_action["continuous_action"][vav1_reheat] = 0.2
+        fixed_heat = apply_heating_only_pump_fix(self.meta_small, heating_action)
+        self.assertEqual(int(fixed_heat["discrete_action"][-1]), 1)
+        self.assertAlmostEqual(float(fixed_heat["continuous_action"][self.meta_small["pressure_indices"][-1]]), 1.0)
 
 
 if __name__ == "__main__":
