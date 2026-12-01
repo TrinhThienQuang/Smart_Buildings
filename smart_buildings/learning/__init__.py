@@ -1,1 +1,1 @@
-"""Learning modules for Smart Buildings team experiments."""
+"""Learning modules and portable supervised policies for collected controller rollouts."""

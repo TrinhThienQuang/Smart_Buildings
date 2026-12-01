@@ -182,6 +182,15 @@ This writes `smart_buildings/results/<building>/<weather>/<policy>/summary.json`
 
 ### Export observation/action rollouts
 
+For a ready-to-import Kaggle collection notebook and shared source packaging,
+see [notebooks/README.md](notebooks/README.md) and
+[`02_collect.ipynb`](notebooks/02_collect.ipynb).
+
+Train a portable zone-action Ridge baseline from the saved collection output
+with [`03_train_baseline.ipynb`](notebooks/03_train_baseline.ipynb). It includes
+fit-only preprocessing, temporal imitation diagnostics, model export/reload and
+optional simulator comparison against `pid_water` on reserved buildings.
+
 Pass `--save-rollouts` to evaluate and collect training data in the same run.
 Recording is off by default and does not change the policy or reward calculation.
 Use a fresh results directory for each dataset version: reusing one overwrites
