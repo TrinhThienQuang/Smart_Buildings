@@ -1,1 +1,1 @@
-"""Portable supervised baselines for collected controller rollouts."""
+"""Learning modules and portable supervised policies for collected controller rollouts."""
