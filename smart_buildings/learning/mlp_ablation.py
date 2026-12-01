@@ -123,14 +123,15 @@ def summarize_results(rows, pairs, steps):
 
 
 def run_ablation(comp_dir, model_path, output_dir, policy_classes, *, policy_source_sha256,
-                 steps=8640, pairs=HOLDOUT_PAIRS, seed=42, evaluator=None):
+                 steps=8640, pairs=HOLDOUT_PAIRS, seed=42, evaluator=None,
+                 policy_keys=POLICY_KEYS, summarizer=None, extra_manifest=None):
     """Run or resume only with identical model, code, configs, data and environment."""
     comp_dir, model_path, output_dir = map(lambda p: Path(p).resolve(), (comp_dir, model_path, output_dir))
     pairs = tuple(tuple(p) for p in pairs)
     if not 1 <= steps <= 8640 or not pairs or len(set(pairs)) != len(pairs) or not set(pairs) <= set(HOLDOUT_PAIRS):
         raise ValueError("Use 1..8640 steps and unique official holdout pairs")
-    if set(policy_classes) != set(POLICY_KEYS):
-        raise ValueError("All four factorial policies are required")
+    if len(set(policy_keys)) != len(policy_keys) or set(policy_classes) != set(policy_keys):
+        raise ValueError("All configured policies are required without duplicates")
     if evaluator is None:
         from smart_buildings.evaluate import evaluate_policy_for_config
         evaluator = evaluate_policy_for_config
@@ -148,12 +149,15 @@ def run_ablation(comp_dir, model_path, output_dir, policy_classes, *, policy_sou
         "policy_source_sha256": policy_source_sha256,
         "runner_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "source_hashes": source_hashes, "pairs": [list(p) for p in pairs],
-        "policies": list(POLICY_KEYS), "steps": steps, "python_numpy_seed": seed,
+        "policies": list(policy_keys), "steps": steps, "python_numpy_seed": seed,
         "scenario_seeds": "Unchanged Gin convection seeds and occupancy constructor defaults; preserved source hashes",
         "python": platform.python_version(),
         "packages": {p: importlib.metadata.version(p) for p in (
             "numpy", "numba", "pandas", "scipy", "gymnasium", "gin-config", "protobuf", "holidays")},
     }
+    if extra_manifest is not None:
+        # Normalize tuples to JSON lists before comparison on a resumed run.
+        manifest["experiment"] = json.loads(json.dumps(extra_manifest, allow_nan=False))
     manifest_path = output_dir / "manifest.json"
     if manifest_path.exists():
         if json.loads(manifest_path.read_text()) != manifest:
@@ -168,7 +172,7 @@ def run_ablation(comp_dir, model_path, output_dir, policy_classes, *, policy_sou
     try:
         os.chdir(comp_dir)  # Official Gin paths are relative to competition root.
         for building, weather in pairs:
-            for key in POLICY_KEYS:
+            for key in policy_keys:
                 policy_cls = policy_classes[key]
                 result_dir = output_dir / building / weather
                 receipt_path = result_dir / key / "evaluation_receipt.json"
@@ -211,7 +215,7 @@ def run_ablation(comp_dir, model_path, output_dir, policy_classes, *, policy_sou
                 pd.DataFrame(rows).to_csv(output_dir / "progress.csv", index=False)
     finally:
         os.chdir(previous_cwd)
-    frame, comparison, report = summarize_results(rows, pairs, steps)
+    frame, comparison, report = (summarizer or summarize_results)(rows, pairs, steps)
     frame.to_csv(output_dir / "per_scenario.csv", index=False)
     comparison.to_csv(output_dir / "paired_comparison.csv", index=False)
     write_json(output_dir / "ablation_report.json", report)

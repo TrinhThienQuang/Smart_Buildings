@@ -207,3 +207,21 @@ Cách đưa lên Kaggle Submission Notebook:
 2. Bấm **Add Input**, gắn output của notebook `03_train_baseline` (ví dụ `Ridge Baseline` chứa `zone_ridge.npz`) cùng dataset cuộc thi `Smart Buildings Competition`.
 3. Kiểm tra `EXPECTED_MODEL_SHA256` khớp bản model muốn nộp (hoặc đặt `None` nếu chỉ gắn 1 version).
 4. Bắt buộc tắt **Internet: Off**, chạy **Run All** kiểm tra kịch bản công khai, sau đó **Save Version → Save & Run All → Submit**.
+
+## Notebook09–10: MLP hiệu chỉnh Ridge (01/12/2026)
+
+Đây là thí nghiệm mới sau khi MLP submission V3 đạt Public 0.07517, kém V2 0.06927.
+Giữ Ridge của submission nhóm V5 (0.05387) làm nền, chỉ học hiệu chỉnh zone có giới hạn;
+không mặc định coi imitation MAE thấp là điểm điều khiển tốt.
+
+| Notebook | Input | Mục đích |
+| --- | --- | --- |
+| [09_train_anchored_mlp.ipynb](09_train_anchored_mlp.ipynb) | Output `exp-quang-collect-rollouts` (20 episode) + `Ridge v2 - 20 scenerios` đúng hash V5 | Train MLP nhỏ, export bundle Ridge + MLP |
+| [10_validate_anchored_mlp.ipynb](10_validate_anchored_mlp.ipynb) | Competition + output notebook09 | So Ridge, ba mức hiệu chỉnh MLP và pump fix riêng |
+
+Chạy09 trước, lưu output Succeeded. Tạo notebook/session mới cho10, chạy smoke rồi full.
+Cả hai đều không dùng Submit to Competition. Chỉ đóng gói submission khi có kết quả
+vòng kín đủ10 kịch bản và không có suy giảm lớn ở từng khí hậu.
+
+[Hướng dẫn Input, hash model, cấu hình và tiêu chí đánh giá](../experiments/2026-12-01-mlp-next-experiment.md).
+Sinh lại notebook bằng `python scripts/build_anchored_notebooks.py`.
