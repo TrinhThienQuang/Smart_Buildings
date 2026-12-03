@@ -207,3 +207,25 @@ Cách đưa lên Kaggle Submission Notebook:
 2. Bấm **Add Input**, gắn output của notebook `03_train_baseline` (ví dụ `Ridge Baseline` chứa `zone_ridge.npz`) cùng dataset cuộc thi `Smart Buildings Competition`.
 3. Kiểm tra `EXPECTED_MODEL_SHA256` khớp bản model muốn nộp (hoặc đặt `None` nếu chỉ gắn 1 version).
 4. Bắt buộc tắt **Internet: Off**, chạy **Run All** kiểm tra kịch bản công khai, sau đó **Save Version → Save & Run All → Submit**.
+
+Khi cần đóng gói kèm cấu hình tầng Plant (`--plant-preset` hoặc `--plant-config`), truyền thêm cờ:
+
+```powershell
+python scripts/build_submission_policy.py --plant-preset sensor_band_worst_zone --model-sha256 v2
+# hoặc từ file JSON sau bước tune:
+python scripts/build_submission_policy.py --plant-config results/plant_tune/plant_config.json --model-sha256 v2
+```
+
+## Notebook 05: tối ưu & đối chứng tầng Plant (`05_plant_optimization.ipynb`)
+
+`notebooks/05_plant_optimization.ipynb` chạy mô phỏng nền trên Kaggle CPU (tự động tiếp tục từ `receipts/` nếu bị ngắt), điều khiển qua `RUN_MODE`:
+
+- `RUN_MODE = 'smoke'`: kiểm tra nhanh 288 bước trên 2 kịch bản.
+- `RUN_MODE = 'tune'`: chạy coordinate search trên `TUNE_SCENARIOS` thuộc tập train (`buildings 1, 2, 4, 5`; chặn cứng `buildings 7, 8`) → xuất `plant_config.json`, `tuning_summary.csv`, `tuning_report.json`.
+- `RUN_MODE = 'evaluate'`: đánh giá đối chứng các preset trong `CANDIDATE_PRESETS` (kèm `TUNED_CONFIG_PATH` nếu có) trên `EVAL_SCENARIOS` (`buildings 7, 8`), tách đủ 4 cột `Score`, `Comfort`, `Energy`, `Carbon` → xuất `evaluation_summary.csv`, `evaluation_results.csv`, `evaluation_report.json`.
+
+Sinh lại notebook sau khi cập nhật `smart_buildings/learning/plant_tuning.py`:
+
+```powershell
+python scripts/build_plant_tuning_notebook.py
+```
