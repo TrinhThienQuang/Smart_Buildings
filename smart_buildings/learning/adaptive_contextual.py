@@ -165,36 +165,44 @@ class AdaptivePlantConfig:
 
 @dataclass(frozen=True)
 class SimpleContextConfig:
-    """Only 3 interpretable contextual margin knobs + Pure-NumPy Tree Boosting mode.
+    """Interpretable contextual margin + Regime-Gated Pure-NumPy Tree Boosting config.
 
     Defaults are strictly NEUTRAL so `SimpleContextConfig()` matches `AdaptivePlantPolicy`
     bit-for-bit.
     """
 
-    # 3 simple, report-ready knobs targeting the 57.9% Energy+Carbon loss of 0.02128:
+    # Contextual margin knobs targeting the 57.9% Energy+Carbon loss of 0.02128:
     occ_empty_margin_scale: float = 1.0  # 0.0 drops comfort margin when num_occupants == 0
     cold_margin_delta_k: float = 0.0     # negative relaxes margin in severe cold (oat < mean_T - 10K)
     hot_margin_delta_k: float = 0.0      # negative relaxes margin in extreme heat (oat > mean_T + 4K)
+    load_gate_threshold: float = 0.0     # 0.0 = always apply; >0 (e.g. 0.50) only relax when AHU load_ema > threshold
 
     # Pure-NumPy Boosting integration at zone level:
     # - "none": no tree model applied
     # - "direct": tree model directly outputs zone (damper, reheat) [Distillation]
     # - "residual": adaptive_zone + clip(residual_alpha * delta_trees, ±residual_max_delta)
+    # - "cold_gated": smoothly blend distilled tree output into zone actions ONLY during deep-cold heating
     boosting_mode: str = "none"
     residual_alpha: float = 0.0
     residual_max_delta: float = 0.20
+    cold_boost_alpha: float = 0.0        # blend weight in [0, 1] for boosting_mode="cold_gated"
 
     def is_neutral(self) -> bool:
         return (
             self.occ_empty_margin_scale == 1.0
             and self.cold_margin_delta_k == 0.0
             and self.hot_margin_delta_k == 0.0
-            and (self.boosting_mode == "none" or (self.boosting_mode == "residual" and self.residual_alpha == 0.0))
+            and self.load_gate_threshold == 0.0
+            and (
+                self.boosting_mode == "none"
+                or (self.boosting_mode == "residual" and self.residual_alpha == 0.0)
+                or (self.boosting_mode == "cold_gated" and self.cold_boost_alpha == 0.0)
+            )
         )
 
     @classmethod
     def ablation_presets(cls) -> dict[str, "SimpleContextConfig"]:
-        """Four clean 1-variable ablation presets for the course report."""
+        """Clean, interpretable 1-variable ablation presets for the course report."""
         return {
             "anchor_neutral": cls(),
             "ctx_occ_only": cls(occ_empty_margin_scale=0.0),
@@ -203,6 +211,26 @@ class SimpleContextConfig:
                 occ_empty_margin_scale=0.0,
                 cold_margin_delta_k=-0.25,
                 hot_margin_delta_k=-0.35,
+            ),
+            "load_gated_margin": cls(
+                cold_margin_delta_k=-0.35,
+                hot_margin_delta_k=-0.45,
+                load_gate_threshold=0.50,
+            ),
+            "cold_gated_boost_a0.5": cls(
+                boosting_mode="cold_gated",
+                cold_boost_alpha=0.50,
+            ),
+            "cold_gated_boost_a1.0": cls(
+                boosting_mode="cold_gated",
+                cold_boost_alpha=1.00,
+            ),
+            "load_margin_plus_cold_boost": cls(
+                cold_margin_delta_k=-0.35,
+                hot_margin_delta_k=-0.45,
+                load_gate_threshold=0.50,
+                boosting_mode="cold_gated",
+                cold_boost_alpha=1.00,
             ),
         }
 
@@ -695,7 +723,14 @@ class AdaptivePlantPolicy:
         recirc = 1.0 - (mean_zone_k - target_k) / (mean_zone_k - oat_k)
         return float(np.clip(2.0 * recirc - 1.0, -1.0, 1.0))
 
-    def _compute_ahu_margin(self, obs: np.ndarray, mean_t: float, oat_k: float | None, comfort_now: bool) -> float:
+    def _compute_ahu_margin(
+        self,
+        obs: np.ndarray,
+        mean_t: float,
+        oat_k: float | None,
+        comfort_now: bool,
+        ahu_idx: int = 0,
+    ) -> float:
         """Hook overridden by `ContextualAdaptivePolicy` (base class keeps fixed `comfort_margin_k`)."""
         return self.cfg.comfort_margin_k
 
@@ -721,7 +756,7 @@ class AdaptivePlantPolicy:
             zone_temps = [self._denormalize_zone_temp(obs[z["temp_idx"]]) for z in zones]
             mean_t = float(np.mean(zone_temps))
             oat_k = float(obs[ctrl["oat_idx"]]) if ctrl["oat_idx"] is not None else None
-            eff_margin = self._compute_ahu_margin(obs, mean_t, oat_k, comfort_now)
+            eff_margin = self._compute_ahu_margin(obs, mean_t, oat_k, comfort_now, ahu_idx=i)
 
             heat_errs: list[float] = []
             cool_errs: list[float] = []
@@ -886,30 +921,70 @@ class ContextualAdaptivePolicy(AdaptivePlantPolicy):
 
     def reset(self) -> None:
         super().reset()
+        self._ahu_load_ema = [0.0 for _ in range(self.n_ahu)]
         self.prediction_steps = 0
         self.fallback_steps = 0
         if getattr(self, "feature_encoder", None) is not None:
             self.feature_encoder.reset()
 
-    def _compute_ahu_margin(self, obs: np.ndarray, mean_t: float, oat_k: float | None, comfort_now: bool) -> float:
-        """Apply ONLY the 3 interpretable contextual margin knobs."""
+    def _compute_ahu_margin(
+        self,
+        obs: np.ndarray,
+        mean_t: float,
+        oat_k: float | None,
+        comfort_now: bool,
+        ahu_idx: int = 0,
+    ) -> float:
+        """Apply contextual margin knobs, optionally gated by per-AHU thermal saturation `load_ema`."""
         margin = self.cfg.comfort_margin_k
         if oat_k is not None and np.isfinite(oat_k):
             delta = oat_k - mean_t
             cold_s = float(np.clip((-delta - 10.0) / 12.0, 0.0, 1.0))
             hot_s = float(np.clip((delta - 4.0) / 8.0, 0.0, 1.0))
-            margin += cold_s * self.ctx.cold_margin_delta_k + hot_s * self.ctx.hot_margin_delta_k
+            load_scale = 1.0
+            if self.ctx.load_gate_threshold > 0.0:
+                load = self._ahu_load_ema[ahu_idx] if ahu_idx < len(self._ahu_load_ema) else 0.0
+                load_scale = float(np.clip((load - self.ctx.load_gate_threshold) / max(0.1, 1.0 - self.ctx.load_gate_threshold), 0.0, 1.0))
+            margin += load_scale * (cold_s * self.ctx.cold_margin_delta_k + hot_s * self.ctx.hot_margin_delta_k)
 
         if comfort_now and self.num_occupants_idx is not None:
             if decode_occupant_count(float(obs[self.num_occupants_idx])) < 0.5:
                 margin *= self.ctx.occ_empty_margin_scale
         return float(np.clip(margin, 0.0, 1.0))
 
+    def _zone_cold_heat_gates(self, obs: np.ndarray) -> np.ndarray:
+        """Per-zone smooth gate in [0, 1] active ONLY under deep-cold heating (e.g. Fairbanks stress)."""
+        assert self.feature_encoder is not None
+        zone_to_gate: dict[str, float] = {}
+        for i, ctrl in enumerate(self.ahu_controllers):
+            zones = ctrl["zones"]
+            if not zones:
+                continue
+            mean_t = float(np.mean([self._denormalize_zone_temp(obs[z["temp_idx"]]) for z in zones]))
+            oat_k = float(obs[ctrl["oat_idx"]]) if ctrl["oat_idx"] is not None else None
+            if oat_k is None or not np.isfinite(oat_k):
+                gate = 0.0
+            else:
+                cold_deep = float(np.clip(((mean_t - oat_k) - 18.0) / 12.0, 0.0, 1.0))
+                u_heat = max(0.0, float(self._ahu_state[i]["u_smooth"]))
+                heat_load = float(np.clip((u_heat - 0.30) / 0.40, 0.0, 1.0))
+                gate = cold_deep * heat_load
+            for z in zones:
+                zone_to_gate[z["vav_id"]] = gate
+        return np.array([zone_to_gate.get(z, 0.0) for z in self.feature_encoder.zones], dtype=np.float64)
+
     def get_action(self, obs: np.ndarray) -> dict[str, np.ndarray]:
         action = super().get_action(obs)
+        # Update slow per-AHU load EMA (~100 min window at 5-min steps) after plant control step.
+        for i in range(self.n_ahu):
+            u_mag = abs(float(self._ahu_state[i]["u_smooth"])) if self._ahu_state[i]["active"] else 0.0
+            self._ahu_load_ema[i] = 0.95 * self._ahu_load_ema[i] + 0.05 * u_mag
+
         if self.tree_model is None or self.feature_encoder is None or self.ctx.boosting_mode == "none":
             return action
         if self.ctx.boosting_mode == "residual" and self.ctx.residual_alpha == 0.0:
+            return action
+        if self.ctx.boosting_mode == "cold_gated" and self.ctx.cold_boost_alpha == 0.0:
             return action
 
         continuous = action["continuous_action"].copy()
@@ -925,6 +1000,13 @@ class ContextualAdaptivePolicy(AdaptivePlantPolicy):
                     max_delta=self.ctx.residual_max_delta,
                 )
                 continuous[idx] = np.clip(continuous[idx] + delta.astype(np.float32), -1.0, 1.0)
+            elif self.ctx.boosting_mode == "cold_gated":
+                gates = self._zone_cold_heat_gates(np.asarray(obs, dtype=np.float64))
+                blend = np.clip(self.ctx.cold_boost_alpha * gates, 0.0, 1.0)[:, None]
+                if np.any(blend > 0.0):
+                    tree_pred = self.tree_model.predict(feats)
+                    base_zone = continuous[idx].astype(np.float64)
+                    continuous[idx] = np.clip((1.0 - blend) * base_zone + blend * tree_pred, -1.0, 1.0).astype(np.float32)
             else:
                 raise ValueError(f"Unknown boosting_mode: {self.ctx.boosting_mode}")
             self.prediction_steps += 1

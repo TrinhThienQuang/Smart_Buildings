@@ -243,6 +243,49 @@ class SimpleAdaptiveBoostingTests(unittest.TestCase):
         self.assertNotIn("lightgbm", imported)
         self.assertNotIn("torch", imported)
 
+    def test_load_gated_margin_and_cold_gated_boosting(self) -> None:
+        meta = _make_fake_metadata()
+        base = AdaptivePlantConfig.team_v1()
+        presets = SimpleContextConfig.ablation_presets()
+
+        # 1. Load-gated margin stays identical to anchor when AHU load_ema is 0 (initial/mild load)
+        obs_hot = _make_obs(meta, zone_temps_k=(295.8, 295.8, 295.8), oat_k=315.0, comfort_now=1.0, occupants=10.0)
+        p_anchor = AdaptivePlantPolicy(meta, None, config=base)
+        p_load = ContextualAdaptivePolicy(meta, None, base_config=base, contextual_config=presets["load_gated_margin"])
+        np.testing.assert_array_equal(
+            p_anchor.get_action(obs_hot)["continuous_action"],
+            p_load.get_action(obs_hot)["continuous_action"],
+        )
+        # Once AHU is saturated (load_ema = 0.95), load_gated_margin relaxes margin and cuts damper vs anchor
+        p_load._ahu_load_ema = [0.95, 0.95]
+        a_anc2 = p_anchor.get_action(obs_hot)["continuous_action"]
+        a_load2 = p_load.get_action(obs_hot)["continuous_action"]
+        self.assertLess(a_load2[8], a_anc2[8])
+
+        # 2. Cold-gated boosting does NOT alter actions in hot weather, but blends tree in deep-cold heating
+        tree = _make_dummy_tree("direct", value=0.6)
+        p_cold = ContextualAdaptivePolicy(
+            meta, None, base_config=base, contextual_config=presets["cold_gated_boost_a1.0"], tree_model=tree
+        )
+        p_ref = AdaptivePlantPolicy(meta, None, config=base)
+        np.testing.assert_array_equal(
+            p_ref.get_action(obs_hot)["continuous_action"],
+            p_cold.get_action(obs_hot)["continuous_action"],
+        )
+
+        # Deep cold (-18 C = 255 K) with strong heating demand over several steps activates cold_gated blend
+        p_cold2 = ContextualAdaptivePolicy(
+            meta, None, base_config=base, contextual_config=presets["cold_gated_boost_a1.0"], tree_model=tree
+        )
+        p_ref2 = AdaptivePlantPolicy(meta, None, config=base)
+        obs_cold = _make_obs(meta, zone_temps_k=(290.0, 290.0, 290.0), oat_k=255.0, comfort_now=1.0, occupants=10.0)
+        diff = 0.0
+        for _ in range(5):
+            a_r = p_ref2.get_action(obs_cold)["continuous_action"]
+            a_c = p_cold2.get_action(obs_cold)["continuous_action"]
+            diff = max(diff, float(np.max(np.abs(a_c[8:] - a_r[8:]))))
+        self.assertGreater(diff, 0.05)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -117,6 +117,7 @@ def build_train_notebook() -> dict:
 
             # === Chọn 1 trong 3 chế độ gọn ===
             MODE = "smoke"  # "smoke" | "train_boosting" | "validate_holdout_10"
+            VALIDATION_SUITE = "v2_gated"  # "v2_gated" | "v1_ablation"
             EXPERIMENT_ID = "adaptive-boosting-simple-v1"
             OUTPUT_ROOT = Path("/kaggle/working") / EXPERIMENT_ID
             INPUT_ROOT = Path("/kaggle/input")
@@ -389,36 +390,48 @@ def build_train_notebook() -> dict:
                 print("distilled_path:", distilled_path, sha256_file(distilled_path)[:12] if distilled_path else None)
                 print("residual_path :", residual_path, sha256_file(residual_path)[:12] if residual_path else None)
 
-                candidates: list[tuple[str, SimpleContextConfig | None, Path | None]] = [
-                    ("adaptive_anchor", None, None),
-                    ("ctx_occ_only", presets["ctx_occ_only"], None),
-                    ("ctx_climate_only", presets["ctx_climate_only"], None),
-                    ("ctx_occ_climate", presets["ctx_occ_climate"], None),
-                ]
-                if distilled_path is not None:
-                    candidates.append((
-                        "boosting_distilled",
-                        SimpleContextConfig(
-                            occ_empty_margin_scale=0.0,
-                            cold_margin_delta_k=-0.25,
-                            hot_margin_delta_k=-0.35,
-                            boosting_mode="direct",
-                        ),
-                        distilled_path,
-                    ))
-                if residual_path is not None:
-                    candidates.append((
-                        f"ctx_plus_residual_a{RESIDUAL_ALPHA_TEST:.2f}",
-                        SimpleContextConfig(
-                            occ_empty_margin_scale=0.0,
-                            cold_margin_delta_k=-0.25,
-                            hot_margin_delta_k=-0.35,
-                            boosting_mode="residual",
-                            residual_alpha=RESIDUAL_ALPHA_TEST,
-                            residual_max_delta=RESIDUAL_MAX_DELTA,
-                        ),
-                        residual_path,
-                    ))
+                if VALIDATION_SUITE == "v2_gated":
+                    candidates = [
+                        ("adaptive_anchor", None, None),
+                        ("load_gated_margin", presets["load_gated_margin"], None),
+                    ]
+                    if distilled_path is not None:
+                        candidates.extend([
+                            ("cold_gated_boost_a0.5", presets["cold_gated_boost_a0.5"], distilled_path),
+                            ("cold_gated_boost_a1.0", presets["cold_gated_boost_a1.0"], distilled_path),
+                            ("load_margin_plus_cold_boost", presets["load_margin_plus_cold_boost"], distilled_path),
+                        ])
+                else:
+                    candidates = [
+                        ("adaptive_anchor", None, None),
+                        ("ctx_occ_only", presets["ctx_occ_only"], None),
+                        ("ctx_climate_only", presets["ctx_climate_only"], None),
+                        ("ctx_occ_climate", presets["ctx_occ_climate"], None),
+                    ]
+                    if distilled_path is not None:
+                        candidates.append((
+                            "boosting_distilled",
+                            SimpleContextConfig(
+                                occ_empty_margin_scale=0.0,
+                                cold_margin_delta_k=-0.25,
+                                hot_margin_delta_k=-0.35,
+                                boosting_mode="direct",
+                            ),
+                            distilled_path,
+                        ))
+                    if residual_path is not None:
+                        candidates.append((
+                            f"ctx_plus_residual_a{RESIDUAL_ALPHA_TEST:.2f}",
+                            SimpleContextConfig(
+                                occ_empty_margin_scale=0.0,
+                                cold_margin_delta_k=-0.25,
+                                hot_margin_delta_k=-0.35,
+                                boosting_mode="residual",
+                                residual_alpha=RESIDUAL_ALPHA_TEST,
+                                residual_max_delta=RESIDUAL_MAX_DELTA,
+                            ),
+                            residual_path,
+                        ))
 
                 rows: list[dict[str, Any]] = []
                 pending: list[tuple[Path, tuple[str, str, str, dict[str, float], dict[str, Any] | None, str | None, int]]] = []
@@ -567,6 +580,10 @@ def build_submission_notebook() -> dict:
                     model_path: Path | None = None
                     if PRESET_NAME in presets:
                         ctx_cfg = presets[PRESET_NAME]
+                        if ctx_cfg.boosting_mode == "cold_gated":
+                            model_path = _find_input("zone_boosting_distilled.npz")
+                            if model_path is None:
+                                raise FileNotFoundError("Missing zone_boosting_distilled.npz under /kaggle/input")
                     elif PRESET_NAME == "boosting_distilled":
                         model_path = _find_input("zone_boosting_distilled.npz")
                         if model_path is None:
