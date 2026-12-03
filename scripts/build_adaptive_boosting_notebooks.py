@@ -98,9 +98,11 @@ def build_train_notebook() -> dict:
             """
             from __future__ import annotations
 
+            from concurrent.futures import ProcessPoolExecutor, as_completed
             import csv
             import hashlib
             import json
+            import multiprocessing
             import os
             from pathlib import Path
             import sys
@@ -122,6 +124,7 @@ def build_train_notebook() -> dict:
             SIMULATION_SEED = 42
             SMOKE_STEPS = 288
             HOLDOUT_STEPS = 8640
+            HOLDOUT_WORKERS = min(4, os.cpu_count() or 1)
 
             # Tham số Tree Boosting (cây nông điều chuẩn mạnh, dễ giải thích)
             BOOSTING_BACKEND = "hist_gbm"  # "hist_gbm" | "lightgbm"
@@ -186,6 +189,23 @@ def build_train_notebook() -> dict:
                     for chunk in iter(lambda: f.read(1 << 20), b""):
                         h.update(chunk)
                 return h.hexdigest()
+
+
+            def _run_holdout_worker(task: tuple[str, str, str, dict[str, float], dict[str, Any] | None, str | None, int]) -> dict[str, Any]:
+                label, b, w, base_dict, ctx_dict, mpath_str, steps = task
+                for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+                    os.environ[_k] = "1"
+                os.chdir(COMP_ROOT)
+                row = run_episode(
+                    b,
+                    w,
+                    AdaptivePlantConfig(**base_dict),
+                    ctx_cfg=(SimpleContextConfig(**ctx_dict) if ctx_dict is not None else None),
+                    tree_model_path=mpath_str,
+                    steps=steps,
+                )
+                row["label"] = label
+                return row
 
 
             def run_episode(
@@ -366,6 +386,8 @@ def build_train_notebook() -> dict:
 
                 distilled_path = find_file("zone_boosting_distilled.npz", (OUTPUT_ROOT, INPUT_ROOT))
                 residual_path = find_file("zone_boosting_residual.npz", (OUTPUT_ROOT, INPUT_ROOT))
+                print("distilled_path:", distilled_path, sha256_file(distilled_path)[:12] if distilled_path else None)
+                print("residual_path :", residual_path, sha256_file(residual_path)[:12] if residual_path else None)
 
                 candidates: list[tuple[str, SimpleContextConfig | None, Path | None]] = [
                     ("adaptive_anchor", None, None),
@@ -398,19 +420,50 @@ def build_train_notebook() -> dict:
                         residual_path,
                     ))
 
-                rows = []
+                rows: list[dict[str, Any]] = []
+                pending: list[tuple[Path, tuple[str, str, str, dict[str, float], dict[str, Any] | None, str | None, int]]] = []
+                base_dict = base_cfg.to_dict()
                 for label, ccfg, mpath in candidates:
                     for b, w in HOLDOUT_10_SCENARIOS:
                         rcpt = receipt_dir / f"{label}__{b}__{w}.json"
                         if rcpt.exists():
-                            row = json.loads(rcpt.read_text(encoding="utf-8"))
+                            rows.append(json.loads(rcpt.read_text(encoding="utf-8")))
                         else:
-                            row = run_episode(b, w, base_cfg, ctx_cfg=ccfg, tree_model_path=mpath, steps=HOLDOUT_STEPS)
-                            row["label"] = label
-                            rcpt.write_text(json.dumps(row, indent=2), encoding="utf-8")
-                        rows.append(row)
-                        print(f"[{label:<22}] {b}/{w}: score={row['score']:.5f} (C={row['comfort_regret']:.1f}, E={row['energy_cost']:.1f}, CO2={row['carbon_emission']:.1f})")
+                            pending.append((
+                                rcpt,
+                                (label, b, w, base_dict, ccfg.to_dict() if ccfg is not None else None, str(mpath) if mpath is not None else None, HOLDOUT_STEPS),
+                            ))
 
+                print(f"Holdout jobs: {len(rows)} cached, {len(pending)} pending (workers={HOLDOUT_WORKERS})", flush=True)
+                if pending:
+                    if HOLDOUT_WORKERS > 1 and hasattr(multiprocessing, "get_context") and "fork" in multiprocessing.get_all_start_methods():
+                        ctx_mp = multiprocessing.get_context("fork")
+                        with ProcessPoolExecutor(max_workers=HOLDOUT_WORKERS, mp_context=ctx_mp) as ex:
+                            fut_to_rcpt = {ex.submit(_run_holdout_worker, task): rcpt for rcpt, task in pending}
+                            for fut in as_completed(fut_to_rcpt):
+                                rcpt = fut_to_rcpt[fut]
+                                row = fut.result()
+                                tmp_rcpt = rcpt.with_suffix(".json.tmp")
+                                tmp_rcpt.write_text(json.dumps(row, indent=2), encoding="utf-8")
+                                tmp_rcpt.replace(rcpt)
+                                rows.append(row)
+                                print(
+                                    f"[{row['label']:<22}] {row['scenario']}: score={row['score']:.5f} "
+                                    f"(C={row['comfort_regret']:.1f}, E={row['energy_cost']:.1f}, CO2={row['carbon_emission']:.1f}, {row['elapsed_seconds']:.0f}s)",
+                                    flush=True,
+                                )
+                    else:
+                        for rcpt, task in pending:
+                            row = _run_holdout_worker(task)
+                            rcpt.write_text(json.dumps(row, indent=2), encoding="utf-8")
+                            rows.append(row)
+                            print(
+                                f"[{row['label']:<22}] {row['scenario']}: score={row['score']:.5f} "
+                                f"(C={row['comfort_regret']:.1f}, E={row['energy_cost']:.1f}, CO2={row['carbon_emission']:.1f}, {row['elapsed_seconds']:.0f}s)",
+                                flush=True,
+                            )
+
+                rows.sort(key=lambda r: (r["label"], r["scenario"]))
                 csv_path = OUTPUT_ROOT / "holdout10_per_scenario.csv"
                 with csv_path.open("w", newline="", encoding="utf-8") as f:
                     writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
@@ -418,14 +471,20 @@ def build_train_notebook() -> dict:
                     writer.writerows(rows)
 
                 ref_map = {r["scenario"]: r["score"] for r in rows if r["label"] == "adaptive_anchor"}
-                summary = {"status": "complete_holdout_10", "reference_mean": float(np.mean(list(ref_map.values()))), "comparisons": {}}
+                summary = {
+                    "status": "complete_holdout_10",
+                    "reference_mean": float(np.mean(list(ref_map.values()))),
+                    "distilled_sha256": sha256_file(distilled_path) if distilled_path else None,
+                    "residual_sha256": sha256_file(residual_path) if residual_path else None,
+                    "comparisons": {},
+                }
                 for label, _, _ in candidates:
                     if label == "adaptive_anchor":
                         continue
                     cand_map = {r["scenario"]: r["score"] for r in rows if r["label"] == label}
                     summary["comparisons"][label] = evaluate_development_gate(cand_map, ref_map)
                 (OUTPUT_ROOT / "holdout10_report.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-                print(json.dumps(summary, indent=2))
+                print(json.dumps(summary, indent=2), flush=True)
             else:
                 raise ValueError(f"Unsupported MODE: {MODE}")
             """,
