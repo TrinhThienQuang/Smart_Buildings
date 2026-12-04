@@ -1,7 +1,0 @@
-method,public_score,evidence
-PID,0.07414,prior recorded submission 374231057
-MLP v1,0.07456,prior recorded submission 375806307
-MLP v2 upgraded plant,0.06927,prior recorded submission 376050987
-MLP v2 original plant,0.07517,user screenshot and prior submission 376448180
-Ridge teammate Nguyen,0.05387,user screenshot: Ridge V5
-Adaptive optimized,0.02128,user screenshot: exp-quang-submit-adaptive V1; no run ID asserted
