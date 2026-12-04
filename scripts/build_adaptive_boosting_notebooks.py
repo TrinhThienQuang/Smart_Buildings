@@ -531,10 +531,10 @@ def build_submission_notebook() -> dict:
             import sys
 
             INPUT_ROOT = Path("/kaggle/input")
-            # Chọn preset thắng tốt nhất từ bảng holdout10_report.json của notebook 13:
-            PRESET_NAME = "ctx_occ_climate"  # "anchor_neutral" | "ctx_occ_only" | "ctx_climate_only" | "ctx_occ_climate" | "boosting_distilled" | "ctx_plus_residual"
+            # Preset thắng tốt nhất từ 13b-validate-adaptive-boosting Version #2 (Holdout 10 = 0.01932 vs 0.01984):
+            PRESET_NAME = "load_margin_plus_cold_boost"
             RESIDUAL_ALPHA = 0.25
-            EXPECTED_MODEL_SHA256: str | None = None
+            EXPECTED_MODEL_SHA256: str | None = "8280d1111e580b1131864d29f6f76388b9dfa669b906fa079541a93cfd78f7d3"
 
 
             def _sha256(path: Path) -> str:
@@ -553,21 +553,26 @@ def build_submission_notebook() -> dict:
                 return None
 
 
-            def _locate_eval_server() -> None:
-                for p in (INPUT_ROOT / "neurips-2026-smart-buildings", INPUT_ROOT / "smart-buildings-competition"):
-                    if (p / "kaggle_evaluation").exists() and str(p) not in sys.path:
-                        sys.path.insert(0, str(p))
-                        return
+            def _locate_competition_folder() -> Path:
+                for p in (
+                    INPUT_ROOT / "competitions" / "neurips-2026-smart-buildings",
+                    INPUT_ROOT / "neurips-2026-smart-buildings",
+                    INPUT_ROOT / "smart-buildings-competition",
+                ):
+                    if (p / "kaggle_evaluation").exists():
+                        return p
                 if INPUT_ROOT.exists():
                     for match in INPUT_ROOT.rglob("smart_buildings_inference_server.py"):
-                        root = match.parents[1]
-                        if str(root) not in sys.path:
-                            sys.path.insert(0, str(root))
-                            return
+                        return match.parents[1]
+                raise FileNotFoundError(f"Could not locate competition folder under {INPUT_ROOT}")
 
 
-            _locate_eval_server()
-            import kaggle_evaluation.smart_buildings_inference_server as sb_server
+            COMP_FOLDER = _locate_competition_folder()
+            for _p in (str(COMP_FOLDER), str(COMP_FOLDER / "kaggle_evaluation")):
+                if _p not in sys.path:
+                    sys.path.insert(0, _p)
+
+            from kaggle_evaluation import smart_buildings_inference_server as sb_server
 
 
             class TransferPolicy(sb_server.Policy):
@@ -618,8 +623,9 @@ def build_submission_notebook() -> dict:
                     return self._controller.get_action(obs)
 
 
-            if __name__ == "__main__":
-                sb_server.SmartBuildingsInferenceServer(TransferPolicy).run()
+            sb_server.SmartBuildingsInferenceServer(TransferPolicy).run(
+                competition_data_folder=str(COMP_FOLDER) + "/",
+            )
             """,
         ),
     ]
