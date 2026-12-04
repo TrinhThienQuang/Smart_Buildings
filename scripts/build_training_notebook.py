@@ -57,11 +57,15 @@ def build_notebook():
     DATASET_INPUT = None  # None: tự tìm; hoặc chỉ định Path('/kaggle/input/.../collected_train')
     EXPECTED_SOURCE_COMMIT = '56de23fcbaa20c066c1687a8954694f1ddead1b7'
     EXPECTED_EPISODE_STEPS = 8640
-    EXPERIMENT_ID = 'ridge-zone-v2'
+    EXPERIMENT_ID = 'ridge-zone-v3a'
+    FEATURE_VERSION = 'zone-v2'  # 'zone-v1' (18 feat) hoặc 'zone-v2' (25 feat)
     TRAIN_FRACTION = 0.8
     PURGE_STEPS = 288  # Bỏ 1 ngày trước đoạn validation; không chia ngẫu nhiên các zone
     STEP_STRIDE = 1
     RIDGE_ALPHA = 1.0
+    REWARD_WEIGHT_MODE = 'none'  # 'none' (loss thường) | 'exp' | 'inv' (Reward-Weighted Ridge)
+    REWARD_WEIGHT_STRENGTH = 3.0
+    REWARD_WEIGHT_MIN = 0.05
 
     RUN_SIMULATOR_VALIDATION = False
     SOURCE_INPUT = None  # Tự tìm source ZIP / source_manifest.json trong /kaggle/input
@@ -107,7 +111,11 @@ def build_notebook():
     manifest, episodes = dataset_api['load_collection'](
         DATASET_ROOT, EXPECTED_EPISODE_STEPS, EXPECTED_SOURCE_COMMIT)
     Encoder, RidgeModel = policy_api['ZoneFeatureEncoder'], policy_api['RidgeModel']
-    FEATURE_NAMES, TARGET_FIELDS = policy_api['FEATURE_NAMES'], policy_api['TARGET_FIELDS']
+    FEATURE_SCHEMAS, TARGET_FIELDS = policy_api['FEATURE_SCHEMAS'], policy_api['TARGET_FIELDS']
+    compute_reward_weights = policy_api['compute_reward_weights']
+    if FEATURE_VERSION not in FEATURE_SCHEMAS:
+        raise ValueError(f'Unsupported FEATURE_VERSION: {FEATURE_VERSION!r}')
+    FEATURE_NAMES = FEATURE_SCHEMAS[FEATURE_VERSION]
     print('Dataset:', DATASET_ROOT)
     print('Dataset format:', manifest.get('format', 'collection_manifest'), '| Episodes:', len(episodes))
     print('Source commit:', manifest['source_commit'])
@@ -116,7 +124,8 @@ def build_notebook():
     for episode in episodes:
         print(episode['entry']['building'], episode['entry']['weather'],
               'steps:', len(episode['observations']), 'occupancy_max:', episode['occupancy_max'])
-    print('Feature schema:', list(FEATURE_NAMES))
+    print(f'Feature schema ({FEATURE_VERSION}, {len(FEATURE_NAMES)} cols):', list(FEATURE_NAMES))
+    print(f'Reward weighting: mode={REWARD_WEIGHT_MODE!r}, strength={REWARD_WEIGHT_STRENGTH}, min={REWARD_WEIGHT_MIN}')
     ''')
     md('''
     ## 2. Tạo mẫu theo zone và chia theo thời gian
@@ -132,15 +141,23 @@ def build_notebook():
     validation; model export chính là model đã đo metric bên dưới.
     ''')
     code('make-split', r'''
-    fit_x, fit_y, val_x, val_y, split_report = [], [], [], [], []
+    fit_x, fit_y, fit_w, val_x, val_y, split_report = [], [], [], [], [], []
     for episode in episodes:
-        encoder = Encoder(episode['metadata']['building_metadata'])
+        encoder = Encoder(episode['metadata']['building_metadata'], feature_version=FEATURE_VERSION)
         features = encoder.transform(episode['observations'])
         targets = episode['continuous_actions'][:, encoder.action_indices]
         train_steps, valid_steps = dataset_api['temporal_indices'](
             len(features), TRAIN_FRACTION, PURGE_STEPS, STEP_STRIDE)
+        step_weights = compute_reward_weights(
+            episode['rewards'][train_steps],
+            mode=REWARD_WEIGHT_MODE,
+            strength=REWARD_WEIGHT_STRENGTH,
+            min_weight=REWARD_WEIGHT_MIN,
+        )
+        zone_weights = np.broadcast_to(step_weights[:, None], (len(train_steps), len(encoder.zones))).reshape(-1)
         fit_x.append(features[train_steps].reshape(-1, len(FEATURE_NAMES)))
         fit_y.append(targets[train_steps].reshape(-1, 2))
+        fit_w.append(zone_weights)
         val_x.append(features[valid_steps].reshape(-1, len(FEATURE_NAMES)))
         val_y.append(targets[valid_steps].reshape(-1, 2))
         split_report.append({**episode['entry'], 'zones': len(encoder.zones),
@@ -148,19 +165,30 @@ def build_notebook():
             'validation_step_first': int(valid_steps[0]), 'validation_step_last': int(valid_steps[-1]),
             'fit_timesteps': len(train_steps), 'validation_timesteps': len(valid_steps),
             'occupancy_max': episode['occupancy_max'], 'file_hashes': episode['file_hashes']})
-    X_train, Y_train = np.concatenate(fit_x), np.concatenate(fit_y)
+    X_train, Y_train, W_train = np.concatenate(fit_x), np.concatenate(fit_y), np.concatenate(fit_w)
     X_valid, Y_valid = np.concatenate(val_x), np.concatenate(val_y)
-    del fit_x, fit_y, val_x, val_y, features, targets, episodes
+    del fit_x, fit_y, fit_w, val_x, val_y, features, targets, episodes
+    ess_ratio = float((W_train.sum() ** 2) / (len(W_train) * np.square(W_train).sum()))
+    weight_summary = {
+        'mode': REWARD_WEIGHT_MODE,
+        'strength': float(REWARD_WEIGHT_STRENGTH),
+        'min_weight': float(REWARD_WEIGHT_MIN),
+        'actual_min': float(W_train.min()),
+        'actual_mean': float(W_train.mean()),
+        'actual_max': float(W_train.max()),
+        'effective_sample_fraction': ess_ratio,
+    }
     print('Fit X/y:', X_train.shape, Y_train.shape)
     print('Temporal validation X/y:', X_valid.shape, Y_valid.shape)
     print('Fit action range:', Y_train.min(axis=0), Y_train.max(axis=0))
+    print('Sample weights summary:', weight_summary)
     ''')
     md('''
     ## 3. Fit Ridge và so sánh với dự đoán trung bình
 
-    Ridge chạy CPU, có regularization và scaler fit từ train. So sánh MAE/MSE action
-    với predictor luôn trả trung bình nhãn train. MAE/MSE càng nhỏ càng tốt nhưng
-    **không phải score leaderboard** và không chứng minh model vượt `pid_water`.
+    Ridge chạy CPU, có regularization, tùy chọn trọng số theo `reward` và scaler fit từ train.
+    So sánh MAE/MSE action với predictor luôn trả trung bình nhãn train. MAE/MSE càng nhỏ
+    càng tốt nhưng **không phải score leaderboard** và không chứng minh model vượt `pid_water`.
     ''')
     code('fit-model', r'''
     def action_metrics(truth, prediction):
@@ -170,7 +198,12 @@ def build_notebook():
                                        'mse': float(np.square(difference[:, i]).mean())}
                                for i, field in enumerate(TARGET_FIELDS)}}
 
-    model = RidgeModel.fit(X_train, Y_train, RIDGE_ALPHA)
+    sample_weight = None if (REWARD_WEIGHT_MODE == 'none' or REWARD_WEIGHT_STRENGTH == 0) else W_train
+    model = RidgeModel.fit(
+        X_train, Y_train, RIDGE_ALPHA,
+        feature_version=FEATURE_VERSION,
+        sample_weight=sample_weight,
+    )
     validation_prediction = model.predict(X_valid)
     metrics = {'ridge_fit': action_metrics(Y_train, model.predict(X_train)),
                'ridge_temporal_validation': action_metrics(Y_valid, validation_prediction),
@@ -195,8 +228,8 @@ def build_notebook():
     np.testing.assert_array_equal(restored.predict(X_valid), validation_prediction)
     (OUTPUT_DIR / 'learned_zone_policy.py').write_text(POLICY_SOURCE, encoding='utf-8', newline='\n')
     (OUTPUT_DIR / 'validate_policy.py').write_text(VALIDATION_SOURCE, encoding='utf-8', newline='\n')
-    schema = {'version': policy_api['FEATURE_VERSION'], 'features': list(FEATURE_NAMES),
-              'targets': list(TARGET_FIELDS), 'unit_notes': 'Temperatures in Celsius; gaps in kelvin; other signals from pre-action observation.',
+    schema = {'version': FEATURE_VERSION, 'features': list(FEATURE_NAMES),
+              'targets': list(TARGET_FIELDS), 'unit_notes': 'Temperatures in Celsius; gaps/deltas in kelvin; other signals from pre-action observation.',
               'plant_controller': 'pid_water', 'learned_scope': 'zone_damper_and_reheat',
               'action_bounds': [-1, 1]}
     (OUTPUT_DIR / 'feature_schema.json').write_text(json.dumps(schema, indent=2), encoding='utf-8')
@@ -209,8 +242,18 @@ def build_notebook():
         'collector_evaluate_sha256': manifest.get('collector_evaluate_sha256'),
         'collection_manifest_sha256': collection_manifest_sha256,
         'dataset_version': manifest['dataset_version'], 'feature_schema': schema,
-        'configuration': {'alpha': RIDGE_ALPHA, 'train_fraction': TRAIN_FRACTION, 'purge_steps': PURGE_STEPS,
-                          'step_stride': STEP_STRIDE, 'refit_on_validation': False},
+        'configuration': {
+            'feature_version': FEATURE_VERSION,
+            'alpha': RIDGE_ALPHA,
+            'reward_weight_mode': REWARD_WEIGHT_MODE,
+            'reward_weight_strength': float(REWARD_WEIGHT_STRENGTH),
+            'reward_weight_min': float(REWARD_WEIGHT_MIN),
+            'weight_summary': weight_summary,
+            'train_fraction': TRAIN_FRACTION,
+            'purge_steps': PURGE_STEPS,
+            'step_stride': STEP_STRIDE,
+            'refit_on_validation': False,
+        },
         'fit_rows': len(X_train), 'temporal_validation_rows': len(X_valid),
         'split': split_report, 'metrics': metrics, 'controller_validation': {'status': 'not_run'},
         'training_environment': {'python': platform.python_version(), 'numpy': np.__version__},
@@ -221,6 +264,7 @@ def build_notebook():
         'note': 'Temporal imitation metrics are not closed-loop validation or leaderboard results.'}
     (OUTPUT_DIR / 'training_report.json').write_text(json.dumps(training_report, indent=2) + '\n', encoding='utf-8')
     print('Model/scaler reload: identical predictions')
+    print('Model SHA-256:', training_report['artifact_hashes']['zone_ridge.npz'])
     print('Saved:', OUTPUT_DIR)
     ''')
     md('''
