@@ -138,7 +138,8 @@ def _load_validated_episode(folder, building, weather, expected_steps, entry, so
             used.add(index)
     occupancy = [float(row['occupancy']) for row in rows]
     return {'entry': entry, 'metadata': meta, 'observations': obs,
-            'continuous_actions': actions, 'occupancy_max': max(occupancy),
+            'continuous_actions': actions, 'rewards': rewards,
+            'occupancy_max': max(occupancy),
             'file_hashes': {name: sha256(folder / name) for name in (
                 'rollout.npz', 'rollout_metadata.json', 'summary.json', 'timeseries.csv')}}
 
