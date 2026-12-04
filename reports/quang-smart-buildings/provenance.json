@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "source_commit": "a6020dc",
+  "config_sha256": "a4b5ef33f5b47b46d17a6f600cb80337f65184960e97aeab285d361957607038",
+  "policy_sha256": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+  "optimizer_run": 376954461,
+  "generalization_run": 377495477,
+  "ablation_run": 377692353,
+  "generalization_url": "https://www.kaggle.com/code/soraking2k6/exp-quang-adaptive-audit?scriptVersionId=377495477",
+  "ablation_url": "https://www.kaggle.com/code/soraking2k6/exp-quang-adaptive-audit?scriptVersionId=377692353",
+  "provenance": "Paired scores and normalized component means transcribed from rendered Kaggle output tables. Config reconstructed from visible JSON, byte hash verified against audit manifest. Source copied from repository and verified against audit source hash. Public score 0.02128 is supported by user submission screenshot; hidden scoring run not re-inspected.",
+  "steps_per_episode": 8640,
+  "generalization_episodes": 24,
+  "ablation_episodes": 40
+}
