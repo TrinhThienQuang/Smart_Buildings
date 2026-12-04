@@ -188,6 +188,12 @@ Notebook chứa sẵn các module cần thiết; người dùng Kaggle chỉ c�
 ipynb. Hai episode building1 là dataset khởi đầu. Thu thêm building2/4/5 bằng
 notebook02 khi cần tăng độ đa dạng.
 
+Các công tắc cấu hình **Ridge V3** ngay ở cell đầu của `03_train_baseline.ipynb`:
+
+- `FEATURE_VERSION = 'zone-v1' | 'zone-v2'`: chọn 18 đặc trưng gốc (`zone-v1`) hoặc 25 đặc trưng mở rộng (`zone-v2`: $\Delta T$, ngữ cảnh cùng AHU, sai số bậc 2, `supply_minus_zone_k`).
+- `REWARD_WEIGHT_MODE = 'none' | 'exp' | 'inv'` (kèm `REWARD_WEIGHT_STRENGTH`, `REWARD_WEIGHT_MIN`): bật nghiệm đóng **Reward-Weighted Ridge** gán trọng số mẫu theo `reward` của từng bước thời gian.
+- `zone_ridge.npz` tự lưu `feature_version` nên `04_submission.ipynb` và `05_plant_optimization.ipynb` đọc tự động cả bản `zone-v1` lẫn `zone-v2`.
+
 ## Notebook 04: đóng gói submission độc lập (`04_submission.ipynb`)
 
 `notebooks/04_submission.ipynb` là notebook submission **thuần NumPy** (độc lập,
