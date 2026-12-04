@@ -335,10 +335,14 @@ class TransferPolicy(smart_buildings_inference_server.Policy):
         )
         zone_count = len(building_meta_data.get('zone_temp_indices', self._controller.encoder.zones))
         print(
-            f'Loaded {{self._controller.model_path}} | '
+            f'Loaded {{self._controller.model_path}} '
+            f'({{self._controller.model.feature_version}}) | '
             f'Controlling a building with {{zone_count}} zones{plant_log_snippet},
             flush=True,
         )
+
+    def reset(self) -> None:
+        self._controller.reset()
 
     def get_action(self, obs: np.ndarray) -> dict[str, np.ndarray]:
         return self._controller.get_action(obs)

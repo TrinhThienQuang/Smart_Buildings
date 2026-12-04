@@ -516,17 +516,25 @@ class HybridZonePlantPolicy:
         if zone_predictor is not None:
             self.encoder = ZoneFeatureEncoder(building_meta_data)
         elif zone_model is not None:
-            self.encoder = ZoneFeatureEncoder(building_meta_data)
             self.model = zone_model
+            self.encoder = ZoneFeatureEncoder(
+                building_meta_data,
+                feature_version=getattr(self.model, "feature_version", "zone-v1"),
+            )
         elif model_path is not None:
-            self.encoder = ZoneFeatureEncoder(building_meta_data)
             self.model = RidgeModel.load(model_path)
+            self.encoder = ZoneFeatureEncoder(
+                building_meta_data,
+                feature_version=self.model.feature_version,
+            )
 
         self.prediction_steps = 0
         self.fallback_steps = 0
 
     def reset(self) -> None:
         self.plant.reset()
+        if self.encoder is not None:
+            self.encoder.reset()
         self.prediction_steps = 0
         self.fallback_steps = 0
 
@@ -543,7 +551,7 @@ class HybridZonePlantPolicy:
                     raise ValueError("Invalid custom zone prediction")
                 prediction = np.clip(prediction, -1.0, 1.0)
             else:
-                features = self.encoder.transform(np.asarray(obs)[None, :])[0]
+                features = self.encoder.transform_step(obs)
                 prediction = self.model.predict(features)
         except (ValueError, FloatingPointError):
             self.fallback_steps += 1
