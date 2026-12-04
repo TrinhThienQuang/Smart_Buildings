@@ -256,6 +256,13 @@ def build_notebook() -> dict:
     if OUTPUT_DIR.exists() and any(OUTPUT_DIR.iterdir()) and not RESUME_FROM_RECEIPTS:
         raise ValueError('Experiment output already exists; choose a new EXPERIMENT_ID or enable RESUME_FROM_RECEIPTS')
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    if RESUME_FROM_RECEIPTS:
+        for prev_receipts in INPUT_ROOT.rglob(f'{EXPERIMENT_ID}/receipts'):
+            if prev_receipts.is_dir():
+                shutil.copytree(prev_receipts, OUTPUT_DIR / 'receipts', dirs_exist_ok=True)
+                n_copied = len(list((OUTPUT_DIR / 'receipts').rglob('*.json')))
+                print(f'Copied {n_copied} cached episode receipts from {prev_receipts}', flush=True)
+                break
 
     if SOURCE_INPUT is None:
         manifest_matches = [
@@ -263,8 +270,11 @@ def build_notebook() -> dict:
             if (p.parent / 'smart_buildings/evaluate.py').is_file()
             and (p.parent / 'pyproject.toml').is_file()
         ]
+        preferred = [m for m in manifest_matches if 'smart-buildings-source' in str(m)]
         if len(manifest_matches) == 1:
             SOURCE_INPUT = manifest_matches[0]
+        elif len(preferred) == 1:
+            SOURCE_INPUT = preferred[0]
 
     SOURCE_PATH = find_source(INPUT_ROOT, SOURCE_INPUT)
     PROJECT_DIR = WORK_ROOT / ('smart-buildings-' + EXPECTED_SOURCE_COMMIT[:7])
