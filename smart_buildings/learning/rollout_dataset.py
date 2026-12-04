@@ -90,11 +90,11 @@ def temporal_indices(steps, train_fraction=.8, purge_steps=288, stride=1):
     return fit, valid
 
 
-def _load_validated_episode(folder, building, weather, expected_steps, entry, source_files=None):
+def _load_validated_episode(folder, building, weather, expected_steps, entry, source_files=None, expected_policy="pid_water"):
     if building not in TRAIN_BUILDINGS:
         raise ValueError(f'Not an allowed train building: {building}')
     meta = read_json(folder / 'rollout_metadata.json')
-    if (meta.get('building'), meta.get('weather'), meta.get('policy_key')) != (building, weather, 'pid_water') or meta.get('schema_version') != 1:
+    if (meta.get('building'), meta.get('weather'), meta.get('policy_key')) != (building, weather, expected_policy) or meta.get('schema_version') != 1:
         raise ValueError('Episode metadata scenario/policy mismatch')
     steps = entry['steps']
     if steps != expected_steps or meta.get('num_steps') != steps or meta.get('requested_steps') != steps:

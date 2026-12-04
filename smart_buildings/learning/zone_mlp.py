@@ -305,7 +305,8 @@ class ZoneMLPFeatureEncoder:
 
 def _silu(x: np.ndarray) -> np.ndarray:
     """Numerically stable SiLU (Swish) activation in pure NumPy."""
-    sig = np.where(x >= 0.0, 1.0 / (1.0 + np.exp(-x)), np.exp(x) / (1.0 + np.exp(x)))
+    exp_neg_abs = np.exp(-np.abs(x))
+    sig = np.where(x >= 0.0, 1.0 / (1.0 + exp_neg_abs), exp_neg_abs / (1.0 + exp_neg_abs))
     return x * sig
 
 
@@ -468,6 +469,7 @@ def train_mlp_torch(
     device: str | None = None,
     output_penalty: float = 0.0,
     zero_init_output: bool = False,
+    min_feature_scale: float = 0.0,
 ) -> tuple[MLPNumpyModel, dict[str, Any]]:
     """Train Residual MLP with PyTorch (GPU when available) and export pure-NumPy model."""
     import torch
@@ -480,6 +482,9 @@ def train_mlp_torch(
     x_mean = x_train.mean(axis=0).astype(np.float32)
     x_scale = x_train.std(axis=0).astype(np.float32)
     x_scale[x_scale < 1e-6] = 1.0
+    if not np.isfinite(min_feature_scale) or min_feature_scale < 0:
+        raise ValueError("min_feature_scale must be finite and nonnegative")
+    x_scale = np.maximum(x_scale, min_feature_scale)
 
     x_tr_norm = ((x_train - x_mean) / x_scale).astype(np.float32)
     x_va_norm = ((x_valid - x_mean) / x_scale).astype(np.float32)
@@ -606,6 +611,7 @@ def train_mlp_torch(
         "epochs": epochs,
         "output_penalty": output_penalty,
         "zero_init_output": zero_init_output,
+        "min_feature_scale": min_feature_scale,
         "torch_numpy_max_abs_error": export_error,
         "best_val_mae": best_val_mae,
         "history": history,
