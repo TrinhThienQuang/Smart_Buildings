@@ -57,6 +57,7 @@ def build_notebook():
     DATASET_INPUT = None  # None: tự tìm; hoặc chỉ định Path('/kaggle/input/.../collected_train')
     EXPECTED_SOURCE_COMMIT = '56de23fcbaa20c066c1687a8954694f1ddead1b7'
     EXPECTED_EPISODE_STEPS = 8640
+    EXPECTED_POLICY_KEY = 'pid_water'  # 'pid_water' (rollout cũ) | 'adaptive_teacher' (exp-quang-adaptive-rollouts)
     EXPERIMENT_ID = 'ridge-zone-v3a'
     FEATURE_VERSION = 'zone-v2'  # 'zone-v1' (18 feat) hoặc 'zone-v2' (25 feat)
     TRAIN_FRACTION = 0.8
@@ -107,9 +108,11 @@ def build_notebook():
              f"{namespace} = {{'__name__': '{namespace}', '__file__': str(OUTPUT_DIR / '{Path(path).name}')}}\n" +
              f"exec(compile({variable}, '{path}', 'exec'), {namespace})")
     code('load-data', r'''
-    DATASET_ROOT = dataset_api['find_collection'](INPUT_ROOT, DATASET_INPUT)
+    DATASET_ROOT = dataset_api['find_collection'](
+        INPUT_ROOT, DATASET_INPUT, expected_policy=EXPECTED_POLICY_KEY)
     manifest, episodes = dataset_api['load_collection'](
-        DATASET_ROOT, EXPECTED_EPISODE_STEPS, EXPECTED_SOURCE_COMMIT)
+        DATASET_ROOT, EXPECTED_EPISODE_STEPS, EXPECTED_SOURCE_COMMIT,
+        expected_policy=EXPECTED_POLICY_KEY)
     Encoder, RidgeModel = policy_api['ZoneFeatureEncoder'], policy_api['RidgeModel']
     FEATURE_SCHEMAS, TARGET_FIELDS = policy_api['FEATURE_SCHEMAS'], policy_api['TARGET_FIELDS']
     compute_reward_weights = policy_api['compute_reward_weights']
@@ -230,19 +233,32 @@ def build_notebook():
     (OUTPUT_DIR / 'validate_policy.py').write_text(VALIDATION_SOURCE, encoding='utf-8', newline='\n')
     schema = {'version': FEATURE_VERSION, 'features': list(FEATURE_NAMES),
               'targets': list(TARGET_FIELDS), 'unit_notes': 'Temperatures in Celsius; gaps/deltas in kelvin; other signals from pre-action observation.',
-              'plant_controller': 'pid_water', 'learned_scope': 'zone_damper_and_reheat',
+              'plant_controller': EXPECTED_POLICY_KEY, 'learned_scope': 'zone_damper_and_reheat',
               'action_bounds': [-1, 1]}
     (OUTPUT_DIR / 'feature_schema.json').write_text(json.dumps(schema, indent=2), encoding='utf-8')
+    teacher_src = DATASET_ROOT / 'teacher'
+    teacher_hashes = {}
+    if teacher_src.is_dir():
+        teacher_dst = OUTPUT_DIR / 'teacher'
+        teacher_dst.mkdir(parents=True, exist_ok=True)
+        for fname in ('best_config.json', 'adaptive_plant_policy.py'):
+            src_file = teacher_src / fname
+            if src_file.is_file():
+                shutil.copy2(src_file, teacher_dst / fname)
+                teacher_hashes[fname] = dataset_api['sha256'](teacher_dst / fname)
     manifest_file = DATASET_ROOT / 'collection_manifest.json'
     collection_manifest_sha256 = dataset_api['sha256'](manifest_file) if manifest_file.is_file() else None
     training_report = {'schema_version': 1, 'experiment_id': EXPERIMENT_ID, 'model': 'numpy_ridge_zone',
         'dataset_format': manifest.get('format', 'collection_manifest'),
+        'teacher_policy_key': EXPECTED_POLICY_KEY,
+        'teacher_hashes': teacher_hashes,
         'dataset_root': str(DATASET_ROOT),
         'source_commit': manifest['source_commit'], 'source_manifest_sha256': manifest['source_manifest_sha256'],
         'collector_evaluate_sha256': manifest.get('collector_evaluate_sha256'),
         'collection_manifest_sha256': collection_manifest_sha256,
         'dataset_version': manifest['dataset_version'], 'feature_schema': schema,
         'configuration': {
+            'teacher_policy_key': EXPECTED_POLICY_KEY,
             'feature_version': FEATURE_VERSION,
             'alpha': RIDGE_ALPHA,
             'reward_weight_mode': REWARD_WEIGHT_MODE,
