@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "config_hash": "074095bfbc8d28df81798650dd4c500dfa588c5f95e0a929aa61dd94b4f0980a",
+  "plant_config": {
+    "use_sensor_band": true,
+    "use_worst_zone": true,
+    "use_sensor_econ_low": false,
+    "fan_pressure_exponent": 1.25,
+    "kp": 0.35,
+    "ki": 0.02,
+    "kd": 0.1,
+    "heating_only_pump": true,
+    "occupancy_mode": "off",
+    "unoccupied_band_margin_k": 2.0
+  },
+  "metadata": {
+    "mode": "tune",
+    "status": "full_train_tune",
+    "steps_per_episode": 8640,
+    "seed": 42,
+    "scenarios": [
+      [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      [
+        "building_train_2",
+        "phoenix_6"
+      ],
+      [
+        "building_train_4",
+        "atlanta_5"
+      ],
+      [
+        "building_train_5",
+        "denver_3"
+      ],
+      [
+        "building_train_5",
+        "singapore_4"
+      ]
+    ],
+    "model_sha256": "ed7584e04ac015b4e4ed8192cecd0cffa38dc1010821c51253e3ca5693b0a458",
+    "initial_score": 0.08372427115524768,
+    "best_score": 0.07468953193512098
+  }
+}
