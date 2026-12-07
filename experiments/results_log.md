@@ -14,7 +14,7 @@
 
 | `EXP_RIDGE_V1` | `2026-11-28` | TBD | `ridge_zone` (`Ridge v1`, `alpha=1.0`, 18 features) | `56de23f` (source) / `f7c305b` (nb) | **`0.052133`** (`-11.75%` vs `0.059071` `pid_water`) | — | TBD | Train trên `rollouts-v1-full` (2 cặp `building_train_1`); thắng **4/10** kịch bản, `fallback_steps=0`; lưu tại `results/ridge-zone-v1-val10/` |
 | `REF_ADAPTIVE_V1` | `2026-12-03` | Quang | `adaptive_plant` (`TEAM_ADAPTIVE_V1_CONFIG`) | `feat/mlp` | **`0.01984`** | — | **`0.02128`** | Mốc anchor của nhóm (`exp-quang-adaptive-plant-opt` / `exp-quang-submit-adaptive`) |
-| `EXP_ADAPTIVE_BOOST_V2` | `2026-12-04` | `ngynkybyrd` | `contextual_adaptive_boosting` (`load_margin_plus_cold_boost`) | `048710b` / `1587569` | **`0.01932`** (`-2.62%` vs `0.01984`) | — | TBD | `13b-validate-adaptive-boosting` v2; `zone_boosting_distilled.npz` (`8280d111...`); đã cấu hình ở `14_submission_adaptive_boosting.ipynb`; chi tiết tại `2026-12-05-adaptive-boosting.md` |
+| `EXP_ADAPTIVE_BOOST_V2` | `2026-12-04` | `ngynkybyrd` | `contextual_adaptive_boosting` (`load_margin_plus_cold_boost`) | `048710b` / `1587569` | **`0.01932`** (`-2.62%` vs `0.01984`) | — | **`0.02157`** | `13b-validate-adaptive-boosting` v2; `zone_boosting_distilled.npz` (`8280d111...`); `14-submission-adaptive-boosting` v1 (`+1.36%` vs `0.02128` LB); chi tiết tại `2026-12-05-adaptive-boosting.md` |
 
 ## Kết quả nhóm tự chạy — 27/11/2026
 
@@ -72,5 +72,6 @@ Google Docs theo dõi: [Nhật ký thực hiện, thử nghiệm và kế hoạc
 
 - **Nhánh / commit:** `feat/adaptive-boosting` (`048710b`, `1587569`), người thực hiện `ngynkybyrd`.
 - **Cấu hình thắng tốt nhất (`13b-validate-adaptive-boosting` Version #2):** `load_margin_plus_cold_boost` (`load_gated_margin` kết hợp `cold_gated` Pure-NumPy Tree Boosting dùng `zone_boosting_distilled.npz`, SHA-256 `8280d1111e580b1131864d29f6f76388b9dfa669b906fa079541a93cfd78f7d3`).
-- **Kết quả Holdout 10 kịch bản:** **`0.01932`** so với mốc anchor `AdaptivePlantPolicy` **`0.01984`** (giảm **`-2.62%`**). Bảng từng kịch bản (Score/Comfort/Energy/Carbon) và điểm Kaggle Public LB của Notebook 14 đang chờ cập nhật sau khi xuất từ Kaggle.
+- **Kết quả Holdout 10 kịch bản & Public LB:** Holdout 10 = **`0.01932`** so với mốc anchor `AdaptivePlantPolicy` **`0.01984`** (giảm **`-2.62%`**); Kaggle Public LB = **`0.02157`** (`14-submission-adaptive-boosting` v1, `+1.36%` so với anchor `0.02128`, vượt Adaptive Ridge V2 `0.02208`). Bảng từng kịch bản (Score/Comfort/Energy/Carbon) đang chờ bổ sung từ Kaggle Output.
+- **Nâng cấp tiếp theo (V3 chuẩn 1-biến trên nền chung):** Đã triển khai `adaptive_boosting_v3.py` và 3 notebook `18 / 19 / 20` đọc trực tiếp `exp-quang-adaptive-rollouts` (20 kịch bản × 8.640 bước) trên **100% Frozen `AdaptivePlantPolicy`** (unweighted HistGBM + LightGBM, 27 feature vật lý `zone-v3-phys`).
 - Chi tiết triển khai, kiểm thử, giới hạn và kế hoạch V3: [2026-12-05-adaptive-boosting.md](2026-12-05-adaptive-boosting.md).

@@ -47,7 +47,7 @@
 | Phiên bản / Cấu hình | Tập đánh giá | Holdout 10 MAE | So với Anchor (`0.01984`) | Kaggle Public LB | Model SHA-256 / Ghi chú |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | `AdaptivePlantPolicy` (`TEAM_ADAPTIVE_V1_CONFIG`) | 10 holdout (`buildings 7, 8`, 8640 bước) | `0.01984` | Mốc chuẩn | `0.02128` | Nền anchor của nhóm (`exp-quang-adaptive-plant-opt`) |
-| `load_margin_plus_cold_boost` (V2, `13b-validate-adaptive-boosting` v2) | 10 holdout (`buildings 7, 8`, 8640 bước) | **`0.01932`** | **`-2.62%`** | `TBD` | `zone_boosting_distilled.npz` (`8280d1111e580b11...`); chờ lưu CSV 10 kịch bản & điểm Public LB |
+| `load_margin_plus_cold_boost` (V2, `13b-validate-adaptive-boosting` v2) | 10 holdout (`buildings 7, 8`, 8640 bước) | **`0.01932`** | **`-2.62%`** | **`0.02157`** | `zone_boosting_distilled.npz` (`8280d1111e580b11...`); `14-submission-adaptive-boosting` v1 (`+1.36%` vs `0.02128` LB) |
 
 - **Kiểm thử đơn vị (`tests/test_adaptive_boosting.py`):** **7/7 PASS** (`test_neutral_matches_adaptive_plant_bit_for_bit`, `test_three_margin_knobs_work_as_expected`, `test_causal_encoder_online_matches_batch`, `test_compiled_tree_save_load_direct_and_residual`, `test_leakage_guard_weights_and_gate`, `test_notebooks_syntax_and_zero_ml_imports_in_submission`, `test_load_gated_margin_and_cold_gated_boosting`).
 
