@@ -425,11 +425,11 @@ def build_submission_notebook() -> dict:
 
             INPUT_ROOT = Path("/kaggle/input")
 
-            # === Chọn ứng viên thắng cuộc từ Notebook 19 ===
-            MODEL_FILENAME = "zone_boosting_lgbm.npz"  # "zone_boosting_lgbm.npz" | "zone_boosting_hgb.npz"
-            BOOSTING_MODE = "direct"                   # "direct" | "cold_gated"
+            # === Ứng viên thắng cuộc từ NB 19 (lgbm_cold_gated: Holdout 10 = 0.019776 vs 0.019837, PASS cả 2 gate) ===
+            MODEL_FILENAME = "zone_boosting_lgbm.npz"
+            BOOSTING_MODE = "cold_gated"
             COLD_BOOST_ALPHA = 1.0
-            EXPECTED_MODEL_SHA256: str | None = None   # Khóa SHA-256 từ NB 18/19 trước khi Submit!
+            EXPECTED_MODEL_SHA256: str | None = "ed84a743803053fe72f0cbeec6b5eec6f41984edac976ae187a523015b82e3f9"
 
 
             def _locate_competition_folder() -> Path:
