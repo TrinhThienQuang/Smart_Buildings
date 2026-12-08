@@ -66,4 +66,4 @@
 - **Link Kaggle:** https://www.kaggle.com/code/ngynkibi/20-submission-adaptive-boosting-v3 (`scriptVersionId=379570525`, CPU, `Internet: Off`, thuần NumPy).
 - **Cấu hình nộp:** `zone_boosting_lgbm.npz` (`ed84a743803053fe72f0cbeec6b5eec6f41984edac976ae187a523015b82e3f9`), `BOOSTING_MODE = "cold_gated"`, `COLD_BOOST_ALPHA = 1.0`, Frozen Teacher `a4b5ef33...` / `1b243673...`.
 - **Gateway check (`building_train_1/atlanta_2`, 8.641 bước):** `Total reward = -48.6748`, `mean reward = -0.0056` (`761s`), `submission.parquet` (`946 B`) hợp lệ.
-- **Submission ID:** **`#59511514`** (`2026-12-07 21:57:34 UTC`, trạng thái `PENDING` — đang chấm điểm Public LB).
+- **Submission ID:** **`#59511514`** (`2026-12-07 21:57:34 UTC`, trạng thái `COMPLETE`) → **Kaggle Public LB = `0.02127`** (giảm **`-0.00030` / `-1.39%`** so với Boosting V2 `0.02157`, **vượt mốc Anchor `0.02128`** trên cả Holdout 10 lẫn Public LB).
