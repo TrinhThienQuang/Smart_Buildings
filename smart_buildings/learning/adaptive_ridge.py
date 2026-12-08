@@ -8,10 +8,12 @@ overrides per-zone `(damper, reheat)` actions with a trained `RidgeModel`
 
 from __future__ import annotations
 
+from concurrent.futures import ProcessPoolExecutor, as_completed
 import csv
 import hashlib
 import importlib.util
 import json
+import multiprocessing
 import os
 from pathlib import Path
 import random
@@ -231,6 +233,90 @@ def _extract_metrics(summary: Mapping[str, Any], steps: int) -> dict[str, float]
     }
 
 
+_FORK_EVAL_CTX: dict[str, Any] = {}
+
+
+def _run_single_episode(
+    *,
+    comp_path: Path,
+    out_path: Path,
+    label: str,
+    building: str,
+    weather: str,
+    steps: int,
+    seed: int,
+    policy_cls: type,
+    feat_ver: str,
+    regime_mode: str,
+    model_sha: str,
+    teacher_config_sha: str,
+    receipt_path: Path,
+    evaluator: Callable[..., Mapping[str, Any]],
+) -> dict[str, Any]:
+    scenario_dir = comp_path / "smart_buildings/training_scenarios" / building / weather
+    if not (scenario_dir / "config.gin").is_file():
+        raise FileNotFoundError(f"Missing scenario config.gin at {scenario_dir}")
+
+    random.seed(seed)
+    np.random.seed(seed)
+    ep_dir = out_path / "episodes" / label / building / weather
+    summary = evaluator(ep_dir, scenario_dir, label, policy_cls, steps)
+    if int(summary["total_steps"]) != steps:
+        raise ValueError(
+            f"Incomplete episode {building}/{weather}: {summary['total_steps']} != {steps}"
+        )
+    inst = policy_cls.last_instance
+    metrics = _extract_metrics(summary, steps)
+    row = {
+        "policy": label,
+        "feature_version": feat_ver,
+        "regime_mode": regime_mode,
+        "building": building,
+        "weather": weather,
+        "steps": steps,
+        "seed": seed,
+        **metrics,
+        "prediction_steps": int(inst.prediction_steps) if inst else 0,
+        "fallback_steps": int(inst.fallback_steps) if inst else 0,
+        "model_sha256": model_sha,
+        "teacher_config_sha256": teacher_config_sha,
+        "from_receipt": False,
+    }
+    tmp = receipt_path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(row, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(receipt_path)
+    print(
+        f"[DONE ] {label:20s} | {building}/{weather} | "
+        f"score={row['score']:.5f} (C={row['comfort_regret']:.4f} "
+        f"E={row['energy_cost']:.4f} Cb={row['carbon_emission']:.4f} fb={row['fallback_steps']})",
+        flush=True,
+    )
+    return row
+
+
+def _fork_worker_run(task: tuple[str, str, str, str]) -> tuple[str, str, str, dict[str, Any]]:
+    label, building, weather, receipt_path_str = task
+    ctx = _FORK_EVAL_CTX
+    meta = ctx["policy_meta"][label]
+    row = _run_single_episode(
+        comp_path=ctx["comp_path"],
+        out_path=ctx["out_path"],
+        label=label,
+        building=building,
+        weather=weather,
+        steps=ctx["steps"],
+        seed=ctx["seed"],
+        policy_cls=ctx["policy_classes"][label],
+        feat_ver=meta["feature_version"],
+        regime_mode=meta["regime_mode"],
+        model_sha=meta["model_sha256"],
+        teacher_config_sha=ctx["teacher_config_sha"],
+        receipt_path=Path(receipt_path_str),
+        evaluator=ctx["evaluator"],
+    )
+    return label, building, weather, row
+
+
 def run_adaptive_ridge_evaluation(
     *,
     comp_dir: str | Path,
@@ -241,11 +327,14 @@ def run_adaptive_ridge_evaluation(
     steps: int = 8640,
     seed: int = 42,
     resume: bool = True,
+    num_workers: int = 1,
     evaluator: Callable[..., Mapping[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Evaluate one or more Adaptive + Ridge policies on holdout scenarios with receipts."""
     if not candidates:
         raise ValueError("No candidates provided for adaptive ridge evaluation")
+    if int(num_workers) < 1:
+        raise ValueError(f"num_workers must be >= 1, got {num_workers!r}")
     comp_path = Path(comp_dir).resolve()
     out_path = Path(output_dir).resolve()
     out_path.mkdir(parents=True, exist_ok=True)
@@ -257,12 +346,16 @@ def run_adaptive_ridge_evaluation(
             raise ValueError(f"Holdout evaluation forbids building {b!r}")
         pairs.append((b, w))
 
+    use_default_eval = evaluator is None
     if evaluator is None:
         from smart_buildings.evaluate import evaluate_policy_for_config
         evaluator = evaluate_policy_for_config
 
-    rows: list[dict[str, Any]] = []
+    policy_classes: dict[str, type] = {}
     policy_meta: dict[str, dict[str, Any]] = {}
+    results_by_key: dict[tuple[str, str, str], dict[str, Any]] = {}
+    pending_tasks: list[tuple[str, str, str, str]] = []
+
     cwd = Path.cwd()
     try:
         os.chdir(comp_path)
@@ -271,15 +364,22 @@ def run_adaptive_ridge_evaluation(
             policy_cls = build_adaptive_ridge_policy_class(
                 teacher, model_path=raw_model_path, policy_name=label
             )
-            feat_ver = (
-                RidgeModel.load(raw_model_path).feature_version
-                if raw_model_path is not None
-                else "adaptive_teacher"
-            )
+            policy_classes[label] = policy_cls
+            if raw_model_path is not None:
+                loaded_info = RidgeModel.load(raw_model_path)
+                feat_ver = loaded_info.feature_version
+                regime_mode = getattr(loaded_info, "regime_mode", "none")
+                alpha_val: float | None = float(loaded_info.alpha)
+            else:
+                feat_ver = "adaptive_teacher"
+                regime_mode = "none"
+                alpha_val = None
             policy_meta[label] = {
                 "model_path": str(Path(raw_model_path).resolve()) if raw_model_path else None,
                 "model_sha256": model_sha,
                 "feature_version": feat_ver,
+                "regime_mode": regime_mode,
+                "alpha": alpha_val,
             }
             receipt_dir = out_path / "receipts" / f"{label}_{model_sha[:12]}"
             receipt_dir.mkdir(parents=True, exist_ok=True)
@@ -296,49 +396,80 @@ def run_adaptive_ridge_evaluation(
                     ):
                         row = dict(cached)
                         row["policy"] = label
+                        row.setdefault("regime_mode", regime_mode)
                         row["from_receipt"] = True
-                        rows.append(row)
-                        print(f"[CACHE] {label:18s} | {building}/{weather} | score={row['score']:.5f}", flush=True)
+                        results_by_key[(label, building, weather)] = row
+                        print(f"[CACHE] {label:20s} | {building}/{weather} | score={row['score']:.5f}", flush=True)
                         continue
+                pending_tasks.append((label, building, weather, str(receipt_path)))
 
-                scenario_dir = comp_path / "smart_buildings/training_scenarios" / building / weather
-                if not (scenario_dir / "config.gin").is_file():
-                    raise FileNotFoundError(f"Missing scenario config.gin at {scenario_dir}")
-
-                random.seed(seed)
-                np.random.seed(seed)
-                ep_dir = out_path / "episodes" / label / building / weather
-                summary = evaluator(ep_dir, scenario_dir, label, policy_cls, steps)
-                if int(summary["total_steps"]) != steps:
-                    raise ValueError(f"Incomplete episode {building}/{weather}: {summary['total_steps']} != {steps}")
-                inst = policy_cls.last_instance
-                metrics = _extract_metrics(summary, steps)
-                row = {
-                    "policy": label,
-                    "feature_version": feat_ver,
-                    "building": building,
-                    "weather": weather,
+        can_fork = (
+            int(num_workers) > 1
+            and len(pending_tasks) > 1
+            and use_default_eval
+            and "fork" in multiprocessing.get_all_start_methods()
+        )
+        if can_fork:
+            workers = min(int(num_workers), len(pending_tasks), os.cpu_count() or int(num_workers))
+            print(
+                f"Running {len(pending_tasks)} uncached episodes in parallel across {workers} CPU workers (fork)...",
+                flush=True,
+            )
+            _FORK_EVAL_CTX.clear()
+            _FORK_EVAL_CTX.update(
+                {
+                    "comp_path": comp_path,
+                    "out_path": out_path,
                     "steps": steps,
                     "seed": seed,
-                    **metrics,
-                    "prediction_steps": int(inst.prediction_steps) if inst else 0,
-                    "fallback_steps": int(inst.fallback_steps) if inst else 0,
-                    "model_sha256": model_sha,
-                    "teacher_config_sha256": teacher["config_sha256"],
-                    "from_receipt": False,
+                    "policy_classes": policy_classes,
+                    "policy_meta": policy_meta,
+                    "teacher_config_sha": teacher["config_sha256"],
+                    "evaluator": evaluator,
                 }
-                tmp = receipt_path.with_suffix(".json.tmp")
-                tmp.write_text(json.dumps(row, indent=2) + "\n", encoding="utf-8")
-                tmp.replace(receipt_path)
-                rows.append(row)
+            )
+            try:
+                mp_ctx = multiprocessing.get_context("fork")
+                with ProcessPoolExecutor(max_workers=workers, mp_context=mp_ctx) as pool:
+                    futures = [pool.submit(_fork_worker_run, t) for t in pending_tasks]
+                    for fut in as_completed(futures):
+                        lbl, bld, wth, row = fut.result()
+                        results_by_key[(lbl, bld, wth)] = row
+            finally:
+                _FORK_EVAL_CTX.clear()
+        else:
+            if int(num_workers) > 1 and len(pending_tasks) > 1 and use_default_eval:
                 print(
-                    f"[DONE ] {label:18s} | {building}/{weather} | "
-                    f"score={row['score']:.5f} (C={row['comfort_regret']:.4f} "
-                    f"E={row['energy_cost']:.4f} Cb={row['carbon_emission']:.4f} fb={row['fallback_steps']})",
+                    "Note: fork start method unavailable on this OS; running sequentially.",
                     flush=True,
                 )
+            for label, building, weather, receipt_path_str in pending_tasks:
+                meta = policy_meta[label]
+                row = _run_single_episode(
+                    comp_path=comp_path,
+                    out_path=out_path,
+                    label=label,
+                    building=building,
+                    weather=weather,
+                    steps=steps,
+                    seed=seed,
+                    policy_cls=policy_classes[label],
+                    feat_ver=meta["feature_version"],
+                    regime_mode=meta["regime_mode"],
+                    model_sha=meta["model_sha256"],
+                    teacher_config_sha=teacher["config_sha256"],
+                    receipt_path=Path(receipt_path_str),
+                    evaluator=evaluator,
+                )
+                results_by_key[(label, building, weather)] = row
     finally:
         os.chdir(cwd)
+
+    rows: list[dict[str, Any]] = [
+        results_by_key[(label, building, weather)]
+        for label in candidates
+        for building, weather in pairs
+    ]
 
     summaries: list[dict[str, Any]] = []
     for label in candidates:
@@ -346,6 +477,8 @@ def run_adaptive_ridge_evaluation(
         summaries.append({
             "policy": label,
             "feature_version": policy_meta[label]["feature_version"],
+            "regime_mode": policy_meta[label]["regime_mode"],
+            "alpha": policy_meta[label]["alpha"],
             "num_scenarios": len(sub),
             "mean_score": float(np.mean([r["score"] for r in sub])),
             "mean_comfort_regret": float(np.mean([r["comfort_regret"] for r in sub])),
@@ -357,7 +490,7 @@ def run_adaptive_ridge_evaluation(
     summaries.sort(key=lambda item: item["mean_score"])
 
     res_cols = [
-        "policy", "feature_version", "building", "weather", "steps", "seed",
+        "policy", "feature_version", "regime_mode", "building", "weather", "steps", "seed",
         "score", "mean_reward", "total_reward", "comfort_regret", "energy_cost",
         "carbon_emission", "prediction_steps", "fallback_steps", "model_sha256",
         "teacher_config_sha256", "from_receipt",
@@ -378,6 +511,7 @@ def run_adaptive_ridge_evaluation(
         "status": "full_holdout_10" if (steps == 8640 and len(pairs) == 10) else "smoke_only",
         "steps_per_episode": steps,
         "seed": seed,
+        "num_workers": int(num_workers),
         "teacher_config_sha256": teacher["config_sha256"],
         "teacher_policy_sha256": teacher["policy_sha256"],
         "policies": policy_meta,

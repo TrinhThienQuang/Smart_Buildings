@@ -69,18 +69,18 @@ def build_eval_notebook() -> dict:
         _md(
             "intro",
             """
-            # 06 — Đánh giá 10 Holdout: Adaptive Plant + Ridge Zone (`zone-v1` / `zone-v2`)
+            # 06 — Đánh giá 10 Holdout: Adaptive Plant + Ridge Zone (`zone-v1` / `zone-v1-tanh` / `zone-v2-linear` / Regime 2-4 chuyên gia)
 
-            Chạy trực tiếp trên **Kaggle CPU, `Internet: Off`** (không cần cài `uv` hay gói ngoài).
+            Chạy trực tiếp trên **Kaggle CPU, `Internet: Off`** (không cần cài `uv` hay gói ngoài), hỗ trợ chạy song song 4 CPU (`NUM_WORKERS = 4`, ~35 phút / model).
 
             **Input cần gắn:**
             1. Competition: **`Smart Buildings Competition`** (mặc định có sẵn).
-            2. Output của notebook **`03_train_baseline`** đã train trên `exp-quang-adaptive-rollouts` (chứa sẵn `zone_ridge.npz` + thư mục `teacher/`).
-               *(Nếu gắn Dataset chứa nhiều `zone_ridge.npz` như `v1` & `v2`, gắn thêm `exp-quang-adaptive-rollouts` để lấy `teacher/`.)*
+            2. Output của notebook **`03_train_baseline`** đã train trên `exp-quang-adaptive-rollouts` (chứa sẵn 1 hoặc nhiều thư mục `zone_ridge.npz` + thư mục `teacher/`).
+               *(Nếu gắn Dataset chứa nhiều `zone_ridge.npz` mà chưa có `teacher/`, gắn thêm `exp-quang-adaptive-rollouts`.)*
 
             **Cấu hình nhanh:**
-            - `RUN_MODE = 'smoke'`: kiểm tra nhanh 2 kịch bản × 288 bước (~20 giây).
-            - `RUN_MODE = 'full'`: đánh giá đầy đủ 10 holdout (`buildings 7, 8`) × 8.640 bước (~1h40p / model).
+            - `RUN_MODE = 'smoke'`: kiểm tra nhanh 2 kịch bản × 288 bước (~15 giây).
+            - `RUN_MODE = 'full'`: đánh giá đầy đủ 10 holdout (`buildings 7, 8`) × 8.640 bước (~35p/model với `NUM_WORKERS = 4`).
             """,
         ),
         _code(
@@ -103,6 +103,7 @@ def build_eval_notebook() -> dict:
             EXPERIMENT_ID = 'adaptive-ridge-eval'
             INCLUDE_TEACHER = False  # True nếu muốn chạy kèm mốc adaptive_teacher (0.01984)
             RESUME_FROM_RECEIPTS = True
+            NUM_WORKERS = 4  # Chạy song song tối đa 4 CPU workers trên Kaggle Linux (tự lùi về 1 nếu OS không hỗ trợ fork)
 
             # None: tự tìm toàn bộ zone_ridge.npz trong /kaggle/input (đặt tên theo thư mục cha).
             # Hoặc chỉ định dict {ten_policy: sha256_hoac_duong_dan}, vd:
@@ -195,12 +196,14 @@ def build_eval_notebook() -> dict:
                 steps=steps,
                 seed=SIMULATION_SEED,
                 resume=RESUME_FROM_RECEIPTS,
+                num_workers=NUM_WORKERS,
             )
 
             print('\n=== EVALUATION SUMMARY ===')
             for s in report['summaries']:
+                a_txt = 'n/a' if s.get('alpha') is None else f"{s['alpha']:g}"
                 print(
-                    f"{s['policy']:22s} ({s['feature_version']:16s}) | "
+                    f"{s['policy']:22s} ({s['feature_version']:14s} | regime={s.get('regime_mode', 'none'):15s} | a={a_txt:6s}) | "
                     f"score={s['mean_score']:.5f} | comfort={s['mean_comfort_regret']:.5f} | "
                     f"energy={s['mean_energy_cost']:.5f} | carbon={s['mean_carbon_emission']:.5f} | "
                     f"fb={s['total_fallback_steps']}"
@@ -316,7 +319,9 @@ def build_submission_notebook(expected_model_sha256: str | None = None) -> dict:
                     self._controller = _POLICY_CLS(building_meta_data, action_spec)
                     zone_count = len(building_meta_data.get('zone_temp_indices', self._controller.encoder.zones))
                     print(
-                        f'Loaded {_MODEL_FILE} ({self._controller.model.feature_version}) + '
+                        f'Loaded {_MODEL_FILE} ({self._controller.model.feature_version}, '
+                        f'regime={getattr(self._controller.model, "regime_mode", "none")}, '
+                        f'alpha={self._controller.model.alpha:g}) + '
                         f'AdaptivePlant ({_TEACHER["config_sha256"][:8]}) | '
                         f'Controlling {zone_count} zones',
                         flush=True,
