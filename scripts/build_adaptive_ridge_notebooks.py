@@ -1,11 +1,11 @@
 """Generate standalone Kaggle notebooks for Adaptive Plant + Ridge Zone distillation.
 
 Produces:
-1. `notebooks/06_eval_adaptive_ridge.ipynb`:
+1. `notebooks/ridge/03_adaptive_ridge/06_eval_adaptive_ridge.ipynb`:
    Evaluates Adaptive Plant + Ridge (`zone-v1` and/or `zone-v2`) on 10 holdout
    scenarios (`buildings 7, 8`) with `Internet: Off` directly against
    `Smart Buildings Competition`.
-2. `notebooks/06_submission_adaptive_ridge.ipynb`:
+2. `notebooks/ridge/03_adaptive_ridge/06_submission_adaptive_ridge.ipynb`:
    Pure-NumPy `Internet: Off` Kaggle submission notebook loading
    `zone_ridge.npz`, `teacher/best_config.json`, and `teacher/adaptive_plant_policy.py`
    from attached notebook 03 output (or `exp-quang-adaptive-rollouts` + model dataset).
@@ -18,8 +18,8 @@ from pathlib import Path
 from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
-EVAL_NOTEBOOK_PATH = ROOT / "notebooks/06_eval_adaptive_ridge.ipynb"
-SUBMISSION_NOTEBOOK_PATH = ROOT / "notebooks/06_submission_adaptive_ridge.ipynb"
+EVAL_NOTEBOOK_PATH = ROOT / "notebooks/ridge/03_adaptive_ridge/06_eval_adaptive_ridge.ipynb"
+SUBMISSION_NOTEBOOK_PATH = ROOT / "notebooks/ridge/03_adaptive_ridge/06_submission_adaptive_ridge.ipynb"
 
 
 def _make_notebook(cells: list[dict]) -> dict:
