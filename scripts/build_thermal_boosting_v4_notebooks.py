@@ -30,12 +30,17 @@ NB22_PATH = ROOT / "notebooks/22_validate_thermal_boosting_v4.ipynb"
 NB23_PATH = ROOT / "notebooks/23_submission_thermal_boosting_v4.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 23) ==="
 
-# Default NB 23 submission winner config (updated & pinned after NB 22 completes)
-DEFAULT_SUBMISSION_MODEL_FILENAME = "thermal_boosting_lgbm_huber.npz"
+# Pinned NB 23 submission winner config from NB 22 Holdout 10 validation
+DEFAULT_SUBMISSION_MODEL_FILENAME = "thermal_boosting_hgb_l2.npz"
 DEFAULT_SUBMISSION_RESIDUAL_SCALE = 1.0
 DEFAULT_SUBMISSION_MAX_DELTA_K = 0.75
-DEFAULT_SUBMISSION_EXPECTED_SHA256: str | None = None
-DEFAULT_SUBMISSION_COMMENT = "Pending NB 22 Holdout 10 winner selection (pin SHA-256 before Kaggle submit)"
+DEFAULT_SUBMISSION_EXPECTED_SHA256: str | None = (
+    "1bdf7860d74e9af54389bb2fc017b1aa97fa673182db3870cebb1ad068510a81"
+)
+DEFAULT_SUBMISSION_COMMENT = (
+    "NB 22 Holdout 10 Champion: hgb_l2_s100_d075 "
+    "(0.009570 vs 0.009628 thermal_teacher, 10/10 wins, worst_reg -0.084%, PASS both gates)"
+)
 
 
 def _md_cell(cell_id: str, text: str) -> dict:
