@@ -1,5 +1,12 @@
 # Kaggle collection and training notebooks
 
+> **Nhánh Ridge (`feat/ridge`):** Toàn bộ các notebook Ridge đã được tổ chức theo từng phiên bản trong [`notebooks/ridge/`](ridge/README.md):
+> - [`ridge/01_ridge_zone/`](ridge/01_ridge_zone/README.md): `03_train_baseline.ipynb`, `04_submission.ipynb` (Gen-1A Ridge Zone V1/V2/V3)
+> - [`ridge/02_ridge_plant/`](ridge/02_ridge_plant/README.md): `05_plant_optimization.ipynb`, `04_submission_plant_final.ipynb` (Gen-1B Plant Final `0.05173` LB)
+> - [`ridge/03_adaptive_ridge/`](ridge/03_adaptive_ridge/README.md): `06_eval_adaptive_ridge.ipynb`, `06_submission_adaptive_ridge.ipynb` (Gen-2 Adaptive Ridge V4.1 `0.02120` LB)
+> - [`ridge/04_thermal_ridge/`](ridge/04_thermal_ridge/README.md): `07_collect_thermal_rollouts.ipynb`, `08_train_eval_ridge_v5.ipynb`, `08_submission_ridge_v5.ipynb` (Gen-3 Thermal Ridge V5 `0.01261` LB)
+> - [`ridge/05_ridge_thermal_vacancy/`](ridge/05_ridge_thermal_vacancy/README.md): `09_eval_ridge_vacancy_zeroshot.ipynb`, `10_collect_thermal_vacancy_rollouts.ipynb`, `10_train_eval_ridge_thermal_vacancy.ipynb`, `10_submission_ridge_thermal_vacancy.ipynb` (Gen-3.5 CV10 `0.0075403`)
+
 `02_collect.ipynb` collects teacher observation/action/reward data with the new
 evaluator. It does not train a model or submit to the competition.
 

@@ -1,0 +1,31 @@
+# Tổng quan nhánh Ridge (`feat/ridge`) — Toàn bộ các phiên bản (Gen-1 → Gen-3.5)
+
+Nhánh `feat/ridge` tổng hợp toàn bộ mã nguồn, notebook Kaggle (`Internet: Off`, thuần NumPy + stdlib) và tài liệu của nhánh **Hồi quy tuyến tính Ridge** qua 5 giai đoạn phát triển liên tục:
+
+## 1. Cấu trúc thư mục theo phiên bản
+
+| Thư mục | Phiên bản | Kiến trúc cốt lõi | Holdout10 CV | Public LB | Tài liệu chi tiết |
+|---|---|---|---:|---:|---|
+| [`01_ridge_zone/`](01_ridge_zone/) | **Gen-1A: Ridge Zone (V1 / V2 / V3)** | Ridge Zone `zone-v1` (18 feat) & ablation V3 `zone-v2` / Reward-Weighted trên nền `pid_water` | `0.04505` | `0.06535` | [01_ridge_zone/README.md](01_ridge_zone/README.md) |
+| [`02_ridge_plant/`](02_ridge_plant/) | **Gen-1B: Ridge Zone + Plant (`Plant Final`)** | Cố định Ridge V2 + Coordinate Search tầng Plant (`kp=0.35`, `fan^1.25`, `heating_only_pump`) | `0.04134` | `0.05173` | [02_ridge_plant/README.md](02_ridge_plant/README.md) |
+| [`03_adaptive_ridge/`](03_adaptive_ridge/) | **Gen-2: Adaptive Ridge (V4 / V4.1)** | `AdaptivePlantPolicy` + 4-Way Regime Ridge (`comfort_hc`, median OAT, 152 tham số) — **#1 Gen-2** | `0.01732` | `0.02120` | [03_adaptive_ridge/README.md](03_adaptive_ridge/README.md) |
+| [`04_thermal_ridge/`](04_thermal_ridge/) | **Gen-3: Thermal Ridge V5** | `FastThermalLoadPolicy` + Physics-Informed 4-Way Residual-Load Ridge (`r_free`, 76 tham số) — **10/10 thắng** | `0.00957` | **`0.01261`** | [04_thermal_ridge/README.md](04_thermal_ridge/README.md) |
+| [`05_ridge_thermal_vacancy/`](05_ridge_thermal_vacancy/) | **Gen-3.5: Ridge Thermal Vacancy** | `VacancyAwareThermalPolicy` (`v22`) + Zero-Shot vs On-Policy 4-Way Residual-Load Ridge (`zone-v2-linear`) | **`0.00754`** | *(đang chấm)* | [05_ridge_thermal_vacancy/README.md](05_ridge_thermal_vacancy/README.md) |
+
+*(Mốc baseline gốc BTC `pid_water`: `0.05907` Holdout10 CV / `0.07414` Public LB. Tổng mức giảm trên Holdout10 từ `pid_water` → Ridge Thermal Vacancy đạt **`-87.23%`**.)*
+
+## 2. Nguyên tắc kỹ thuật xuyên suốt
+- **0% Holdout Leakage:** Mọi quá trình thu thập rollout, huấn luyện Ridge và tìm kiếm tham số chỉ dùng `buildings 1, 2, 4, 5`; `buildings 7, 8` (10 kịch bản) chỉ dùng đánh giá vòng kín độc lập.
+- **Chia thời gian an toàn:** 80/20 temporal split với `purge_steps = 288` (24 giờ) để loại rò rỉ tương quan chuỗi thời gian.
+- **Thuần NumPy & khóa toàn vẹn:** Mọi artifact `.npz` lưu với `allow_pickle=False` (~5–20 KB), kiểm tra SHA-256 trước khi suy luận, chạy hoàn toàn `Internet: Off` trên CPU với `0` bước fallback trên toàn bộ bộ kiểm chứng.
+
+## 3. Lệnh tái tạo notebook & kiểm thử
+```powershell
+.\.venv\Scripts\python.exe scripts/build_training_notebook.py
+.\.venv\Scripts\python.exe scripts/build_submission_policy.py
+.\.venv\Scripts\python.exe scripts/build_plant_tuning_notebook.py
+.\.venv\Scripts\python.exe scripts/build_adaptive_ridge_notebooks.py
+.\.venv\Scripts\python.exe scripts/build_thermal_ridge_notebooks.py
+.\.venv\Scripts\python.exe scripts/build_thermal_v6_notebooks.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -q
+```

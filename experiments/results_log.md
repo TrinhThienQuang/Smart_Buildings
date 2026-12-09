@@ -32,6 +32,10 @@
 | `EXP_RIDGE_V41_4WAY_TANH` | `2026-12-08` | Phong | `ridge-v41-4way-tanh` (`zone-v1-tanh` 20 feat bị chặn, `comfort_hc`, `α=5e4`) + `AdaptivePlantPolicy` | `feat/ridge-v4` | `0.017749` (0 bùng nổ OOD, `b8/fb8=0.0475`) | — | Chưa nộp | Val MAE thấp nhất `0.04818` (`17b7cf6a...`) — chứng minh *Bounded `tanh` vs Unbounded `e²`* (an toàn hơn `e²` 28×) |
 | `EXP_RIDGE_V41_COMF_A1E5` | `2026-12-08` | Phong | `ridge-v41-comf-a1e5` (`zone-v1`, `comfort`, `α=1e5`) + `AdaptivePlantPolicy` | `feat/ridge-v4` | `0.017639` (`-0.62%` vs `regime-comf`) | — | Chưa nộp | Val MAE `0.06262` (`8cbee833...`), `0 fallback` |
 | `EXP_RIDGE_V41_4WAY` | `2026-12-08` | Phong | **`ridge-v41-4way` (`zone-v1` 18 feat, `comfort_hc` 4 chuyên gia, `α=5e4`, 152 tham số) + `AdaptivePlantPolicy`** | `feat/ridge-v4` | **`0.017316`** (**`-12.71%` vs Teacher, `-10.37%` vs Boosting!**) | — | **`0.02120`** | **#1 THẾ HỆ 2 TOÀN NHÓM! Vượt MLP V5 (`0.02122`), LightGBM V3 (`0.02127`) & Teacher (`0.02128`); giảm `-71.41%` LB vs `pid_water`! SHA `b9234516...`** |
+| `EXP_RIDGE_V5B_4WAY` | `2026-12-08` | Phong | **`v5b_res_4way_s100_d075` (`zone-v1`, `comfort_hc`, `α=5e4`, `s=1.0`, `d=0.75K`, 76 tham số) + `FastThermalLoadPolicy`** | `feat/ridge` | **`0.009571`** (`-0.59%` vs Gen-3 Teacher, **10/10 thắng**) | — | **`0.01261`** | **Vượt `FastThermalLoadPolicy` (`0.01269`, `-0.63%` LB), giảm `-82.99%` LB vs `pid_water`; Triple-Win (Comfort `-9.7%`); SHA `802f07b1...`** |
+| `EXP_RIDGE_V6_ZS_TUNED` | `2026-12-09` | Phong | `v6_v22_res_s100_m005_g6` (Zero-Shot V5-B `802f07b1...`, `grace=6, margin=0.05`) + `VacancyAwareThermalPolicy` | `feat/ridge` | `0.007552` (`-0.64%` vs `v22`, 9/10 thắng) | — | Không nộp | Đối chứng Zero-Shot vượt rõ bản không Ridge `v22_teacher_m005_g6` (`0.007571`) |
+| `EXP_RIDGE_V6_PURE_ML` | `2026-12-09` | Phong | **`v6op_4way_v2lin_s125_d100` (`zone-v2-linear` 23 feat, `comfort_hc`, `s=1.25, d=1.0K`, giữ nguyên `v22` gốc)** | `feat/ridge` | **`0.007558`** (`-0.56%` vs `v22`, **10/10 thắng**) | — | Đang chấm (V2) | **Thuần ML mạnh gấp 2× Zero-Shot (`-0.56%` vs `-0.28%`), Triple-Win, chữa dứt điểm `b8/fairbanks_8`; SHA `42fa1cfd...`** |
+| `EXP_RIDGE_V6_TUNED` | `2026-12-09` | Phong | **`v6op_4way_v2lin_s100_d075_tuned` (`zone-v2-linear`, `comfort_hc`, `s=1.0, d=0.75K`, `grace=6, margin=0.05`)** | `feat/ridge` | **`0.007540`** (**`-0.79%` vs `v22`, `-87.23%` vs `pid_water`**) | — | Đang chấm (V1) | **Kỷ lục CV10 toàn dự án (`0.0075403`, Val $R^2=0.4045$, `0 fallback`); SHA `ac904116...`** |
 
 ## Kết quả nhóm tự chạy — 27/11/2026
 
@@ -161,3 +165,62 @@ Google Docs theo dõi: [Nhật ký thực hiện, thử nghiệm và kế hoạc
   2. **Điều chuẩn L2 thực chất (`alpha = 1e5`, `α/N ≈ 0.012`):** Cải thiện `0.01857 → 0.01848` và thắng đúng 3 kịch bản cực trị (`b8/fairbanks_8: 0.04306`, `b8/phoenix_4: 0.02585`, `b7/fairbanks_7: 0.02266`).
   3. **Chuỗi Ablation 3 điểm (`0.17219 → 0.03999 → 0.01857`):** Tách rõ **76.8%** cú sập đến từ bậc 2 không chặn `e²`, phần còn lại đến từ *Exposure Bias* vòng kín của 5 đặc trưng động/ngữ cảnh AHU trong mô hình tuyến tính.
   4. **Kiểm toán `regime_counts` bắt lỗi OAT:** `ridge-v4-regime-hc` có `regime_counts = [0, 8511840]` vì `outside_air_temperature_sensor` bị double-scale lên ~`2972°C`; định hướng V4.1 sẽ dùng ngưỡng trung vị tự học từ `X_train` (`np.median`), kết hợp `comfort × heating_cooling` (4 chuyên gia) + `alpha=1e5` và tùy chọn `tanh` bị chặn Lipschitz.
+
+## Chốt Thế hệ 2 — Ridge V4.1 4-Way Regime Vô địch `#1` Toàn nhóm (`0.02120` LB / `0.01732` CV10) — 08/12/2026
+
+- **Nguồn bằng chứng local:** `results/ridge-adaptive-v41-train/` và `results/ridge-adaptive-v41-eval/` (`feat/ridge-v4` đẩy lên `origin` tại `4fe2f76`, 69/69 unit test PASS).
+- **Cải tiến cốt lõi:** Thay ngưỡng OAT cứng bằng ngưỡng trung vị bất biến affine $\theta_{\text{OAT}} = \text{median}(X_{\text{train}}[:, \text{OAT}]) = 2952.85$, thêm chế độ 4 chuyên gia `comfort_hc` (152 tham số thuần NumPy, ~20 KB) và đối chứng đặc trưng phi tuyến bị chặn Lipschitz `zone-v1-tanh` ($\tanh(e/2)$).
+- **Kết quả 10 Holdout (`0/86.400` fallback):**
+  - **`ridge-v41-4way` (`zone-v1`, `comfort_hc`, `α=5e4`, SHA `b9234516...`):** **`0.01732` CV10** (`-12.71%` vs Teacher `0.01984`; Comfort `0.01085`, Energy `0.03072`, Carbon `0.02331`) → **`0.02120` Public LB** — **#1 Thế hệ 2 toàn nhóm** (vượt MLP V5 `0.02122`, ColdGated LightGBM V3 `0.02127`, Teacher `0.02128`; giảm `-71.41%` vs `pid_water` `0.07414`).
+  - `ridge-v41-comf-a1e5` (`comfort`, `α=1e5`): `0.01764` CV10.
+  - `ridge-v41-4way-tanh` (`zone-v1-tanh`, `comfort_hc`, `α=5e4`): `0.01775` CV10 (Val MAE thấp nhất `0.04818`, 0 nổ OOD — an toàn gấp 28× so với `e²` trên `b8/fairbanks_8`).
+  - `ridge-v41-hc-med` (`heating_cooling`, `α=1e5`, phân bổ cân bằng `4.25M / 4.26M`): `0.01799` CV10 (`b8/phoenix_4 = 0.02317`).
+
+## Đột phá Thế hệ 3 (`feat/ridge-v5-thermal`) — Physics-Informed Residual-Load Ridge (`0.009571` CV10, thắng `10/10` Holdout) — 08/12/2026
+
+- **Nền tảng Teacher Gen-3 đóng băng:** Kế thừa nguyên văn `FastThermalLoadPolicy` (`0.01269` Public LB / `0.009628` CV10 của Trịnh Thiện Quang, `teacher_config_sha256 = fa9cb1998547...913a6`).
+- **Thu thập Rollout Gen-3 (`07_collect_thermal_rollouts.ipynb`, 4 CPU `Internet: Off`):**
+  - Nguồn bằng chứng local: `results/ridge-v5-thermal-collect/{collection_summary.csv, collection_report.json}`.
+  - Đủ **20/20 kịch bản train** (`buildings 1, 2, 4, 5` — 0% leakage `buildings 7, 8`), `8.640` bước/tập, `8.624/8.640` bước residual hợp lệ/tập; điểm trung bình tập train `0.00863`.
+  - Sai số tự do 2 bước $r_{\text{free}}(t) = (1 + b\cdot g)\big(T_{\text{actual}}(t+2) - \hat{T}_{t+2}(t)\big)$ trên 20 tập train: `MAE = 0.0158 K`, `RMSE = 0.0510 K` (`RMSE/MAE = 3.23×` — đuôi nặng tập trung ở khí hậu lạnh `fairbanks`/`denver` và các bước chuyển chế độ).
+- **Huấn luyện & Đánh giá 10 Holdout (`08_train_eval_ridge_v5.ipynb`, 80/20 temporal split, `purge_steps = 288`, `8.493.850` dòng fit residual, `0/86.400` fallback):**
+  - Nguồn bằng chứng local: `results/ridge-v5-thermal-train/training_summary.json` và `results/ridge-v5-thermal-eval/{evaluation_summary.csv, evaluation_results.csv, evaluation_report.json}`.
+
+| Hạng | Model | Kiểu | Schema / Regime | `α` / `scale` / `d` | Val $R^2$ (`r_free`) | **10-Holdout CV** | Δ vs Teacher | Thắng | Comfort / Energy / Carbon | SHA-256 |
+| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **#1** | **`v5b_res_4way_s100_d075`** | **V5-B Residual** | `zone-v1` / **`comfort_hc`** | `5e4` / `1.00` / `0.75K` | **`0.5027`** | **`0.0095714`** | **`-0.59%`** | **10/10** | **`0.000616`** / **`0.023827`** / **`0.022181`** | `802f07b1...` (**`0.01261` LB**) |
+| #2 | `v5b_res_4way_s075_d075` | V5-B Residual | `zone-v1` / `comfort_hc` | `1e5` / `0.75` / `0.75K` | `0.4991` | `0.0095860` | `-0.44%` | **10/10** | `0.000633` / `0.023836` / `0.022193` | `8ec2d270...` |
+| #3 | `v5b_res_global_s075` | V5-B Residual | `zone-v1` / `none` | `1e5` / `0.75` / `0.75K` | `0.3270` | `0.0095954` | `-0.34%` | **10/10** | `0.000651` / `0.023832` / `0.022191` | `421cb1c3...` |
+| #4 | `v5b_res_4way_v2lin_s050` | V5-B Residual | `zone-v2-linear` / `comfort_hc` | `1e5` / `0.50` / `0.50K` | **`0.5048`** | `0.0095995` | `-0.30%` | **10/10** | `0.000649` / `0.023845` / `0.022205` | `5dbbd932...` |
+| #5 | `v5b_res_4way_s050_d050` | V5-B Residual | `zone-v1` / `comfort_hc` | `1e5` / `0.50` / `0.50K` | `0.4991` | `0.0096003` | `-0.29%` | **10/10** | `0.000650` / `0.023845` / `0.022206` | `1c70cd9a...` |
+| #6 | `thermal_teacher` *(mốc)* | Frozen Gen-3 | Online RLS + `_allocate` | — | `0.0000` | `0.0096281` | `0.00%` | — | `0.000682` / `0.023862` / `0.022231` | `fa9cb199...` |
+| #7 | `v5a_zone_4way` | V5-A Zone | `zone-v1` / `comfort_hc` | `5e4` | *(MAE 0.0184)* | `0.0156061` | `+62.09%` | `0/10` | `0.011583` / `0.023054` / `0.020226` | `c9b75a9a...` |
+
+- **Phát hiện khoa học cốt lõi:**
+  1. **V5-B thắng 10/10 Holdout với Triple-Win (chỉ 76 tham số, ~10 KB):** `v5b_res_4way_s100_d075` giảm đồng thời Comfort `-9.67%` (lên tới `-32.3%` ở `b8/singapore_7`, `-30.9%` ở `b8/phoenix_4`), Energy `-0.15%` và Carbon `-0.23%`.
+  2. **Đối chứng V5-A vs V5-B:** Chưng cất trực tiếp lệnh Zone (`v5a_zone_4way`) sụp `+62.1%` dù Val MAE rất nhỏ (`0.0184`) vì phá vỡ liên kết tối ưu ngược giữa `(damper, reheat)` và `(setpoint, pressure, recirc)` trong `_allocate()`. Học phần dư nhiệt `r_free` (V5-B) giữ nguyên cấu trúc vật lý tối ưu và bù chính xác phần ngoại sinh mà RLS 3 tham số bị mù (`Val R² = 0.5027`).
+  3. **Hiệu quả 4-Way Regime (`comfort_hc`) vs Global (`none`):** Tách 4 chế độ đẩy `Val R²` từ `0.3270` lên `0.5027` (`+53.7%` tương đối) và cải thiện Val MAE từ `-5.20%` (tệ hơn 0) thành `+13.84%` (tốt hơn 0).
+  4. **Đường cong `scale` giảm đơn điệu:** `0.00` (`0.009628`) → `0.50` (`0.009600`) → `0.75` (`0.009586`) → `1.00` (`0.009571`); đã nộp Kaggle và đạt **`0.01261` Public LB** (`-0.63%` vs `0.01269`, `-82.99%` vs `pid_water`).
+
+## Đột phá Thế hệ 3.5 (`feat/ridge`) — Ridge Thermal Vacancy (`0.0075403` CV10, Thuần ML thắng `10/10`) — 09/12/2026
+
+- **Nền tảng Gen-3.5 đóng băng:** `VacancyAwareThermalPolicy` (`v22`, `0.01028` Public LB / `0.0076006` CV10 của Trịnh Thiện Quang).
+- **Nhánh A — Zero-Shot Transfer (`09_eval_ridge_vacancy_zeroshot.ipynb`, `results/ridge-v6-vacancy-eval/`, `0/86.400` fallback):**
+  - Thuần Zero-Shot (`grace=12, margin=0.10`): `s=1.25` đạt `0.0075795` (`-0.28%`, 9/10 — thua `b8/fairbanks_8` `0.022923`).
+  - Ghép `grace=6, margin=0.05`: `v6_v22_res_s100_m005_g6` đạt `0.0075521` (`-0.64%`, 9/10), vượt rõ đối chứng không Ridge `v22_teacher_m005_g6` (`0.0075715`, `-0.38%`, 7/10).
+- **Nhánh B — Huấn luyện trên 20 Vacancy Rollouts mới (`10_collect` + `10_train_eval`, `results/ridge-v6-onpolicy-{collect,train,eval}/`, `8.493.850` dòng fit, `0/86.400` fallback):**
+  - 20/20 tập train `v22` có `r_free MAE = 0.01956K` (`+23.8%` vs `v21`), `RMSE = 0.05772K` (`+13.3%`).
+
+| Hạng | Model | Feature | `s` / `d` | `grace` / `margin` | Val $R^2$ | **10-Holdout CV** | Δ vs `v22` | Thắng | Comfort / Energy / Carbon | SHA-256 |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **#1** | **`v6op_4way_v2lin_s100_d075_tuned`** | **`zone-v2-linear` (23)** | `1.0 / 0.75K` | `6 / 0.05` | **`0.4045`** | **`0.0075403`** | **`-0.793%`** | **8/10** | `0.000395` / **`0.018902`** / **`0.017615`** | `ac904116...` *(V1)* |
+| **#2** | **`v6op_4way_v2lin_s125_d100`** | **`zone-v2-linear` (23)** | `1.25 / 1.0K` | `12 / 0.10` | **`0.4045`** | **`0.0075582`** | **`-0.557%`** | **10/10** | **`0.000333`** / `0.019032` / `0.017761` | `42fa1cfd...` *(V2)* |
+| #3 | `v6op_4way_v1_s125_d100` | `zone-v1` (18) | `1.25 / 1.0K` | `12 / 0.10` | `0.3911` | `0.0075597` | `-0.538%` | **10/10** | `0.000334` / `0.019033` / `0.017764` | `efc5b140...` |
+| #4 | `v6op_4way_v2lin_s100_d075` | `zone-v2-linear` (23) | `1.0 / 0.75K` | `12 / 0.10` | `0.4045` | `0.0075665` | `-0.448%` | **10/10** | `0.000333` / `0.019048` / `0.017784` | `ac904116...` |
+| #5 | `v6op_4way_tanh_s100_d075` | `zone-v1-tanh` (20) | `1.0 / 0.75K` | `12 / 0.10` | `0.3949` | `0.0075670` | `-0.442%` | **10/10** | `0.000333` / `0.019049` / `0.017786` | `a4d99999...` |
+| #6 | `v6op_4way_v1_s100_d075` | `zone-v1` (18) | `1.0 / 0.75K` | `12 / 0.10` | `0.3911` | `0.0075676` | `-0.433%` | **10/10** | `0.000334` / `0.019049` / `0.017787` | `7a98f3c9...` |
+| #7 | `v22_vacancy_teacher` *(mốc)* | — | `0.0` | `12 / 0.10` | `0.0000` | `0.0076006` | `0.000%` | — | `0.000337` / `0.019112` / `0.017879` | `v22` (`0.01028` LB) |
+
+- **Phát hiện chính:** Huấn luyện khớp phân phối trên 20 Vacancy Rollouts **gấp đôi** mức cải thiện thuần ML (`-0.557%` vs `-0.277%` Zero-Shot), lật ngược `b8/fairbanks_8` từ thua (`0.022923`) sang thắng (`0.022733` / `0.022624` tuned), toàn bộ **5/5 bản thuần ML thắng `10/10`**, và `zone-v2-linear` (23 đặc trưng) lần đầu vượt cả `zone-v1` lẫn `zone-v1-tanh` nhờ `zone_temp_delta_k` + `supply_minus_zone_k` kết hợp chặn Lipschitz `±d`.
+
+
