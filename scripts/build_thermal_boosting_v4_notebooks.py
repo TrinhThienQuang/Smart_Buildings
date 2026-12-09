@@ -28,6 +28,7 @@ MODULE_PATH = ROOT / "smart_buildings/learning/thermal_boosting_v4.py"
 NB21_PATH = ROOT / "notebooks/21_train_thermal_boosting_v4.ipynb"
 NB22_PATH = ROOT / "notebooks/22_validate_thermal_boosting_v4.ipynb"
 NB23_PATH = ROOT / "notebooks/23_submission_thermal_boosting_v4.ipynb"
+NB24_PATH = ROOT / "notebooks/24_ablate_thermal_boosting_v5.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 23) ==="
 
 # Pinned NB 23 submission winner config from NB 22 Holdout 10 validation
@@ -608,13 +609,264 @@ def build_submission_notebook(
     return _notebook(cells)
 
 
+def build_v5_ablation_notebook() -> dict:
+    full_source = _load_module_source(inference_only=False)
+    cells = [
+        _md_cell(
+            "md-nb24-intro",
+            """
+            # 24 — Ablate Thermal Boosting V5 (Cấp 1 + Cấp 2 Energy/Carbon Allocator + HGB/LGBM Ensemble)
+
+            So sánh trực tiếp **6 ứng viên** trên toàn bộ **10 kịch bản Holdout** (`buildings 7, 8` × 8.640 bước, `seed = 42`, tái dùng trực tiếp model đã train từ NB 21 `ngynkibi/21-train-thermal-boosting-v4`, 0 phút train lại):
+            1. `v4_hgb_ref`: Đương kim vô địch NB 22 (`hgb_l2_s100_d075` = `0.009570`, 10/10 thắng `thermal_teacher`).
+            2. `v5a_ens_fine_pump` *(Cấp 1)*: Ensemble 50/50 `HGB L2 + LGBM L2`, lưới `setpoints` mịn 11 mức (`285..305K`), `COP=3.5`, điều tốc bơm nước nóng (`wp ∝ max_valve²`), giảm `margin` (`0.10K / 0.0K`).
+            3. `v5b_reward_aligned` *(Cấp 1 + Reward-Aligned `_cost`)*: Căn chỉnh hàm `_cost()` đúng tỷ lệ thực `0.6 / (5 * N_zones)` vs giá điện theo giờ & carbon gas/điện chuẩn hóa theo `N_ahu` (`80kW / 205kW`), `margin = 0.05K`.
+            4. `v5c_occ_aware_soft` *(Cấp 2 — Soft Occupancy Eco)*: Thêm cơ chế nhận diện `num_occupants == 0` (đêm/cuối tuần) với `eco_cost_weight = 0.05` + pre-heating sớm 1.5–2h sáng ngày làm việc.
+            5. `v5d_occ_aware_idle` *(Cấp 2 — Full Zero-Regret Idling)*: Tắt hoàn toàn AHU/nồi hơi (`eco_cost_weight = 0.0`) khi không có người & ngoài khung pre-conditioning.
+            6. `v5e_occ_idle_oat` *(Cấp 2 — Zero Margin + OAT-Gated HGB/LGBM + scale 1.15)*: `comfort_margin_k = 0.0`, gate mượt theo nhiệt độ ngoài trời (lạnh dùng HGB, nóng dùng LGBM), `residual_scale = 1.15`.
+
+            **Cách chạy trên Kaggle:** `Accelerator: None (CPU)`, **`Internet: Off`**, input `neurips-2026-smart-buildings` + `ngynkibi/21-train-thermal-boosting-v4`.
+            """,
+        ),
+        _code_cell(
+            "nb24-config",
+            """
+            from __future__ import annotations
+
+            import json
+            import os
+            from pathlib import Path
+            import sys
+
+            for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+                os.environ[_k] = "1"
+            os.environ["MPLBACKEND"] = "Agg"
+
+            INPUT_ROOT = Path("/kaggle/input")
+            MODE = "full"  # "smoke" (2 scen x 288 steps) | "full" (10 holdout x 8640 steps)
+            EXPERIMENT_ID = "thermal-boosting-v5-ablation"
+            OUTPUT_ROOT = Path("/kaggle/working") / EXPERIMENT_ID
+            BUNDLE_DIR: str | None = None
+            NUM_WORKERS = min(4, os.cpu_count() or 1)
+            SEED = 42
+
+            OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+            print(f"MODE={MODE} | NUM_WORKERS={NUM_WORKERS} | OUTPUT_ROOT={OUTPUT_ROOT}", flush=True)
+            """,
+        ),
+        _code_cell(
+            "nb24-locate",
+            """
+            def locate_competition_root(input_root: Path = INPUT_ROOT) -> Path:
+                for p in (
+                    input_root / "competitions" / "neurips-2026-smart-buildings",
+                    input_root / "neurips-2026-smart-buildings",
+                    input_root / "smart-buildings-competition",
+                    Path.cwd(),
+                ):
+                    if (p / "smart_buildings" / "evaluate.py").exists():
+                        return p
+                for match in input_root.rglob("evaluate.py"):
+                    if match.parent.name == "smart_buildings":
+                        return match.parent.parent
+                raise FileNotFoundError(f"Could not locate smart_buildings/evaluate.py under {input_root}")
+
+
+            def locate_v4_bundle(input_root: Path = INPUT_ROOT, explicit: str | None = BUNDLE_DIR) -> Path:
+                if explicit is not None:
+                    p = Path(explicit).resolve()
+                    if not (p / "thermal_boosting_v4_training_report.json").is_file():
+                        raise FileNotFoundError(f"Missing thermal_boosting_v4_training_report.json in {p}")
+                    return p
+                matches = sorted({p.parent.resolve() for p in input_root.rglob("thermal_boosting_v4_training_report.json")})
+                if len(matches) != 1:
+                    raise ValueError(f"Expected exactly 1 NB21 output bundle; found {len(matches)}: {matches}")
+                return matches[0]
+
+
+            COMP_ROOT = locate_competition_root()
+            if str(COMP_ROOT) not in sys.path:
+                sys.path.insert(0, str(COMP_ROOT))
+            BUNDLE_PATH = locate_v4_bundle()
+            print("COMP_ROOT  :", COMP_ROOT, flush=True)
+            print("BUNDLE_PATH:", BUNDLE_PATH, flush=True)
+            """,
+        ),
+        _code_cell("nb24-module", full_source),
+        _code_cell(
+            "nb24-run-ablation",
+            """
+            teacher_cfg, teacher_cfg_sha = load_verified_thermal_teacher_config(BUNDLE_PATH)
+            hgb_path = BUNDLE_PATH / "thermal_boosting_hgb_l2.npz"
+            lgbm_path = BUNDLE_PATH / "thermal_boosting_lgbm_l2.npz"
+            if not hgb_path.is_file() or not lgbm_path.is_file():
+                raise FileNotFoundError(f"Missing V4 HGB/LGBM artifacts under {BUNDLE_PATH}")
+
+            print(
+                f"Verified inputs: teacher={teacher_cfg_sha[:12]} | "
+                f"hgb={sha256_file(hgb_path)[:12]} | lgbm={sha256_file(lgbm_path)[:12]}",
+                flush=True,
+            )
+
+            candidates: list[dict] = [
+                {
+                    "label": "v4_hgb_ref",
+                    "model_path": hgb_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                },
+                {
+                    "label": "v5a_ens_fine_pump",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        ensemble_mode="fixed",
+                        secondary_weight=0.5,
+                        fine_setpoints=True,
+                        cooling_cop=3.5,
+                        comfort_margin_k=0.10,
+                        eco_margin_k=0.0,
+                        modulate_water_pressure=True,
+                        reward_aligned_cost=False,
+                        occupancy_aware=False,
+                    ),
+                },
+                {
+                    "label": "v5b_reward_aligned",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        ensemble_mode="fixed",
+                        secondary_weight=0.5,
+                        fine_setpoints=True,
+                        cooling_cop=3.5,
+                        comfort_margin_k=0.05,
+                        eco_margin_k=0.0,
+                        modulate_water_pressure=True,
+                        reward_aligned_cost=True,
+                        occupancy_aware=False,
+                    ),
+                },
+                {
+                    "label": "v5c_occ_aware_soft",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        ensemble_mode="fixed",
+                        secondary_weight=0.5,
+                        fine_setpoints=True,
+                        cooling_cop=3.5,
+                        comfort_margin_k=0.05,
+                        eco_margin_k=0.0,
+                        modulate_water_pressure=True,
+                        reward_aligned_cost=True,
+                        occupancy_aware=True,
+                        eco_cost_weight=0.05,
+                        precond_cost_weight=0.70,
+                        preheat_lead_hours=1.5,
+                        cold_preheat_lead_hours=2.0,
+                    ),
+                },
+                {
+                    "label": "v5d_occ_aware_idle",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        ensemble_mode="fixed",
+                        secondary_weight=0.5,
+                        fine_setpoints=True,
+                        cooling_cop=3.5,
+                        comfort_margin_k=0.05,
+                        eco_margin_k=0.0,
+                        modulate_water_pressure=True,
+                        reward_aligned_cost=True,
+                        occupancy_aware=True,
+                        eco_cost_weight=0.0,
+                        precond_cost_weight=0.70,
+                        preheat_lead_hours=1.5,
+                        cold_preheat_lead_hours=2.0,
+                    ),
+                },
+                {
+                    "label": "v5e_occ_idle_oat",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.15,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        ensemble_mode="oat_gated",
+                        oat_gate_low_c=5.0,
+                        oat_gate_high_c=20.0,
+                        fine_setpoints=True,
+                        cooling_cop=3.5,
+                        comfort_margin_k=0.0,
+                        eco_margin_k=0.0,
+                        modulate_water_pressure=True,
+                        reward_aligned_cost=True,
+                        occupancy_aware=True,
+                        eco_cost_weight=0.0,
+                        precond_cost_weight=0.75,
+                        preheat_lead_hours=1.5,
+                        cold_preheat_lead_hours=2.0,
+                    ),
+                },
+            ]
+
+            if MODE == "smoke":
+                scenarios = (HOLDOUT_10_SCENARIOS[2], HOLDOUT_10_SCENARIOS[8])
+                steps = 288
+            elif MODE == "full":
+                scenarios = HOLDOUT_10_SCENARIOS
+                steps = 8640
+            else:
+                raise ValueError(f"Unsupported MODE: {MODE!r}")
+
+            report = run_v4_holdout_evaluation(
+                comp_dir=COMP_ROOT,
+                candidates=candidates,
+                output_dir=OUTPUT_ROOT,
+                teacher_config=teacher_cfg,
+                scenarios=scenarios,
+                steps=steps,
+                seed=SEED,
+                resume=True,
+                num_workers=NUM_WORKERS,
+            )
+            print("\\n=== V5 ABLATION HOLDOUT 10 SUMMARY TABLE ===", flush=True)
+            for row in report["summaries"]:
+                print(
+                    f"  {row['policy']:22s} | score={row['mean_score']:.6f} | "
+                    f"C={row['mean_comfort_regret']:.4f} E={row['mean_energy_cost']:.4f} "
+                    f"Cb={row['mean_carbon_emission']:.4f} | wins={row['wins_vs_ref']}/10 | "
+                    f"worst_reg={row['worst_rel_regression']*100:+.2f}% | "
+                    f"gate={row['passes_improvement_gate']} | fb={row['total_fallback_steps']}",
+                    flush=True,
+                )
+            print("\\n=== PAIRED GATES VS V4_HGB_REF (0.009570) ===", flush=True)
+            print(json.dumps(report["comparisons"], indent=2), flush=True)
+            """,
+        ),
+    ]
+    return _notebook(cells)
+
+
 def main() -> None:
     NB21_PATH.write_text(json.dumps(build_train_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     NB22_PATH.write_text(json.dumps(build_validate_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     NB23_PATH.write_text(json.dumps(build_submission_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    NB24_PATH.write_text(json.dumps(build_v5_ablation_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {NB21_PATH}")
     print(f"Wrote {NB22_PATH}")
     print(f"Wrote {NB23_PATH}")
+    print(f"Wrote {NB24_PATH}")
 
 
 if __name__ == "__main__":

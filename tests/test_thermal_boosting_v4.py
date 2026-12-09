@@ -17,8 +17,10 @@ from smart_buildings.learning.thermal_boosting_v4 import (
     THERMAL_TEACHER_CONFIG,
     THERMAL_TEACHER_CONFIG_SHA256,
     THERMAL_TEACHER_POLICY_KEY,
+    ThermalBoostingV5Config,
     ThermalZoneFeatureEncoderV4,
     build_thermal_boosting_v4_policy_class,
+    build_thermal_boosting_v5_policy_class,
     build_v4_residual_dataset_from_rollouts,
     canonical_config_sha256,
     decode_occupant_count,
@@ -357,6 +359,7 @@ class ThermalBoostingV4Tests(unittest.TestCase):
             "notebooks/21_train_thermal_boosting_v4.ipynb",
             "notebooks/22_validate_thermal_boosting_v4.ipynb",
             "notebooks/23_submission_thermal_boosting_v4.ipynb",
+            "notebooks/24_ablate_thermal_boosting_v5.ipynb",
         ):
             nb = json.loads((ROOT / nb_name).read_text(encoding="utf-8"))
             for cell in nb["cells"]:
@@ -374,6 +377,114 @@ class ThermalBoostingV4Tests(unittest.TestCase):
                         imported.add(node.module.split(".")[0])
         for forbidden in ("sklearn", "lightgbm", "torch", "scipy", "xgboost"):
             self.assertNotIn(forbidden, imported)
+
+    def test_v5_neutral_parity_water_pump_invariance_and_occupancy_idle(self) -> None:
+        meta = _make_fake_metadata()
+        with tempfile.TemporaryDirectory() as tmp:
+            p1 = Path(tmp) / "hgb.npz"
+            p2 = Path(tmp) / "lgbm.npz"
+            _make_dummy_v4_forest(value=0.30, max_delta_k=0.75).save(p1)
+            _make_dummy_v4_forest(value=0.60, max_delta_k=0.75).save(p2)
+
+            # 1. Neutral V5 config matches V4 bit-for-bit
+            neutral_v5 = ThermalBoostingV5Config(
+                fine_setpoints=False,
+                cooling_cop=3.0,
+                comfort_margin_k=0.25,
+                eco_margin_k=0.1,
+                modulate_water_pressure=False,
+                min_water_valve=1e-6,
+                reward_aligned_cost=False,
+                occupancy_aware=False,
+            )
+            cls_v4 = build_thermal_boosting_v4_policy_class(model_path=p1, residual_scale=1.0)
+            cls_v5_neutral = build_thermal_boosting_v5_policy_class(
+                model_path=p1, v5_config=neutral_v5, residual_scale=1.0
+            )
+            pol_v4 = cls_v4(meta, None)
+            pol_v5n = cls_v5_neutral(meta, None)
+            for t in range(18):
+                obs = _make_obs(
+                    meta,
+                    zone_temps_k=(293.0 + 0.05 * t, 294.5, 297.0 - 0.04 * t),
+                    oat_k=285.0,
+                    occ_count=12.0,
+                )
+                a4 = pol_v4.get_action(obs)
+                a5 = pol_v5n.get_action(obs)
+                np.testing.assert_array_equal(a4["continuous_action"], a5["continuous_action"])
+                np.testing.assert_array_equal(a4["discrete_action"], a5["discrete_action"])
+
+            # 2. Water pump modulation preserves valve * sqrt(wp) duty invariance
+            mod_v5 = ThermalBoostingV5Config(
+                fine_setpoints=False,
+                cooling_cop=3.0,
+                comfort_margin_k=0.25,
+                eco_margin_k=0.1,
+                modulate_water_pressure=True,
+                min_water_pressure_bar=0.5,
+                min_water_valve=1e-6,
+                reward_aligned_cost=False,
+                occupancy_aware=False,
+            )
+            pol_base = cls_v5_neutral(meta, None)
+            pol_mod = build_thermal_boosting_v5_policy_class(model_path=p1, v5_config=mod_v5)(meta, None)
+            obs_mild_heat = _make_obs(
+                meta, zone_temps_k=(294.1, 294.3, 294.2), oat_k=280.0, tw_k=320.0, occ_count=10.0
+            )
+            ab = pol_base.get_action(obs_mild_heat)
+            am = pol_mod.get_action(obs_mild_heat)
+            if ab["discrete_action"][-1] == 1:
+                wp_b = 10.0 * (float(ab["continuous_action"][7]) + 1.0)
+                wp_m = 10.0 * (float(am["continuous_action"][7]) + 1.0)
+                self.assertLessEqual(wp_m, wp_b + 1e-6)
+                for r_idx in (9, 11, 13):
+                    vb = (float(ab["continuous_action"][r_idx]) + 1.0) / 2.0
+                    vm = (float(am["continuous_action"][r_idx]) + 1.0) / 2.0
+                    np.testing.assert_allclose(vm * np.sqrt(wp_m), vb * np.sqrt(wp_b), atol=1e-4)
+
+            # 3. Occupancy-aware full idle turns AHU & boiler OFF when empty & not comfort/soon
+            idle_v5 = ThermalBoostingV5Config(
+                reward_aligned_cost=True,
+                occupancy_aware=True,
+                eco_cost_weight=0.0,
+            )
+            pol_idle = build_thermal_boosting_v5_policy_class(
+                model_path=p1, secondary_model_path=p2, v5_config=idle_v5
+            )(meta, None)
+            # Test raw-count empty (num_occupants = 0.0) at night (comfort=0, soon=0, hour=00:00)
+            obs_night_raw = _make_obs(
+                meta, zone_temps_k=(285.0, 285.0, 285.0), oat_k=260.0, comfort_now=0.0, comfort_soon=0.0
+            )
+            idx = {n: i for i, n in enumerate(meta["observation_field_names"])}
+            obs_night_raw[idx["hod_sin_000"]] = 0.0
+            obs_night_raw[idx["hod_cos_000"]] = 1.0  # hour 0.0
+            obs_night_raw[idx["num_occupants"]] = 0.0  # raw count = 0
+            a_idle = pol_idle.get_action(obs_night_raw)
+            self.assertEqual(int(a_idle["discrete_action"].sum()), 0)
+            self.assertEqual(pol_idle.idle_steps, 1)
+
+            # Test c=125 normalized empty (num_occupants = -125/126) also idles cleanly
+            obs_night_norm = obs_night_raw.copy()
+            obs_night_norm[idx["num_occupants"]] = -125.0 / 126.0
+            a_idle2 = pol_idle.get_action(obs_night_norm)
+            self.assertEqual(int(a_idle2["discrete_action"].sum()), 0)
+            self.assertEqual(pol_idle.idle_steps, 2)
+
+            # 4. OAT-gated ensemble switches between primary (cold) and secondary (warm)
+            oat_v5 = ThermalBoostingV5Config(
+                ensemble_mode="oat_gated", oat_gate_low_c=5.0, oat_gate_high_c=20.0
+            )
+            pol_oat = build_thermal_boosting_v5_policy_class(
+                model_path=p1, secondary_model_path=p2, v5_config=oat_v5
+            )(meta, None)
+            for t in range(16):
+                pol_oat.get_action(_make_obs(meta, zone_temps_k=(293.0, 293.0, 293.0), oat_k=270.0))
+            diff_cold = float(np.mean(pol_oat.diagnostic["free_corrected"] - pol_oat.diagnostic["free"]))
+            pol_oat.get_action(_make_obs(meta, zone_temps_k=(293.0, 293.0, 293.0), oat_k=305.0))
+            diff_warm = float(np.mean(pol_oat.diagnostic["free_corrected"] - pol_oat.diagnostic["free"]))
+            self.assertAlmostEqual(diff_cold, 0.30, places=4)
+            self.assertAlmostEqual(diff_warm, 0.60, places=4)
 
 
 if __name__ == "__main__":

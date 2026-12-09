@@ -1317,6 +1317,488 @@ def build_thermal_boosting_v4_policy_class(
     return ThermalBoostingV4Policy
 
 
+WEEKDAY_ELEC_PRICE_USD_KWH: tuple[float, ...] = (
+    0.16, 0.16, 0.16, 0.16, 0.16, 0.16,
+    0.18, 0.18, 0.18, 0.18, 0.18, 0.18,
+    0.20, 0.20, 0.20, 0.20, 0.20, 0.20, 0.20,
+    0.16, 0.16, 0.16, 0.16, 0.16,
+)
+WEEKEND_ELEC_PRICE_USD_KWH: tuple[float, ...] = (0.16,) * 24
+ELEC_CARBON_KG_KWH: tuple[float, ...] = (
+    0.08820, 0.08779, 0.08788, 0.08783, 0.08800, 0.08820,
+    0.08971, 0.09398, 0.09886, 0.10079, 0.10139, 0.10178,
+    0.10259, 0.10344, 0.10414, 0.10474, 0.10207, 0.09704,
+    0.09358, 0.09246, 0.09173, 0.09069, 0.08977, 0.08900,
+)
+GAS_PRICE_USD_KWH = 7.75 / 293.071
+GAS_CARBON_KG_KWH = 53.06 / 293.071
+C_ELEC_KW_PER_AHU = 80.0
+C_GAS_KW_PER_AHU = 205.0
+
+FINE_SUPPLY_SETPOINTS_K: tuple[float, ...] = (
+    285.0, 287.0, 289.0, 291.0, 293.0, 295.0, 297.0, 299.0, 301.0, 303.0, 305.0
+)
+COARSE_SUPPLY_SETPOINTS_K: tuple[float, ...] = (285.0, 288.0, 291.0, 294.0, 297.0, 305.0)
+
+
+@dataclass(frozen=True)
+class ThermalBoostingV5Config:
+    """Physics-aligned Energy/Carbon allocator + multi-forest ensemble knobs on top of V4."""
+
+    # Residual ensemble controls
+    ensemble_mode: str = "fixed"  # "fixed" | "oat_gated"
+    secondary_weight: float = 0.5  # weight on secondary model in "fixed" mode
+    oat_gate_low_c: float = 5.0   # <= low_c: 100% primary (HGB); >= high_c: 100% secondary (LGBM)
+    oat_gate_high_c: float = 20.0
+
+    # Allocator & physical fidelity upgrades (Tier 1)
+    fine_setpoints: bool = True
+    cooling_cop: float = 3.5
+    comfort_margin_k: float = 0.10
+    eco_margin_k: float = 0.0
+    modulate_water_pressure: bool = True
+    min_water_pressure_bar: float = 0.5
+    min_water_valve: float = 1e-3
+
+    # Reward-aligned cost & occupancy-aware zero-regret idling (Tier 2)
+    reward_aligned_cost: bool = False
+    occupancy_aware: bool = False
+    eco_cost_weight: float = 0.05   # comfort weight when unoccupied & not pre-conditioning (0.0 = full idle)
+    precond_cost_weight: float = 0.70
+    preheat_lead_hours: float = 1.5
+    cold_preheat_lead_hours: float = 2.0
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+    def config_sha256(self) -> str:
+        raw = json.dumps(self.to_dict(), sort_keys=True, separators=(",", ":")).encode("utf-8")
+        return hashlib.sha256(raw).hexdigest()
+
+
+def build_thermal_boosting_v5_policy_class(
+    *,
+    model_path: str | Path | None = None,
+    expected_model_sha256: str | None = None,
+    secondary_model_path: str | Path | None = None,
+    expected_secondary_sha256: str | None = None,
+    teacher_config: AdaptivePlantConfig | Mapping[str, Any] | str | Path | None = None,
+    v5_config: ThermalBoostingV5Config | Mapping[str, Any] | None = None,
+    residual_scale: float = 1.0,
+    max_delta_k: float | None = None,
+    min_model_updates: int | None = None,
+    policy_name: str = "thermal_boosting_v5",
+) -> type:
+    """Gen-3 V5: Energy/Carbon-aligned allocator + Occupancy-aware idling + Multi-Forest Residual GBDT."""
+    cfg = resolve_thermal_teacher_config(teacher_config)
+    cfg_sha = canonical_config_sha256(cfg)
+    if v5_config is None:
+        v5 = ThermalBoostingV5Config()
+    elif isinstance(v5_config, ThermalBoostingV5Config):
+        v5 = v5_config
+    else:
+        v5 = ThermalBoostingV5Config(**dict(v5_config))
+
+    if v5.ensemble_mode not in ("fixed", "oat_gated"):
+        raise ValueError(f"Unsupported ensemble_mode: {v5.ensemble_mode!r}")
+
+    loaded_model: CompiledResidualForestV4 | None = None
+    resolved_model_path: Path | None = None
+    model_sha: str | None = None
+    if model_path is not None:
+        resolved_model_path = Path(model_path).resolve()
+        model_sha = sha256_file(resolved_model_path)
+        if expected_model_sha256 and model_sha != expected_model_sha256:
+            raise ValueError(
+                f"Model SHA-256 mismatch for {resolved_model_path}: "
+                f"expected {expected_model_sha256}, got {model_sha}"
+            )
+        loaded_model = CompiledResidualForestV4.load(resolved_model_path)
+
+    loaded_secondary: CompiledResidualForestV4 | None = None
+    resolved_secondary_path: Path | None = None
+    secondary_sha: str | None = None
+    if secondary_model_path is not None:
+        resolved_secondary_path = Path(secondary_model_path).resolve()
+        secondary_sha = sha256_file(resolved_secondary_path)
+        if expected_secondary_sha256 and secondary_sha != expected_secondary_sha256:
+            raise ValueError(
+                f"Secondary model SHA-256 mismatch for {resolved_secondary_path}: "
+                f"expected {expected_secondary_sha256}, got {secondary_sha}"
+            )
+        loaded_secondary = CompiledResidualForestV4.load(resolved_secondary_path)
+        if loaded_model is not None and loaded_secondary.feature_version != loaded_model.feature_version:
+            raise ValueError("Primary and secondary V4 forest feature_version mismatch")
+
+    eff_scale = float(residual_scale)
+    eff_max_delta = float(
+        (loaded_model.max_delta_k if loaded_model is not None else DEFAULT_MAX_DELTA_K)
+        if max_delta_k is None
+        else max_delta_k
+    )
+    eff_min_updates = int(
+        (loaded_model.min_model_updates if loaded_model is not None else DEFAULT_MIN_MODEL_UPDATES)
+        if min_model_updates is None
+        else min_model_updates
+    )
+    setpoints_arr = np.array(
+        FINE_SUPPLY_SETPOINTS_K if v5.fine_setpoints else COARSE_SUPPLY_SETPOINTS_K,
+        dtype=np.float64,
+    )
+    oat_feat_idx = FEATURE_NAMES_V4_THERMAL.index("outdoor_temperature_c")
+
+    class ThermalBoostingV5Policy(FastThermalLoadPolicy):
+        name = policy_name
+        last_instance = None
+
+        def __init__(self, building_meta_data: Mapping[str, Any], action_spec: Any = None) -> None:
+            super().__init__(building_meta_data, action_spec, config=cfg)
+            self._action_spec = action_spec
+            self.v5 = v5
+            self.model = loaded_model
+            self.secondary_model = loaded_secondary
+            self.model_path = resolved_model_path
+            self.secondary_model_path = resolved_secondary_path
+            self.model_sha256 = model_sha
+            self.secondary_sha256 = secondary_sha
+            self.teacher_config_sha256 = cfg_sha
+            self.residual_scale = eff_scale
+            self.max_delta_k = eff_max_delta
+            self.min_model_updates = eff_min_updates
+            self.num_occupants_idx = self._name_to_idx.get("num_occupants")
+            self._occ_normalized_125 = False
+            if loaded_model is not None:
+                self.encoder: ThermalZoneFeatureEncoderV4 | None = ThermalZoneFeatureEncoderV4(
+                    building_meta_data, feature_version=loaded_model.feature_version
+                )
+                enc_pos = {vav_id: idx for idx, vav_id in enumerate(self.encoder.zones)}
+                self._policy_to_encoder = np.array(
+                    [enc_pos.get(z["vav_id"], -1) for z in self.zones], dtype=int
+                )
+                self._mapped_mask = self._policy_to_encoder >= 0
+            else:
+                self.encoder = None
+                self._policy_to_encoder = np.empty(0, dtype=int)
+                self._mapped_mask = np.empty(0, dtype=bool)
+            self.action_calls = 0
+            self.prediction_steps = 0
+            self.tree_active_steps = 0
+            self.fallback_steps = 0
+            self.idle_steps = 0
+            type(self).last_instance = self
+
+        def reset(self) -> None:
+            super().reset()
+            if getattr(self, "encoder", None) is not None:
+                self.encoder.reset()
+            self._occ_normalized_125 = False
+            self.action_calls = 0
+            self.prediction_steps = 0
+            self.tree_active_steps = 0
+            self.fallback_steps = 0
+            self.idle_steps = 0
+
+        def _time_and_occupancy(
+            self, obs_f64: np.ndarray, comfort_now: bool, comfort_soon: bool, mean_oat_k: float
+        ) -> tuple[int, bool, bool, bool, float]:
+            angle_h = float(np.arctan2(obs_f64[self.hod_sin_idx], obs_f64[self.hod_cos_idx]))
+            if angle_h < 0.0:
+                angle_h += 2.0 * np.pi
+            hour_float = angle_h * 24.0 / (2.0 * np.pi)
+            hour_idx = int(np.floor(hour_float)) % 24
+            day_idx = self._cyclic_to_index(obs_f64[self.dow_sin_idx], obs_f64[self.dow_cos_idx], 7)
+            is_weekend = day_idx >= 5
+
+            if self.num_occupants_idx is not None:
+                raw_occ = float(obs_f64[self.num_occupants_idx])
+                if raw_occ < -0.05:
+                    self._occ_normalized_125 = True
+                est_occ = (
+                    max(0.0, raw_occ * 126.0 + 125.0)
+                    if self._occ_normalized_125
+                    else max(0.0, raw_occ)
+                )
+                occupied_now = est_occ >= 0.5
+            else:
+                occupied_now = comfort_now
+
+            eff_lead = (
+                self.v5.cold_preheat_lead_hours
+                if mean_oat_k < 273.15
+                else self.v5.preheat_lead_hours
+            )
+            morning_preheat = (
+                (not is_weekend)
+                and (not comfort_now)
+                and ((self.morning_start_hour - eff_lead) <= hour_float < self.morning_start_hour)
+            )
+            precond_active = (not comfort_now) and (comfort_soon or morning_preheat)
+            pre_ramp = 1.0
+            if morning_preheat and not comfort_soon:
+                pre_ramp = float(
+                    np.clip(
+                        (hour_float - (self.morning_start_hour - eff_lead)) / max(eff_lead, 0.25),
+                        0.0,
+                        1.0,
+                    )
+                )
+            return hour_idx, is_weekend, occupied_now, precond_active, pre_ramp
+
+        def _reward_weights_per_watt(self, hour_idx: int, is_weekend: bool) -> tuple[float, float]:
+            p_e = WEEKEND_ELEC_PRICE_USD_KWH[hour_idx] if is_weekend else WEEKDAY_ELEC_PRICE_USD_KWH[hour_idx]
+            c_e = ELEC_CARBON_KG_KWH[hour_idx]
+            k_ahu = max(int(self.n_ahu), 1)
+            max_cost = k_ahu * (C_ELEC_KW_PER_AHU * p_e + C_GAS_KW_PER_AHU * GAS_PRICE_USD_KWH)
+            max_carb = k_ahu * (C_ELEC_KW_PER_AHU * c_e + C_GAS_KW_PER_AHU * GAS_CARBON_KG_KWH)
+            w_elec = 0.2 * (p_e / max_cost + c_e / max_carb) / 1000.0
+            w_gas = 0.2 * (GAS_PRICE_USD_KWH / max_cost + GAS_CARBON_KG_KWH / max_carb) / 1000.0
+            return w_elec, w_gas
+
+        def _allocate_v5(
+            self,
+            inds: np.ndarray,
+            now: np.ndarray,
+            free: np.ndarray,
+            lower: np.ndarray,
+            upper: np.ndarray,
+            tw: float,
+            oat: float,
+            *,
+            comfort_weight: float,
+            w_elec: float,
+            w_gas: float,
+        ) -> tuple[float, float, float, np.ndarray, np.ndarray, np.ndarray] | None:
+            if comfort_weight <= 0.0:
+                return None
+
+            n_sp = len(setpoints_arr)
+            b = self.theta[inds, 1] / 1000.0
+            target = np.clip(free, lower, upper)
+            request = (target - free) / b
+            flow = np.full((n_sp, len(inds)), 0.0632455532)
+            recirc = np.full(n_sp, 0.7)
+            heat_gap = max(0.5, min(tw, 308.15) - float(np.max(lower)))
+            for _ in range(2):
+                ret = np.array([float(np.dot(row, now) / max(row.sum(), 1e-8)) for row in flow])
+                mixed = recirc * ret + (1.0 - recirc) * oat
+                ts = np.minimum(setpoints_arr, mixed)
+                mask = (oat < ret) & (oat <= setpoints_arr) & (setpoints_arr < 0.7 * ret + 0.3 * oat)
+                if np.any(mask):
+                    recirc[mask] = np.clip((setpoints_arr[mask] - oat) / (ret[mask] - oat), 0.0, 0.7)
+                    mixed[mask] = recirc[mask] * ret[mask] + (1.0 - recirc[mask]) * oat
+                    ts[mask] = np.minimum(setpoints_arr[mask], mixed[mask])
+                heat_flow = np.maximum(request, 0.0) / (1206.0 * heat_gap)
+                water_max = 125.4 * np.sqrt(20.0) * np.maximum(tw - ts, 0.0)
+                peak_flow = water_max / (1206.0 * np.maximum(min(tw, 308.15) - ts, 0.1))
+                heat_flow = np.minimum(heat_flow[None, :], peak_flow[:, None])
+                cool_gap = np.maximum(upper[None, :] - ts[:, None], 0.1)
+                cool_flow = np.maximum(-request, 0.0)[None, :] / (1206.0 * cool_gap)
+                wanted = np.maximum(heat_flow, cool_flow)
+                pressure = np.array(
+                    [float(np.clip(2000.0 * (row.max(initial=0.0) / 2.0) ** 2, 200.0, 2000.0)) for row in wanted]
+                )
+                maximum = 2.0 * np.sqrt(pressure / 2000.0)
+                flow = np.clip(wanted, 0.1 * maximum[:, None], maximum[:, None])
+
+            g = 1206.0 * flow
+            coil = np.maximum((lower - free)[None, :] / b[None, :] + g * (lower[None, :] - ts[:, None]), 0.0)
+            coil_cap = np.minimum(
+                125.4 * np.sqrt(20.0) * np.maximum(tw - ts, 0.0)[:, None],
+                g * np.maximum(min(tw, 308.15) - ts, 0.0)[:, None],
+            )
+            coil = np.minimum(coil, coil_cap)
+            pred = (free[None, :] + b[None, :] * (coil + g * ts[:, None])) / (1.0 + b[None, :] * g)
+            fan = flow.sum(axis=1) * pressure * (2.0 - recirc) / 0.9
+            cooling = np.maximum(mixed - ts, 0.0) * g.sum(axis=1) / self.v5.cooling_cop
+
+            dev_off = np.maximum(lower - free, 0.0) + np.maximum(free - upper, 0.0)
+            dev_on = np.maximum(lower[None, :] - pred, 0.0) + np.maximum(pred - upper[None, :], 0.0)
+
+            if self.v5.reward_aligned_cost:
+                n_tot_zones = max(len(self.zones), 1)
+                c_scale = comfort_weight * 0.6 / n_tot_zones
+                sf_off = (dev_off / 5.0 + (np.maximum(dev_off - 5.0, 0.0) / 5.0) ** 2).sum()
+                sf_on = (dev_on / 5.0 + (np.maximum(dev_on - 5.0, 0.0) / 5.0) ** 2).sum(axis=1)
+                cost_off = float(c_scale * sf_off)
+                costs = c_scale * sf_on + w_elec * (fan + cooling) + w_gas * coil.sum(axis=1)
+            else:
+                cost_off = float(
+                    comfort_weight * (dev_off + np.maximum(dev_off - 5.0, 0.0) ** 2 / 5.0).sum()
+                )
+                costs = (
+                    comfort_weight * (dev_on + np.maximum(dev_on - 5.0, 0.0) ** 2 / 5.0).sum(axis=1)
+                    + (fan + cooling) / 6000.0
+                    + coil.sum(axis=1) / 10000.0
+                )
+
+            choice = int(np.argmin(np.r_[cost_off, costs])) - 1
+            if choice < 0:
+                return None
+            valve = coil[choice] / max(125.4 * np.sqrt(20.0) * max(tw - ts[choice], 0.0), 1e-8)
+            return (
+                float(setpoints_arr[choice]),
+                float(pressure[choice]),
+                float(recirc[choice]),
+                flow[choice] / maximum[choice],
+                valve,
+                pred[choice],
+            )
+
+        def get_action(self, obs: np.ndarray) -> dict[str, np.ndarray]:
+            obs_f64 = np.asarray(obs, dtype=float)
+            if not np.isfinite(obs_f64).all():
+                raise ValueError("Nonfinite observation")
+            self.action_calls += 1
+            temperature = obs_f64[self.t_indices] * self._zone_std + self._zone_mean
+            now, free = self._update(temperature)
+
+            free_for_alloc = free
+            if self.model is not None and self.encoder is not None:
+                try:
+                    features = self.encoder.transform_step(obs_f64)
+                    if self.residual_scale != 0.0 and self.model_updates >= self.min_model_updates:
+                        r1 = self.model.predict_raw(features)
+                        if self.secondary_model is not None:
+                            r2 = self.secondary_model.predict_raw(features)
+                            if self.v5.ensemble_mode == "oat_gated":
+                                oat_c = features[:, oat_feat_idx]
+                                span = max(self.v5.oat_gate_high_c - self.v5.oat_gate_low_c, 1e-6)
+                                w2 = np.clip((oat_c - self.v5.oat_gate_low_c) / span, 0.0, 1.0)
+                                r_raw = (1.0 - w2) * r1 + w2 * r2
+                            else:
+                                w2_s = float(np.clip(self.v5.secondary_weight, 0.0, 1.0))
+                                r_raw = (1.0 - w2_s) * r1 + w2_s * r2
+                        else:
+                            r_raw = r1
+                        r_hat_enc = np.clip(r_raw, -self.max_delta_k, self.max_delta_k)
+                        r_hat = np.zeros(len(self.zones), dtype=np.float64)
+                        if np.any(self._mapped_mask):
+                            r_hat[self._mapped_mask] = r_hat_enc[
+                                self._policy_to_encoder[self._mapped_mask]
+                            ]
+                        free_for_alloc = np.clip(
+                            free + self.residual_scale * r_hat,
+                            temperature - 10.0,
+                            temperature + 10.0,
+                        )
+                        self.prediction_steps += 1
+                        self.tree_active_steps += 1
+                except (ValueError, FloatingPointError):
+                    self.fallback_steps += 1
+                    free_for_alloc = free
+
+            sl, sh, comfort, soon = self._effective_schedule_band(obs_f64)
+            oats = [float(obs_f64[c["oat_idx"]]) for c in self.ahu_controllers if c.get("oat_idx") is not None]
+            mean_oat_k = float(np.mean(oats)) if oats else 290.0
+            hour_idx, is_weekend, occupied_now, precond_active, pre_ramp = self._time_and_occupancy(
+                obs_f64, comfort, soon, mean_oat_k
+            )
+            w_elec, w_gas = self._reward_weights_per_watt(hour_idx, is_weekend)
+
+            if self.v5.occupancy_aware:
+                if occupied_now:
+                    comfort_weight = 1.0
+                elif precond_active:
+                    comfort_weight = self.v5.precond_cost_weight
+                elif comfort and soon:
+                    comfort_weight = 0.8
+                else:
+                    comfort_weight = self.v5.eco_cost_weight
+            else:
+                comfort_weight = 1.0
+
+            if comfort_weight <= 0.0:
+                self.idle_steps += 1
+
+            c_lo, c_hi = float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1])
+            e_lo, e_hi = float(self.eco_temp_window[0]), float(self.eco_temp_window[1])
+            if precond_active and not soon:
+                sl = e_lo + pre_ramp * self.cfg.preheat_blend * max(0.0, c_lo - e_lo)
+                sh = e_hi - pre_ramp * self.cfg.precool_blend * max(0.0, e_hi - c_hi)
+
+            bands = []
+            for zone in self.zones:
+                lo, hi = self._zone_sensor_band(obs_f64, zone, sl, sh)
+                if precond_active:
+                    lo, hi = max(lo, sl), min(hi, sh)
+                margin = self.v5.comfort_margin_k if (comfort or precond_active) else self.v5.eco_margin_k
+                margin = min(margin, max(0.0, 0.25 * (hi - lo)))
+                bands.append((lo + margin, hi - margin))
+            bands_arr = np.asarray(bands)
+
+            a = np.full(self.n_continuous, -1.0, np.float32)
+            d = np.zeros(self.n_discrete, np.int32)
+            for j in self.recirculation_indices:
+                a[j] = 1.0
+            tw = float(obs_f64[self.tw_idx]) if self.tw_idx is not None else 310.0
+
+            reheat_entries: list[tuple[list[int], np.ndarray]] = []
+            max_valve_all = 0.0
+            for ctrl, inds in zip(self.ahu_controllers, self.groups):
+                if not len(inds):
+                    continue
+                result = self._allocate_v5(
+                    inds,
+                    now[inds],
+                    free_for_alloc[inds],
+                    bands_arr[inds, 0],
+                    bands_arr[inds, 1],
+                    tw,
+                    float(obs_f64[ctrl["oat_idx"]]),
+                    comfort_weight=comfort_weight,
+                    w_elec=w_elec,
+                    w_gas=w_gas,
+                )
+                if result is None:
+                    continue
+                setpoint, pressure, recirc, damper, valve, _pred = result
+                d[ctrl["run_discrete_idx"]] = 1
+                a[ctrl["temp_idx"]] = (setpoint - 295.0) / 10.0
+                a[ctrl["pressure_idx"]] = pressure / 1000.0 - 1.0
+                a[ctrl["recirc_idx"]] = 2.0 * recirc - 1.0
+                a[[z["damper_idx"] for z in ctrl["zones"]]] = 2.0 * damper - 1.0
+                r_idxs = [z["reheat_idx"] for z in ctrl["zones"]]
+                reheat_entries.append((r_idxs, valve))
+                max_valve_all = max(max_valve_all, float(np.max(valve, initial=0.0)))
+
+            need_water = max_valve_all > self.v5.min_water_valve
+            if need_water:
+                if self.v5.modulate_water_pressure:
+                    wp = float(np.clip(20.0 * (max_valve_all ** 2), self.v5.min_water_pressure_bar, 20.0))
+                    v_scale = float(np.sqrt(20.0 / wp))
+                    wp_norm = wp / 10.0 - 1.0
+                else:
+                    v_scale = 1.0
+                    wp_norm = 1.0
+                for r_idxs, valve in reheat_entries:
+                    v_mod = np.clip(valve * v_scale, 0.0, 1.0)
+                    a[r_idxs] = 2.0 * v_mod - 1.0
+            else:
+                wp_norm = -1.0
+                for r_idxs, _valve in reheat_entries:
+                    a[r_idxs] = -1.0
+
+            if self.water_temp_idx is not None:
+                a[self.water_temp_idx] = -1.0
+            if self.water_pressure_idx is not None:
+                a[self.water_pressure_idx] = np.float32(wp_norm)
+            d[self.water_discrete_idx] = int(need_water)
+            action = {"continuous_action": np.clip(a, -1.0, 1.0), "discrete_action": d}
+            self.history.append(({k: v.copy() for k, v in action.items()}, obs_f64.copy()))
+            self.diagnostic = {
+                "now": now,
+                "free": free,
+                "free_corrected": free_for_alloc,
+                "theta": self.theta.copy(),
+                "comfort_weight": comfort_weight,
+                "occupied_now": occupied_now,
+                "water_pressure_norm": wp_norm,
+            }
+            return action
+
+    return ThermalBoostingV5Policy
+
+
 # === Training & Validation Helpers (stripped from submission notebook 23) ===
 
 TRAIN_20_PAIRS: tuple[tuple[str, str], ...] = (
@@ -2026,26 +2508,56 @@ def run_v4_holdout_evaluation(
         for cand in candidates:
             label = str(cand["label"])
             raw_model_path = cand.get("model_path")
+            raw_sec_path = cand.get("secondary_model_path")
+            v5_cfg_raw = cand.get("v5_config")
             res_scale = float(cand.get("residual_scale", 0.0 if raw_model_path is None else 1.0))
             max_delta = float(cand.get("max_delta_k", DEFAULT_MAX_DELTA_K))
             min_upd = cand.get("min_model_updates")
-            model_sha = sha256_file(raw_model_path) if raw_model_path is not None else "teacher_only"
-            policy_cls = build_thermal_boosting_v4_policy_class(
-                model_path=raw_model_path,
-                teacher_config=cfg,
-                residual_scale=res_scale,
-                max_delta_k=max_delta,
-                min_model_updates=min_upd,
-                policy_name=label,
-            )
+            base_sha = sha256_file(raw_model_path) if raw_model_path is not None else "teacher_only"
+            if v5_cfg_raw is not None or raw_sec_path is not None:
+                v5_obj = (
+                    v5_cfg_raw
+                    if isinstance(v5_cfg_raw, ThermalBoostingV5Config)
+                    else ThermalBoostingV5Config(**dict(v5_cfg_raw or {}))
+                )
+                sec_sha = sha256_file(raw_sec_path) if raw_sec_path is not None else "none"
+                model_sha = hashlib.sha256(
+                    f"{base_sha}:{sec_sha}:{v5_obj.config_sha256()}".encode("utf-8")
+                ).hexdigest()
+                policy_cls = build_thermal_boosting_v5_policy_class(
+                    model_path=raw_model_path,
+                    secondary_model_path=raw_sec_path,
+                    teacher_config=cfg,
+                    v5_config=v5_obj,
+                    residual_scale=res_scale,
+                    max_delta_k=max_delta,
+                    min_model_updates=min_upd,
+                    policy_name=label,
+                )
+            else:
+                model_sha = base_sha
+                policy_cls = build_thermal_boosting_v4_policy_class(
+                    model_path=raw_model_path,
+                    teacher_config=cfg,
+                    residual_scale=res_scale,
+                    max_delta_k=max_delta,
+                    min_model_updates=min_upd,
+                    policy_name=label,
+                )
             ordered_labels.append(label)
             policy_classes[label] = policy_cls
             policy_meta[label] = {
                 "model_path": str(Path(raw_model_path).resolve()) if raw_model_path else None,
                 "model_filename": Path(raw_model_path).name if raw_model_path else None,
+                "secondary_model_filename": Path(raw_sec_path).name if raw_sec_path else None,
                 "model_sha256": model_sha,
                 "residual_scale": res_scale,
                 "max_delta_k": max_delta,
+                "v5_config": (
+                    v5_cfg_raw.to_dict()
+                    if isinstance(v5_cfg_raw, ThermalBoostingV5Config)
+                    else (dict(v5_cfg_raw) if v5_cfg_raw is not None else None)
+                ),
             }
             receipt_dir = out_path / "receipts" / f"{label}_{model_sha[:12]}"
             receipt_dir.mkdir(parents=True, exist_ok=True)
