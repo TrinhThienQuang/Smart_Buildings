@@ -1,4 +1,4 @@
-"""Generate standalone `notebooks/05_plant_optimization.ipynb` from tested modules."""
+"""Generate standalone `notebooks/ridge/02_ridge_plant/05_plant_optimization.ipynb` from tested modules."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from pathlib import Path
 from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_NOTEBOOK = ROOT / "notebooks/05_plant_optimization.ipynb"
+OUTPUT_NOTEBOOK = ROOT / "notebooks/ridge/02_ridge_plant/05_plant_optimization.ipynb"
 
 
 def build_notebook() -> dict:
