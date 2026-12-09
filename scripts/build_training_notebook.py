@@ -495,6 +495,7 @@ def build_notebook():
 
 if __name__ == '__main__':
     notebook = build_notebook()
-    path = ROOT / 'notebooks/03_train_baseline.ipynb'
+    path = ROOT / 'notebooks/ridge/01_ridge_zone/03_train_baseline.ipynb'
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
     print(f'Wrote {path.name}: {len(notebook["cells"])} cells')

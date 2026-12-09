@@ -1,7 +1,7 @@
 """Build standalone Kaggle submission artifacts for Smart Buildings 2026.
 
 Generates:
-1. `notebooks/04_submission.ipynb`: ready-to-import Kaggle submission notebook
+1. `notebooks/ridge/01_ridge_zone/04_submission.ipynb`: ready-to-import Kaggle submission notebook
    matching the official `smart_buildings_inference_server.Policy` interface.
 2. Optional standalone Python policy source (`--policy-output`).
 
@@ -26,8 +26,8 @@ if str(REPO) not in sys.path:
 
 from smart_buildings.learning.plant_tuning import PlantConfig, resolve_plant_config
 
-POLICY_OUTPUT_PATH = REPO / "notebooks/04_submission_policy.py"
-NOTEBOOK_OUTPUT_PATH = REPO / "notebooks/04_submission.ipynb"
+POLICY_OUTPUT_PATH = REPO / "notebooks/ridge/01_ridge_zone/04_submission_policy.py"
+NOTEBOOK_OUTPUT_PATH = REPO / "notebooks/ridge/01_ridge_zone/04_submission.ipynb"
 DEFAULT_RIDGE_V1_SHA256 = "d41f21c25a6dbb9b30895be3b7e1f6f879ce0f921d5efac56bafd2b77a75e913"
 DEFAULT_RIDGE_V2_SHA256 = "ed7584e04ac015b4e4ed8192cecd0cffa38dc1010821c51253e3ca5693b0a458"
 EMBED_MARKER = "# === END EMBEDDABLE CONTROLLER CORE ==="
@@ -433,7 +433,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--output",
         type=Path,
         default=NOTEBOOK_OUTPUT_PATH,
-        help="Output .ipynb path (default: notebooks/04_submission.ipynb)",
+        help="Output .ipynb path (default: notebooks/ridge/01_ridge_zone/04_submission.ipynb)",
     )
     parser.add_argument(
         "--policy-output",

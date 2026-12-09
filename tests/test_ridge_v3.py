@@ -257,7 +257,7 @@ class RidgeV3Tests(unittest.TestCase):
     def test_notebook_03_executes_both_v1_and_v2_with_reward_weighting(self) -> None:
         from tests.test_training_baseline import collection_fixture
 
-        notebook_path = Path(__file__).resolve().parents[1] / "notebooks/03_train_baseline.ipynb"
+        notebook_path = Path(__file__).resolve().parents[1] / "notebooks/ridge/01_ridge_zone/03_train_baseline.ipynb"
         notebook = json.loads(notebook_path.read_text(encoding="utf-8"))
 
         with tempfile.TemporaryDirectory() as tmp:

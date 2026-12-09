@@ -112,7 +112,7 @@ def write_adaptive_rollout_fixture(root: Path, steps: int = 10) -> tuple[Path, d
 
 class AdaptiveRidgeTests(unittest.TestCase):
     def test_rollout_loader_and_notebook_03_train_on_adaptive_teacher_and_copy_teacher(self) -> None:
-        nb_path = Path(__file__).resolve().parents[1] / "notebooks/03_train_baseline.ipynb"
+        nb_path = Path(__file__).resolve().parents[1] / "notebooks/ridge/01_ridge_zone/03_train_baseline.ipynb"
         nb = json.loads(nb_path.read_text(encoding="utf-8"))
 
         with tempfile.TemporaryDirectory() as tmp:
@@ -377,7 +377,7 @@ class AdaptiveRidgeTests(unittest.TestCase):
             np.testing.assert_array_equal(reloaded.predict(x), four_way.predict(x))
 
     def test_notebook_03_batch_runs_trains_all_v4_variants_and_evaluates_with_num_workers(self) -> None:
-        nb_path = Path(__file__).resolve().parents[1] / "notebooks/03_train_baseline.ipynb"
+        nb_path = Path(__file__).resolve().parents[1] / "notebooks/ridge/01_ridge_zone/03_train_baseline.ipynb"
         nb = json.loads(nb_path.read_text(encoding="utf-8"))
 
         with tempfile.TemporaryDirectory() as tmp:
