@@ -69,4 +69,14 @@
 - **Link Kaggle:** https://www.kaggle.com/code/ngynkibi/23-submission-thermal-boosting-v4 (`COMPLETE`, CPU, `Internet: Off`, thuần NumPy, 0 import ML).
 - **Cấu hình nộp:** `thermal_boosting_hgb_l2.npz` (`1bdf7860d74e9af54389bb2fc017b1aa97fa673182db3870cebb1ad068510a81`), `RESIDUAL_SCALE = 1.0`, `MAX_DELTA_K = 0.75`, `teacher_config_sha256 = fa9cb19985479d6fc61f8491b01499bd36725c81c6d972d89b7f52acd97913a6`.
 - **Gateway check (`building_train_1/atlanta_2`, 8.641 bước):** `Total reward = -29.3384`, `mean reward = -0.0034` (`845s`), `submission.parquet` (`946 B`) hợp lệ.
-- **Submission ID:** **`#59597486`** (`2026-12-09 10:52:00 UTC`, đang chấm `PENDING` trên Kaggle).
+- **Submission ID:** **`#59597486`** (`2026-12-09 10:52:00 UTC`, trạng thái `COMPLETE`) → **Kaggle Public LB = `0.01261`** (giảm `-0.00008` so với Gen-3 `thermal_teacher` `0.01269`, ngang mốc Thermal Ridge V5-B `0.01261`, giảm **`-40.7%`** so với Gen-2 Boosting V3 `0.02127`).
+
+---
+
+## 4. Bước nhảy Thermal Boosting V5 — Notebook 24 (`ngynkibi/24-ablate-thermal-boosting-v5`, v1)
+
+- **Link Kaggle:** https://www.kaggle.com/code/ngynkibi/24-ablate-thermal-boosting-v5 (`COMPLETE`, 4 CPU workers, `0` fallback trên toàn bộ 60 episodes).
+- **Vô địch:** **`v5c_occ_aware_soft`** (Ensemble 50/50 `HGB L2 + LGBM L2`, 11 setpoints mịn, `COP=3.5`, điều tốc bơm nước nóng `wp ∝ max_valve²`, Reward-Aligned `_cost()`, Occupancy-Aware Soft Eco `eco_cost_weight=0.05`, `comfort_margin_k=0.05K`):
+  - **Holdout 10 MAE = `0.008106`** (**`-15.30%`** vs V4 `0.009570`, **`-15.81%`** vs `thermal_teacher` `0.009628`).
+  - **Thắng 10/10 kịch bản**, `worst_rel_regression = -7.96%`, Energy giảm `-19.6%` (`0.02384` → `0.01916`), Carbon giảm `-21.8%` (`0.02220` → `0.01736`).
+  - Các ứng viên khác: `v5d_occ_aware_idle = 0.008112` (10/10), `v5e_occ_idle_oat = 0.008413` (8/10), `v5b_reward_aligned = 0.009331` (10/10), `v5a_ens_fine_pump = 0.009345` (10/10).

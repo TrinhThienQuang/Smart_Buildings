@@ -360,23 +360,29 @@ class ThermalBoostingV4Tests(unittest.TestCase):
             "notebooks/22_validate_thermal_boosting_v4.ipynb",
             "notebooks/23_submission_thermal_boosting_v4.ipynb",
             "notebooks/24_ablate_thermal_boosting_v5.ipynb",
+            "notebooks/25_submission_thermal_boosting_v5.ipynb",
+            "notebooks/26_ablate_thermal_boosting_v51.ipynb",
         ):
             nb = json.loads((ROOT / nb_name).read_text(encoding="utf-8"))
             for cell in nb["cells"]:
                 if cell["cell_type"] == "code":
                     ast.parse("".join(cell["source"]))
 
-        nb23 = json.loads((ROOT / "notebooks/23_submission_thermal_boosting_v4.ipynb").read_text(encoding="utf-8"))
-        imported: set[str] = set()
-        for cell in nb23["cells"]:
-            if cell["cell_type"] == "code":
-                for node in ast.walk(ast.parse("".join(cell["source"]))):
-                    if isinstance(node, ast.Import):
-                        imported.update(a.name.split(".")[0] for a in node.names)
-                    elif isinstance(node, ast.ImportFrom) and node.module:
-                        imported.add(node.module.split(".")[0])
-        for forbidden in ("sklearn", "lightgbm", "torch", "scipy", "xgboost"):
-            self.assertNotIn(forbidden, imported)
+        for sub_nb_name in (
+            "notebooks/23_submission_thermal_boosting_v4.ipynb",
+            "notebooks/25_submission_thermal_boosting_v5.ipynb",
+        ):
+            sub_nb = json.loads((ROOT / sub_nb_name).read_text(encoding="utf-8"))
+            imported: set[str] = set()
+            for cell in sub_nb["cells"]:
+                if cell["cell_type"] == "code":
+                    for node in ast.walk(ast.parse("".join(cell["source"]))):
+                        if isinstance(node, ast.Import):
+                            imported.update(a.name.split(".")[0] for a in node.names)
+                        elif isinstance(node, ast.ImportFrom) and node.module:
+                            imported.add(node.module.split(".")[0])
+            for forbidden in ("sklearn", "lightgbm", "torch", "scipy", "xgboost"):
+                self.assertNotIn(forbidden, imported)
 
     def test_v5_neutral_parity_water_pump_invariance_and_occupancy_idle(self) -> None:
         meta = _make_fake_metadata()
@@ -485,6 +491,61 @@ class ThermalBoostingV4Tests(unittest.TestCase):
             diff_warm = float(np.mean(pol_oat.diagnostic["free_corrected"] - pol_oat.diagnostic["free"]))
             self.assertAlmostEqual(diff_cold, 0.30, places=4)
             self.assertAlmostEqual(diff_warm, 0.60, places=4)
+
+    def test_v51_post_departure_adaptive_precond_boiler_boost_and_2d_pressure(self) -> None:
+        meta = _make_fake_metadata()
+        idx = {n: i for i, n in enumerate(meta["observation_field_names"])}
+        with tempfile.TemporaryDirectory() as tmp:
+            p1 = Path(tmp) / "hgb.npz"
+            _make_dummy_v4_forest(value=0.20, max_delta_k=0.75).save(p1)
+
+            cfg_v51 = ThermalBoostingV5Config(
+                reward_aligned_cost=True,
+                occupancy_aware=True,
+                eco_cost_weight=0.0,
+                post_departure_idle=True,
+                post_departure_min_hour=13.0,
+                adaptive_precond=True,
+                preheat_blend_override=1.0,
+                max_cold_preheat_hours=3.0,
+                max_warm_precool_hours=0.75,
+                dynamic_water_temp=True,
+                max_water_temp_boost_k=30.0,
+                water_boost_shortfall_k=0.30,
+                pressure_caps_pa=(250.0, 500.0, 950.0, 2000.0),
+            )
+            pol = build_thermal_boosting_v5_policy_class(model_path=p1, v5_config=cfg_v51)(meta, None)
+
+            # Morning 10:00 occupied -> active
+            obs_10 = _make_obs(meta, zone_temps_k=(298.5, 295.0, 295.0), oat_k=308.0, comfort_now=1.0, comfort_soon=1.0)
+            angle_10 = 10.0 * 2.0 * np.pi / 24.0
+            obs_10[idx["hod_sin_000"]] = np.sin(angle_10)
+            obs_10[idx["hod_cos_000"]] = np.cos(angle_10)
+            obs_10[idx["num_occupants"]] = 15.0  # raw occupied
+            a10 = pol.get_action(obs_10)
+            self.assertEqual(pol.diagnostic["comfort_weight"], 1.0)
+            self.assertTrue(np.isfinite(a10["continuous_action"]).all())
+
+            # Afternoon 16:00 empty AFTER occupants already visited today -> instant post-departure idle!
+            obs_16 = obs_10.copy()
+            angle_16 = 16.0 * 2.0 * np.pi / 24.0
+            obs_16[idx["hod_sin_000"]] = np.sin(angle_16)
+            obs_16[idx["hod_cos_000"]] = np.cos(angle_16)
+            obs_16[idx["num_occupants"]] = 0.0  # empty
+            a16 = pol.get_action(obs_16)
+            self.assertEqual(pol.diagnostic["comfort_weight"], 0.0)
+            self.assertEqual(int(a16["discrete_action"].sum()), 0)
+
+            # Severe cold deficit while occupied -> dynamic boiler tw boost activates (> -1.0)
+            obs_freeze = _make_obs(
+                meta, zone_temps_k=(285.0, 285.0, 285.0), oat_k=245.0, tw_k=310.0, comfort_now=1.0, comfort_soon=1.0
+            )
+            obs_freeze[idx["hod_sin_000"]] = np.sin(angle_10)
+            obs_freeze[idx["hod_cos_000"]] = np.cos(angle_10)
+            obs_freeze[idx["num_occupants"]] = 20.0
+            a_frz = pol.get_action(obs_freeze)
+            self.assertEqual(int(a_frz["discrete_action"][-1]), 1)
+            self.assertGreater(float(a_frz["continuous_action"][6]), -1.0)
 
 
 if __name__ == "__main__":

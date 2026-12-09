@@ -29,7 +29,15 @@ NB21_PATH = ROOT / "notebooks/21_train_thermal_boosting_v4.ipynb"
 NB22_PATH = ROOT / "notebooks/22_validate_thermal_boosting_v4.ipynb"
 NB23_PATH = ROOT / "notebooks/23_submission_thermal_boosting_v4.ipynb"
 NB24_PATH = ROOT / "notebooks/24_ablate_thermal_boosting_v5.ipynb"
+NB25_PATH = ROOT / "notebooks/25_submission_thermal_boosting_v5.ipynb"
+NB26_PATH = ROOT / "notebooks/26_ablate_thermal_boosting_v51.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 23) ==="
+
+# Pinned NB 25 V5 submission winner from NB 24 Holdout 10 ablation
+V5_PRIMARY_FILENAME = "thermal_boosting_hgb_l2.npz"
+V5_PRIMARY_SHA256 = "1bdf7860d74e9af54389bb2fc017b1aa97fa673182db3870cebb1ad068510a81"
+V5_SECONDARY_FILENAME = "thermal_boosting_lgbm_l2.npz"
+V5_SECONDARY_SHA256 = "1066e29c61077107ac4ee549b860a4018ff291af2267cf110690f903779ca33b"
 
 # Pinned NB 23 submission winner config from NB 22 Holdout 10 validation
 DEFAULT_SUBMISSION_MODEL_FILENAME = "thermal_boosting_hgb_l2.npz"
@@ -858,15 +866,401 @@ def build_v5_ablation_notebook() -> dict:
     return _notebook(cells)
 
 
+def build_v5_submission_notebook() -> dict:
+    inference_source = _load_module_source(inference_only=True)
+    cells = [
+        _md_cell(
+            "md-nb25-intro",
+            """
+            # 25 — Standalone Pure-NumPy Submission: Thermal Boosting V5 (`v5c_occ_aware_soft`, Holdout 10 = `0.008106`)
+
+            - **Cấu hình bắt buộc trên Kaggle:** `Accelerator: None (CPU)`, **`Internet: Off`** (thuần NumPy, 0 import `sklearn`/`lightgbm`/`torch`).
+            - **Input cần gắn:**
+              1. Competition: **`Smart Buildings Competition`** (`neurips-2026-smart-buildings`).
+              2. Output của **Notebook 21 (`ngynkibi/21-train-thermal-boosting-v4`)** chứa `thermal_boosting_hgb_l2.npz` (`1bdf7860...`) + `thermal_boosting_lgbm_l2.npz` (`1066e29c...`).
+            - **Thành tích Holdout 10 (NB 24):** **`0.008106`** (**`-15.30%`** vs V4 `0.009570` / `0.01261` LB, **`-15.81%`** vs `thermal_teacher` `0.009628` / `0.01269` LB, thắng **10/10 kịch bản**, `worst_reg = -7.96%`, `0` fallback).
+            """,
+        ),
+        _code_cell("nb25-inference-core", inference_source),
+        _code_cell(
+            "nb25-submission-server",
+            f"""
+            import json
+            import os
+            from pathlib import Path
+            import sys
+
+            for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+                os.environ[_k] = "1"
+
+            INPUT_ROOT = Path("/kaggle/input")
+
+            # === NB 24 Champion: v5c_occ_aware_soft (Holdout10 0.008106, -15.30% vs V4, 10/10 wins) ===
+            PRIMARY_MODEL_FILENAME = {V5_PRIMARY_FILENAME!r}
+            PRIMARY_EXPECTED_SHA256 = {V5_PRIMARY_SHA256!r}
+            SECONDARY_MODEL_FILENAME = {V5_SECONDARY_FILENAME!r}
+            SECONDARY_EXPECTED_SHA256 = {V5_SECONDARY_SHA256!r}
+            RESIDUAL_SCALE = 1.0
+            MAX_DELTA_K = 0.75
+
+            V5_CONFIG = ThermalBoostingV5Config(
+                ensemble_mode="fixed",
+                secondary_weight=0.5,
+                fine_setpoints=True,
+                cooling_cop=3.5,
+                comfort_margin_k=0.05,
+                eco_margin_k=0.0,
+                modulate_water_pressure=True,
+                min_water_pressure_bar=0.5,
+                min_water_valve=1e-3,
+                reward_aligned_cost=True,
+                occupancy_aware=True,
+                eco_cost_weight=0.05,
+                precond_cost_weight=0.70,
+                preheat_lead_hours=1.5,
+                cold_preheat_lead_hours=2.0,
+            )
+
+
+            def _locate_competition_folder() -> Path:
+                for p in (
+                    INPUT_ROOT / "competitions" / "neurips-2026-smart-buildings",
+                    INPUT_ROOT / "neurips-2026-smart-buildings",
+                    INPUT_ROOT / "smart-buildings-competition",
+                ):
+                    if (p / "kaggle_evaluation").exists():
+                        return p
+                for match in INPUT_ROOT.rglob("smart_buildings_inference_server.py"):
+                    return match.parents[1]
+                raise FileNotFoundError(f"Could not locate competition folder under {{INPUT_ROOT}}")
+
+
+            def _locate_verified_model(filename: str, expected_sha: str) -> Path:
+                matches = sorted(INPUT_ROOT.rglob(filename))
+                exact = [p for p in matches if sha256_file(p) == expected_sha]
+                if len(exact) == 1:
+                    return exact[0]
+                raise ValueError(f"Expected 1 {{filename}} with SHA-256 {{expected_sha}}; found {{len(exact)}}")
+
+
+            COMP_FOLDER = _locate_competition_folder()
+            for _p in (str(COMP_FOLDER), str(COMP_FOLDER / "kaggle_evaluation")):
+                if _p not in sys.path:
+                    sys.path.insert(0, _p)
+
+            from kaggle_evaluation import smart_buildings_inference_server as sb_server
+
+            PRIMARY_PATH = _locate_verified_model(PRIMARY_MODEL_FILENAME, PRIMARY_EXPECTED_SHA256)
+            SECONDARY_PATH = _locate_verified_model(SECONDARY_MODEL_FILENAME, SECONDARY_EXPECTED_SHA256)
+
+            TEACHER_CFG_PATH = PRIMARY_PATH.parent / "teacher" / "best_config.json"
+            TEACHER_CFG = (
+                AdaptivePlantConfig.from_json(TEACHER_CFG_PATH)
+                if TEACHER_CFG_PATH.is_file()
+                else resolve_thermal_teacher_config(None)
+            )
+            TEACHER_CFG_SHA = canonical_config_sha256(TEACHER_CFG)
+            if TEACHER_CFG_SHA != THERMAL_TEACHER_CONFIG_SHA256:
+                raise ValueError(
+                    f"Teacher config SHA-256 mismatch: expected {{THERMAL_TEACHER_CONFIG_SHA256}}, got {{TEACHER_CFG_SHA}}"
+                )
+
+            POLICY_CLS = build_thermal_boosting_v5_policy_class(
+                model_path=PRIMARY_PATH,
+                expected_model_sha256=PRIMARY_EXPECTED_SHA256,
+                secondary_model_path=SECONDARY_PATH,
+                expected_secondary_sha256=SECONDARY_EXPECTED_SHA256,
+                teacher_config=TEACHER_CFG,
+                v5_config=V5_CONFIG,
+                residual_scale=RESIDUAL_SCALE,
+                max_delta_k=MAX_DELTA_K,
+                policy_name="thermal_boosting_v5c_submission",
+            )
+
+            identity = {{
+                "method": "Thermal Boosting V5 (v5c_occ_aware_soft: HGB+LGBM Ensemble + Reward-Aligned Allocator + Occupancy-Aware Soft Eco)",
+                "primary_model": PRIMARY_PATH.name,
+                "primary_sha256": PRIMARY_EXPECTED_SHA256,
+                "secondary_model": SECONDARY_PATH.name,
+                "secondary_sha256": SECONDARY_EXPECTED_SHA256,
+                "residual_scale": RESIDUAL_SCALE,
+                "max_delta_k": MAX_DELTA_K,
+                "v5_config": V5_CONFIG.to_dict(),
+                "teacher_config_sha256": TEACHER_CFG_SHA,
+            }}
+            Path("/kaggle/working/thermal_boosting_v5_submission_identity.json").write_text(
+                json.dumps(identity, indent=2) + "\\n", encoding="utf-8"
+            )
+            print(json.dumps(identity, indent=2), flush=True)
+
+
+            class TransferPolicy(sb_server.Policy):
+                def __init__(self, building_meta_data, action_spec):
+                    super().__init__(building_meta_data, action_spec)
+                    self._controller = POLICY_CLS(building_meta_data, action_spec)
+
+                def get_action(self, obs):
+                    return self._controller.get_action(obs)
+
+
+            sb_server.SmartBuildingsInferenceServer(TransferPolicy).run(
+                competition_data_folder=str(COMP_FOLDER) + "/",
+            )
+            """,
+        ),
+    ]
+    return _notebook(cells)
+
+
+def build_v51_ablation_notebook() -> dict:
+    full_source = _load_module_source(inference_only=False)
+    cells = [
+        _md_cell(
+            "md-nb26-intro",
+            """
+            # 26 — Ablate Thermal Boosting V5.1 (Post-Departure Idling + Adaptive Pre-conditioning + Boiler Boost + 2D Pressure Cap)
+
+            Đánh giá **6 ứng viên V5.1** đấu trực tiếp với vô địch NB 24 (`v5c_occ_aware_soft = 0.008106`) trên toàn bộ **10 kịch bản Holdout** (`buildings 7, 8` × 8.640 bước, `seed = 42`, tái dùng 2 model NB 21):
+            1. `v5c_ref`: Đương kim vô địch NB 24 (`0.008106`, 10/10 thắng V4).
+            2. `v51a_post_depart`: + **Đòn 1** (tắt máy tức thì ngay sau khi người cuối rời đi buổi chiều `>= 13:00`).
+            3. `v51b_adapt_pre`: + **Đòn 2a** (phục hồi thích nghi theo độ thiếu nhiệt: pre-cool nóng chỉ `0.25–0.75h`, pre-heat lạnh sâu tối đa `3.0h` với `preheat_blend=1.0`).
+            4. `v51c_boiler_boost`: + **Đòn 2b** (nâng động nhiệt độ nước nồi hơi `tw` lên tới `+30K` khi coil bão hòa lúc sưởi phục hồi buổi sáng ở `fairbanks_8`).
+            5. `v51d_2d_pressure`: `v51b` + **Đòn 3** (tối ưu 2 chiều `11 setpoints × 4 pressure caps (250, 500, 950, 2000 Pa)` phá thế 1 zone kéo áp suất quạt cả AHU).
+            6. `v51e_full_combo`: Kết hợp trọn bộ Đòn 1 + 2a + 2b + 3 + `eco_cost_weight=0.02`, `comfort_margin_k=0.04`.
+            """,
+        ),
+        _code_cell(
+            "nb26-config",
+            """
+            from __future__ import annotations
+
+            import json
+            import os
+            from pathlib import Path
+            import sys
+
+            for _k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+                os.environ[_k] = "1"
+            os.environ["MPLBACKEND"] = "Agg"
+
+            INPUT_ROOT = Path("/kaggle/input")
+            MODE = "full"
+            EXPERIMENT_ID = "thermal-boosting-v51-ablation"
+            OUTPUT_ROOT = Path("/kaggle/working") / EXPERIMENT_ID
+            BUNDLE_DIR: str | None = None
+            NUM_WORKERS = min(4, os.cpu_count() or 1)
+            SEED = 42
+
+            OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+            print(f"MODE={MODE} | NUM_WORKERS={NUM_WORKERS} | OUTPUT_ROOT={OUTPUT_ROOT}", flush=True)
+            """,
+        ),
+        _code_cell(
+            "nb26-locate",
+            """
+            def locate_competition_root(input_root: Path = INPUT_ROOT) -> Path:
+                for p in (
+                    input_root / "competitions" / "neurips-2026-smart-buildings",
+                    input_root / "neurips-2026-smart-buildings",
+                    input_root / "smart-buildings-competition",
+                    Path.cwd(),
+                ):
+                    if (p / "smart_buildings" / "evaluate.py").exists():
+                        return p
+                for match in input_root.rglob("evaluate.py"):
+                    if match.parent.name == "smart_buildings":
+                        return match.parent.parent
+                raise FileNotFoundError(f"Could not locate smart_buildings/evaluate.py under {input_root}")
+
+
+            def locate_v4_bundle(input_root: Path = INPUT_ROOT, explicit: str | None = BUNDLE_DIR) -> Path:
+                if explicit is not None:
+                    p = Path(explicit).resolve()
+                    if not (p / "thermal_boosting_v4_training_report.json").is_file():
+                        raise FileNotFoundError(f"Missing thermal_boosting_v4_training_report.json in {p}")
+                    return p
+                matches = sorted({p.parent.resolve() for p in input_root.rglob("thermal_boosting_v4_training_report.json")})
+                if len(matches) != 1:
+                    raise ValueError(f"Expected exactly 1 NB21 output bundle; found {len(matches)}: {matches}")
+                return matches[0]
+
+
+            COMP_ROOT = locate_competition_root()
+            if str(COMP_ROOT) not in sys.path:
+                sys.path.insert(0, str(COMP_ROOT))
+            BUNDLE_PATH = locate_v4_bundle()
+            print("COMP_ROOT  :", COMP_ROOT, flush=True)
+            print("BUNDLE_PATH:", BUNDLE_PATH, flush=True)
+            """,
+        ),
+        _code_cell("nb26-module", full_source),
+        _code_cell(
+            "nb26-run-ablation",
+            """
+            teacher_cfg, teacher_cfg_sha = load_verified_thermal_teacher_config(BUNDLE_PATH)
+            hgb_path = BUNDLE_PATH / "thermal_boosting_hgb_l2.npz"
+            lgbm_path = BUNDLE_PATH / "thermal_boosting_lgbm_l2.npz"
+
+            base_v5c = dict(
+                ensemble_mode="fixed",
+                secondary_weight=0.5,
+                fine_setpoints=True,
+                cooling_cop=3.5,
+                comfort_margin_k=0.05,
+                eco_margin_k=0.0,
+                modulate_water_pressure=True,
+                reward_aligned_cost=True,
+                occupancy_aware=True,
+                eco_cost_weight=0.05,
+                precond_cost_weight=0.70,
+                preheat_lead_hours=1.5,
+                cold_preheat_lead_hours=2.0,
+            )
+
+            candidates: list[dict] = [
+                {
+                    "label": "v5c_ref",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(**base_v5c),
+                },
+                {
+                    "label": "v51a_post_depart",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        **base_v5c,
+                        post_departure_idle=True,
+                        post_departure_min_hour=13.0,
+                    ),
+                },
+                {
+                    "label": "v51b_adapt_pre",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        **base_v5c,
+                        post_departure_idle=True,
+                        post_departure_min_hour=13.0,
+                        adaptive_precond=True,
+                        preheat_blend_override=1.0,
+                        precool_blend_override=0.60,
+                        max_cold_preheat_hours=3.0,
+                        max_warm_precool_hours=0.75,
+                    ),
+                },
+                {
+                    "label": "v51c_boiler_boost",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        **base_v5c,
+                        post_departure_idle=True,
+                        post_departure_min_hour=13.0,
+                        adaptive_precond=True,
+                        preheat_blend_override=1.0,
+                        precool_blend_override=0.60,
+                        max_cold_preheat_hours=3.0,
+                        max_warm_precool_hours=0.75,
+                        dynamic_water_temp=True,
+                        max_water_temp_boost_k=30.0,
+                        water_boost_shortfall_k=0.30,
+                    ),
+                },
+                {
+                    "label": "v51d_2d_pressure",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        **base_v5c,
+                        post_departure_idle=True,
+                        post_departure_min_hour=13.0,
+                        adaptive_precond=True,
+                        preheat_blend_override=1.0,
+                        precool_blend_override=0.60,
+                        max_cold_preheat_hours=3.0,
+                        max_warm_precool_hours=0.75,
+                        pressure_caps_pa=(250.0, 500.0, 950.0, 2000.0),
+                    ),
+                },
+                {
+                    "label": "v51e_full_combo",
+                    "model_path": hgb_path,
+                    "secondary_model_path": lgbm_path,
+                    "residual_scale": 1.0,
+                    "max_delta_k": 0.75,
+                    "v5_config": ThermalBoostingV5Config(
+                        **{**base_v5c, "eco_cost_weight": 0.02, "comfort_margin_k": 0.04},
+                        post_departure_idle=True,
+                        post_departure_min_hour=13.0,
+                        adaptive_precond=True,
+                        preheat_blend_override=1.0,
+                        precool_blend_override=0.60,
+                        max_cold_preheat_hours=3.0,
+                        max_warm_precool_hours=0.75,
+                        dynamic_water_temp=True,
+                        max_water_temp_boost_k=30.0,
+                        water_boost_shortfall_k=0.30,
+                        pressure_caps_pa=(250.0, 500.0, 950.0, 2000.0),
+                    ),
+                },
+            ]
+
+            scenarios = HOLDOUT_10_SCENARIOS if MODE == "full" else (HOLDOUT_10_SCENARIOS[2], HOLDOUT_10_SCENARIOS[8])
+            steps = 8640 if MODE == "full" else 288
+
+            report = run_v4_holdout_evaluation(
+                comp_dir=COMP_ROOT,
+                candidates=candidates,
+                output_dir=OUTPUT_ROOT,
+                teacher_config=teacher_cfg,
+                scenarios=scenarios,
+                steps=steps,
+                seed=SEED,
+                resume=True,
+                num_workers=NUM_WORKERS,
+            )
+            print("\\n=== V5.1 ABLATION HOLDOUT 10 SUMMARY TABLE ===", flush=True)
+            for row in report["summaries"]:
+                print(
+                    f"  {row['policy']:22s} | score={row['mean_score']:.6f} | "
+                    f"C={row['mean_comfort_regret']:.4f} E={row['mean_energy_cost']:.4f} "
+                    f"Cb={row['mean_carbon_emission']:.4f} | wins={row['wins_vs_ref']}/10 | "
+                    f"worst_reg={row['worst_rel_regression']*100:+.2f}% | "
+                    f"gate={row['passes_improvement_gate']} | fb={row['total_fallback_steps']}",
+                    flush=True,
+                )
+            print("\\n=== PAIRED GATES VS V5C_REF (0.008106) ===", flush=True)
+            print(json.dumps(report["comparisons"], indent=2), flush=True)
+            """,
+        ),
+    ]
+    return _notebook(cells)
+
+
 def main() -> None:
     NB21_PATH.write_text(json.dumps(build_train_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     NB22_PATH.write_text(json.dumps(build_validate_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     NB23_PATH.write_text(json.dumps(build_submission_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     NB24_PATH.write_text(json.dumps(build_v5_ablation_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    NB25_PATH.write_text(json.dumps(build_v5_submission_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    NB26_PATH.write_text(json.dumps(build_v51_ablation_notebook(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {NB21_PATH}")
     print(f"Wrote {NB22_PATH}")
     print(f"Wrote {NB23_PATH}")
     print(f"Wrote {NB24_PATH}")
+    print(f"Wrote {NB25_PATH}")
+    print(f"Wrote {NB26_PATH}")
 
 
 if __name__ == "__main__":

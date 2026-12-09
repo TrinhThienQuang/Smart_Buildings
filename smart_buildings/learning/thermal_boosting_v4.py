@@ -1368,8 +1368,23 @@ class ThermalBoostingV5Config:
     preheat_lead_hours: float = 1.5
     cold_preheat_lead_hours: float = 2.0
 
+    # V5.1 levers (neutral defaults preserve exact V5 behavior)
+    post_departure_idle: bool = False
+    post_departure_min_hour: float = 13.0
+    adaptive_precond: bool = False
+    preheat_blend_override: float | None = None
+    precool_blend_override: float | None = None
+    max_cold_preheat_hours: float = 3.0
+    max_warm_precool_hours: float = 0.75
+    dynamic_water_temp: bool = False
+    max_water_temp_boost_k: float = 30.0
+    water_boost_shortfall_k: float = 0.30
+    pressure_caps_pa: tuple[float, ...] = ()
+
     def to_dict(self) -> dict[str, Any]:
-        return asdict(self)
+        d = asdict(self)
+        d["pressure_caps_pa"] = list(self.pressure_caps_pa)
+        return d
 
     def config_sha256(self) -> str:
         raw = json.dumps(self.to_dict(), sort_keys=True, separators=(",", ":")).encode("utf-8")
@@ -1445,6 +1460,14 @@ def build_thermal_boosting_v5_policy_class(
         FINE_SUPPLY_SETPOINTS_K if v5.fine_setpoints else COARSE_SUPPLY_SETPOINTS_K,
         dtype=np.float64,
     )
+    if v5.pressure_caps_pa:
+        caps_list = sorted({float(np.clip(p, MIN_STATIC_PRESSURE_PA, STATIC_PRESSURE_MAX_PA)) for p in v5.pressure_caps_pa} | {STATIC_PRESSURE_MAX_PA})
+        caps_arr = np.array(caps_list, dtype=np.float64)
+        cand_setpoints = np.repeat(setpoints_arr, len(caps_arr))
+        cand_caps: np.ndarray | None = np.tile(caps_arr, len(setpoints_arr))
+    else:
+        cand_setpoints = setpoints_arr
+        cand_caps = None
     oat_feat_idx = FEATURE_NAMES_V4_THERMAL.index("outdoor_temperature_c")
 
     class ThermalBoostingV5Policy(FastThermalLoadPolicy):
@@ -1467,6 +1490,8 @@ def build_thermal_boosting_v5_policy_class(
             self.min_model_updates = eff_min_updates
             self.num_occupants_idx = self._name_to_idx.get("num_occupants")
             self._occ_normalized_125 = False
+            self._last_day_idx: int | None = None
+            self._had_occupants_today = False
             if loaded_model is not None:
                 self.encoder: ThermalZoneFeatureEncoderV4 | None = ThermalZoneFeatureEncoderV4(
                     building_meta_data, feature_version=loaded_model.feature_version
@@ -1492,6 +1517,8 @@ def build_thermal_boosting_v5_policy_class(
             if getattr(self, "encoder", None) is not None:
                 self.encoder.reset()
             self._occ_normalized_125 = False
+            self._last_day_idx = None
+            self._had_occupants_today = False
             self.action_calls = 0
             self.prediction_steps = 0
             self.tree_active_steps = 0
@@ -1499,8 +1526,13 @@ def build_thermal_boosting_v5_policy_class(
             self.idle_steps = 0
 
         def _time_and_occupancy(
-            self, obs_f64: np.ndarray, comfort_now: bool, comfort_soon: bool, mean_oat_k: float
-        ) -> tuple[int, bool, bool, bool, float]:
+            self,
+            obs_f64: np.ndarray,
+            comfort_now: bool,
+            comfort_soon: bool,
+            mean_oat_k: float,
+            temperature: np.ndarray,
+        ) -> tuple[int, float, bool, bool, bool, float]:
             angle_h = float(np.arctan2(obs_f64[self.hod_sin_idx], obs_f64[self.hod_cos_idx]))
             if angle_h < 0.0:
                 angle_h += 2.0 * np.pi
@@ -1508,6 +1540,10 @@ def build_thermal_boosting_v5_policy_class(
             hour_idx = int(np.floor(hour_float)) % 24
             day_idx = self._cyclic_to_index(obs_f64[self.dow_sin_idx], obs_f64[self.dow_cos_idx], 7)
             is_weekend = day_idx >= 5
+
+            if self._last_day_idx is None or day_idx != self._last_day_idx:
+                self._last_day_idx = day_idx
+                self._had_occupants_today = False
 
             if self.num_occupants_idx is not None:
                 raw_occ = float(obs_f64[self.num_occupants_idx])
@@ -1522,27 +1558,62 @@ def build_thermal_boosting_v5_policy_class(
             else:
                 occupied_now = comfort_now
 
-            eff_lead = (
-                self.v5.cold_preheat_lead_hours
-                if mean_oat_k < 273.15
-                else self.v5.preheat_lead_hours
-            )
-            morning_preheat = (
-                (not is_weekend)
-                and (not comfort_now)
-                and ((self.morning_start_hour - eff_lead) <= hour_float < self.morning_start_hour)
-            )
-            precond_active = (not comfort_now) and (comfort_soon or morning_preheat)
-            pre_ramp = 1.0
-            if morning_preheat and not comfort_soon:
-                pre_ramp = float(
-                    np.clip(
-                        (hour_float - (self.morning_start_hour - eff_lead)) / max(eff_lead, 0.25),
-                        0.0,
-                        1.0,
-                    )
+            if occupied_now:
+                self._had_occupants_today = True
+
+            if self.v5.adaptive_precond:
+                c_lo, c_hi = float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1])
+                cold_def = max(0.0, c_lo - float(np.min(temperature))) if len(temperature) else 0.0
+                hot_def = max(0.0, float(np.max(temperature)) - c_hi) if len(temperature) else 0.0
+                heat_lead = (
+                    float(np.clip(0.35 + 0.35 * cold_def, 0.35, self.v5.max_cold_preheat_hours))
+                    if cold_def > 0.2
+                    else 0.25
                 )
-            return hour_idx, is_weekend, occupied_now, precond_active, pre_ramp
+                cool_lead = (
+                    float(np.clip(0.25 + 0.20 * hot_def, 0.25, self.v5.max_warm_precool_hours))
+                    if hot_def > 0.2
+                    else 0.25
+                )
+                eff_lead = max(heat_lead, cool_lead)
+                precond_active = (
+                    (not is_weekend)
+                    and (not comfort_now)
+                    and ((self.morning_start_hour - eff_lead) <= hour_float < self.morning_start_hour)
+                )
+                pre_ramp = (
+                    float(
+                        np.clip(
+                            (hour_float - (self.morning_start_hour - eff_lead)) / max(eff_lead, 0.25),
+                            0.0,
+                            1.0,
+                        )
+                    )
+                    if precond_active
+                    else 0.0
+                )
+            else:
+                eff_lead = (
+                    self.v5.cold_preheat_lead_hours
+                    if mean_oat_k < 273.15
+                    else self.v5.preheat_lead_hours
+                )
+                morning_preheat = (
+                    (not is_weekend)
+                    and (not comfort_now)
+                    and ((self.morning_start_hour - eff_lead) <= hour_float < self.morning_start_hour)
+                )
+                precond_active = (not comfort_now) and (comfort_soon or morning_preheat)
+                pre_ramp = 1.0
+                if morning_preheat and not comfort_soon:
+                    pre_ramp = float(
+                        np.clip(
+                            (hour_float - (self.morning_start_hour - eff_lead)) / max(eff_lead, 0.25),
+                            0.0,
+                            1.0,
+                        )
+                    )
+            return hour_idx, hour_float, is_weekend, occupied_now, precond_active, pre_ramp
 
         def _reward_weights_per_watt(self, hour_idx: int, is_weekend: bool) -> tuple[float, float]:
             p_e = WEEKEND_ELEC_PRICE_USD_KWH[hour_idx] if is_weekend else WEEKDAY_ELEC_PRICE_USD_KWH[hour_idx]
@@ -1571,22 +1642,22 @@ def build_thermal_boosting_v5_policy_class(
             if comfort_weight <= 0.0:
                 return None
 
-            n_sp = len(setpoints_arr)
+            n_cand = len(cand_setpoints)
             b = self.theta[inds, 1] / 1000.0
             target = np.clip(free, lower, upper)
             request = (target - free) / b
-            flow = np.full((n_sp, len(inds)), 0.0632455532)
-            recirc = np.full(n_sp, 0.7)
+            flow = np.full((n_cand, len(inds)), 0.0632455532)
+            recirc = np.full(n_cand, 0.7)
             heat_gap = max(0.5, min(tw, 308.15) - float(np.max(lower)))
             for _ in range(2):
                 ret = np.array([float(np.dot(row, now) / max(row.sum(), 1e-8)) for row in flow])
                 mixed = recirc * ret + (1.0 - recirc) * oat
-                ts = np.minimum(setpoints_arr, mixed)
-                mask = (oat < ret) & (oat <= setpoints_arr) & (setpoints_arr < 0.7 * ret + 0.3 * oat)
+                ts = np.minimum(cand_setpoints, mixed)
+                mask = (oat < ret) & (oat <= cand_setpoints) & (cand_setpoints < 0.7 * ret + 0.3 * oat)
                 if np.any(mask):
-                    recirc[mask] = np.clip((setpoints_arr[mask] - oat) / (ret[mask] - oat), 0.0, 0.7)
+                    recirc[mask] = np.clip((cand_setpoints[mask] - oat) / (ret[mask] - oat), 0.0, 0.7)
                     mixed[mask] = recirc[mask] * ret[mask] + (1.0 - recirc[mask]) * oat
-                    ts[mask] = np.minimum(setpoints_arr[mask], mixed[mask])
+                    ts[mask] = np.minimum(cand_setpoints[mask], mixed[mask])
                 heat_flow = np.maximum(request, 0.0) / (1206.0 * heat_gap)
                 water_max = 125.4 * np.sqrt(20.0) * np.maximum(tw - ts, 0.0)
                 peak_flow = water_max / (1206.0 * np.maximum(min(tw, 308.15) - ts, 0.1))
@@ -1597,6 +1668,8 @@ def build_thermal_boosting_v5_policy_class(
                 pressure = np.array(
                     [float(np.clip(2000.0 * (row.max(initial=0.0) / 2.0) ** 2, 200.0, 2000.0)) for row in wanted]
                 )
+                if cand_caps is not None:
+                    pressure = np.minimum(pressure, cand_caps)
                 maximum = 2.0 * np.sqrt(pressure / 2000.0)
                 flow = np.clip(wanted, 0.1 * maximum[:, None], maximum[:, None])
 
@@ -1636,7 +1709,7 @@ def build_thermal_boosting_v5_policy_class(
                 return None
             valve = coil[choice] / max(125.4 * np.sqrt(20.0) * max(tw - ts[choice], 0.0), 1e-8)
             return (
-                float(setpoints_arr[choice]),
+                float(cand_setpoints[choice]),
                 float(pressure[choice]),
                 float(recirc[choice]),
                 flow[choice] / maximum[choice],
@@ -1690,14 +1763,23 @@ def build_thermal_boosting_v5_policy_class(
             sl, sh, comfort, soon = self._effective_schedule_band(obs_f64)
             oats = [float(obs_f64[c["oat_idx"]]) for c in self.ahu_controllers if c.get("oat_idx") is not None]
             mean_oat_k = float(np.mean(oats)) if oats else 290.0
-            hour_idx, is_weekend, occupied_now, precond_active, pre_ramp = self._time_and_occupancy(
-                obs_f64, comfort, soon, mean_oat_k
+            hour_idx, hour_float, is_weekend, occupied_now, precond_active, pre_ramp = self._time_and_occupancy(
+                obs_f64, comfort, soon, mean_oat_k, temperature
             )
             w_elec, w_gas = self._reward_weights_per_watt(hour_idx, is_weekend)
+
+            post_depart_now = (
+                self.v5.post_departure_idle
+                and self._had_occupants_today
+                and (not occupied_now)
+                and (hour_float >= self.v5.post_departure_min_hour)
+            )
 
             if self.v5.occupancy_aware:
                 if occupied_now:
                     comfort_weight = 1.0
+                elif post_depart_now:
+                    comfort_weight = self.v5.eco_cost_weight
                 elif precond_active:
                     comfort_weight = self.v5.precond_cost_weight
                 elif comfort and soon:
@@ -1712,7 +1794,15 @@ def build_thermal_boosting_v5_policy_class(
 
             c_lo, c_hi = float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1])
             e_lo, e_hi = float(self.eco_temp_window[0]), float(self.eco_temp_window[1])
-            if precond_active and not soon:
+            if self.v5.adaptive_precond:
+                if precond_active:
+                    ph_b = self.cfg.preheat_blend if self.v5.preheat_blend_override is None else self.v5.preheat_blend_override
+                    pc_b = self.cfg.precool_blend if self.v5.precool_blend_override is None else self.v5.precool_blend_override
+                    sl = e_lo + pre_ramp * ph_b * max(0.0, c_lo - e_lo)
+                    sh = e_hi - pre_ramp * pc_b * max(0.0, e_hi - c_hi)
+                elif not comfort:
+                    sl, sh = e_lo, e_hi
+            elif precond_active and not soon:
                 sl = e_lo + pre_ramp * self.cfg.preheat_blend * max(0.0, c_lo - e_lo)
                 sh = e_hi - pre_ramp * self.cfg.precool_blend * max(0.0, e_hi - c_hi)
 
@@ -1734,6 +1824,7 @@ def build_thermal_boosting_v5_policy_class(
 
             reheat_entries: list[tuple[list[int], np.ndarray]] = []
             max_valve_all = 0.0
+            max_heat_shortfall = 0.0
             for ctrl, inds in zip(self.ahu_controllers, self.groups):
                 if not len(inds):
                     continue
@@ -1751,7 +1842,7 @@ def build_thermal_boosting_v5_policy_class(
                 )
                 if result is None:
                     continue
-                setpoint, pressure, recirc, damper, valve, _pred = result
+                setpoint, pressure, recirc, damper, valve, pred = result
                 d[ctrl["run_discrete_idx"]] = 1
                 a[ctrl["temp_idx"]] = (setpoint - 295.0) / 10.0
                 a[ctrl["pressure_idx"]] = pressure / 1000.0 - 1.0
@@ -1760,9 +1851,27 @@ def build_thermal_boosting_v5_policy_class(
                 r_idxs = [z["reheat_idx"] for z in ctrl["zones"]]
                 reheat_entries.append((r_idxs, valve))
                 max_valve_all = max(max_valve_all, float(np.max(valve, initial=0.0)))
+                max_heat_shortfall = max(
+                    max_heat_shortfall,
+                    float(np.max(np.maximum(bands_arr[inds, 0] - pred, 0.0), initial=0.0)),
+                )
 
             need_water = max_valve_all > self.v5.min_water_valve
+            water_temp_norm = -1.0
             if need_water:
+                if (
+                    self.v5.dynamic_water_temp
+                    and max_valve_all >= 0.80
+                    and max_heat_shortfall > self.v5.water_boost_shortfall_k
+                ):
+                    tw_sp = 310.0 + float(
+                        np.clip(
+                            25.0 * (max_heat_shortfall - self.v5.water_boost_shortfall_k),
+                            0.0,
+                            self.v5.max_water_temp_boost_k,
+                        )
+                    )
+                    water_temp_norm = float(np.clip((tw_sp - 330.0) / 20.0, -1.0, 1.0))
                 if self.v5.modulate_water_pressure:
                     wp = float(np.clip(20.0 * (max_valve_all ** 2), self.v5.min_water_pressure_bar, 20.0))
                     v_scale = float(np.sqrt(20.0 / wp))
@@ -1779,7 +1888,7 @@ def build_thermal_boosting_v5_policy_class(
                     a[r_idxs] = -1.0
 
             if self.water_temp_idx is not None:
-                a[self.water_temp_idx] = -1.0
+                a[self.water_temp_idx] = np.float32(water_temp_norm)
             if self.water_pressure_idx is not None:
                 a[self.water_pressure_idx] = np.float32(wp_norm)
             d[self.water_discrete_idx] = int(need_water)
@@ -1793,6 +1902,7 @@ def build_thermal_boosting_v5_policy_class(
                 "comfort_weight": comfort_weight,
                 "occupied_now": occupied_now,
                 "water_pressure_norm": wp_norm,
+                "water_temp_norm": water_temp_norm,
             }
             return action
 
