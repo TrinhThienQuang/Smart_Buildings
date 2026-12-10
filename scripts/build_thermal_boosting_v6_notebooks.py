@@ -574,8 +574,8 @@ def build_nb29_validate() -> dict:
                     ),
                 },
                 {
-                    "label": "v6_pure_ens_s100",
-                    "model_path": hgb_path,
+                    "label": "v6_pure_hl_s100",
+                    "model_path": lgbm_huber_path,
                     "secondary_model_path": lgbm_l2_path,
                     "v6_config": ThermalBoostingV6Config(
                         residual_scale=1.0,
@@ -587,9 +587,22 @@ def build_nb29_validate() -> dict:
                     ),
                 },
                 {
+                    "label": "v6_huber_g6_m005_s100",
+                    "model_path": lgbm_huber_path,
+                    "secondary_model_path": None,
+                    "v6_config": ThermalBoostingV6Config(
+                        residual_scale=1.0,
+                        max_delta_k=0.75,
+                        secondary_weight=0.0,
+                        vacancy_grace_steps=6,
+                        comfort_margin=0.05,
+                        use_upgraded_allocator=False,
+                    ),
+                },
+                {
                     "label": "v6_ens_g6_m005_s100",
-                    "model_path": hgb_path,
-                    "secondary_model_path": lgbm_l2_path,
+                    "model_path": lgbm_huber_path,
+                    "secondary_model_path": hgb_path,
                     "v6_config": ThermalBoostingV6Config(
                         residual_scale=1.0,
                         max_delta_k=0.75,
@@ -601,8 +614,8 @@ def build_nb29_validate() -> dict:
                 },
                 {
                     "label": "v6_ens_g6_m005_s125",
-                    "model_path": hgb_path,
-                    "secondary_model_path": lgbm_l2_path,
+                    "model_path": lgbm_huber_path,
+                    "secondary_model_path": hgb_path,
                     "v6_config": ThermalBoostingV6Config(
                         residual_scale=1.25,
                         max_delta_k=1.00,
@@ -613,26 +626,13 @@ def build_nb29_validate() -> dict:
                     ),
                 },
                 {
-                    "label": "v6_huber_g6_m005_s100",
-                    "model_path": hgb_path,
-                    "secondary_model_path": lgbm_huber_path,
+                    "label": "v6_huber_g6_m005_2d",
+                    "model_path": lgbm_huber_path,
+                    "secondary_model_path": None,
                     "v6_config": ThermalBoostingV6Config(
                         residual_scale=1.0,
                         max_delta_k=0.75,
-                        secondary_weight=0.5,
-                        vacancy_grace_steps=6,
-                        comfort_margin=0.05,
-                        use_upgraded_allocator=False,
-                    ),
-                },
-                {
-                    "label": "v6_ens_g6_m005_2d",
-                    "model_path": hgb_path,
-                    "secondary_model_path": lgbm_l2_path,
-                    "v6_config": ThermalBoostingV6Config(
-                        residual_scale=1.0,
-                        max_delta_k=0.75,
-                        secondary_weight=0.5,
+                        secondary_weight=0.0,
                         vacancy_grace_steps=6,
                         comfort_margin=0.05,
                         use_upgraded_allocator=True,
@@ -642,8 +642,8 @@ def build_nb29_validate() -> dict:
                     ),
                 },
                 {
-                    "label": "v6_ens_g6_m005_2d_s125",
-                    "model_path": hgb_path,
+                    "label": "v6_hl_g6_m005_2d_s125",
+                    "model_path": lgbm_huber_path,
                     "secondary_model_path": lgbm_l2_path,
                     "v6_config": ThermalBoostingV6Config(
                         residual_scale=1.25,
