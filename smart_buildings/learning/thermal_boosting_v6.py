@@ -1078,35 +1078,41 @@ def collect_v6_vacancy_rollouts(
     )
 
     rows: list[dict[str, Any]] = []
-    if use_fork:
-        _COLLECT_CTX.clear()
-        _COLLECT_CTX.update({
-            "comp_path": comp_path,
-            "out_path": out_path,
-            "steps": int(steps),
-            "seed": int(seed),
-            "options_sha": options_sha,
-            "episode_runner": None,
-        })
-        ctx = multiprocessing.get_context("fork")
-        with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
-            futs = [ex.submit(_collect_worker, t) for t in tasks]
-            for f in as_completed(futs):
-                rows.append(f.result())
-    else:
-        for b, w in tasks:
-            rows.append(
-                _collect_single_v6_scenario(
-                    comp_path=comp_path,
-                    out_path=out_path,
-                    building=b,
-                    weather=w,
-                    steps=int(steps),
-                    seed=int(seed),
-                    options_sha=options_sha,
-                    episode_runner=episode_runner,
+    prev_cwd = Path.cwd()
+    try:
+        if episode_runner is None:
+            os.chdir(comp_path)
+        if use_fork:
+            _COLLECT_CTX.clear()
+            _COLLECT_CTX.update({
+                "comp_path": comp_path,
+                "out_path": out_path,
+                "steps": int(steps),
+                "seed": int(seed),
+                "options_sha": options_sha,
+                "episode_runner": None,
+            })
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
+                futs = [ex.submit(_collect_worker, t) for t in tasks]
+                for f in as_completed(futs):
+                    rows.append(f.result())
+        else:
+            for b, w in tasks:
+                rows.append(
+                    _collect_single_v6_scenario(
+                        comp_path=comp_path,
+                        out_path=out_path,
+                        building=b,
+                        weather=w,
+                        steps=int(steps),
+                        seed=int(seed),
+                        options_sha=options_sha,
+                        episode_runner=episode_runner,
+                    )
                 )
-            )
+    finally:
+        os.chdir(prev_cwd)
 
     rows.sort(key=lambda r: (r["building"], r["weather"]))
     csv_path = out_path / "collection_summary.csv"
@@ -1579,42 +1585,48 @@ def run_v6_holdout_validation(
     workers = max(1, min(int(max_workers), len(pending))) if pending else 1
     use_fork = workers > 1 and hasattr(os, "fork") and "fork" in multiprocessing.get_all_start_methods()
 
-    if use_fork and pending:
-        _EVAL_V6_CTX.clear()
-        _EVAL_V6_CTX.update({
-            "comp_path": comp_path,
-            "out_path": out_path,
-            "steps": int(steps),
-            "seed": int(seed),
-            "policy_classes": policy_classes,
-            "policy_cfgs": policy_cfgs,
-            "policy_shas": policy_shas,
-            "evaluator": evaluator,
-        })
-        ctx = multiprocessing.get_context("fork")
-        with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
-            futs = [ex.submit(_eval_v6_worker, t) for t in pending]
-            for f in as_completed(futs):
-                rows.append(f.result())
-    else:
-        for label, b, w, r_str in pending:
-            rows.append(
-                _run_v6_eval_episode(
-                    comp_path=comp_path,
-                    out_path=out_path,
-                    label=label,
-                    building=b,
-                    weather=w,
-                    steps=int(steps),
-                    seed=int(seed),
-                    policy_cls=policy_classes[label],
-                    v6_cfg=policy_cfgs[label],
-                    primary_sha=policy_shas[label][0],
-                    secondary_sha=policy_shas[label][1],
-                    receipt_path=Path(r_str),
-                    evaluator=evaluator,
+    prev_cwd = Path.cwd()
+    try:
+        if pending and (comp_path / "smart_buildings").is_dir():
+            os.chdir(comp_path)
+        if use_fork and pending:
+            _EVAL_V6_CTX.clear()
+            _EVAL_V6_CTX.update({
+                "comp_path": comp_path,
+                "out_path": out_path,
+                "steps": int(steps),
+                "seed": int(seed),
+                "policy_classes": policy_classes,
+                "policy_cfgs": policy_cfgs,
+                "policy_shas": policy_shas,
+                "evaluator": evaluator,
+            })
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
+                futs = [ex.submit(_eval_v6_worker, t) for t in pending]
+                for f in as_completed(futs):
+                    rows.append(f.result())
+        else:
+            for label, b, w, r_str in pending:
+                rows.append(
+                    _run_v6_eval_episode(
+                        comp_path=comp_path,
+                        out_path=out_path,
+                        label=label,
+                        building=b,
+                        weather=w,
+                        steps=int(steps),
+                        seed=int(seed),
+                        policy_cls=policy_classes[label],
+                        v6_cfg=policy_cfgs[label],
+                        primary_sha=policy_shas[label][0],
+                        secondary_sha=policy_shas[label][1],
+                        receipt_path=Path(r_str),
+                        evaluator=evaluator,
+                    )
                 )
-            )
+    finally:
+        os.chdir(prev_cwd)
 
     rows.sort(key=lambda r: (r["policy"], r["scenario"]))
     by_policy: dict[str, dict[str, dict[str, Any]]] = {}
