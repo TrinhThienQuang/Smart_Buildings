@@ -10,7 +10,9 @@ Nhánh `feat/ridge` tổng hợp toàn bộ mã nguồn, notebook Kaggle (`Inter
 | [`02_ridge_plant/`](02_ridge_plant/) | **Gen-1B: Ridge Zone + Plant (`Plant Final`)** | Cố định Ridge V2 + Coordinate Search tầng Plant (`kp=0.35`, `fan^1.25`, `heating_only_pump`) | `0.04134` | `0.05173` | [02_ridge_plant/README.md](02_ridge_plant/README.md) |
 | [`03_adaptive_ridge/`](03_adaptive_ridge/) | **Gen-2: Adaptive Ridge (V4 / V4.1)** | `AdaptivePlantPolicy` + 4-Way Regime Ridge (`comfort_hc`, median OAT, 152 tham số) — **#1 Gen-2** | `0.01732` | `0.02120` | [03_adaptive_ridge/README.md](03_adaptive_ridge/README.md) |
 | [`04_thermal_ridge/`](04_thermal_ridge/) | **Gen-3: Thermal Ridge V5** | `FastThermalLoadPolicy` + Physics-Informed 4-Way Residual-Load Ridge (`r_free`, 76 tham số) — **10/10 thắng** | `0.00957` | **`0.01261`** | [04_thermal_ridge/README.md](04_thermal_ridge/README.md) |
-| [`05_ridge_thermal_vacancy/`](05_ridge_thermal_vacancy/) | **Gen-3.5: Ridge Thermal Vacancy** | `VacancyAwareThermalPolicy` (`v22`) + Zero-Shot vs On-Policy 4-Way Residual-Load Ridge (`zone-v2-linear`) | **`0.00754`** | *(đang chấm)* | [05_ridge_thermal_vacancy/README.md](05_ridge_thermal_vacancy/README.md) |
+| [`05_ridge_thermal_vacancy/`](05_ridge_thermal_vacancy/) | **Gen-3.5: Ridge Thermal Vacancy** | `VacancyAwareThermalPolicy` (`v22`) + Zero-Shot vs On-Policy 4-Way Residual-Load Ridge (`zone-v2-linear`) | `0.00754` | **`0.01018`** (V1) / `0.01023` (V2) | [05_ridge_thermal_vacancy/README.md](05_ridge_thermal_vacancy/README.md) |
+| [`06_ridge_v7_econ/`](06_ridge_v7_econ/) | **Gen-4A: Ridge V7-Econ (M1–M6)** | Exact-Reward Cost (`80/205 kW/AHU`, `COP=3.5`, TOU/Carbon), 2D Pressure Cap, Dynamic Boiler, Winter Pulse-and-Coast, Asymmetric Vacancy (`grace=1`), EOD Coasting + Residual Ridge | *(chờ chạy Kaggle)* | *(mục tiêu `0.0094–0.0097`)* | [06_ridge_v7_econ/README.md](06_ridge_v7_econ/README.md) |
+| [`07_ridge_v7_mpc/`](07_ridge_v7_mpc/) | **Gen-4B: Ridge V7-MPC (M7 + M8)** | Gen-4A + Multi-Horizon Residual Ridge (`10m/30m/1h/2h`) + 2-State RC Mass + Diurnal OAT + 6h TOU/Carbon Economic 1D-DP MPC | *(chờ chạy Kaggle)* | *(mục tiêu `< 0.0090`)* | [07_ridge_v7_mpc/README.md](07_ridge_v7_mpc/README.md) |
 
 *(Mốc baseline gốc BTC `pid_water`: `0.05907` Holdout10 CV / `0.07414` Public LB. Tổng mức giảm trên Holdout10 từ `pid_water` → Ridge Thermal Vacancy đạt **`-87.23%`**.)*
 
@@ -27,5 +29,7 @@ Nhánh `feat/ridge` tổng hợp toàn bộ mã nguồn, notebook Kaggle (`Inter
 .\.venv\Scripts\python.exe scripts/build_adaptive_ridge_notebooks.py
 .\.venv\Scripts\python.exe scripts/build_thermal_ridge_notebooks.py
 .\.venv\Scripts\python.exe scripts/build_thermal_v6_notebooks.py
+.\.venv\Scripts\python.exe scripts/build_thermal_v7_econ_notebooks.py
+.\.venv\Scripts\python.exe scripts/build_thermal_v7_mpc_notebooks.py
 .\.venv\Scripts\python.exe -m unittest discover -s tests -q
 ```
