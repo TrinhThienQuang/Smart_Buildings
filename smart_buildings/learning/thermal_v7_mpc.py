@@ -152,6 +152,8 @@ class V7MPCOptions:
     mpc_blend: float = 0.85                  # Blend weight toward MPC target inside deadband
     mpc_precool_max_depth_k: float = 2.4     # Max precool depth inside comfort window
     mpc_preheat_max_boost_k: float = 1.2     # Max winter pulse/preheat inside comfort window
+    mpc_cooling_only: bool = False           # V7.1 (M8-Cool): disable heating MPC, gate to warm 24h-max OAT
+    mpc_min_warm_oat_k: float = 297.15       # Past-24h max OAT threshold (~24 C) for cooling-only MPC
     winter_vent_turnon_factor: float = 0.85  # Scales winter 30% OA turn-on cost in DP
     cooling_cop: float = TRUE_CHILLER_COP
     energy_cost_scale: float = 1.0
@@ -177,6 +179,29 @@ class V7MPCOptions:
     @classmethod
     def disabled(cls) -> "V7MPCOptions":
         return cls(use_economic_mpc=False)
+
+    @classmethod
+    def v71_cooling_only(
+        cls,
+        *,
+        mpc_blend: float = 0.85,
+        mpc_precool_max_depth_k: float = 2.4,
+        energy_cost_scale: float = 1.0,
+        mpc_min_warm_oat_k: float = 297.15,
+    ) -> "V7MPCOptions":
+        """V7.1 (M8-Cool): Cooling-Only 6h TOU/Carbon MPC — zero heating interference."""
+        return cls(
+            use_economic_mpc=True,
+            horizon_blocks=12,
+            block_steps=6,
+            replan_interval_steps=3,
+            mpc_blend=mpc_blend,
+            mpc_precool_max_depth_k=mpc_precool_max_depth_k,
+            mpc_preheat_max_boost_k=0.0,
+            mpc_cooling_only=True,
+            mpc_min_warm_oat_k=mpc_min_warm_oat_k,
+            energy_cost_scale=energy_cost_scale,
+        )
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -708,6 +733,13 @@ class RidgeV7MPCPolicy(ResidualV7EconPolicy):
         if ahu_idx is None or not np.isfinite(self._mpc_target_temp[ahu_idx]):
             return super()._allocate(ctrl, inds, now, free, lower, upper, tw, oat)
 
+        # M8-Cool (V7.1): In cooling-only mode, remain 100% dormant when past-24h max OAT is cold
+        if self.mpc.mpc_cooling_only:
+            hist = self._oat_forecasters[ahu_idx].history
+            max_recent_oat = max(float(oat), max(hist) if hist else float(oat))
+            if max_recent_oat < float(self.mpc.mpc_min_warm_oat_k):
+                return super()._allocate(ctrl, inds, now, free, lower, upper, tw, oat)
+
         target_k = float(self._mpc_target_temp[ahu_idx])
         c_lo, c_hi = float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1])
         mpc_lo = lower.copy()
@@ -721,8 +753,13 @@ class RidgeV7MPCPolicy(ResidualV7EconPolicy):
             mpc_hi = (1.0 - self.mpc.mpc_blend) * upper + self.mpc.mpc_blend * desired_hi
             mpc_hi = np.maximum(mpc_hi, mpc_lo + 0.15)
 
-        # 2) Pre-heating / winter charge: raise lower band toward DP target (bounded by preheat_max_boost_k)
-        if (self._step_comfort_now or self._step_comfort_soon or self.preparing) and target_k > float(np.mean(lower)) + 0.15:
+        # 2) Pre-heating / winter charge: disabled when mpc_cooling_only=True or boost<=0
+        if (
+            not self.mpc.mpc_cooling_only
+            and self.mpc.mpc_preheat_max_boost_k > 0.0
+            and (self._step_comfort_now or self._step_comfort_soon or self.preparing)
+            and target_k > float(np.mean(lower)) + 0.15
+        ):
             if oat < float(np.mean(now)) - 6.0 and np.any(free < lower + 0.25):
                 ceil_heat = np.minimum(upper - 0.25, lower + self.mpc.mpc_preheat_max_boost_k)
                 desired_lo = np.clip(target_k - self.mpc.mpc_target_halfband_k, lower, ceil_heat)
@@ -735,9 +772,15 @@ class RidgeV7MPCPolicy(ResidualV7EconPolicy):
         obs_arr = np.asarray(obs, dtype=np.float64)
         # Update causal OAT forecasters and 2-State RC thermal mass tracker
         zone_temps = obs_arr[self.t_indices] * self._zone_std + self._zone_mean
+        any_warm_ahu = not self.mpc.mpc_cooling_only
         for ahu_i, (ctrl, inds) in enumerate(zip(self.ahu_controllers, self.groups)):
             if ctrl["oat_idx"] is not None:
-                self._oat_forecasters[ahu_i].update(float(obs_arr[ctrl["oat_idx"]]))
+                oat_v = float(obs_arr[ctrl["oat_idx"]])
+                self._oat_forecasters[ahu_i].update(oat_v)
+                if self.mpc.mpc_cooling_only:
+                    hist = self._oat_forecasters[ahu_i].history
+                    if max(oat_v, max(hist) if hist else oat_v) >= float(self.mpc.mpc_min_warm_oat_k):
+                        any_warm_ahu = True
             if len(inds):
                 t_mean = float(np.mean(zone_temps[inds]))
                 if not np.isfinite(self._ahu_mass_temp[ahu_i]):
@@ -751,7 +794,7 @@ class RidgeV7MPCPolicy(ResidualV7EconPolicy):
         self._step_comfort_now = bool(obs_arr[self.comfort_now_idx] > 0.5) if self.comfort_now_idx is not None else False
         self._step_comfort_soon = bool(obs_arr[self.comfort_soon_idx] > 0.5) if self.comfort_soon_idx is not None else self._step_comfort_now
 
-        if self.mpc.use_economic_mpc and (self._mpc_step_counter % self.mpc.replan_interval_steps == 0):
+        if self.mpc.use_economic_mpc and any_warm_ahu and (self._mpc_step_counter % self.mpc.replan_interval_steps == 0):
             self._replan_mpc(obs_arr, zone_temps)
         self._mpc_step_counter += 1
         return super().get_action(obs_arr)
@@ -915,6 +958,146 @@ DEFAULT_V7_MPC_EVAL_SPECS: tuple[dict[str, Any], ...] = (
             energy_cost_scale=1.30,
         ).to_dict(),
     },
+)
+
+# Clean V7.1 Unified Ladder targeting ~0.0097–0.0098 Public LB (0% holdout leakage):
+# Removes harmful Gen-4A flags (M2 winter cap, M4 pulse, M5/M6, MPC preheat) and stacks:
+# M1+ (exact reward + pump power) + M3 (dynamic boiler) + M9 (AlignedBand)
+# + M10 (DeepHeating 30K + Adaptive Optimum-Start Ramp) + M8-Cool (Cooling-Only 6h MPC).
+DEFAULT_V71_UNIFIED_EVAL_SPECS: tuple[dict[str, Any], ...] = (
+    {
+        "name": "v6_baseline_ref",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v22_parity().to_dict(),
+        "mpc_options": V7MPCOptions.disabled().to_dict(),
+    },
+    {
+        "name": "v71_econ_boiler",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=False,
+            use_deep_heating_recovery=False,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.disabled().to_dict(),
+    },
+    {
+        "name": "v71_plus_aligned",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=False,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.disabled().to_dict(),
+    },
+    {
+        "name": "v71_plus_deepheat_r85",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=True,
+            deep_heating_setback_k=30.0,
+            heat_ramp_rate_k_per_hr=8.5,
+            heat_lead_hours=0.15,
+            adaptive_comfort_soon_heat=True,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.disabled().to_dict(),
+    },
+    {
+        "name": "v71_plus_deepheat_r115",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=True,
+            deep_heating_setback_k=30.0,
+            heat_ramp_rate_k_per_hr=11.5,
+            heat_lead_hours=0.15,
+            adaptive_comfort_soon_heat=True,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.disabled().to_dict(),
+    },
+    {
+        "name": "v71_full_coolmpc_bal",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=True,
+            deep_heating_setback_k=30.0,
+            heat_ramp_rate_k_per_hr=8.5,
+            heat_lead_hours=0.15,
+            adaptive_comfort_soon_heat=True,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.v71_cooling_only(
+            mpc_blend=0.85,
+            mpc_precool_max_depth_k=2.4,
+        ).to_dict(),
+    },
+    {
+        "name": "v71_full_coolmpc_strong",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=True,
+            deep_heating_setback_k=30.0,
+            heat_ramp_rate_k_per_hr=11.5,
+            heat_lead_hours=0.15,
+            adaptive_comfort_soon_heat=True,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.v71_cooling_only(
+            mpc_blend=0.90,
+            mpc_precool_max_depth_k=2.8,
+        ).to_dict(),
+    },
+    {
+        "name": "v71_full_coolmpc_bal_s115",
+        "use_model": True,
+        "residual_scale": 1.00,
+        "max_delta_k": 0.75,
+        "economic_overrides": {"comfort_margin": 0.05, "vacancy_grace_steps": 6},
+        "v7_options": V7EconOptions.v71_clean(
+            use_aligned_band=True,
+            use_deep_heating_recovery=True,
+            deep_heating_setback_k=30.0,
+            heat_ramp_rate_k_per_hr=8.5,
+            heat_lead_hours=0.15,
+            adaptive_comfort_soon_heat=True,
+            energy_cost_scale=1.15,
+        ).to_dict(),
+        "mpc_options": V7MPCOptions.v71_cooling_only(
+            mpc_blend=0.85,
+            mpc_precool_max_depth_k=2.4,
+            energy_cost_scale=1.15,
+        ).to_dict(),
+    },
+)
+
+# Lean top-4 panel for Holdout10 confirmation (40 eps ~ 2.2h on 4 CPUs):
+# v6 baseline ref + #1 heating-only + #1 cooling-MPC (s=1.00 and s=1.15, 24C warm gate).
+DEFAULT_V71_HOLDOUT_TOP4_SPECS: tuple[dict[str, Any], ...] = (
+    DEFAULT_V71_UNIFIED_EVAL_SPECS[0],  # v6_baseline_ref
+    DEFAULT_V71_UNIFIED_EVAL_SPECS[3],  # v71_plus_deepheat_r85
+    DEFAULT_V71_UNIFIED_EVAL_SPECS[5],  # v71_full_coolmpc_bal (24C warm gate)
+    DEFAULT_V71_UNIFIED_EVAL_SPECS[7],  # v71_full_coolmpc_bal_s115 (24C warm gate)
 )
 
 
@@ -1086,6 +1269,7 @@ def run_v7_mpc_evaluation(
     for spec in specs:
         name = str(spec["name"])
         use_model = bool(spec.get("use_model", True))
+        use_mh = bool(spec.get("use_multi_horizon", True))
         v7_opts = resolve_v7_econ_options(spec.get("v7_options"))
         mpc_opts = resolve_v7_mpc_options(spec.get("mpc_options"))
         econ_ov = dict(spec.get("economic_overrides") or {})
@@ -1105,8 +1289,8 @@ def run_v7_mpc_evaluation(
                     "receipt_path": str(receipt),
                     "model_path": str(resolved_model) if (use_model and resolved_model is not None) else None,
                     "model_sha256": model_sha if (use_model and resolved_model is not None) else None,
-                    "mh_model_path": str(resolved_mh) if resolved_mh is not None else None,
-                    "mh_sha256": mh_sha,
+                    "mh_model_path": str(resolved_mh) if (use_mh and resolved_mh is not None) else None,
+                    "mh_sha256": mh_sha if (use_mh and resolved_mh is not None) else None,
                     "v7_options": v7_opts.to_dict(),
                     "v7_sha256": v7_opts.sha256(),
                     "mpc_options": mpc_opts.to_dict(),
@@ -1226,6 +1410,17 @@ def run_v7_mpc_evaluation(
         writer = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(summaries)
+
+    with (out / "evaluation_results.csv").open("w", newline="", encoding="utf-8") as fh:
+        res_fields = [
+            "policy", "building", "weather", "steps", "seed", "score",
+            "comfort_regret", "energy_cost", "carbon_emission",
+            "fallback_steps", "mpc_replan_calls", "v7_sha256", "mpc_sha256",
+            "model_sha256", "elapsed_s", "cached",
+        ]
+        res_writer = csv.DictWriter(fh, fieldnames=res_fields, extrasaction="ignore")
+        res_writer.writeheader()
+        res_writer.writerows(rows)
 
     report = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),

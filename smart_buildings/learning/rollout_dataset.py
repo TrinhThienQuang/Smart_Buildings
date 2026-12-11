@@ -213,9 +213,12 @@ def load_collection(root, expected_steps=8640, expected_commit=None, expected_po
     manifest_path = root / 'collection_manifest.json'
     if not manifest_path.is_file():
         return _load_direct_collection(root, expected_steps=expected_steps, expected_policy=expected_policy)
-    if expected_policy != 'pid_water':
-        raise ValueError(f'collection_manifest.json only supports pid_water, got {expected_policy!r}')
     manifest = read_json(manifest_path)
+    if expected_policy != 'pid_water':
+        manifest_policy = manifest.get('policy_key') or manifest.get('policy')
+        if manifest.get('purpose') != 'train-starter' and manifest_policy == expected_policy:
+            return _load_direct_collection(root, expected_steps=expected_steps, expected_policy=expected_policy)
+        raise ValueError(f'collection_manifest.json only supports pid_water, got {expected_policy!r}')
     if manifest.get('schema_version') != 1 or manifest.get('purpose') != 'train-starter':
         raise ValueError('Training requires train-starter output, not smoke-only')
     source = read_json(root / 'source_manifest.json')

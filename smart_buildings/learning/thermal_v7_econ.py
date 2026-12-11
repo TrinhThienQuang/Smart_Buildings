@@ -182,6 +182,8 @@ class V7EconOptions:
     energy_cost_scale: float = 1.0
     cooling_cop: float = TRUE_CHILLER_COP
     check_min_oa_recirc: bool = True
+    use_pump_cost_in_m1: bool = False
+    pump_efficiency: float = 0.7
     supply_setpoints_k: tuple[float, ...] = (285.0, 287.5, 290.0, 292.5, 295.0, 298.0, 305.0)
 
     # M2: Joint 2D (setpoint, pressure_cap) search
@@ -210,6 +212,16 @@ class V7EconOptions:
     eod_coast_margin_k: float = 0.0
     eod_relax_k: float = 0.0
 
+    # M9 (V7.1): AlignedBand causal fix for 1-step setpoint sensor lag at schedule boundaries
+    use_aligned_band: bool = False
+
+    # M10 (V7.1): Deep night heating setback + Adaptive Optimum-Start morning heating ramp
+    use_deep_heating_recovery: bool = False
+    deep_heating_setback_k: float = 30.0
+    heat_ramp_rate_k_per_hr: float = 8.5
+    heat_lead_hours: float = 0.15
+    adaptive_comfort_soon_heat: bool = True
+
     def __post_init__(self) -> None:
         if self.energy_cost_scale <= 0.0 or not np.isfinite(self.energy_cost_scale):
             raise ValueError(f"energy_cost_scale must be finite and > 0, got {self.energy_cost_scale}")
@@ -229,17 +241,62 @@ class V7EconOptions:
             raise ValueError("All vacancy grace steps must be >= 1")
         if self.eod_coast_margin_k < 0.0 or self.eod_relax_k < 0.0:
             raise ValueError("eod_coast_margin_k and eod_relax_k must be >= 0")
+        if self.pump_efficiency <= 0.0 or self.pump_efficiency > 1.0:
+            raise ValueError(f"pump_efficiency must be in (0, 1], got {self.pump_efficiency}")
+        if self.deep_heating_setback_k < 0.0 or self.deep_heating_setback_k > 45.0:
+            raise ValueError(f"deep_heating_setback_k must be in [0, 45], got {self.deep_heating_setback_k}")
+        if self.heat_ramp_rate_k_per_hr <= 0.0:
+            raise ValueError(f"heat_ramp_rate_k_per_hr must be > 0, got {self.heat_ramp_rate_k_per_hr}")
+        if self.heat_lead_hours < 0.0 or self.heat_lead_hours > 1.0:
+            raise ValueError(f"heat_lead_hours must be in [0, 1], got {self.heat_lead_hours}")
 
     @classmethod
     def v22_parity(cls) -> "V7EconOptions":
-        """All M1–M6 disabled — guarantees bit-for-bit parity with `VacancyAwareThermalPolicy`."""
+        """All M1–M10 disabled — guarantees bit-for-bit parity with `VacancyAwareThermalPolicy`."""
         return cls(
             use_reward_aligned_cost=False,
+            use_pump_cost_in_m1=False,
             use_2d_pressure_opt=False,
             use_dynamic_boiler=False,
             use_winter_pulse_coast=False,
             use_asymmetric_vacancy=False,
             use_end_of_day_coasting=False,
+            use_aligned_band=False,
+            use_deep_heating_recovery=False,
+        )
+
+    @classmethod
+    def v71_clean(
+        cls,
+        *,
+        use_aligned_band: bool = True,
+        use_deep_heating_recovery: bool = True,
+        deep_heating_setback_k: float = 30.0,
+        heat_ramp_rate_k_per_hr: float = 8.5,
+        heat_lead_hours: float = 0.15,
+        adaptive_comfort_soon_heat: bool = True,
+        energy_cost_scale: float = 1.0,
+        use_pump_cost_in_m1: bool = True,
+    ) -> "V7EconOptions":
+        """Clean V7.1 stack: proven M1+ & M3 + M9 AlignedBand + M10 DeepHeating/OptimumStart.
+
+        Explicitly disables harmful Gen-4A flags (M2 winter cap, M4 winter pulse, M5/M6).
+        """
+        return cls(
+            use_reward_aligned_cost=True,
+            energy_cost_scale=energy_cost_scale,
+            use_pump_cost_in_m1=use_pump_cost_in_m1,
+            use_2d_pressure_opt=False,
+            use_dynamic_boiler=True,
+            use_winter_pulse_coast=False,
+            use_asymmetric_vacancy=False,
+            use_end_of_day_coasting=False,
+            use_aligned_band=use_aligned_band,
+            use_deep_heating_recovery=use_deep_heating_recovery,
+            deep_heating_setback_k=deep_heating_setback_k,
+            heat_ramp_rate_k_per_hr=heat_ramp_rate_k_per_hr,
+            heat_lead_hours=heat_lead_hours,
+            adaptive_comfort_soon_heat=adaptive_comfort_soon_heat,
         )
 
     def to_dict(self) -> dict[str, Any]:
@@ -337,6 +394,9 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
         self._step_saw_occupants_today = False
         self._step_comfort_steps_today = 0
         self._step_any_reheat_demand = False
+        self._prev_comfort_now_aligned: bool | None = None
+        self._zone_comfort_offsets: dict[str, tuple[float, float]] = {}
+        self._zone_eco_offsets: dict[str, tuple[float, float]] = {}
         super().__init__(dict(building_meta_data), action_spec, config=cfg, **opts)
         self._total_zones = max(1, len(self.zones))
         self._setpoints_arr = np.asarray(self.v7.supply_setpoints_k, dtype=np.float64)
@@ -353,6 +413,9 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
         self._step_saw_occupants_today = False
         self._step_comfort_steps_today = 0
         self._step_any_reheat_demand = False
+        self._prev_comfort_now_aligned = None
+        self._zone_comfort_offsets = {}
+        self._zone_eco_offsets = {}
 
     def _decode_clock(self, obs: np.ndarray) -> tuple[int, float, bool]:
         hour_f = float(
@@ -486,13 +549,25 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
                 pred = (free[None, :] + b[None, :] * (coil + g * ts[:, None])) / (1.0 + b[None, :] * g)
                 fan = cand_flow.sum(axis=1) * pressure * (2.0 - recirc) / 0.9
                 cooling = np.maximum(mixed - ts, 0.0) * g.sum(axis=1) / cop
+                pump_w: np.ndarray | float = 0.0
+                if self.v7.use_reward_aligned_cost and self.v7.use_pump_cost_in_m1:
+                    denom_v = np.maximum(125.4 * np.sqrt(20.0) * np.maximum(tw - ts, 0.0), 1e-8)[:, None]
+                    cand_valve = np.clip(coil / denom_v, 0.0, 1.0)
+                    peak_v = cand_valve.max(axis=1)
+                    p_bar = np.where(peak_v > 1e-6, np.maximum(0.001, 20.0 * peak_v ** 2), 0.0)
+                    q_w_m3s = (125.4 * np.sqrt(20.0) / 4186000.0) * cand_valve.sum(axis=1)
+                    pump_w = q_w_m3s * (p_bar * 1.0e5) / float(self.v7.pump_efficiency)
 
                 # Evaluate true reward cost against actual [lower, upper] (with mild pulse incentive if M4 active)
                 if eff_lower is lower:
-                    costs = self._eval_candidate_cost(pred, lower[None, :], upper[None, :], fan + cooling, coil.sum(axis=1))
+                    costs = self._eval_candidate_cost(
+                        pred, lower[None, :], upper[None, :], fan + cooling + pump_w, coil.sum(axis=1)
+                    )
                 else:
                     # True comfort + energy cost; add small bonus for successful charge inside deadband
-                    costs = self._eval_candidate_cost(pred, lower[None, :], upper[None, :], fan + cooling, coil.sum(axis=1))
+                    costs = self._eval_candidate_cost(
+                        pred, lower[None, :], upper[None, :], fan + cooling + pump_w, coil.sum(axis=1)
+                    )
                     # Account for future ventilation saved when charging zones above lower
                     w_dev, w_elec, w_gas = compute_exact_reward_weights(
                         self._step_hour, self._step_is_weekday, self.n_ahu, self._total_zones,
@@ -529,6 +604,60 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
 
     def _zone_sensor_band(self, obs, zone, lo, hi):
         zlo, zhi = super()._zone_sensor_band(obs, zone, lo, hi)
+        vid = zone["vav_id"]
+        c_lo, c_hi = float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1])
+        e_lo, e_hi = float(self.eco_temp_window[0]), float(self.eco_temp_window[1])
+
+        # M9 (V7.1): Causal AlignedBand fix for 1-step setpoint sensor lag at schedule boundaries.
+        # Raw obs & history remain completely untouched; only corrects stale boundary readings.
+        if self.v7.use_aligned_band and not self.observed_vacant and not self.preparing:
+            lo_idx, hi_idx = zone["lo_idx"], zone["hi_idx"]
+            if lo_idx is not None and hi_idx is not None:
+                raw_lo = float(obs[lo_idx])
+                raw_hi = float(obs[hi_idx])
+                if np.isfinite(raw_lo) and np.isfinite(raw_hi) and raw_hi > raw_lo:
+                    if self._step_comfort_now and abs(raw_lo - e_lo) + 1e-6 < abs(raw_lo - c_lo):
+                        off_lo, off_hi = self._zone_comfort_offsets.get(vid, (0.0, 0.0))
+                        zlo = c_lo + off_lo + (self.comfort_margin - 0.25)
+                        zhi = c_hi + off_hi - (self.comfort_margin - 0.25)
+                    elif (
+                        not self._step_comfort_now
+                        and not self._step_comfort_soon
+                        and abs(raw_lo - c_lo) + 1e-6 < abs(raw_lo - e_lo)
+                    ):
+                        off_lo, off_hi = self._zone_eco_offsets.get(vid, (0.0, 0.0))
+                        zlo = e_lo + off_lo - self.setback_k
+                        zhi = e_hi + off_hi + self.cooling_setback_k
+
+        # M10 (V7.1): Deep night heating setback + Adaptive Optimum-Start morning heating ramp.
+        # Only activates after opening_phase has been causally observed from past comfort_soon.
+        if self.v7.use_deep_heating_recovery and self.opening_phase is not None:
+            deep_sb = max(float(self.setback_k), float(self.v7.deep_heating_setback_k))
+            extra_sb = deep_sb - float(self.setback_k)
+            if self.observed_vacant or (
+                not self._step_comfort_now and not self._step_comfort_soon and not self.preparing
+            ):
+                zlo -= extra_sb
+            elif self.preparing and not self.observed_vacant:
+                rem = max(0.0, float(self.remaining_hours))
+                off_lo = self._zone_comfort_offsets.get(vid, (0.0, 0.0))[0] if self.v7.use_aligned_band else 0.0
+                eco_off_lo = self._zone_eco_offsets.get(vid, (0.0, 0.0))[0] if self.v7.use_aligned_band else 0.0
+                eco_floor = e_lo + eco_off_lo - deep_sb
+                # Causal holiday check: within 54 min of opening_phase yet comfort_soon is still 0
+                if rem < 0.90 and not self._step_comfort_soon:
+                    zlo = eco_floor
+                else:
+                    final_lo = c_lo + off_lo + float(self.comfort_margin)
+                    eff_rem = max(0.0, rem - float(self.v7.heat_lead_hours))
+                    ramp_lo = final_lo - float(self.v7.heat_ramp_rate_k_per_hr) * eff_rem
+                    if self.v7.adaptive_comfort_soon_heat:
+                        # Replaces RampedThermalPolicy's premature 60-min hard snap with exact
+                        # zone-temperature-adaptive optimum start (+0.1 added by ThermalLoadPolicy)
+                        zlo = max(eco_floor, ramp_lo - 0.1)
+                    else:
+                        zlo = max(zlo, ramp_lo - 0.1)
+                zlo = min(zlo, zhi - 0.25)
+
         # M6: End-of-day coasting (comfort_now=1, comfort_soon=0, not vacant)
         if (
             self.v7.use_end_of_day_coasting
@@ -550,6 +679,32 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
         self._step_comfort_soon = comfort_soon
         self._step_eod_coasting = bool(comfort_now and not comfort_soon)
         self._step_any_reheat_demand = False
+
+        # M9 (V7.1): Learn steady-state per-zone setpoint offsets on non-transition steps
+        if (
+            self.v7.use_aligned_band
+            and self._prev_comfort_now_aligned is not None
+            and comfort_now == self._prev_comfort_now_aligned
+        ):
+            ref_lo, ref_hi = (
+                (float(self.comfort_temp_window[0]), float(self.comfort_temp_window[1]))
+                if comfort_now
+                else (float(self.eco_temp_window[0]), float(self.eco_temp_window[1]))
+            )
+            target_dict = self._zone_comfort_offsets if comfort_now else self._zone_eco_offsets
+            for zone in self.zones:
+                lo_idx, hi_idx = zone["lo_idx"], zone["hi_idx"]
+                if lo_idx is None or hi_idx is None:
+                    continue
+                raw_lo, raw_hi = float(obs[lo_idx]), float(obs[hi_idx])
+                if (
+                    np.isfinite(raw_lo)
+                    and np.isfinite(raw_hi)
+                    and raw_hi > raw_lo
+                    and abs(raw_lo - ref_lo) <= 3.0
+                    and abs(raw_hi - ref_hi) <= 3.0
+                ):
+                    target_dict[zone["vav_id"]] = (raw_lo - ref_lo, raw_hi - ref_hi)
 
         # M5: Asymmetric causal vacancy state tracking
         saved_grace = self.vacancy_grace_steps
@@ -576,6 +731,7 @@ class EconVacancyThermalPolicy(VacancyAwareThermalPolicy):
             action = super().get_action(obs)
         finally:
             self.vacancy_grace_steps = saved_grace
+            self._prev_comfort_now_aligned = comfort_now
 
         # M3: Dynamic boiler tank setpoint (save overnight/vacant standing dissipation)
         if self.v7.use_dynamic_boiler and self.water_temp_idx is not None:
