@@ -1,0 +1,11 @@
+{
+  "pid": 163815,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/trace_preparation_forecasts.py",
+    "--protocol",
+    "experiments/evidence/v28-preparation-diagnosis-20261210/protocol.json",
+    "--output",
+    "experiments/evidence/v28-preparation-diagnosis-20261210/traced_report.json"
+  ]
+}

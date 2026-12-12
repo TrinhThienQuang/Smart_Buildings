@@ -1,0 +1,43 @@
+{
+  "declared_utc": "2026-12-10T13:51:25.144625+00:00",
+  "scope": "Additional5weather combinations on known building geometries. Frozen rapid filtered blend, original weather forecast, same3h gate. Diagnostic development panel, not hidden buildings or reward.",
+  "start_condition": "Rapid filtered blend passes unchanged train causal3h gate.",
+  "maximum_control_horizon_steps": 36,
+  "gate": {
+    "minimum_mean_rmse_reduction_vs_legacy": {
+      "12": 0.4,
+      "36": 0.5
+    },
+    "maximum_pair_relative_regression": 0.05,
+    "one_step_must_equal_legacy": true,
+    "cold_pair_max_p95_k": {
+      "12": 0.6,
+      "36": 1.1
+    }
+  },
+  "sources": {
+    "scripts/evaluate_rapid_filtered_planning.py": "25b48ac1a629f9ba8a5acdaac74aef06814698a8d210061a3eab63aa72a4f7e5",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f"
+  },
+  "hypothesis": "Filtered mass no longer needs the long transition away from the fast model. Preserve fast h<=2, then use time constant3steps instead of12. Freeze before new additional-weather panel.",
+  "profiles": [
+    "results/v23-additional-reference-20261209/full-building_train_2-atlanta_3",
+    "results/v23-additional-reference-20261208/full-building_train_1-denver_7",
+    "results/v23-additional-reference-20261209/full-building_train_2-fairbanks_2",
+    "results/v23-additional-reference-20261208/full-building_train_4-phoenix_8",
+    "results/v23-additional-reference-20261208/full-building_train_5-singapore_4"
+  ],
+  "additional_panel": [
+    "results/v23-additional-reference-20261209/full-building_train_2-atlanta_3",
+    "results/v23-additional-reference-20261208/full-building_train_1-denver_7",
+    "results/v23-additional-reference-20261209/full-building_train_2-fairbanks_2",
+    "results/v23-additional-reference-20261208/full-building_train_4-phoenix_8",
+    "results/v23-additional-reference-20261208/full-building_train_5-singapore_4"
+  ],
+  "additional_panel_scope": "Known geometries, additional weather combinations, not hidden buildings. Do not inspect for parameter tuning; unchanged forecast gate after train qualification.",
+  "cold_pair": [
+    "building_train_2",
+    "fairbanks_2"
+  ]
+}

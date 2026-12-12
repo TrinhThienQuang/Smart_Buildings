@@ -1,0 +1,15 @@
+{
+  "reference_score": 0.04489411922375573,
+  "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+  "audit_diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9",
+  "floor_forced_ventilation_gas_budget": 0.0007984320951614932,
+  "fraction_of_score": 0.017784781369293526,
+  "occupied_floor_limited_zonecalls": 25164,
+  "ahu_calls_with_floor_limited_rooms": 11007,
+  "floor_calls_at_least294K": 25149,
+  "scope": "Exploratory gross budget on validated unchanged baseline states, no acceptance threshold and not an actual saving/global upper bound. Ignores replacement airflow and thermal repayment. Budget is for a different pulse mechanism from rejected pure free-air purge.",
+  "observational_inputs_only_for_possible_controller": true,
+  "privileged_temperatures_offline_diagnosis_only": true,
+  "actual_reward_gain_proven": false,
+  "public_target_verified": false
+}

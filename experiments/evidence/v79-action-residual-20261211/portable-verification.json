@@ -1,0 +1,265 @@
+{
+  "exact": true,
+  "cases": [
+    {
+      "source": "normal-00.npz",
+      "source_sha256": "1a49170489e90bf851ae5fdbbd2810063e3eef29476f397a479e9d3f32b151b4",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.038065908000135096
+    },
+    {
+      "source": "normal-01.npz",
+      "source_sha256": "dadc9baf94117b9fa01b6bf04233bd8ead4e920b93f67ab4d7b35f690e40dcb8",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.027721653999833507
+    },
+    {
+      "source": "normal-02.npz",
+      "source_sha256": "a173b224e0c3d9d838966a1176a3057e9e38b0719c9f0441b7f69a79ff42d266",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.035587911999755306
+    },
+    {
+      "source": "normal-03.npz",
+      "source_sha256": "c4cfa79a5fbb3aa6a384753b8055392fe7e2869d02fad41c79c664c0e99b8f27",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.0317468409994035
+    },
+    {
+      "source": "normal-04.npz",
+      "source_sha256": "d51743d6debaa6594574f25a1cbf713451247448a56794e3f90055ca7215f226",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.03340134700010822
+    },
+    {
+      "source": "normal-05.npz",
+      "source_sha256": "f510cf1ac62d66f371a825ebb24b0319a7cfdcc55baede1730cdf7ea3fedc454",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.07016410299911513
+    },
+    {
+      "source": "normal-06.npz",
+      "source_sha256": "b52fcc7dd404f793e85f5bd2a345bb50139d03528e2676208a8b8b09520f46c1",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.04878949800149712
+    },
+    {
+      "source": "normal-07.npz",
+      "source_sha256": "dfbc6276ebaf197c7a7d100ca5a9f6893d9db31b1a15825d1f376e2ab85fa6c6",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.06854503500107967
+    },
+    {
+      "source": "normal-08.npz",
+      "source_sha256": "0d7645c888657bc45b2a5195c774580e3bbb6bf084299c1c5522d5e3231a9f5a",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.047985379000238026
+    },
+    {
+      "source": "normal-09.npz",
+      "source_sha256": "9927923a4aac1d986920da866dc8805f6c83c9594ce5f3ee636f9927d9c51bf1",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.043537829998967936
+    },
+    {
+      "source": "normal-10.npz",
+      "source_sha256": "58810085523ffa8b8d74a9dd0cda1c634f41ca8239b6281dfb7b24535543cc1d",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.04621109199979401
+    },
+    {
+      "source": "normal-11.npz",
+      "source_sha256": "14dfc73ce4b1b3729c5c15818186e7c50d51134e578614f4246d0b7bd90cda79",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.04901405400050862
+    },
+    {
+      "source": "normal-12.npz",
+      "source_sha256": "6e819a30c81cf956cb46b1d695516012a287dd5160210b57e5223ef5f6fca758",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.0533285209985479
+    },
+    {
+      "source": "normal-13.npz",
+      "source_sha256": "96e07bae10342cdafb21157ebc890408e7a5ef9d1abdc8a6adce4b5dcb8abdf3",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.043214115999944624
+    },
+    {
+      "source": "normal-14.npz",
+      "source_sha256": "2706982de7275e7dfe8227ad95f461ad88f67447435ea23f0790c726b9c5c100",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.04686150300040026
+    },
+    {
+      "source": "normal-15.npz",
+      "source_sha256": "bbb52d32743133b5e7405cb2ebea1b25242e499959446eca4ff3676d5d6f54d7",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.032888690000618226
+    },
+    {
+      "source": "normal-16.npz",
+      "source_sha256": "b7e640b6dac35148b32a2c26afade5407e8e54557a0b38e6e941399c1c608f5f",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.026397098999950686
+    },
+    {
+      "source": "normal-17.npz",
+      "source_sha256": "3903d46ab6e01d1d2c82542c6f9487f4051feb3e89e913f5e33fcc1edbe5cf23",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.035183300999051426
+    },
+    {
+      "source": "normal-18.npz",
+      "source_sha256": "93ea1bf8dd3faac0a9b92fbab99237a7fa878ff7a24045392cc429aaee004920",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.029029218001596746
+    },
+    {
+      "source": "normal-19.npz",
+      "source_sha256": "24f420a09e96f984d125ee23dbe401afb0ce84380c8c3cbe3a7ede6328baa8b9",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.03003124000133539
+    },
+    {
+      "source": "v35-1140-baseline.npz",
+      "source_sha256": "8eb4b731ab387f10fb1dfe25ec832510c2132a3d169a7e72ee2bd399b314e73c",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02188191899949743
+    },
+    {
+      "source": "v35-1140-excited.npz",
+      "source_sha256": "540fa453cebbd108004e05c2cc7b8b914613af6322b1fec5d1389662d2a380bb",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02252489399870683
+    },
+    {
+      "source": "v35-2292-baseline.npz",
+      "source_sha256": "80875702dd7fd74f25cde24b2853d530bc264d859a30f432aa345deaddb61ecb",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02354983599980187
+    },
+    {
+      "source": "v35-2292-excited.npz",
+      "source_sha256": "f69443032734ba0755bc89b46e09f27b0e69db89bd83c6fb724a1e851a0c361b",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02214678299969819
+    },
+    {
+      "source": "v35-4308-baseline.npz",
+      "source_sha256": "3dbbe1ebd768642419d245f16342653dc10163f0cb95cb94df1385587e4db3e1",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.020092965998628642
+    },
+    {
+      "source": "v35-4308-excited.npz",
+      "source_sha256": "d9bb96fe01975b9b4e6682687b821026c12dfe04a133ff9791fce85e5eef0a23",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.022189011000591563
+    },
+    {
+      "source": "v35-564-baseline.npz",
+      "source_sha256": "4907d2afe41f485300fa6f0d68f6f95eb1c6b13162427f38b088f1ff83fa005e",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02371748499899695
+    },
+    {
+      "source": "v35-564-excited.npz",
+      "source_sha256": "2843ffa2315f184cc99edbf88cf3a95dd659d00532d49b945745c0e47845ccac",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.0209442070008663
+    },
+    {
+      "source": "v35-852-baseline.npz",
+      "source_sha256": "c4431181097ee82f932cd8d07a5ff85bd8005d60ae4cabdbb37cffc6efd25867",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.022246357999392785
+    },
+    {
+      "source": "v35-852-excited.npz",
+      "source_sha256": "dc011a6ebb5d25629345af5dfa12da7ec783164786eebb155b97094a12ed14dc",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.03440121499988891
+    },
+    {
+      "source": "v45-216-baseline.npz",
+      "source_sha256": "642b561261bf8a471660004bb5bf87d856bf43ea5c42e4404822cd417a1beb97",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.027418250998380245
+    },
+    {
+      "source": "v45-216-excited.npz",
+      "source_sha256": "6413ce75575de5acffaaeb7ef742f5e5343dabfd98a7e981063d708488364249",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.023198699998829397
+    },
+    {
+      "source": "v45-468-baseline.npz",
+      "source_sha256": "e81ddafd30487c52e7bf02bc46f2ee17fee036666983855eeef95eb62c5b080e",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.021990705999996862
+    },
+    {
+      "source": "v45-468-excited.npz",
+      "source_sha256": "a64c531fabbfe1ebf140a5c0584e10fe784d37677c5e6991bc8bb88c17063979",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.024765340000158176
+    },
+    {
+      "source": "v45-744-baseline.npz",
+      "source_sha256": "45696dab001d2bc1f130400a4b9ef86681031cd370c0879821ad07fea991e818",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.027038659998652292
+    },
+    {
+      "source": "v45-744-excited.npz",
+      "source_sha256": "e26a98dfb95f54786ae8ef3e6d5a50b0ccf7d9a9cad78cb0917a2cf381558e21",
+      "rows": 1000,
+      "exact": true,
+      "elapsed_s": 0.02394412600006035
+    }
+  ],
+  "nan_probes": 2000,
+  "total_rows": 38000,
+  "trees": 100,
+  "model_sha256": "06bd1fa08fa91eba79e4583376c35255ac901e05d8a573a916c10db28d848a36",
+  "sklearn_model_sha256": "75afdc4bef4610cb4c3055a2852b33474087530551037fef24cc4c4e6b49673f",
+  "runtime_sha256": "380dcb37ebc99524780963d249a7b1fdad9bcb4544e581c62f3c4b0ad602f28f",
+  "exporter_sha256": "5a7a56fb5871ee30b74122d23797889ac7ffe8c926f17529093a4763a6c0b452",
+  "scope": "Numeric prediction parity only. Actual policy and notebook qualification remain pending."
+}

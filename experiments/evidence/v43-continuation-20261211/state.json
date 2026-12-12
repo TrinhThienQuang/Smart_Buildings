@@ -1,0 +1,170 @@
+{
+  "recorded_utc": "2026-12-11T02:47:20.499367+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress: V44 demonstrated missing independent damper inputs and saved milestone 76",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v36_terminal": {
+    "original_single_source_map_reconstruction_failed_rmse_k": 0.2992893278636001,
+    "corrected_two_source_map_reconstruction_rmse_k": 1.6297867767136644e-05,
+    "corrected_max_error_k": 5.284321354581678e-05,
+    "unchanged0_05K_tolerance_passed": true,
+    "coil_uniform_map_and_air_diffuser_map_are_distinct_in_current_physics": true,
+    "source_maps_verified_against_actual_method_all39VAVs": true,
+    "private_geometry_future_forcing_and_shuffle_not_deployable_inputs": true,
+    "independent_metrics_and_sources_verified": true,
+    "not_an_actual_score_improvement": true
+  },
+  "v37_terminal": {
+    "new_observer_only": true,
+    "unit_tests_passed": 4,
+    "disabled8639_predictions_and_theta_exact": true,
+    "recovery_old_end_rmse_k": 0.14244245438510236,
+    "recovery_new_end_rmse_k": 0.16589278521283732,
+    "relative_recovery_rmse_reduction": -0.1646302075386561,
+    "passes_cold_prescreen": false,
+    "independent_source_raw_environment_errors_metrics_gate_verified": true,
+    "input_absolute_correlation_at_least0_98_rooms": 38,
+    "input_correlation_median": -0.9879455062905516,
+    "remaining4train_not_started": true,
+    "control_rollout_not_started": true
+  },
+  "v38_terminal": {
+    "samples": 20,
+    "eligible": 18,
+    "converged_eligible": 17,
+    "algebraic_sampled_headroom_fraction": 0.0004357394649141533,
+    "device_verified_headroom_fraction": 0.00043575111503957277,
+    "passes_fixed5percent_gate": false,
+    "maximum_device_temperature_error_k": 1.2758061416207056e-06,
+    "source_raw_geometry_matrices_commands_device_power_verified": true,
+    "no_actual_new_reward_trajectory_or_notebook": true
+  },
+  "live_workers": [],
+  "free_disk_bytes": 41840111616,
+  "resource_policy": "PYTHONDONTWRITEBYTECODE=1. New official simulation trajectory8GiBguard; current free~40GiB. Existingdata in-memory algebra/replay output<=16MiB uses64MiBreportguard. No cleanup needed this turn.",
+  "diary_through_milestone": 78,
+  "diary_receipt": "experiments/evidence/v45-orthogonal-spatial-20261211/diary_receipt.json",
+  "research_log": "experiments/2026-12-11-v43-research.md",
+  "browser_diary": {
+    "browser": "iab",
+    "browser_id": "2",
+    "tab_id": "1",
+    "handle": "journalV43"
+  },
+  "user_constraints": "No official simulator/reward/notebook22 changes. No Kaggle browser/upload/submission; user does manual Public actions. All trials in Nhật ký Quang. No outside solution code or subagents.",
+  "next_steps": [
+    "Do not tune or deploy V45 using its test origin. It identified modest small-signal room responses at a fixed plant operating point but failed the declared incremental forecast gate.",
+    "Next prioritize a causal intervention with demonstrable weighted loss headroom on ordinary feedback and at least 24h of rebound, before any further spatial predictor development. Preserve the previous 5% screening and final 10% development gates.",
+    "Manual Public score remains unverified for new work."
+  ],
+  "v39_terminal": {
+    "state_cases": 65,
+    "temperature_rmse_k": 1.0826115345800481e-05,
+    "maximum_temperature_error_k": 3.0406700602725323e-05,
+    "water_error_k": 0.0,
+    "state_gate_passed": true,
+    "all8640_audited_reward_components_exact": true,
+    "candidate_reward_total_rmse": 5.215461853419598e-07,
+    "candidate_reward_max_component_error": 6.109476089477539e-06,
+    "reward_gate_passed": true,
+    "all8640_reference_actions_exact_three_observation_variants": true,
+    "retained_input_fields": 129,
+    "unused_input_fields": 223,
+    "no_new_policy_or_public_score": true
+  },
+  "diary_pending_milestones": [],
+  "v40_pause_checkpoint": "experiments/evidence/v40-long-difference-20261211/pause_checkpoint.json",
+  "diary_pending_experiment": null,
+  "v40_terminal": {
+    "both24h_original_gates_passed": true,
+    "baseline_root_actions_obs_rewards_exact": true,
+    "actual_occupancy_exact": true,
+    "preserved_pre_pause_files_unchanged": true,
+    "max_fixed_temperature_k": 1.572676001160289e-05,
+    "max_feedback_temperature_k": 0.00021958898378215963,
+    "max_feedback_mean_loss_error": 1.7591648623915823e-09,
+    "terminal_field_error_max_k": 6.928614394025034e-08,
+    "new_policy_score_gain": false
+  },
+  "v41_terminal": {
+    "known_preparation_room_calls": 9828,
+    "target_differences": 0,
+    "mechanism_coverage_failed": true,
+    "no_policy_created": true
+  },
+  "v42_terminal": {
+    "baseline_shadow_loss": 0.04874234596146544,
+    "candidate_shadow_loss": 0.04890504565860157,
+    "relative_total_reduction": -0.003337953763340673,
+    "comfort_increase": -6.159146626790509e-07,
+    "zone_calls": 1872,
+    "days": [
+      11,
+      12
+    ],
+    "last_activation": 3611,
+    "steps": 4608,
+    "passes_shadow_prescreen": false,
+    "minimum_terminal_mass_delta_k": -0.020851786297384177,
+    "independent_raw_metrics_action_replay_verified": true,
+    "input_scope_all8640disabled_exact_and_unusedfills_exact": true,
+    "no_new_official_reward_or_notebook": true
+  },
+  "v43_terminal": {
+    "candidate_shadow_loss": 0.047076272238873194,
+    "actual_joint_loss": 0.046639045101875984,
+    "relative_reduction_vs_joint": -0.009374701734183422,
+    "relative_reduction_vs_v22": 0.04687856928991985,
+    "weighted_component_delta_vs_joint": {
+      "comfort": -0.0005746264776623433,
+      "energy": 0.00027893911003186786,
+      "carbon": 0.0007329145614575182
+    },
+    "early_zone_calls": 12006,
+    "early_days": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14
+    ],
+    "passes_shadow_prescreen": false,
+    "three_unit_tests_passed": true,
+    "all4608disabled_v32_commands_exact": true,
+    "all4608enabled_unusedfields_bothfills_exact": true,
+    "own4608feedbackcommands_metrics_sources_packages_verified": true,
+    "new_actual_official_rollout_or_public_score": false
+  },
+  "paused_utc": "2026-12-11T02:39:24.626800+00:00",
+  "pause_note": "Historical V43 pause superseded by the resumed goal and V44 rank audit.",
+  "v44_terminal": {
+    "report": "experiments/evidence/v44-spatial-input-rank-20261211/report.json",
+    "passes": false,
+    "next": "Collect matched independent valve and damper excitations. Verify realized source rank before fitting."
+  },
+  "v45_terminal": {
+    "report": "experiments/evidence/v45-orthogonal-spatial-20261211/report.json",
+    "verification": "experiments/evidence/v45-orthogonal-spatial-20261211/verification.json",
+    "fit_rank_passed": true,
+    "forecast_passed": false,
+    "relative_forecast_rmse_reduction": 0.0027720340661987475
+  }
+}

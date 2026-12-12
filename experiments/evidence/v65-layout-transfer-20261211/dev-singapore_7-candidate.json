@@ -1,0 +1,27 @@
+{
+  "label": "dev-singapore_7-candidate",
+  "case": "singapore_7",
+  "pair": [
+    "building_train_8",
+    "singapore_7"
+  ],
+  "steps": 8640,
+  "sha256": "8dc8b143053de022e698ab310184f842e22457edb4f480233928b5c276d40e1f",
+  "config_sha256": "7ac1569a4be2d92a1bbe994766ece7c0de8103edad0d3c931f88dceacf7df3c5",
+  "score": 0.0053706582196133045,
+  "components": [
+    0.00012782896002252168,
+    0.00423956452605578,
+    0.0010032647320608872
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.005467615069000502,
+  "baseline_sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80",
+  "gain": 0.01773293257912567,
+  "component_deltas": [
+    -5.635118517764522e-05,
+    -3.252493706954601e-05,
+    -8.080727967622967e-06
+  ]
+}

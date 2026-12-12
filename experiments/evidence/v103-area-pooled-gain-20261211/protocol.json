@@ -1,0 +1,30 @@
+{
+  "hypothesis": "Use cross-room geometry to regularize noisy actuation sensitivity, rather than correcting only the forecast intercept. Pool median(gain*relative_area)/relative_area with the independently fitted per-room gain, equal weight.",
+  "motivation": "V61 observed14.8% RMS log gain-error reduction, all6geometry wins. It did NOT pass its20%prediction gate and had no reward qualification. This new half-shrink predictive controller is exploratory; the old result remains unchanged.",
+  "consistency": "At each call, restore raw coefficients for the unchanged RLS identification. After identification, save raw coefficients and pool b only for current-state/free-state prediction, inverse allocation and all forecast queues. Actual commands feed every original history. Covariance is untouched.",
+  "scope": "Current/past participant sensors, own commands and public metadata map only. No simulator gain, private material, labels, future weather or building-name lookup in the controller.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016
+    }
+  ],
+  "selection": "Mean relative actual loss gain vs notebook24>=1%, neither case regresses by>1%, comfort-component delta<=0.0003 on either case. A passing result only justifies fresh fullmonth evaluation.",
+  "next": "Require fullmonth weather/layout/seed transfer and a complete measured Kaggle projection before building any replacement notebook.",
+  "controller_sha256": "8c62ed5496e3dcf47f0102311611226502c50f5012c600c3ca44fe69bd599e79",
+  "wrapper_sha256": "ca80c3583eeb30255f22736a713fa5097f57edfd5f62283618e3ee84fe7420b6",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "source_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "submission_modified": false,
+  "public_score": false
+}

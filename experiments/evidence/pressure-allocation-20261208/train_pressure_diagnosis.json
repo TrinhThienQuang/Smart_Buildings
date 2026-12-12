@@ -1,0 +1,70 @@
+{
+  "scope": "Own train5 telemetry only; no external solution code",
+  "rows": [
+    {
+      "profile": "full-building_train_1-fairbanks_1",
+      "occupied_active_ahu_steps": 13073,
+      "pressure_quantiles_pa": [
+        199.99998474121094,
+        199.99998474121094,
+        387.1279541015625,
+        720.4354785156252,
+        805.618896484375
+      ],
+      "fraction_above210pa": 0.24745658991815192,
+      "fraction_above500pa": 0.06639638950508682
+    },
+    {
+      "profile": "full-building_train_1-phoenix_5",
+      "occupied_active_ahu_steps": 13042,
+      "pressure_quantiles_pa": [
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        420.4789324951173,
+        1324.1483154296875
+      ],
+      "fraction_above210pa": 0.039717834687931296,
+      "fraction_above500pa": 0.007360834227879159
+    },
+    {
+      "profile": "full-building_train_2-singapore_1",
+      "occupied_active_ahu_steps": 29286,
+      "pressure_quantiles_pa": [
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        422.5781555175781
+      ],
+      "fraction_above210pa": 0.001024380249948781,
+      "fraction_above500pa": 0.0
+    },
+    {
+      "profile": "full-building_train_4-denver_2",
+      "occupied_active_ahu_steps": 19460,
+      "pressure_quantiles_pa": [
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        255.0300447082519,
+        974.6373291015625
+      ],
+      "fraction_above210pa": 0.018807810894141828,
+      "fraction_above500pa": 0.002209660842754368
+    },
+    {
+      "profile": "full-building_train_5-atlanta_6",
+      "occupied_active_ahu_steps": 26015,
+      "pressure_quantiles_pa": [
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        199.99998474121094,
+        562.4013671875
+      ],
+      "fraction_above210pa": 0.0022294829905823562,
+      "fraction_above500pa": 3.843936190659235e-05
+    }
+  ]
+}

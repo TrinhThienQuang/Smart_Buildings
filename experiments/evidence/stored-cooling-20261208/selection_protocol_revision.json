@@ -1,0 +1,20 @@
+{
+  "scope": "Prospective follow-up selection rule, declared before new development. Does not relabel earlier20%train-gate failures as passed.",
+  "reason": "Train5 is unbalanced across buildings: both extreme climates use building1. Require meaningful non-harm on train, then25%improvement on all10 seen development scenarios before export. Public target remains below0.01 and requires Kaggle verification.",
+  "train_gate": {
+    "minimum_mean_reduction": 0.05,
+    "minimum_wins_fraction": 0.8,
+    "maximum_relative_pair_regression": 0.1,
+    "leave_one_out_delta_negative": true
+  },
+  "export_gate": {
+    "declared_before_development": true,
+    "train_gate_mean_reduction": 0.05,
+    "submission_gate_development_mean_reduction": 0.25,
+    "minimum_development_wins": 8,
+    "maximum_pair_regression": 0.1,
+    "required_steps_per_episode": 8640,
+    "scope": "Local gate only; target Public below0.01 remains unverified until user submission."
+  },
+  "no_external_solution_code": true
+}

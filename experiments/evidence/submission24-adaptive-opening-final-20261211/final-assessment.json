@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "days": 30.0,
+      "notebook23": 0.04208479707793871,
+      "candidate": 0.042018796586509984,
+      "improvement": 0.001568273961414124,
+      "component_deltas": [
+        5.4554046394092317e-05,
+        -4.266285331040315e-05,
+        -7.789165065467675e-05
+      ],
+      "same_initial_and_exogenous_inputs": true,
+      "measured_source_receipt": "experiments/evidence/submission28-adaptive-opening-20261211/screen-adaptive-building_train_1-fairbanks_1.json",
+      "measured_source_sha256": "21c19e1401513e3f61543aefaf1ed1b811ffab314b2102008dd1fa164749beef"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016,
+      "days": 7.0,
+      "notebook23": 0.012197056855444633,
+      "candidate": 0.01219078251285412,
+      "improvement": 0.0005144144743174373,
+      "component_deltas": [
+        -2.044309018499137e-06,
+        -3.5242207111818583e-06,
+        -7.057961146715586e-07
+      ],
+      "same_initial_and_exogenous_inputs": true,
+      "measured_source_receipt": "experiments/evidence/submission27-opening-reserve-20261211/screen-reserve-building_train_1-phoenix_5.json",
+      "measured_source_sha256": "fd88e33dbb03b8a2ecd070b12289fe789cdedb0739a859354801834a049eb59a"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016,
+      "days": 7.0,
+      "notebook23": 0.004339720793694372,
+      "candidate": 0.004332296193795281,
+      "improvement": 0.0017108473683097314,
+      "component_deltas": [
+        -6.7721586771221016e-06,
+        -5.416195938509617e-07,
+        -1.1081420592425062e-07
+      ],
+      "same_initial_and_exogenous_inputs": true,
+      "measured_source_receipt": "experiments/evidence/submission27-opening-reserve-20261211/screen-reserve-building_train_2-singapore_1.json",
+      "measured_source_sha256": "d235a81932dc9de25c71afd88331e6e383d4e51ff8765acbccbbcd87ab043da6"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 4032,
+      "days": 14.0,
+      "notebook23": 0.005053833814339929,
+      "candidate": 0.005001893118574911,
+      "improvement": 0.010277483920749342,
+      "component_deltas": [
+        1.6744877637533814e-06,
+        -1.542984702811931e-05,
+        -3.8185343114563455e-05
+      ],
+      "same_initial_and_exogenous_inputs": true,
+      "measured_source_receipt": "experiments/evidence/submission24-adaptive-opening-final-20261211/screen-combined-building_train_7-atlanta_8.json",
+      "measured_source_sha256": "4b2a1695bc4cdac60c6db34ea65c621f3887203471ddf04309b44d31c9c38d57"
+    }
+  ],
+  "all_cases_improve": true,
+  "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "scope": "Four coarse official physical feedback comparisons on three layouts. A complete month in cold weather, a complete fortnight on another layout, and complete weeks in hot and tropical weather. Component-run scores are reused only after every combined command matches its own actual history. Different horizons are not pooled or converted into a Kaggle score.",
+  "public_score_verified": false,
+  "kaggle_target_below_0095_verified": false
+}

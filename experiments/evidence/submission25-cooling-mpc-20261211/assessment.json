@@ -1,0 +1,10 @@
+{
+  "steps": 2016,
+  "attempts": 185,
+  "choices": 0,
+  "projected_credit": 0.0,
+  "scope": "Same-telemetry feasibility replay only, not physical feedback or a score.",
+  "decision": "Reject unchanged two-step cooling proposal: no command was selected in the seven-day replay; do not launch an expensive feedback run or promote a notebook.",
+  "feedback_run_launched": false,
+  "submission_notebook_created": false
+}

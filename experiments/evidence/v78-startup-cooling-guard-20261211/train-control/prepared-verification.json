@@ -1,0 +1,59 @@
+{
+  "source_bindings_valid": true,
+  "helper_signature_unchanged": true,
+  "gate_cases": [
+    {
+      "check": "all_gates_pass",
+      "passes": true,
+      "gain": 0.060000000000000164,
+      "wins": 5,
+      "worst_loo": -0.06000000000000005
+    },
+    {
+      "check": "mean_gain_too_small",
+      "passes": false,
+      "gain": 0.040000000000000036,
+      "wins": 5,
+      "worst_loo": -0.040000000000000036
+    },
+    {
+      "check": "too_few_wins",
+      "passes": false,
+      "gain": 0.08600000000000008,
+      "wins": 2,
+      "worst_loo": -0.007500000000000007
+    },
+    {
+      "check": "pair_regression",
+      "passes": false,
+      "gain": 0.14979999999999993,
+      "wins": 4,
+      "worst_loo": -0.13724999999999998
+    },
+    {
+      "check": "aligned_regression",
+      "passes": false,
+      "gain": 0.060000000000000164,
+      "wins": 5,
+      "worst_loo": -0.06000000000000005
+    },
+    {
+      "check": "leave_one_out_failure",
+      "passes": false,
+      "gain": 0.05459999999999998,
+      "wins": 4,
+      "worst_loo": 0.009250000000000008
+    }
+  ],
+  "tamper_rejected": true,
+  "prescreen": {
+    "ready": true,
+    "receipt_bindings": 5
+  },
+  "new_physical_steps": 0,
+  "wrapper_sha256": "8cdfe02809f1871eb7f00e33712d7c057ca9a29db329811fed5e0cef13a5239c",
+  "train_protocol_sha256": "8b1be509b06efc6ec0a3db65246542cba26b9a80ae7b6b9f8476fb09d0d2578d",
+  "train_manifest_sha256": "6694bf182badf956dfa5badf00bc39c77e97cfef2ac64bbd4546be6f24cb4e98",
+  "verifier_sha256": "ba1d4b48708e5a3388b4fded00c5d94b6bf80b422fd8fa86da0168f9a8baa4f3",
+  "passes": true
+}

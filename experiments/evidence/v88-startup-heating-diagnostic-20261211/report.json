@@ -1,0 +1,286 @@
+{
+  "scope": "Exploratory official comfort partition only. Future aggregate count is a grader diagnostic, never a policy input. First12 andgrace3 from existing V78, no threshold search. Existing coolingguard remains. Positive loss may need temperature-side diagnosis before a heating trial.",
+  "rows": [
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "score": 0.042054280236423575,
+      "comfort": 0.0009339962896373126,
+      "startup_vacant_arrival_calls": [],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "score": 0.01425497381918393,
+      "comfort": 7.844578918987426e-05,
+      "startup_vacant_arrival_calls": [],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98",
+      "score": 0.004764831156368098,
+      "comfort": 0.00012670997735590597,
+      "startup_vacant_arrival_calls": [],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "source_sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "score": 0.00472149613367155,
+      "comfort": 4.5488097089076974e-05,
+      "startup_vacant_arrival_calls": [],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "source_sha256": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898",
+      "score": 0.004188077704863036,
+      "comfort": 0.00011554761637957532,
+      "startup_vacant_arrival_calls": [],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974",
+      "score": 0.006017846174769922,
+      "comfort": 0.0002747464613743765,
+      "startup_vacant_arrival_calls": [
+        578,
+        5186,
+        6339,
+        6340,
+        6626,
+        6627,
+        8357,
+        8358
+      ],
+      "startup_official_comfort": 0.00023214515790136324,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0385761202861319
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "source_sha256": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+      "score": 0.004290959339703106,
+      "comfort": 4.8033400488217824e-05,
+      "startup_vacant_arrival_calls": [
+        866,
+        5186,
+        6339,
+        6340,
+        6626,
+        6627,
+        8357,
+        8358
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038",
+      "score": 0.007247565414575176,
+      "comfort": 0.0001745439233399616,
+      "startup_vacant_arrival_calls": [
+        578,
+        4898,
+        5475,
+        5476,
+        6338,
+        6339,
+        7493,
+        7494
+      ],
+      "startup_official_comfort": 0.00013764992615001068,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.01899257450966783
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "source_sha256": "7b7d0c3fda826e50ff85e4369e002659a5f4d8368786f9895bdf48a60b4d669a",
+      "score": 0.00560731939724856,
+      "comfort": 7.893996479866575e-05,
+      "startup_vacant_arrival_calls": [
+        578,
+        4898,
+        5475,
+        5476,
+        6338,
+        6339,
+        7493,
+        7494
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "source_sha256": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1",
+      "score": 0.005599971217701068,
+      "comfort": 0.00010236473742539134,
+      "startup_vacant_arrival_calls": [
+        866,
+        5186,
+        6339,
+        6340,
+        6626,
+        6627,
+        8357,
+        8358
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "source_sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae",
+      "score": 0.004016886770455972,
+      "comfort": 3.5906081124221285e-05,
+      "startup_vacant_arrival_calls": [
+        6914
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "source_sha256": "23ff82043199341b8e14865a68daa9d470b2bca5214cf0c51e2a69d8be5fed20",
+      "score": 0.0032118973402593502,
+      "comfort": 7.322727911533791e-05,
+      "startup_vacant_arrival_calls": [
+        7202
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "source_sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+      "score": 0.020086001728107778,
+      "comfort": 0.00012884677765990263,
+      "startup_vacant_arrival_calls": [
+        7202
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "source_sha256": "fc9a487877ffb9e3ed03b1c123e3e31af1c9c57907f782c0a602879ec63fdad6",
+      "score": 0.009433206113583658,
+      "comfort": 2.7361929918894547e-05,
+      "startup_vacant_arrival_calls": [
+        7202
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "source_sha256": "46f3aaa75c23f5b852a7f19a943849be5063a9ae8f58d062b3d20bf3ad1b8955",
+      "score": 0.005368849841276865,
+      "comfort": 0.00011655547241505343,
+      "startup_vacant_arrival_calls": [
+        6914
+      ],
+      "startup_official_comfort": 0.0,
+      "late_vacant_arrival_calls": 0,
+      "late_official_comfort": 0.0,
+      "startup_fraction_of_total_score": 0.0
+    }
+  ],
+  "script_sha256": "3d438082938c5230b814cfb6613bc5559c8e670bfba510f9175b493c7d054cf0"
+}

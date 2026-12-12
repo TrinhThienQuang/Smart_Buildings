@@ -1,0 +1,24 @@
+{
+  "scope": "Exact4608step replay of completed joint cold trajectory; prediction is issued before the delayed target arrives2calls later. Conditioning on pressure selections is descriptive, not causal treatment effect.",
+  "all_actual_actions_exact": true,
+  "rows": {
+    "occupied_pressure_changed": {
+      "room_steps": 14666,
+      "rmse_k": 0.09224690181216769,
+      "mean_bias_pred_minus_actual_k": -0.05973824391133441,
+      "absolute_p95_k": 0.14903876087031165
+    },
+    "occupied_pressure_unchanged": {
+      "room_steps": 39700,
+      "rmse_k": 0.05019204759207106,
+      "mean_bias_pred_minus_actual_k": -0.02444929804604097,
+      "absolute_p95_k": 0.09805913656680901
+    },
+    "off_hours_changed": {
+      "room_steps": 2350,
+      "rmse_k": 0.12214484885822895,
+      "mean_bias_pred_minus_actual_k": -0.02848932008358801,
+      "absolute_p95_k": 0.30503239105046304
+    }
+  }
+}

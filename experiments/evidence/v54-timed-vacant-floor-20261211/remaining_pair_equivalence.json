@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "official": false,
+      "steps_checked": 4608,
+      "first_difference": null,
+      "all_actions_exact": true,
+      "maximum_extra_setback_k": 15.0,
+      "reference_hash": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "official": false,
+      "steps_checked": 4608,
+      "first_difference": null,
+      "all_actions_exact": true,
+      "maximum_extra_setback_k": 15.0,
+      "reference_hash": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "official": false,
+      "steps_checked": 4608,
+      "first_difference": null,
+      "all_actions_exact": true,
+      "maximum_extra_setback_k": 15.0,
+      "reference_hash": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "official": false,
+      "steps_checked": 4608,
+      "first_difference": null,
+      "all_actions_exact": true,
+      "maximum_extra_setback_k": 15.0,
+      "reference_hash": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886"
+    }
+  ]
+}

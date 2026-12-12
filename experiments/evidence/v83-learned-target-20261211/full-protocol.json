@@ -1,0 +1,21 @@
+{
+  "declared_utc": "2026-12-11T07:26:15.455735+00:00",
+  "scope": "Prospective fullmonth extension only if fixed two-pair ten-day screen passes. Unchanged policy/model, no retuning.",
+  "prerequisite": "Recompute original 0.5%pooled gain and <=1%pair regression from source-bound completed raw trajectories.",
+  "steps": 8640,
+  "pairs": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_7",
+      "singapore_6"
+    ]
+  ],
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_regression_vs_v78": 0.01
+  },
+  "verification": "Original2880-step observation/action/reward prefixes must match exactly. Same physical helper and own full action replay. Later qualification still requires full train and robustness/development10 and compatible runtime."
+}

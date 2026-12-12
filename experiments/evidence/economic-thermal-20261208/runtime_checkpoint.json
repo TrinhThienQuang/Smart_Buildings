@@ -1,0 +1,40 @@
+{
+  "status": "All VacancyAware train5+development10 complete; development21.06%improvement,10/10wins. Strict25%gate failed. Explicit candidate notebook generated and source-bound to25920 exact Python3.13 replay steps. No live jobs and no Kaggle upload/submission.",
+  "old_320_supervisor": "SIGTERM after optimistic bound proved20% gate impossible; do not resume/restart",
+  "old_320_full_months": [
+    "fairbanks1",
+    "phoenix5",
+    "singapore1",
+    "denver2"
+  ],
+  "old_320_atlanta": "Interrupted, not a full episode",
+  "live_work": [],
+  "paused_processes": [],
+  "prototypes_completed": [
+    "predictive3/fairbanks3456",
+    "water350/fairbanks3456"
+  ],
+  "prototype_precool_v1": "Cancelled early to retain night heating band; no result claimed",
+  "critical": "Do not edit learning modules or run_economic_thermal.py currently hash-bound by active350 rollouts. Add new modules/runners if new variants needed. Verify live handles before waits/restarts.",
+  "next": "Hand candidate to user for the Kaggle submission they reserved; Public below0.01 remains unverified. Do not call goal complete. Do not silently relabel failed25%gate as passed.",
+  "live_process_snapshot": [],
+  "tool_sessions": {},
+  "research_hypothesis": "StoredCooling causal3h recovery and past24h swing-based storage; full Phoenix0.014408632, Fairbanks0.045573190. CapacityAware is separate experimental code;3 unit tests pass but NOT selected or packaged.",
+  "user_constraint": "No downloading/importing/copying/forking external competition solutions. Vacancy rule derived from own train5 count telemetry and own simulator reward equation. Grace12steps declared before new vacancy development.",
+  "external_reference_cleanup": "Downloaded public notebook was moved to Trash without execution or integration. No cpu_b/ResidualEnsemble/GatedRelease references found in learning/scripts/tests.",
+  "updated_utc": "2026-12-08T09:01:02.584933+00:00",
+  "dispatch_change": {
+    "workers": 6,
+    "scope": "Scheduling only; controller, runner, simulator, seed and selected options unchanged",
+    "old_dispatcher": 261012,
+    "new_session": 64190
+  },
+  "active_evidence": "experiments/evidence/vacancy-thermal-20261208",
+  "active_root": "results/vacancy-thermal-20261208",
+  "runtime_probe": "results/stored-cooling-20261208/runtime_probe.ipynb generated locally only; not uploaded/run/submitted on Kaggle",
+  "disk_failure": "External disk was100% full; no user data removed. Disk later observed23GiB free. Dispatcher restored from own captured source; receipts in vacancy evidence.",
+  "candidate": "notebooks/22_candidate_vacancy_thermal.ipynb",
+  "candidate_sha256": "45d181772a4d184321adbaf8dcffd13fbe6a57a202f0ad15614dffc728e052f9",
+  "pending_external_verification": "Actual Public score after user submits this candidate",
+  "external_verification_blocked_turns": 1
+}

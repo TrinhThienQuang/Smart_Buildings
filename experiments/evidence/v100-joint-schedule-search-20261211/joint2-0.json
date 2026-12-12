@@ -1,0 +1,38 @@
+{
+  "label": "joint2",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 4032,
+  "seed": 42,
+  "score": 0.04962036277562393,
+  "baseline24": 0.04911050329638379,
+  "gain": -0.010381882591654845,
+  "components": [
+    0.001421604778919721,
+    0.013740061562820633,
+    0.034458696488515655
+  ],
+  "component_deltas": [
+    0.00046144778245757077,
+    2.3393690658155e-05,
+    2.5018011480809623e-05
+  ],
+  "raw_sha256": "dd75c79eab8bf50164469c7642ec2e2b640be0f88b3c995060f638ff3e26de27",
+  "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+  "controller_sha256": "d8ebed558d3f07406da681cad488942288e5cd567111b43e14c8db79fe0546ed",
+  "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+  "elapsed_seconds": 401.5293777650004,
+  "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3"
+  },
+  "identical_initial_and_exogenous": true,
+  "scope": "14-day training physical parameter screen; not a Kaggle score or submission qualification.",
+  "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+}

@@ -1,0 +1,28 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "normalized_metadata_exact": true,
+      "controller_constructed": true,
+      "environment_steps": 0,
+      "reference_metadata_sha256": "ea58aad058802ef527c85fec605f64afa4c330abbab5def1217abb6837cf5f3d"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "normalized_metadata_exact": true,
+      "controller_constructed": true,
+      "environment_steps": 0,
+      "reference_metadata_sha256": "86cc0599b74ceaf9384fdf80ea996ef523183511c6fc73ad87eeacbd7e3c1fba"
+    }
+  ],
+  "harness_sha256": "2e9e2f52c6d0b0510e196bd0804b114430e932c034ab4fbd7dee6c1f88805790",
+  "metadata_helper": "same ndarray/npgeneric/set/string JSON normalization as canonical V22 recorder",
+  "physical_rollout_steps": 0
+}

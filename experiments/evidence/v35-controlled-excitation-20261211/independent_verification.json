@@ -1,0 +1,14 @@
+{
+  "verifier_sha256": "4d05ce5988f5ab4c1cf887214b31d41b6a4f814b50710f0d2a09fc8e3cb048a9",
+  "protocol_sha256": "876591b86301dafcda6d30af15872f1a682293382b4f35dee02e4357f74da05a",
+  "all_branch_hashes_sources_reference_rewards_and_exogenous_verified": true,
+  "all_baseline_branches_exact": true,
+  "all4309reference_actions_and_origin_parameters_replayed_exactly": true,
+  "only_declared_first12step_valves_changed": true,
+  "mature_sensor_heat_and_response_reconstructed_exactly": true,
+  "nnls_fit_only_training_origin_kkt_maximum_violation": 1.1907741502906188e-12,
+  "all_test_metrics_and_gate_exact": true,
+  "passes_conditional_response_gate": false,
+  "absolute_forecast_or_controller_qualification": false,
+  "public_target_verified": false
+}

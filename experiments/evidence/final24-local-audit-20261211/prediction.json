@@ -1,0 +1,180 @@
+{
+  "measured_full_month_cases": [
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "local_final24": 0.007116683851092131,
+      "local_v22": 0.007907383596095012,
+      "relative_gain_vs_v22": 0.09999511663925864,
+      "local_v78": 0.007247565414575176,
+      "relative_gain_vs_v78": 0.018058693643500878,
+      "components": [
+        3.9908379369630136e-05,
+        0.0018399022528269094,
+        0.005236873214115029
+      ],
+      "component_deltas": [
+        -0.00014297281215846168,
+        -0.00022505149146228275,
+        -0.00042267544687530495
+      ],
+      "steps": 8640,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "numba": "0.60.0",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "local_final24": 0.009400463806763702,
+      "local_v22": 0.009548394374107419,
+      "relative_gain_vs_v22": 0.015492716528850425,
+      "local_v78": 0.009433206113583658,
+      "relative_gain_vs_v78": 0.0034709627273814547,
+      "components": [
+        1.1135259649420623e-05,
+        0.007640252960852481,
+        0.0017490755793226579
+      ],
+      "component_deltas": [
+        -8.404292614892247e-05,
+        -5.1708902774154355e-05,
+        -1.217874160947402e-05
+      ],
+      "steps": 8640,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "numba": "0.60.0",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      }
+    }
+  ],
+  "anchors": {
+    "public21": 0.01269,
+    "public22": 0.01028,
+    "local21_development10": 0.00962810762440434,
+    "local22_development10": 0.0076005645393838,
+    "historical_log_elasticity": 0.8906804774256551
+  },
+  "proxy_development_panel": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.006017846174769922,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.004290959339703106,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007116683851092131,
+      "kind": "Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.00560731939724856,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.005599971217701068,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004016886770455972,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.0032118973402593502,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.020086001728107778,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009400463806763702,
+      "kind": "Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005368849841276865,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    }
+  ],
+  "proxy_mean": 0.007071687946737845,
+  "direct_kaggle_projection": 0.009564677954613986,
+  "historical_adjusted_projection": 0.009640388617575709,
+  "rough_central_prediction": 0.0096,
+  "informal_plausible_range": [
+    0.0093,
+    0.01
+  ],
+  "method": "Replace two matched full-month V78 development cases with the new final24 measurements. Scale by the known V22 Public score; also attenuate using the V21-to-V22 historical transfer. Central value is the midpoint of these two projections rounded to four decimals.",
+  "limitations": [
+    "Eight proxy rows remain V78, not newly measured final24.",
+    "Historical calibration uses only two displayed Public scores and is approximate.",
+    "Plausible range is judgment, not a statistical confidence interval.",
+    "Known local scenarios cannot establish hidden Kaggle performance.",
+    "Earlier7/14day scores are not mixed into this full-month proxy."
+  ],
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "evidence_sources": {
+    "experiments/evidence/economic-thermal-20261208/public_observation.json": "0cba8ec0aecf757ff8bf8e9500988edbed7106ee14d3df6ff59edf5589bf31fb",
+    "experiments/evidence/vacancy-thermal-20261208/public_observation.json": "9983af28b48cf5e069178dac91433c7ea60e404aa910b2515f1ff03cf47f9db9",
+    "experiments/evidence/thermal-controller/development_report.json": "8672d7f07efea47d058d4a18688d35940867c950c7dc2715459c2d526db7c33a",
+    "experiments/evidence/vacancy-thermal-20261208/development_report.json": "8755e200e79fc8b3b1ecbaa445f5e68101b97f3ac139d80b7a8d851e5ab29555",
+    "experiments/evidence/v78-startup-cooling-guard-20261211/transfer/dev-panel.json": "5ec76833f8b3865acb1e2dfa4f69f3b0be23f19500a137c68ec93faebc58b2c5",
+    "experiments/evidence/final24-local-audit-20261211/building_train_7-fairbanks_7.json": "9f7c6957f0fe52e28a302d8ffa5a2f631ac9cd859f1295984d9b4d7f8f75377e",
+    "experiments/evidence/final24-local-audit-20261211/building_train_8-phoenix_4.json": "5ca511d21d555a6a2445fb8078f324eb51cc4f176ea5d14617c5b8cfb79e9fb2"
+  },
+  "actual_kaggle_score_verified": false
+}

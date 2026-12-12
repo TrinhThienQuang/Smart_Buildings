@@ -1,0 +1,13 @@
+{
+  "notebook": "notebooks/22_candidate_vacancy_thermal.ipynb",
+  "notebook_sha256": "45d181772a4d184321adbaf8dcffd13fbe6a57a202f0ad15614dffc728e052f9",
+  "controller_source_exact_to_tested_runtime": true,
+  "gateway_exact_to_checked_adapter": true,
+  "runtime_report_sha256": "c46ac617f89422a7cc5ece383752099df2f7550cb63d48a9ba19375ebb9ae9a8",
+  "validation": "structural JSON and compiled Python",
+  "python": "3.13.15",
+  "candidate_only": true,
+  "declared25percent_development_gate_passed": false,
+  "public_target_verified": false,
+  "scope": "Final notebook source binding to completed3profile action replay plus official PolicyAgent transport stub; not a Kaggle RPC/container result"
+}

@@ -1,0 +1,43 @@
+{
+  "original_notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "styled_notebook_sha256": "c4cd9bc4d3562c0f15e6347c796bca86f48026bb478e6ea7937962ec12bb7081",
+  "executable_ast_sha256": "f1a9692727b4337d3cae48867dd8b09849446e344ba2a9627e8a984ce6dccb0b",
+  "executable_ast_equal": true,
+  "cell_count": 22,
+  "controller_cells": 9,
+  "changes": [
+    "Vietnamese introduction, section descriptions and clickable contents",
+    "Controller split into sequential cells; model data folded",
+    "Comments and documentation rewritten; two configuration dictionaries wrapped"
+  ],
+  "unchanged": [
+    "Executable statement order",
+    "All function/class/variable names",
+    "Every non-documentation string and numeric constant",
+    "Frozen config, options and recovery model values",
+    "Runtime setup and Kaggle gateway"
+  ],
+  "runtime_effect": "Documentation and presentation only; no __doc__ introspection exists in controller.",
+  "runtime_comparison": [
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "identical_commands": 64,
+      "reset_identical_commands": 8
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "identical_commands": 64,
+      "reset_identical_commands": 8
+    }
+  ],
+  "frozen_values_equal": true,
+  "future_annotations_equal": true,
+  "all_cells_compile": true,
+  "checked_runtime": "Python3.12.14 / NumPy2.0.2"
+}

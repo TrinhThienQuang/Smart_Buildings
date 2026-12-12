@@ -1,0 +1,46 @@
+{
+  "building": "building_train_4",
+  "weather": "denver_2",
+  "steps": 8640,
+  "serialized_actions_matched": 8640,
+  "score": 0.00472149613367155,
+  "uniform_room_slope": 0.0022222222222222222,
+  "stat": {
+    "all": {
+      "room_calls": 466560,
+      "positive_coil_calls": 73471,
+      "below_proxy_marginal_calls": 16,
+      "below_exact_nominal_marginal_calls": 6,
+      "positive_skip_utility_calls": 30,
+      "coil_kwh": 17094.478726799105,
+      "below_proxy_coil_kwh": 9.19264097518056,
+      "below_exact_nominal_coil_kwh": 5.776461307848946,
+      "positive_skip_coil_kwh": 9.195607438615296,
+      "proxy_skip_utility_sum": 2.5690032779038567,
+      "nominal_skip_utility_sum": 1.294649597188322,
+      "positive_skip_comfort_increase_sum": 8.4657256484345,
+      "proxy_skip_nominal_score_credit": 6.60751871888852e-07,
+      "proxy_skip_nominal_fraction_of_score": 0.0001399454438131744,
+      "nominal_skip_score_credit": 3.329860075072845e-07,
+      "nominal_skip_fraction_of_score": 7.052552794284437e-05
+    },
+    "occupied_comfort": {
+      "room_calls": 175554,
+      "positive_coil_calls": 62366,
+      "below_proxy_marginal_calls": 0,
+      "below_exact_nominal_marginal_calls": 0,
+      "positive_skip_utility_calls": 14,
+      "coil_kwh": 13210.245734563343,
+      "below_proxy_coil_kwh": 0.0,
+      "below_exact_nominal_coil_kwh": 0.0,
+      "positive_skip_coil_kwh": 0.0029664634347381226,
+      "proxy_skip_utility_sum": 0.002678723124941168,
+      "nominal_skip_utility_sum": 0.001947790494088368,
+      "positive_skip_comfort_increase_sum": 0.0008810329967445796,
+      "proxy_skip_nominal_score_credit": 6.889719971556502e-10,
+      "proxy_skip_nominal_fraction_of_score": 1.459223893549795e-07,
+      "nominal_skip_score_credit": 5.009749213190247e-10,
+      "nominal_skip_fraction_of_score": 1.0610512158345334e-07
+    }
+  }
+}

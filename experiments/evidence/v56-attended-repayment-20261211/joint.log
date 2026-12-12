@@ -1,0 +1,10 @@
+joint 576
+joint 1152
+joint 1728
+joint 2304
+joint 2880
+joint 3456
+joint 4032
+joint 4608
+joint 5184
+{'arm': 'joint', 'prefix_verified': 4608, 'steps': 5184, 'score': 0.05158151119228843, 'extension_score': 0.09112123991558797, 'components': [0.0014339983214580782, 0.014376565894502355, 0.03577094694362053], 'extension_components': [0.006146157133943574, 0.02457151303211605, 0.0604035697373547], 'v22_score': 0.05333099638796795, 'attended_counts_per_extension_day': [69.0, 67.0], 'raw_sha256': 'c31de3a4ecf8703a55d87090080d0b69c0ea8ac746bea47065b7c606f821d226'}

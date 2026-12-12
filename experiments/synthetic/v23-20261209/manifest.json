@@ -1,0 +1,94 @@
+{
+  "declared_utc": "2026-12-09T07:51:06.024219+00:00",
+  "scope": "Synthetic stress only: known geometry and weather, altered fabric heat capacity. Not hidden buildings or independent competition test. Original files and official simulator/reward unchanged. Controllers receive participant metadata only.",
+  "steps": 2880,
+  "seed": 42,
+  "fixed_before_reviewing_full_month_candidates": true,
+  "selection_use": "Robustness check of unchanged candidate, not parameter tuning on stress results",
+  "cases": [
+    {
+      "name": "fairbanks_1-light",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-light/config.gin",
+      "config_sha256": "0647c0e67d01c0754e03c6fdead5a41f15761cc888fd760c94c6eef6930bf5f9",
+      "material_capacity_multiplier": 0.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      }
+    },
+    {
+      "name": "fairbanks_1-heavy",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-heavy/config.gin",
+      "config_sha256": "3aa6f642608830fe320fa22c863bd0b1b6be658def891ade8ba9277541b90fa8",
+      "material_capacity_multiplier": 1.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      }
+    },
+    {
+      "name": "phoenix_5-light",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-light/config.gin",
+      "config_sha256": "896760978a93be891152baaa3cb5adafc8145555957d4d86ca489926ade144cc",
+      "material_capacity_multiplier": 0.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      }
+    },
+    {
+      "name": "phoenix_5-heavy",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-heavy/config.gin",
+      "config_sha256": "74c946e2ff79933de9ce7671e31bff172e9ded3839e96c2ef868b87a5cf6a385",
+      "material_capacity_multiplier": 1.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "baseline_score": 0.04489411922375573,
+      "persistent": {
+        "active_room_calls": 30391,
+        "mean_component_allocations": [
+          0.00020293987648434104,
+          1.6293920536886255e-07,
+          0.007279462174272569
+        ],
+        "share_of_total_score": 0.16667138412201832
+      },
+      "current": {
+        "active_room_calls": 35957,
+        "mean_component_allocations": [
+          0.00030808279476583625,
+          3.496600682206164e-07,
+          0.009930905138988458
+        ],
+        "share_of_total_score": 0.2280774803218406
+      },
+      "max_power_errors_w": [
+        0.004310223455831874,
+        0.04045745450548566,
+        0.23575626825913787
+      ],
+      "reference_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+    },
+    {
+      "weather": "phoenix_5",
+      "baseline_score": 0.014408632463046498,
+      "persistent": {
+        "active_room_calls": 33353,
+        "mean_component_allocations": [
+          0.0001571475645648161,
+          0.0028052445477996695,
+          0.0
+        ],
+        "share_of_total_score": 0.20559842302606215
+      },
+      "current": {
+        "active_room_calls": 39415,
+        "mean_component_allocations": [
+          0.00019755199283979366,
+          0.0033487358167765984,
+          0.0
+        ],
+        "share_of_total_score": 0.24612244213401085
+      },
+      "max_power_errors_w": [
+        0.0037121725326869637,
+        0.058109704637899995,
+        0.0
+      ],
+      "reference_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f"
+    }
+  ],
+  "pooled_fraction": 0.17612938363282188,
+  "pursue_matched_test": true
+}

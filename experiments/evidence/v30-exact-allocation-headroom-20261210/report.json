@@ -1,0 +1,1033 @@
+{
+  "scope": "Privileged one-step allocation diagnosis on exactly cloned baseline states.\n\nUse true current room temperatures and a no-HVAC counterfactual to estimate\nlocal response, then test inverse allocations in independent simulator copies.\nThis is NOT an implementable policy, reward rollout, global physical bound or\nfull-month score. Alternatives never enter the baseline controller history.\n",
+  "rows": [
+    {
+      "step": 2280,
+      "baseline_loss": 0.02381579950451851,
+      "baseline_component_losses": [
+        -0.0,
+        0.006927642226219177,
+        0.016888156533241272
+      ],
+      "branches": [
+        {
+          "step": 2280,
+          "gain_scale": 0.8,
+          "loss": 0.028403498232364655,
+          "component_losses": [
+            -0.0,
+            0.008239985257387162,
+            0.020163513720035553
+          ],
+          "end_mass_mean_k_delta": 0.0015378072008616073,
+          "trajectory_sha256": "c2ababfe2b488983a18cf43d56ad8ce79e2a19bc62041d94edf161496dfd686f"
+        },
+        {
+          "step": 2280,
+          "gain_scale": 1.0,
+          "loss": 0.023359671235084534,
+          "component_losses": [
+            -0.0,
+            0.006797964870929718,
+            0.016561706364154816
+          ],
+          "end_mass_mean_k_delta": -0.00016918779635943793,
+          "trajectory_sha256": "f6adcda6850ad6b358def3816456b7147de4df643eccbcecefe1b002ddec2f4c"
+        },
+        {
+          "step": 2280,
+          "gain_scale": 1.2,
+          "loss": 0.020092688500881195,
+          "component_losses": [
+            -0.0,
+            0.00586673803627491,
+            0.014225950837135315
+          ],
+          "end_mass_mean_k_delta": -0.0013173722763895057,
+          "trajectory_sha256": "ba7a8cc9ae76574dfd79563e90b2aa4db0864dec03cd0fb4d1bb81bb6cc49e19"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.020092688500881195,
+      "oracle_relative_reduction": 0.15632945696116307,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2286,
+      "baseline_loss": 0.0236581489443779,
+      "baseline_component_losses": [
+        -0.0,
+        0.006882674247026444,
+        0.016775475442409517
+      ],
+      "branches": [
+        {
+          "step": 2286,
+          "gain_scale": 0.8,
+          "loss": 0.028208717703819275,
+          "component_losses": [
+            -0.0,
+            0.008184230327606202,
+            0.020024485886096954
+          ],
+          "end_mass_mean_k_delta": 0.0015308121281805143,
+          "trajectory_sha256": "873a4c86f17ae228a27cdbc4286adac01a7f6a3fd99977ea94e4ed009e92d8aa"
+        },
+        {
+          "step": 2286,
+          "gain_scale": 1.0,
+          "loss": 0.023202501237392426,
+          "component_losses": [
+            -0.0,
+            0.006753166019916535,
+            0.01644933521747589
+          ],
+          "end_mass_mean_k_delta": -0.00016965641560773292,
+          "trajectory_sha256": "77c395e3c937a2b8def6274491404483b69b2008896d7e29d5867d241fae7a63"
+        },
+        {
+          "step": 2286,
+          "gain_scale": 1.2,
+          "loss": 0.019966932013630867,
+          "component_losses": [
+            -0.0,
+            0.005831023678183556,
+            0.014135907590389253
+          ],
+          "end_mass_mean_k_delta": -0.001310177822517744,
+          "trajectory_sha256": "7643207af0bb0a3da4ca1671a2a31f1f1290d3b8ba5f2b836221ff1ca52d9864"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.019966932013630867,
+      "oracle_relative_reduction": 0.1560230658546179,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2292,
+      "baseline_loss": 0.5330111384391785,
+      "baseline_component_losses": [
+        -0.0,
+        0.15970427989959718,
+        0.37330687046051025
+      ],
+      "branches": [
+        {
+          "step": 2292,
+          "gain_scale": 0.8,
+          "loss": 0.5330129265785217,
+          "component_losses": [
+            -0.0,
+            0.15970569849014282,
+            0.37330720424652103
+          ],
+          "end_mass_mean_k_delta": -2.904912548729044e-06,
+          "trajectory_sha256": "a8497aae64a0cc6d1fc767de336f591127e50181f2b3985cf18793ec969cf385"
+        },
+        {
+          "step": 2292,
+          "gain_scale": 1.0,
+          "loss": 0.5330129265785217,
+          "component_losses": [
+            -0.0,
+            0.15970569849014282,
+            0.37330720424652103
+          ],
+          "end_mass_mean_k_delta": -2.904912548729044e-06,
+          "trajectory_sha256": "a8497aae64a0cc6d1fc767de336f591127e50181f2b3985cf18793ec969cf385"
+        },
+        {
+          "step": 2292,
+          "gain_scale": 1.2,
+          "loss": 0.5330129265785217,
+          "component_losses": [
+            -0.0,
+            0.15970569849014282,
+            0.37330720424652103
+          ],
+          "end_mass_mean_k_delta": -2.904912548729044e-06,
+          "trajectory_sha256": "a8497aae64a0cc6d1fc767de336f591127e50181f2b3985cf18793ec969cf385"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.5330111384391785,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2298,
+      "baseline_loss": 0.46590566635131836,
+      "baseline_component_losses": [
+        -0.0,
+        0.1455220937728882,
+        0.3203835725784302
+      ],
+      "branches": [
+        {
+          "step": 2298,
+          "gain_scale": 0.8,
+          "loss": 0.4689315855503082,
+          "component_losses": [
+            -0.0,
+            0.1465158462524414,
+            0.32241573333740237
+          ],
+          "end_mass_mean_k_delta": 0.00023790933624923127,
+          "trajectory_sha256": "51b624d88dddd5cc39c683fc0e4f608927a82543333dc2e953377ca0a34fa80b"
+        },
+        {
+          "step": 2298,
+          "gain_scale": 1.0,
+          "loss": 0.46550431847572327,
+          "component_losses": [
+            -0.0,
+            0.14543232917785645,
+            0.3200719833374024
+          ],
+          "end_mass_mean_k_delta": -0.00010817319270017833,
+          "trajectory_sha256": "996eee1659b5b3578e4db7de6756575c6e53c4dbff68f6446ff083e06c135ef5"
+        },
+        {
+          "step": 2298,
+          "gain_scale": 1.2,
+          "loss": 0.4497409760951996,
+          "component_losses": [
+            -0.0,
+            0.14045579433441163,
+            0.30928518772125246
+          ],
+          "end_mass_mean_k_delta": -0.0019413276278896774,
+          "trajectory_sha256": "166fa43bd60d8b4273afa584003325fe0048ba1ef32335be7e1841c1a1c5149b"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.4497409760951996,
+      "oracle_relative_reduction": 0.03469519995906145,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2304,
+      "baseline_loss": 0.44190874695777893,
+      "baseline_component_losses": [
+        -0.0,
+        0.13313045501708984,
+        0.3087782859802246
+      ],
+      "branches": [
+        {
+          "step": 2304,
+          "gain_scale": 0.8,
+          "loss": 0.4526495933532715,
+          "component_losses": [
+            -0.0,
+            0.1364418625831604,
+            0.3162077426910401
+          ],
+          "end_mass_mean_k_delta": 0.0010754047211776196,
+          "trajectory_sha256": "e52891e1c9c34abb0c899e5f6b9f915b88e269d3f9409b10e97ff59e132748ab"
+        },
+        {
+          "step": 2304,
+          "gain_scale": 1.0,
+          "loss": 0.4310927987098694,
+          "component_losses": [
+            -0.0,
+            0.12987849712371827,
+            0.3012142896652222
+          ],
+          "end_mass_mean_k_delta": -0.001359524809515733,
+          "trajectory_sha256": "378fcc69158a79b8d18ffb1b6422bc04a321c38d4ca9db1fc90e9a4097e2d494"
+        },
+        {
+          "step": 2304,
+          "gain_scale": 1.2,
+          "loss": 0.5045323967933655,
+          "component_losses": [
+            0.10151733756065369,
+            0.12134320735931398,
+            0.2816718339920044
+          ],
+          "end_mass_mean_k_delta": -0.005035175017724214,
+          "trajectory_sha256": "7fe64e79002aeee113b25f1eb7bbf2726be22d48eb2bca0129364db7b271c56f"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.4310927987098694,
+      "oracle_relative_reduction": 0.024475524239720325,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2310,
+      "baseline_loss": 0.48641282320022583,
+      "baseline_component_losses": [
+        0.07902465462684631,
+        0.12335960865020752,
+        0.2840285301208496
+      ],
+      "branches": [
+        {
+          "step": 2310,
+          "gain_scale": 0.8,
+          "loss": 0.5113106966018677,
+          "component_losses": [
+            0.07865535020828247,
+            0.131102454662323,
+            0.30155291557312014
+          ],
+          "end_mass_mean_k_delta": 0.002981751144034206,
+          "trajectory_sha256": "50a7b102dde77e009236b56e2e97347420596cb88313f83650bb854bb8ebf7d1"
+        },
+        {
+          "step": 2310,
+          "gain_scale": 1.0,
+          "loss": 0.47665807604789734,
+          "component_losses": [
+            0.07932072579860687,
+            0.12033452987670899,
+            0.27700281143188477
+          ],
+          "end_mass_mean_k_delta": -0.0013972097189594024,
+          "trajectory_sha256": "9d76d6b79646034243228b8d40f8482a3f9f7e85fe40c4f53499c1d674f023c9"
+        },
+        {
+          "step": 2310,
+          "gain_scale": 1.2,
+          "loss": 0.5007480978965759,
+          "component_losses": [
+            0.1364256888628006,
+            0.11027317047119141,
+            0.25404927730560306
+          ],
+          "end_mass_mean_k_delta": -0.005934622433755976,
+          "trajectory_sha256": "73d90f6d8988e188f405664040ac9e0d27b09768927bcd7183a2e684aa47184c"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.48641282320022583,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2316,
+      "baseline_loss": 0.4350075423717499,
+      "baseline_component_losses": [
+        0.05803110301494598,
+        0.1150141477584839,
+        0.26196229457855225
+      ],
+      "branches": [
+        {
+          "step": 2316,
+          "gain_scale": 0.8,
+          "loss": 0.464850515127182,
+          "component_losses": [
+            0.05766225457191467,
+            0.12431106567382813,
+            0.28287720680236816
+          ],
+          "end_mass_mean_k_delta": 0.003700062657799208,
+          "trajectory_sha256": "e51481659d236a1c6c14394d5f65833dd28ed627610405e47b358e5adcb6e045"
+        },
+        {
+          "step": 2316,
+          "gain_scale": 1.0,
+          "loss": 0.42552489042282104,
+          "component_losses": [
+            0.05832656174898147,
+            0.11205152273178101,
+            0.25514678955078124
+          ],
+          "end_mass_mean_k_delta": -0.0014226178033140968,
+          "trajectory_sha256": "38a3fc932edfc5cf473dd7ffd53dde74f05bb20e5603f7e93135f6fa1896935f"
+        },
+        {
+          "step": 2316,
+          "gain_scale": 1.2,
+          "loss": 0.44297221302986145,
+          "component_losses": [
+            0.11641655266284942,
+            0.09960174560546875,
+            0.22695393562316896
+          ],
+          "end_mass_mean_k_delta": -0.007263769987048363,
+          "trajectory_sha256": "82d785b19c47ed4cf899c02eec6ca97ed03b65ec19cacb425e61960f8372332c"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.4350075423717499,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2322,
+      "baseline_loss": 0.3798210918903351,
+      "baseline_component_losses": [
+        0.033188476413488384,
+        0.10596283674240113,
+        0.2406697750091553
+      ],
+      "branches": [
+        {
+          "step": 2322,
+          "gain_scale": 0.8,
+          "loss": 0.41593924164772034,
+          "component_losses": [
+            0.03292999193072319,
+            0.11714998483657837,
+            0.2658592700958252
+          ],
+          "end_mass_mean_k_delta": 0.004673691171376504,
+          "trajectory_sha256": "cbe394426953b7f45f6c094ea1e34820b2306f18039449f162ca2e193dce36c2"
+        },
+        {
+          "step": 2322,
+          "gain_scale": 1.0,
+          "loss": 0.36776304244995117,
+          "component_losses": [
+            0.033344218879938124,
+            0.10224773883819581,
+            0.2321710824966431
+          ],
+          "end_mass_mean_k_delta": -0.0018192629799500537,
+          "trajectory_sha256": "d95b62bc94d0317cb21bce0aeb0007f4769b5e001cedafb627bc27d530cdd4f2"
+        },
+        {
+          "step": 2322,
+          "gain_scale": 1.2,
+          "loss": 0.3792935311794281,
+          "component_losses": [
+            0.09014831185340881,
+            0.08800920844078064,
+            0.20113599300384521
+          ],
+          "end_mass_mean_k_delta": -0.008483887546788083,
+          "trajectory_sha256": "238f2b685f0cb884f889fcb81c03e83425da624d03f3563cc3d1e0eeb2dfe607"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.3798210918903351,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2328,
+      "baseline_loss": 0.342974990606308,
+      "baseline_component_losses": [
+        0.030400308966636657,
+        0.09612733721733094,
+        0.2164473533630371
+      ],
+      "branches": [
+        {
+          "step": 2328,
+          "gain_scale": 0.8,
+          "loss": 0.38655030727386475,
+          "component_losses": [
+            0.030214519053697583,
+            0.10968717336654664,
+            0.24664859771728517
+          ],
+          "end_mass_mean_k_delta": 0.005914408596026988,
+          "trajectory_sha256": "06fce925e5eaabe3f21859d17672eeb69d4092425ed6c7afb8523a9632ba350d"
+        },
+        {
+          "step": 2328,
+          "gain_scale": 1.0,
+          "loss": 0.33115866780281067,
+          "component_losses": [
+            0.03049674555659294,
+            0.09230928421020508,
+            0.2083526372909546
+          ],
+          "end_mass_mean_k_delta": -0.0018017739501487995,
+          "trajectory_sha256": "ebaccff63cf0274f8731419874092fc08c58bf7f2d8e50e2cdf716ea86a42d18"
+        },
+        {
+          "step": 2328,
+          "gain_scale": 1.2,
+          "loss": 0.33601114153862,
+          "component_losses": [
+            0.0796210080385208,
+            0.07762367129325867,
+            0.17876645326614382
+          ],
+          "end_mass_mean_k_delta": -0.008301769079309906,
+          "trajectory_sha256": "adc977446bf51c907783d4ebe4f55832762e5d34e8332b240cfb920867418529"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.342974990606308,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2334,
+      "baseline_loss": 0.31341540813446045,
+      "baseline_component_losses": [
+        0.029535917937755583,
+        0.08672666549682617,
+        0.19715282917022706
+      ],
+      "branches": [
+        {
+          "step": 2334,
+          "gain_scale": 0.8,
+          "loss": 0.3587169051170349,
+          "component_losses": [
+            0.029399773478507994,
+            0.10133630037307739,
+            0.2279808521270752
+          ],
+          "end_mass_mean_k_delta": 0.006148721947511149,
+          "trajectory_sha256": "78176cbf8a0452da329c57ab1e69849d2aec0a9589de4c90bb4de9381d811188"
+        },
+        {
+          "step": 2334,
+          "gain_scale": 1.0,
+          "loss": 0.30228856205940247,
+          "component_losses": [
+            0.029601332545280454,
+            0.0829487144947052,
+            0.1897385358810425
+          ],
+          "end_mass_mean_k_delta": -0.0016631759770575627,
+          "trajectory_sha256": "1bc7eaa87b8205f2d378e6b94227b18f4470793988aed030134abd5b232379dd"
+        },
+        {
+          "step": 2334,
+          "gain_scale": 1.2,
+          "loss": 0.30442726612091064,
+          "component_losses": [
+            0.07388003915548325,
+            0.0688516616821289,
+            0.1616955637931824
+          ],
+          "end_mass_mean_k_delta": -0.007935741555684217,
+          "trajectory_sha256": "e05ede03c661cf9481fdd3e1fa594dfa340152fd64865f3918e47e57ca35f559"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.31341540813446045,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2568,
+      "baseline_loss": 0.00019181089010089636,
+      "baseline_component_losses": [
+        -0.0,
+        5.408803699538112e-05,
+        0.00013772285310551525
+      ],
+      "branches": [
+        {
+          "step": 2568,
+          "gain_scale": 0.8,
+          "loss": 0.00019181089010089636,
+          "component_losses": [
+            -0.0,
+            5.408803699538112e-05,
+            0.00013772285310551525
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "b6ff03837d7bfa6cf1daa601c255617cd153434b7c0a622eec958b4ead4bf2c1"
+        },
+        {
+          "step": 2568,
+          "gain_scale": 1.0,
+          "loss": 0.00019181089010089636,
+          "component_losses": [
+            -0.0,
+            5.408803699538112e-05,
+            0.00013772285310551525
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "b6ff03837d7bfa6cf1daa601c255617cd153434b7c0a622eec958b4ead4bf2c1"
+        },
+        {
+          "step": 2568,
+          "gain_scale": 1.2,
+          "loss": 0.00019181089010089636,
+          "component_losses": [
+            -0.0,
+            5.408803699538112e-05,
+            0.00013772285310551525
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "b6ff03837d7bfa6cf1daa601c255617cd153434b7c0a622eec958b4ead4bf2c1"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.00019181089010089636,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2574,
+      "baseline_loss": 0.00019029356190003455,
+      "baseline_component_losses": [
+        -0.0,
+        5.3660169942304496e-05,
+        0.00013663339195773007
+      ],
+      "branches": [
+        {
+          "step": 2574,
+          "gain_scale": 0.8,
+          "loss": 0.00019029356190003455,
+          "component_losses": [
+            -0.0,
+            5.3660169942304496e-05,
+            0.00013663339195773007
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "4cd8411b42e391f3690d068544edccff586ab3f4bd80823f122ac2d89ebe3f78"
+        },
+        {
+          "step": 2574,
+          "gain_scale": 1.0,
+          "loss": 0.00019029356190003455,
+          "component_losses": [
+            -0.0,
+            5.3660169942304496e-05,
+            0.00013663339195773007
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "4cd8411b42e391f3690d068544edccff586ab3f4bd80823f122ac2d89ebe3f78"
+        },
+        {
+          "step": 2574,
+          "gain_scale": 1.2,
+          "loss": 0.00019029356190003455,
+          "component_losses": [
+            -0.0,
+            5.3660169942304496e-05,
+            0.00013663339195773007
+          ],
+          "end_mass_mean_k_delta": 0.0,
+          "trajectory_sha256": "4cd8411b42e391f3690d068544edccff586ab3f4bd80823f122ac2d89ebe3f78"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.00019029356190003455,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2580,
+      "baseline_loss": 0.4471031427383423,
+      "baseline_component_losses": [
+        -0.0,
+        0.13596292734146118,
+        0.31114020347595217
+      ],
+      "branches": [
+        {
+          "step": 2580,
+          "gain_scale": 0.8,
+          "loss": 0.45790737867355347,
+          "component_losses": [
+            -0.0,
+            0.1392759084701538,
+            0.31863145828247075
+          ],
+          "end_mass_mean_k_delta": 0.0012233806971266858,
+          "trajectory_sha256": "e52144e5c3ab156c4f170359db11956931eb4c92875c898fdd6a76ba182e6adf"
+        },
+        {
+          "step": 2580,
+          "gain_scale": 1.0,
+          "loss": 0.4467940628528595,
+          "component_losses": [
+            -0.0,
+            0.13585857152938843,
+            0.31093549728393555
+          ],
+          "end_mass_mean_k_delta": -9.650718322973262e-05,
+          "trajectory_sha256": "8153fd03d77d3be71cc2e76197d2ccca61267c69a135ddff0820dc6e6cd64eba"
+        },
+        {
+          "step": 2580,
+          "gain_scale": 1.2,
+          "loss": 0.4339238703250885,
+          "component_losses": [
+            -0.0,
+            0.13190990686416626,
+            0.30201396942138675
+          ],
+          "end_mass_mean_k_delta": -0.001646288373592597,
+          "trajectory_sha256": "6d481347280907c7e0019e7864360a8f067cfbd8e7c4c5399351f8d622ecb4b9"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.4339238703250885,
+      "oracle_relative_reduction": 0.029477029243265007,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2586,
+      "baseline_loss": 0.2453434318304062,
+      "baseline_component_losses": [
+        -0.0,
+        0.07590569853782654,
+        0.16943773031234743
+      ],
+      "branches": [
+        {
+          "step": 2586,
+          "gain_scale": 0.8,
+          "loss": 0.28410863876342773,
+          "component_losses": [
+            -0.0,
+            0.08850488066673279,
+            0.19560376405715943
+          ],
+          "end_mass_mean_k_delta": 0.004836256369287639,
+          "trajectory_sha256": "730dcfc4c1539c922ab02b2611abfbbb56b7fd125c4ea2338c204187072476e3"
+        },
+        {
+          "step": 2586,
+          "gain_scale": 1.0,
+          "loss": 0.23733775317668915,
+          "component_losses": [
+            -0.0,
+            0.07332305908203125,
+            0.1640146851539612
+          ],
+          "end_mass_mean_k_delta": -0.0011114246390206972,
+          "trajectory_sha256": "0fc9d69ba31bddce776c9e67537c9c12c160aa4d726b283d94256736d1e99b79"
+        },
+        {
+          "step": 2586,
+          "gain_scale": 1.2,
+          "loss": 0.20202258229255676,
+          "component_losses": [
+            -0.0,
+            0.0616089940071106,
+            0.1404135823249817
+          ],
+          "end_mass_mean_k_delta": -0.00585689300140757,
+          "trajectory_sha256": "dd2c38045431cb4ad55b3dfc3052a500384d482e9327d3727b6d3255bebef28f"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.20202258229255676,
+      "oracle_relative_reduction": 0.1765722816162244,
+      "valid_effective_gain_zones": 38,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2592,
+      "baseline_loss": 0.22737479209899902,
+      "baseline_component_losses": [
+        0.005860290303826332,
+        0.06528987884521485,
+        0.15622462034225465
+      ],
+      "branches": [
+        {
+          "step": 2592,
+          "gain_scale": 0.8,
+          "loss": 0.2588397264480591,
+          "component_losses": [
+            0.08664184212684631,
+            0.051144886016845706,
+            0.12105300426483155
+          ],
+          "end_mass_mean_k_delta": -0.010301019913754317,
+          "trajectory_sha256": "7d2bee3ad1fc0e22d0967c6c74b2b7657cf40ea5335f8548b3e7a0f6770ff9a5"
+        },
+        {
+          "step": 2592,
+          "gain_scale": 1.0,
+          "loss": 0.19763560593128204,
+          "component_losses": [
+            0.005971069447696209,
+            0.056138730049133306,
+            0.1355258107185364
+          ],
+          "end_mass_mean_k_delta": -0.00475412605527481,
+          "trajectory_sha256": "e35dd28ffa7f59c1087f69f9bc68d710eb7a2039cc72a78256d49adb0a7289e3"
+        },
+        {
+          "step": 2592,
+          "gain_scale": 1.2,
+          "loss": 0.20846542716026306,
+          "component_losses": [
+            0.04878936856985092,
+            0.046009561419487005,
+            0.11366648674011232
+          ],
+          "end_mass_mean_k_delta": -0.00922803141526174,
+          "trajectory_sha256": "972029973b96cbd368c307845643bbd45a78e4021e26e30a9807671b04c427a7"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.22737479209899902,
+      "oracle_relative_reduction": 0.0,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2598,
+      "baseline_loss": 0.1789296269416809,
+      "baseline_component_losses": [
+        -0.0,
+        0.05184709429740906,
+        0.12708253860473634
+      ],
+      "branches": [
+        {
+          "step": 2598,
+          "gain_scale": 0.8,
+          "loss": 0.19369292259216309,
+          "component_losses": [
+            0.035320763289928434,
+            0.04678892493247986,
+            0.11158323287963867
+          ],
+          "end_mass_mean_k_delta": -0.005453206502579633,
+          "trajectory_sha256": "5a22033984d6e9b06d798cb59bd1c4acf127efed6861bcbece7908582c97fa7c"
+        },
+        {
+          "step": 2598,
+          "gain_scale": 1.0,
+          "loss": 0.1730014830827713,
+          "component_losses": [
+            -0.0,
+            0.04993090927600861,
+            0.1230705738067627
+          ],
+          "end_mass_mean_k_delta": -0.0008067236294664326,
+          "trajectory_sha256": "8020043e69a557e2a95d922f4af02184805400bfd602e256909a9ee10ae5d2f5"
+        },
+        {
+          "step": 2598,
+          "gain_scale": 1.2,
+          "loss": 0.1700480729341507,
+          "component_losses": [
+            0.02748948410153389,
+            0.04026650488376618,
+            0.1022920846939087
+          ],
+          "end_mass_mean_k_delta": -0.005034101306023331,
+          "trajectory_sha256": "d795de520d97e4ba4aaa3c014d1291295464c65e88df59fc06ad6c3375fd31bb"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.1730014830827713,
+      "oracle_relative_reduction": 0.03313114748091317,
+      "valid_effective_gain_zones": 37,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2604,
+      "baseline_loss": 0.1641351282596588,
+      "baseline_component_losses": [
+        -0.0,
+        0.04733962118625641,
+        0.11679551601409913
+      ],
+      "branches": [
+        {
+          "step": 2604,
+          "gain_scale": 0.8,
+          "loss": 0.2154833972454071,
+          "component_losses": [
+            0.0693476065993309,
+            0.04306421875953675,
+            0.10307155847549439
+          ],
+          "end_mass_mean_k_delta": -0.004893629129469446,
+          "trajectory_sha256": "a76292bf19689f65a85be325dd56998539252873bab76b042cb2fadbf55e05db"
+        },
+        {
+          "step": 2604,
+          "gain_scale": 1.0,
+          "loss": 0.15910060703754425,
+          "component_losses": [
+            -0.0,
+            0.04572209119796753,
+            0.11337851285934449
+          ],
+          "end_mass_mean_k_delta": -0.000694592363117863,
+          "trajectory_sha256": "7b80cfa17f47497425de6d25ccc2e3fb5180d6686ad3e085ade8ef5e6463531d"
+        },
+        {
+          "step": 2604,
+          "gain_scale": 1.2,
+          "loss": 0.15693414211273193,
+          "component_losses": [
+            0.02563154250383377,
+            0.03705057799816132,
+            0.09425202012062073
+          ],
+          "end_mass_mean_k_delta": -0.004615320701930159,
+          "trajectory_sha256": "ccdb26ee9493c4462c1532da128b49c7c238e7746580514a4619a6be5991e1c7"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.15910060703754425,
+      "oracle_relative_reduction": 0.030673027008271125,
+      "valid_effective_gain_zones": 38,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2610,
+      "baseline_loss": 0.15122583508491516,
+      "baseline_component_losses": [
+        -0.0,
+        0.0432799756526947,
+        0.10794585943222046
+      ],
+      "branches": [
+        {
+          "step": 2610,
+          "gain_scale": 0.8,
+          "loss": 0.18956540524959564,
+          "component_losses": [
+            0.054654349386692044,
+            0.039428609609603885,
+            0.09548243880271912
+          ],
+          "end_mass_mean_k_delta": -0.004476018904483681,
+          "trajectory_sha256": "8891adcaff4b3208dc3b3539887d94ee94d83478daf6483dcd7db43849bcbc98"
+        },
+        {
+          "step": 2610,
+          "gain_scale": 1.0,
+          "loss": 0.1470901221036911,
+          "component_losses": [
+            -0.0,
+            0.041997584700584414,
+            0.1050925374031067
+          ],
+          "end_mass_mean_k_delta": -0.0006282500889938092,
+          "trajectory_sha256": "c2c75833c15ba4f78a0fd32c09c98f87ab409e03a9324e3768a68f48cc27f909"
+        },
+        {
+          "step": 2610,
+          "gain_scale": 1.2,
+          "loss": 0.14470958709716797,
+          "component_losses": [
+            0.02319122403860092,
+            0.03413052260875702,
+            0.08738784193992616
+          ],
+          "end_mass_mean_k_delta": -0.004279499384040264,
+          "trajectory_sha256": "a9ae9d60d6d081fe7f50f80df6611b3582459d9fd9207697634205e67c378a8f"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.1470901221036911,
+      "oracle_relative_reduction": 0.027347926225051444,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2616,
+      "baseline_loss": 0.13948644697666168,
+      "baseline_component_losses": [
+        -0.0,
+        0.039915192127227786,
+        0.09957125782966614
+      ],
+      "branches": [
+        {
+          "step": 2616,
+          "gain_scale": 0.8,
+          "loss": 0.18166619539260864,
+          "component_losses": [
+            0.05658604502677917,
+            0.03651158213615418,
+            0.08856856822967529
+          ],
+          "end_mass_mean_k_delta": -0.004007147077686568,
+          "trajectory_sha256": "e4c0ea2d13008d324c1b9c9bc10a78cbab5d3d9fe4c1d8083d45a00d06446737"
+        },
+        {
+          "step": 2616,
+          "gain_scale": 1.0,
+          "loss": 0.1362731158733368,
+          "component_losses": [
+            -0.0,
+            0.038921174407005314,
+            0.09735193848609924
+          ],
+          "end_mass_mean_k_delta": -0.00048167616540695235,
+          "trajectory_sha256": "8d4654824e7959a103bf04f2c5ccc1770ca5c3ad02693a6b2f3ffb5a37086ae4"
+        },
+        {
+          "step": 2616,
+          "gain_scale": 1.2,
+          "loss": 0.13448120653629303,
+          "component_losses": [
+            0.021791093051433563,
+            0.031723159551620486,
+            0.08096696138381959
+          ],
+          "end_mass_mean_k_delta": -0.00391675971212635,
+          "trajectory_sha256": "2d235c75b6ade067ce5f37e189a0eb78977d00eb95470dfcd0769b7f2dc66f24"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.1362731158733368,
+      "oracle_relative_reduction": 0.023036869695752804,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    },
+    {
+      "step": 2622,
+      "baseline_loss": 0.13022536039352417,
+      "baseline_component_losses": [
+        -0.0,
+        0.03707747757434845,
+        0.09314788579940797
+      ],
+      "branches": [
+        {
+          "step": 2622,
+          "gain_scale": 0.8,
+          "loss": 0.1739475280046463,
+          "component_losses": [
+            0.0568931981921196,
+            0.033964049816131596,
+            0.08309028148651124
+          ],
+          "end_mass_mean_k_delta": -0.0036612956531598684,
+          "trajectory_sha256": "759900e0f5fae262512567a847dc9cdcbcf5eb751b8853014c5114b78739e95e"
+        },
+        {
+          "step": 2622,
+          "gain_scale": 1.0,
+          "loss": 0.12760254740715027,
+          "component_losses": [
+            -0.0,
+            0.0362738698720932,
+            0.09132867455482484
+          ],
+          "end_mass_mean_k_delta": -0.00038875773600466346,
+          "trajectory_sha256": "cc52354021196aaae4a926246c5e2fa3f03255f52443aa02fa23795eb24f1efb"
+        },
+        {
+          "step": 2622,
+          "gain_scale": 1.2,
+          "loss": 0.12678289413452148,
+          "component_losses": [
+            0.021150346845388412,
+            0.029651984572410583,
+            0.07598056793212891
+          ],
+          "end_mass_mean_k_delta": -0.003641595887643234,
+          "trajectory_sha256": "cc7608b9201179ad121eac91ea90abbe9b3d6673b3d9c8cdf170810c7c6aecc7"
+        }
+      ],
+      "best_comfort_nonregressing_oracle_loss": 0.12760254740715027,
+      "oracle_relative_reduction": 0.02014056999687386,
+      "valid_effective_gain_zones": 39,
+      "all_baseline_observation_action_reward_exact": true
+    }
+  ],
+  "sampled_actual_oracle_reduction": 0.021798561253420834,
+  "passes_research_headroom_gate": false,
+  "baseline_reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd",
+  "all_baseline_root_and_sample_branches_exact": true,
+  "terminal_storage_not_equal": true,
+  "deployable_full_month_gain_proven": false,
+  "public_target_verified": false,
+  "submission_exported": false
+}

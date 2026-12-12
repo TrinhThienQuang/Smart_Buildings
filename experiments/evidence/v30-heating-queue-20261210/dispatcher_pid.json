@@ -1,0 +1,9 @@
+{
+  "pid": 447454,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/run_v25_detached_queue.py",
+    "--directory",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v30-heating-queue-20261210"
+  ]
+}

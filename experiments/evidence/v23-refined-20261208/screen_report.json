@@ -1,0 +1,120 @@
+{
+  "scope": "Two7-day train climates only; not full month, new validation pairs or Public score",
+  "rows": [
+    {
+      "variant": "cop_only",
+      "mean_reduction": 1.1035928162983488e-05,
+      "wins": 1,
+      "passes_screen": false,
+      "rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "baseline": 0.012349300060397207,
+          "score": 0.012349124961589936,
+          "reduction": 1.4178844664480827e-05,
+          "comfort_delta": -2.5816483511782815e-09,
+          "diagnostics": {
+            "allocation_evaluations": 8064,
+            "nonlegacy_choices": 0
+          },
+          "trajectory_sha256": "d833573861d170c80b270468848e1d2e0a39e55f6f1d056748551aaa46905696"
+        },
+        {
+          "pair": [
+            "building_train_4",
+            "denver_2"
+          ],
+          "baseline": 0.0035169510321021147,
+          "score": 0.0035169510321021147,
+          "reduction": 0.0,
+          "comfort_delta": 0.0,
+          "diagnostics": {
+            "allocation_evaluations": 12096,
+            "nonlegacy_choices": 0
+          },
+          "trajectory_sha256": "18ea1ce57fcf36c64c63107cdba2b5a0faf418f16f663ad4a3dbf99db5ed30b3"
+        }
+      ]
+    },
+    {
+      "variant": "grid_only",
+      "mean_reduction": -7.267308884961743e-05,
+      "wins": 0,
+      "passes_screen": false,
+      "rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "baseline": 0.012349300060397207,
+          "score": 0.01235043391906878,
+          "reduction": -9.181562242610575e-05,
+          "comfort_delta": 1.101098199623741e-06,
+          "diagnostics": {
+            "allocation_evaluations": 8064,
+            "nonlegacy_choices": 78
+          },
+          "trajectory_sha256": "9bc3325a0b25c66cf4096e55d32acc9d2382307aef7629b8edd00131a818598b"
+        },
+        {
+          "pair": [
+            "building_train_4",
+            "denver_2"
+          ],
+          "baseline": 0.0035169510321021147,
+          "score": 0.0035169702229058968,
+          "reduction": -5.456659363911598e-06,
+          "comfort_delta": -3.538726429853803e-07,
+          "diagnostics": {
+            "allocation_evaluations": 12096,
+            "nonlegacy_choices": 3468
+          },
+          "trajectory_sha256": "3eddc870179b47514255511c16f5d8c5ca81bb93cc36170f935f3bda92557d35"
+        }
+      ]
+    },
+    {
+      "variant": "combined",
+      "mean_reduction": -5.324644285975566e-05,
+      "wins": 0,
+      "passes_screen": false,
+      "rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "baseline": 0.012349300060397207,
+          "score": 0.012350125691025622,
+          "reduction": -6.685647157134156e-05,
+          "comfort_delta": 1.065998408410543e-06,
+          "diagnostics": {
+            "allocation_evaluations": 8064,
+            "nonlegacy_choices": 77
+          },
+          "trajectory_sha256": "37bfce9ca5c5bd078987c5b96d895e1bea52e8d1271c4dbd153ade1d6d9cc43e"
+        },
+        {
+          "pair": [
+            "building_train_4",
+            "denver_2"
+          ],
+          "baseline": 0.0035169510321021147,
+          "score": 0.0035169702229058968,
+          "reduction": -5.456659363911598e-06,
+          "comfort_delta": -3.538726429853803e-07,
+          "diagnostics": {
+            "allocation_evaluations": 12096,
+            "nonlegacy_choices": 3468
+          },
+          "trajectory_sha256": "3eddc870179b47514255511c16f5d8c5ca81bb93cc36170f935f3bda92557d35"
+        }
+      ]
+    }
+  ],
+  "eligible_variants": []
+}

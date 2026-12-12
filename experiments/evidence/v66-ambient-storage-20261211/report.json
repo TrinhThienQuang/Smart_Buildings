@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "score": 0.04489411922375573,
+      "errors_w": [
+        0.004310223463107832,
+        0.04045745450457616,
+        0.2357562684919685
+      ],
+      "horizons": {
+        "12": {
+          "gross_credit": 0.00015866808981292144,
+          "gas_heat_credit": 0.0001579901351600202,
+          "electric_cooling_credit": 6.779546529012582e-07,
+          "fraction": 0.003534273364894576
+        },
+        "36": {
+          "gross_credit": 0.0004144732485004794,
+          "gas_heat_credit": 0.00041312816668436235,
+          "electric_cooling_credit": 1.3450818161170834e-06,
+          "fraction": 0.009232239225692634
+        },
+        "72": {
+          "gross_credit": 0.0006854196824662335,
+          "gas_heat_credit": 0.0006839441970630277,
+          "electric_cooling_credit": 1.475485403205855e-06,
+          "fraction": 0.015267471426492393
+        }
+      }
+    },
+    {
+      "weather": "phoenix_5",
+      "score": 0.014408632463046498,
+      "errors_w": [
+        0.0037121725326869637,
+        0.058109704637899995,
+        0.0
+      ],
+      "horizons": {
+        "12": {
+          "gross_credit": 0.0001759179112846768,
+          "gas_heat_credit": 0.0,
+          "electric_cooling_credit": 0.0001759179112846768,
+          "fraction": 0.012209202485791042
+        },
+        "36": {
+          "gross_credit": 0.0004949664651127524,
+          "gas_heat_credit": 0.0,
+          "electric_cooling_credit": 0.0004949664651127524,
+          "fraction": 0.034352077921494764
+        },
+        "72": {
+          "gross_credit": 0.0009145875953462389,
+          "gas_heat_credit": 0.0,
+          "electric_cooling_credit": 0.0009145875953462389,
+          "fraction": 0.06347497569195838
+        }
+      }
+    }
+  ],
+  "pooled_fraction": 0.026980321018873606,
+  "passes": true
+}

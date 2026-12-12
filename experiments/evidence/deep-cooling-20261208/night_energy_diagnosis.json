@@ -1,0 +1,70 @@
+{
+  "scope": "Own train5 completed telemetry; no development tuning",
+  "rows": [
+    {
+      "profile": "full-building_train_1-fairbanks_1",
+      "score": 0.04489411922375573,
+      "unoccupied_loss_contribution": 0.001833417766238199,
+      "unoccupied_ahu_on_fraction": 0.23877450980392156,
+      "zone_temperature_quantiles": [
+        273.9595642089844,
+        286.9174499511719,
+        294.54336700439455,
+        296.51367431640625,
+        297.5205078125
+      ]
+    },
+    {
+      "profile": "full-building_train_1-phoenix_5",
+      "score": 0.014408632463046498,
+      "unoccupied_loss_contribution": 0.0012089231391217725,
+      "unoccupied_ahu_on_fraction": 0.09495098039215687,
+      "zone_temperature_quantiles": [
+        294.0,
+        300.2326202392578,
+        305.8456512451172,
+        307.2221728515625,
+        308.8001403808594
+      ]
+    },
+    {
+      "profile": "full-building_train_2-singapore_1",
+      "score": 0.004823880778188591,
+      "unoccupied_loss_contribution": 0.0003778245233005632,
+      "unoccupied_ahu_on_fraction": 0.09616557734204793,
+      "zone_temperature_quantiles": [
+        294.0,
+        298.48548889160156,
+        302.8544662475586,
+        305.3915768432617,
+        307.13427734375
+      ]
+    },
+    {
+      "profile": "full-building_train_4-denver_2",
+      "score": 0.005288840732615191,
+      "unoccupied_loss_contribution": 5.6901442439993845e-05,
+      "unoccupied_ahu_on_fraction": 0.009313725490196078,
+      "zone_temperature_quantiles": [
+        274.06927490234375,
+        293.0303039550781,
+        296.9367401123047,
+        297.3376776123047,
+        297.65570068359375
+      ]
+    },
+    {
+      "profile": "full-building_train_5-atlanta_6",
+      "score": 0.004269368091921633,
+      "unoccupied_loss_contribution": 0.00021506185889074282,
+      "unoccupied_ahu_on_fraction": 0.09375,
+      "zone_temperature_quantiles": [
+        294.0,
+        297.5804138183594,
+        299.8376190185547,
+        301.28231842041015,
+        302.6327819824219
+      ]
+    }
+  ]
+}

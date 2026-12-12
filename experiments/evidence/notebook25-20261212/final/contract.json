@@ -1,0 +1,50 @@
+{
+  "notebook_sha256": "412b0cb5cdf7883668abbc2e3a405959da79919a158faf1a64affdd61639decd",
+  "controller_exact": true,
+  "local_contract_only": true,
+  "kaggle_gateway_cell_unchanged": true,
+  "tests": [
+    {
+      "building": 1,
+      "steps": 600,
+      "zones": 39,
+      "AHUs": 4,
+      "reset_exact": true
+    },
+    {
+      "building": 2,
+      "steps": 600,
+      "zones": 85,
+      "AHUs": 9,
+      "reset_exact": true
+    },
+    {
+      "building": 4,
+      "steps": 600,
+      "zones": 54,
+      "AHUs": 6,
+      "reset_exact": true
+    },
+    {
+      "building": 5,
+      "steps": 600,
+      "zones": 79,
+      "AHUs": 8,
+      "reset_exact": true
+    },
+    {
+      "building": 7,
+      "steps": 600,
+      "zones": 36,
+      "AHUs": 4,
+      "reset_exact": true
+    },
+    {
+      "building": 8,
+      "steps": 600,
+      "zones": 30,
+      "AHUs": 3,
+      "reset_exact": true
+    }
+  ]
+}

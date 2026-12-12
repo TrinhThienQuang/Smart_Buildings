@@ -1,0 +1,26 @@
+{
+  "declared_utc": "2026-12-11T08:43:35.610873+00:00",
+  "scope": "Prospective unchanged V95 expansion, prepared before any complete V95 mechanism-screen scores. Original train/stress/dev gates unchanged.",
+  "prerequisites": "V95chronologicalpreparationforecastgate and timestampverification, plus three30dayofficialfeedbackscreen >=0.5%pooledgainvsV78,>=0.25%pooledgainvsV94,max0.2%pairregressionvsV78, exact raw/input/source integrity.",
+  "stages": {
+    "train": {
+      "cases": 5,
+      "steps_each": 8640,
+      "gate": "OriginalV32train>=5%gainvsV22,>=4wins,max5%pairregression vsV22andaligned,LOO<=0"
+    },
+    "stress": {
+      "cases": 8,
+      "steps": "Original4thermal2880steps+4sparse4608steps",
+      "gate": "OriginalV78/V65 maximumcase relative regression5%versuspairedV22. No pooledgain gate was originally specified forstress."
+    },
+    "dev": {
+      "cases": 10,
+      "steps_each": 8640,
+      "gate": "Original>=10%pooledgainvsV22,>=8wins,max3%pairregression,LOO<=0"
+    }
+  },
+  "reuse": "Three exact same frozen V95screenepisodes reused for corresponding traincases. Otherwise reuse a bound V78raw trajectory only after complete exact command replay. Any differing command causes a new full official feedback episode from reset. No reward attribution to mismatched histories.",
+  "cases": "Original fixed V78training, stress and development designs unchanged. Previously examined localcases, not independent Kaggle tests.",
+  "verification": "Bind all inputsource/metadata/config/assets/parentreceipt/raw files, exact exogenousinputs and initialstate, officialrewardcapture oncepercall, ownfullcommandreplay, serializedfloat32rewardULP, independentstageaggregation. Physicalhelper/simulator/reward unchanged.",
+  "execution": "At most3independent subprocessworkers, onecaseperprocess. Sequentialgatebarriers train->stress->dev. Originalfailures retained; no automatic notebook or Kaggle action."
+}

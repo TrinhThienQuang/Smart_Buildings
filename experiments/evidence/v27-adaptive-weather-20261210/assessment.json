@@ -1,0 +1,70 @@
+{
+  "metrics": {
+    "12": {
+      "mean_rmse_reduction_vs_legacy": 0.4918516310126976,
+      "worst_pair_relative_regression": -0.4453791657160172
+    },
+    "36": {
+      "mean_rmse_reduction_vs_legacy": 0.6680788733994718,
+      "worst_pair_relative_regression": -0.4490914865671096
+    }
+  },
+  "one_step_exact_to_legacy": true,
+  "cold_pair_p95_k": {
+    "12": 0.6626366720326018,
+    "36": 0.7998549615507382
+  },
+  "weather": {
+    "rows": [
+      {
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "baseline_rmse_k": 2.0067528011660247,
+        "candidate_rmse_k": 1.577533382191032,
+        "relative_reduction": 0.21388753947451555
+      },
+      {
+        "pair": [
+          "building_train_1",
+          "phoenix_5"
+        ],
+        "baseline_rmse_k": 0.9959370053699751,
+        "candidate_rmse_k": 1.004831898976189,
+        "relative_reduction": -0.008931180946439188
+      },
+      {
+        "pair": [
+          "building_train_2",
+          "singapore_1"
+        ],
+        "baseline_rmse_k": 0.9836667659347779,
+        "candidate_rmse_k": 0.8287121260822998,
+        "relative_reduction": 0.157527574600149
+      },
+      {
+        "pair": [
+          "building_train_4",
+          "denver_2"
+        ],
+        "baseline_rmse_k": 1.6745600876895195,
+        "candidate_rmse_k": 1.4950997825934742,
+        "relative_reduction": 0.10716862680255101
+      },
+      {
+        "pair": [
+          "building_train_5",
+          "atlanta_6"
+        ],
+        "baseline_rmse_k": 1.1998353177906853,
+        "candidate_rmse_k": 1.156087492344647,
+        "relative_reduction": 0.03646152500877653
+      }
+    ],
+    "passes_gate": false
+  },
+  "passes_causal3h_model_gate": false,
+  "scope": "Uniform5train causal-weather/schedule/count/water audit. Recorded future commands are prescribed offline interventions, never a policy input. Qualifies prototype planning at most3h, not18h control or reward.",
+  "reward_improvement_proven": false
+}

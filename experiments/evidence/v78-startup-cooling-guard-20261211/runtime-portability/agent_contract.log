@@ -1,0 +1,4 @@
+{'pair': ['building_train_1', 'fairbanks_1'], 'exact_agent_commands': 2880, 'native_floor_arrays': True, 'fresh_policy': True, 'source_sha256': '6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88'}
+{'pair': ['building_train_2', 'singapore_1'], 'exact_agent_commands': 1152, 'native_floor_arrays': True, 'fresh_policy': True, 'source_sha256': 'b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98'}
+{'pair': ['building_train_8', 'singapore_7'], 'exact_agent_commands': 1152, 'native_floor_arrays': True, 'fresh_policy': True, 'source_sha256': '46f3aaa75c23f5b852a7f19a943849be5063a9ae8f58d062b3d20bf3ad1b8955'}
+{'pair': ['building_train_1', 'fairbanks_1'], 'exact_agent_commands': 288, 'native_floor_arrays': True, 'fresh_policy': True, 'source_sha256': '6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88'}

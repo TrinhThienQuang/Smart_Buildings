@@ -1,0 +1,12 @@
+{
+  "status": "ready_for_user_kaggle_submission",
+  "notebook": "/home/sora/Downloads/Smart_Buildings/notebooks/24_submit_adaptive_opening.ipynb",
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "tested_case_count": 4,
+  "all_cases_improve": true,
+  "public_score_verified": false,
+  "target_below_0095_verified": false,
+  "notebook23_public_score": "User last reported pending",
+  "next_external_evidence": "Kaggle score for notebook23 and/or24. User explicitly performs submission; no submission was made by the agent.",
+  "local_work": "One next candidate selected and packaged. No additional local parameter sweeps are running."
+}

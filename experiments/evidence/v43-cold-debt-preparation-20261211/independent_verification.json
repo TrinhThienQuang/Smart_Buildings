@@ -1,0 +1,74 @@
+{
+  "verifier_sha256": "103c7171d68db4a663efa5801b5a1f9c4214c9d8a2dbe3f24f1137ead6c96e61",
+  "sources_rawhash_commandbounds_float32reward_and_all_metrics_verified": true,
+  "all4608commands_reproduced_from_own_current_recorded_sensors": true,
+  "input_scope_checks_passed": true,
+  "installed_packages_python_match_actual_reference": true,
+  "imported_unused_storage_class_matches_earlier_frozen_v42_source": true,
+  "gate_components_passed": {
+    "gain_vs_joint": false,
+    "gain_vs_v22": false,
+    "comfort_vs_joint": true,
+    "coverage_zone_calls": true,
+    "weekend_recovery_days": true
+  },
+  "original_prescreen_passed": false,
+  "phase_diagnostics": [
+    {
+      "name": "firstweek",
+      "start": 0,
+      "end": 2016,
+      "candidate_loss": 0.03991430049613666,
+      "joint_loss": 0.039677841276934196,
+      "weighted_component_delta_vs_joint": [
+        -0.00011959900589828753,
+        8.037716553724115e-05,
+        0.0002756811556566159
+      ]
+    },
+    {
+      "name": "recovery7plus24h",
+      "start": 2280,
+      "end": 2592,
+      "candidate_loss": 0.1207395562022355,
+      "joint_loss": 0.12128576220232226,
+      "weighted_component_delta_vs_joint": [
+        -0.005965103639463856,
+        0.0015801963777518652,
+        0.003838701839021479
+      ]
+    },
+    {
+      "name": "recovery14plus24h",
+      "start": 4296,
+      "end": 4608,
+      "candidate_loss": 0.03943989602139015,
+      "joint_loss": 0.03250602323654069,
+      "weighted_component_delta_vs_joint": [
+        -0.00021078850214297954,
+        0.002226672365195088,
+        0.004917989162286409
+      ]
+    },
+    {
+      "name": "final24h",
+      "start": 4320,
+      "end": 4608,
+      "candidate_loss": 0.018005365811152134,
+      "joint_loss": 0.02347507870894737,
+      "weighted_component_delta_vs_joint": [
+        -0.0002283542106548945,
+        -0.0015643670177774363,
+        -0.003676991245204894
+      ]
+    }
+  ],
+  "fixed_final24h_intervention_stop_does_not_qualify_always_enabled_official_controller": true,
+  "no_public_gain_or_submission_claim": true,
+  "whole_horizon_weighted_component_delta_vs_joint": {
+    "comfort": -0.0005746264776623433,
+    "energy": 0.00027893911003186786,
+    "carbon": 0.0007329145614575182
+  },
+  "whole_horizon_actual_total_loss_difference": 0.00043722713699721055
+}

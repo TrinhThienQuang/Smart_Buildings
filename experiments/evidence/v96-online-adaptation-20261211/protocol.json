@@ -1,0 +1,30 @@
+{
+  "hypothesis": "A shorter or longer adaptation memory can improve the local thermal model under changing thermal mass/load.",
+  "coefficients": [
+    0.998,
+    0.99,
+    0.9995
+  ],
+  "selection_cases": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ]
+  ],
+  "primary": "One-step forecast RMSE during observed comfort or preparation, after the first 288 calls.",
+  "selection_rule": "At least 5% pooled RMSE reduction, improve at least two of three cases, no case RMSE regression over 10%.",
+  "next_step": "Only the best passing coefficient gets an official paired physical reward screen. Forecasts are not score gains.",
+  "frozen_source_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "script_sha256": "5b46f1b15668ebfc0ef7306a771d71170401167b4caa146f97d1dd84b23d4086",
+  "input_scope": "Past participant observations and actual issued commands. Later sensor readings are grading labels only.",
+  "submission_modified": false,
+  "kaggle_score": false
+}

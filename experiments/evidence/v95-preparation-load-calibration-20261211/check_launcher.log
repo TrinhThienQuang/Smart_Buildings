@@ -1,0 +1,4 @@
+Launched V95forecast preflight 0 167831
+Launched V95forecast preflight 1 167832
+Launched V95forecast preflight 2 167833
+{'passes': True, 'technical_passes': True, 'forecast_passes': True, 'criteria': {'gain': True, 'each': True, 'count': True, 'coverage': True}, 'pooled_rmse_reduction': 0.5839816658391359, 'evaluated_room_calls': 98026, 'eligible_room_calls': 125184, 'coverage': 0.7830553425357873, 'policy_sha256': '7f0f30c652e5988f2a88a3f06fdc1e27690937e86d7215b0ca9a7feeb0367743', 'script_sha256': 'b94e12fd1b2c9e97be3aadbf4c1293eef941bff0ae30b4d76dea3790ae9213fd', 'scope': 'Causal chronological preparation forecasts on exact unchanged V78monthly actions. Opening-only V94equivalence verified independently of forecast labels. No actual V95feedback or score inferred.'}

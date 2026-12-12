@@ -1,0 +1,9 @@
+{
+  "steps": 2016,
+  "baseline": 0.012349300060397207,
+  "candidate": 0.012384044129118723,
+  "relative_reduction": -0.002813444369445417,
+  "comfort_delta": 4.6944500141827506e-05,
+  "passes_screen": false,
+  "decision": "Rejected; retain3h recovery. No full or development runs for this variant."
+}

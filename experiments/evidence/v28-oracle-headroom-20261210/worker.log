@@ -1,0 +1,15 @@
+{"origin": 2280, "profile": "baseline", "loss_sum": 36.08813443056715}
+{"origin": 2280, "profile": "heating1_5", "loss_sum": 35.627637315759785}
+{"origin": 2280, "profile": "heating2", "loss_sum": 35.237996919298894}
+{"origin": 2568, "profile": "baseline", "loss_sum": 19.390755290718516}
+{"origin": 2568, "profile": "heating1_5", "loss_sum": 19.152344156085746}
+{"origin": 2568, "profile": "heating2", "loss_sum": 19.203906195238233}
+{"origin": 2856, "profile": "baseline", "loss_sum": 22.018235113675473}
+{"origin": 2856, "profile": "heating1_5", "loss_sum": 21.771302843641024}
+{"origin": 2856, "profile": "heating2", "loss_sum": 21.874764384760056}
+{"origin": 3144, "profile": "baseline", "loss_sum": 23.98179322287615}
+{"origin": 3144, "profile": "heating1_5", "loss_sum": 23.747441078186966}
+{"origin": 3144, "profile": "heating2", "loss_sum": 23.862544930074364}
+{"origin": 3432, "profile": "baseline", "loss_sum": 15.826172752233106}
+{"origin": 3432, "profile": "heating1_5", "loss_sum": 15.55266643507639}
+{"origin": 3432, "profile": "heating2", "loss_sum": 15.637443827130483}

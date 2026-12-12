@@ -1,0 +1,5 @@
+{
+  "strict_default_rejects_below25percent": "Full paired gate failed",
+  "candidate_mode_rejects_falsified_score": "Reported score differs",
+  "certified_submission_not_created": true
+}

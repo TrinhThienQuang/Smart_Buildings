@@ -1,0 +1,862 @@
+{
+  "score": 0.014408632463046498,
+  "gross_avoided_score": 5.269335950778222e-06,
+  "charging_cost": 4.74104899077036e-06,
+  "net_gain": 3.6664614866313565e-05,
+  "active_days": 10,
+  "passes": false,
+  "meter_error_w": [
+    0.0037121725326869637,
+    0.058109704637899995
+  ],
+  "group_days": [
+    [
+      {
+        "day": 0,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 1,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 2,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 3,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 4,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 5,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 6,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 7,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 8,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 9,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 10,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 11,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 12,
+        "charged_thermal_kwh": 1.0532920548314386,
+        "used_thermal_kwh": 0.7775830877114636,
+        "peak_stock_kwh": 1.0532920548314386,
+        "score_credit_sum": 0.00032926169074513813
+      },
+      {
+        "day": 13,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 14,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 15,
+        "charged_thermal_kwh": 2.4493408792213707,
+        "used_thermal_kwh": 2.0468303566585675,
+        "peak_stock_kwh": 2.4493408792213707,
+        "score_credit_sum": 8.187414025448252e-05
+      },
+      {
+        "day": 16,
+        "charged_thermal_kwh": 0.29141315964168435,
+        "used_thermal_kwh": 0.2792193408327159,
+        "peak_stock_kwh": 0.29141315964168435,
+        "score_credit_sum": 0.00010563692318104386
+      },
+      {
+        "day": 17,
+        "charged_thermal_kwh": 0.7982504773046472,
+        "used_thermal_kwh": 0.6902759386732291,
+        "peak_stock_kwh": 0.7982504773046472,
+        "score_credit_sum": 0.0002617527929734227
+      },
+      {
+        "day": 18,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 19,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 20,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 21,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 22,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 23,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 24,
+        "charged_thermal_kwh": 1.0799404418824563,
+        "used_thermal_kwh": 0.9102174474737901,
+        "peak_stock_kwh": 1.0799404418824563,
+        "score_credit_sum": 0.0005379436214269858
+      },
+      {
+        "day": 25,
+        "charged_thermal_kwh": 1.084988925760972,
+        "used_thermal_kwh": 0.9302423802243143,
+        "peak_stock_kwh": 1.084988925760972,
+        "score_credit_sum": 0.0005441938745947422
+      },
+      {
+        "day": 26,
+        "charged_thermal_kwh": 1.1510650084811154,
+        "used_thermal_kwh": 0.8461385533166655,
+        "peak_stock_kwh": 1.1510650084811154,
+        "score_credit_sum": 0.0003390765238215814
+      },
+      {
+        "day": 27,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 28,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 29,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      }
+    ],
+    [
+      {
+        "day": 0,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 1,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 2,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 3,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 4,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 5,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 6,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 7,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 8,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 9,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 10,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 11,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 12,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 13,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 14,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 15,
+        "charged_thermal_kwh": 2.7193334745343067,
+        "used_thermal_kwh": 2.2724539294522508,
+        "peak_stock_kwh": 2.7193334745343067,
+        "score_credit_sum": 9.090465206561087e-05
+      },
+      {
+        "day": 16,
+        "charged_thermal_kwh": 0.34965109959193275,
+        "used_thermal_kwh": 0.3350203871010384,
+        "peak_stock_kwh": 0.34965109959193275,
+        "score_credit_sum": 0.00012678910328149673
+      },
+      {
+        "day": 17,
+        "charged_thermal_kwh": 0.37191876339212787,
+        "used_thermal_kwh": 0.3216115502712183,
+        "peak_stock_kwh": 0.37191876339212787,
+        "score_credit_sum": 0.00012202755764604851
+      },
+      {
+        "day": 18,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 19,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 20,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 21,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 22,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 23,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 24,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 25,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 26,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 27,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 28,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 29,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      }
+    ],
+    [
+      {
+        "day": 0,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 1,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 2,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 3,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 4,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 5,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 6,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 7,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 8,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 9,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 10,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 11,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 12,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 13,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 14,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 15,
+        "charged_thermal_kwh": 2.314902228386139,
+        "used_thermal_kwh": 1.9344845766276346,
+        "peak_stock_kwh": 2.314902228386139,
+        "score_credit_sum": 7.574433292669748e-05
+      },
+      {
+        "day": 16,
+        "charged_thermal_kwh": 0.8113608926474201,
+        "used_thermal_kwh": 0.7774105119378101,
+        "peak_stock_kwh": 0.8113608926474201,
+        "score_credit_sum": 0.00029411396995395497
+      },
+      {
+        "day": 17,
+        "charged_thermal_kwh": 0.8576953305435637,
+        "used_thermal_kwh": 0.7416800443210418,
+        "peak_stock_kwh": 0.8576953305435637,
+        "score_credit_sum": 0.0002811385221711865
+      },
+      {
+        "day": 18,
+        "charged_thermal_kwh": 0.3860039179631846,
+        "used_thermal_kwh": 0.336657267079033,
+        "peak_stock_kwh": 0.3860039179631846,
+        "score_credit_sum": 0.00014551557611380166
+      },
+      {
+        "day": 19,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 20,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 21,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 22,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 23,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 24,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 25,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 26,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 27,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 28,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 29,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      }
+    ],
+    [
+      {
+        "day": 0,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 1,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 2,
+        "charged_thermal_kwh": 0.4759994886175734,
+        "used_thermal_kwh": 0.35290746930967887,
+        "peak_stock_kwh": 0.4759994886175734,
+        "score_credit_sum": 0.0001135670602853638
+      },
+      {
+        "day": 3,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 4,
+        "charged_thermal_kwh": 0.4669138167675772,
+        "used_thermal_kwh": 0.39861274024147225,
+        "peak_stock_kwh": 0.4669138167675772,
+        "score_credit_sum": 0.00019251669254595483
+      },
+      {
+        "day": 5,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 6,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 7,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 8,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 9,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 10,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 11,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 12,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 13,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 14,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 15,
+        "charged_thermal_kwh": 2.130097390280598,
+        "used_thermal_kwh": 1.7800494974188796,
+        "peak_stock_kwh": 2.130097390280598,
+        "score_credit_sum": 0.0001802226516141132
+      },
+      {
+        "day": 16,
+        "charged_thermal_kwh": 0.8778206353968285,
+        "used_thermal_kwh": 0.8410893299610552,
+        "peak_stock_kwh": 0.8778206353968285,
+        "score_credit_sum": 0.00031759628996937193
+      },
+      {
+        "day": 17,
+        "charged_thermal_kwh": 0.8239973701407225,
+        "used_thermal_kwh": 0.7125402042460488,
+        "peak_stock_kwh": 0.8239973701407225,
+        "score_credit_sum": 0.0002704866808615801
+      },
+      {
+        "day": 18,
+        "charged_thermal_kwh": 0.40856577961981416,
+        "used_thermal_kwh": 0.3563348256012772,
+        "peak_stock_kwh": 0.40856577961981416,
+        "score_credit_sum": 0.00015403667803535993
+      },
+      {
+        "day": 19,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 20,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 21,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 22,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 23,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 24,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 25,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 26,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 27,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 28,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      },
+      {
+        "day": 29,
+        "charged_thermal_kwh": 0.0,
+        "used_thermal_kwh": 0.0,
+        "peak_stock_kwh": 0.0,
+        "score_credit_sum": 0.0
+      }
+    ]
+  ]
+}

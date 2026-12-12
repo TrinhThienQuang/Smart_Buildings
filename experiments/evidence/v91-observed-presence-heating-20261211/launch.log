@@ -1,0 +1,7 @@
+Launched monthly worker fairbanks_1 104950
+Launched monthly worker atlanta_8 104951
+Launched monthly worker fairbanks_7 104952
+{'integrity_passes': True, 'passes_paired_screen': True, 'paired_pooled_gain': 0.02207592797829183, 'cold_gain_vs_v78': -0.001089911029365842, 'scope': 'Reused local diagnostic cases. No claim of generalization or Kaggle score. Separate original fulltrain gate still required.', 'script_sha256': '760e65cd3c84b08565dc01aeb25a5b8cf1ba6033f9703a8dd393b54d395ca931'}
+['building_train_1', 'fairbanks_1'] 0.04210011566028529 -0.001089911029365842 [-6.88927493727458e-05, 3.985542792280389e-05, 7.487275365915536e-05]
+['building_train_7', 'atlanta_8'] 0.005819216360252236 0.03300679491450775 [-0.00023311937491986688, 7.361149606973858e-06, 2.7128409942465267e-05]
+['building_train_7', 'fairbanks_7'] 0.007153348958244082 0.012999738662809568 [-0.00013657196383128282, 8.90084074921145e-06, 3.345467290543011e-05]

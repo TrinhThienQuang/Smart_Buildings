@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "v35-2292-baseline",
+    "kind": "branch",
+    "split": "test",
+    "family": "v35",
+    "origin": 2292,
+    "arm": "baseline",
+    "building": "building_train_1",
+    "horizon": 36,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-2292/baseline.npz",
+    "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+  },
+  "rows": 1404,
+  "rooms": 39,
+  "issues": 36,
+  "features": 42,
+  "sha256": "80875702dd7fd74f25cde24b2853d530bc264d859a30f432aa345deaddb61ecb",
+  "elapsed_s": 0.04730499499964935,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "49592439444c0d19e13be2c06162d128198dc357552400b4315325e073f0c577"
+}

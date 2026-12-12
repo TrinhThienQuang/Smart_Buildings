@@ -1,0 +1,125 @@
+{
+  "scope": "Privileged spatial-response attribution; not a deployable thermal model.\n\nUse the actual finite-volume geometry/material operator, known future net-heat\nforcing, and regenerated future convection permutations. Those inputs are\nunavailable to a submitted policy. No new controller, reward, or source edit.\n",
+  "rows": [
+    {
+      "origin": 564,
+      "full_geometry_rmse_k": 0.16964841008392628,
+      "diagonal_only_rmse_k": 0.31109999782515657,
+      "maximum_abs_full_geometry_error_k": 0.9339338072024237,
+      "cross_room_contribution_rms_k": 0.3111315430410069,
+      "room9_peak_full_own_cross_actual_k": [
+        0.8394231182901345,
+        0.23936045177354354,
+        0.6285088676662047,
+        0.92510986328125
+      ]
+    },
+    {
+      "origin": 852,
+      "full_geometry_rmse_k": 0.23528394336979325,
+      "diagonal_only_rmse_k": 0.40334501800434164,
+      "maximum_abs_full_geometry_error_k": 1.2678336222176494,
+      "cross_room_contribution_rms_k": 0.37294289534379116,
+      "room9_peak_full_own_cross_actual_k": [
+        1.059010274395066,
+        0.27130812164711476,
+        0.8149753572505033,
+        1.1397705078125
+      ]
+    },
+    {
+      "origin": 1140,
+      "full_geometry_rmse_k": 0.2668266374834573,
+      "diagonal_only_rmse_k": 0.46574846013935683,
+      "maximum_abs_full_geometry_error_k": 1.349668621233823,
+      "cross_room_contribution_rms_k": 0.4448594350289175,
+      "room9_peak_full_own_cross_actual_k": [
+        1.1095591737051111,
+        0.34840108656701163,
+        0.7782286536234211,
+        1.23162841796875
+      ]
+    },
+    {
+      "origin": 2292,
+      "full_geometry_rmse_k": 0.373694519470569,
+      "diagonal_only_rmse_k": 0.5517218892933664,
+      "maximum_abs_full_geometry_error_k": 1.6827297343919945,
+      "cross_room_contribution_rms_k": 0.5260462805810713,
+      "room9_peak_full_own_cross_actual_k": [
+        12.255893504147998,
+        11.839761423977363,
+        0.8236260992571474,
+        11.123504638671875
+      ]
+    },
+    {
+      "origin": 4308,
+      "full_geometry_rmse_k": 0.3910081117579476,
+      "diagonal_only_rmse_k": 0.6022276925214199,
+      "maximum_abs_full_geometry_error_k": 2.0156877250031435,
+      "cross_room_contribution_rms_k": 0.6162486817053601,
+      "room9_peak_full_own_cross_actual_k": [
+        13.254055319823966,
+        12.848269906884685,
+        1.0809680843250735,
+        12.15875244140625
+      ]
+    }
+  ],
+  "pooled_geometry_rmse_k": 0.2992893278636001,
+  "pooled_maximum_abs_error_k": 2.0156877250031435,
+  "satisfies_predeclared_geometry_reconstruction_tolerance": false,
+  "room_order": [
+    "VAV_1",
+    "VAV_2",
+    "VAV_3",
+    "VAV_4",
+    "VAV_5",
+    "VAV_6",
+    "VAV_7",
+    "VAV_8",
+    "VAV_9",
+    "VAV_10",
+    "VAV_11",
+    "VAV_12",
+    "VAV_13",
+    "VAV_14",
+    "VAV_15",
+    "VAV_16",
+    "VAV_17",
+    "VAV_18",
+    "VAV_19",
+    "VAV_20",
+    "VAV_21",
+    "VAV_22",
+    "VAV_23",
+    "VAV_24",
+    "VAV_25",
+    "VAV_26",
+    "VAV_27",
+    "VAV_28",
+    "VAV_29",
+    "VAV_30",
+    "VAV_31",
+    "VAV_32",
+    "VAV_33",
+    "VAV_34",
+    "VAV_35",
+    "VAV_36",
+    "VAV_37",
+    "VAV_38",
+    "VAV_39"
+  ],
+  "result_hashes": {
+    "origin-564.npz": "0b9c944fbc85e58e1041dc382980fdc50f7d7cdfe542c23056030fd2de7e9e82",
+    "origin-852.npz": "0dfa86c6d1d8f1002b11b05c9cb496c989a88f8a12a218203da338e0c526c958",
+    "origin-1140.npz": "499f9159c56af5243ecd8ddf4ad566057939d1201e4499d2336d802d17b9a7e3",
+    "origin-2292.npz": "b63e14e0e2c0a2ee63ad0038328fa2991eea9868ebcb62900dc0e83776edf1e2",
+    "origin-4308.npz": "3e1aac70ecca82d5ae1d14d82703728abcbea32d42aeeba9739ab639e21dd6cd"
+  },
+  "no_model_fit_or_gate_change": true,
+  "geometry_future_forcing_and_future_shuffle_are_privileged": true,
+  "deployable_forecast_or_score_improvement_proven": false,
+  "public_target_verified": false
+}

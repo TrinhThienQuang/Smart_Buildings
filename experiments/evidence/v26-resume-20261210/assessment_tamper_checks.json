@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "altered_source": "smart_buildings/smart_control/proto/smart_control_reward_pb2.py",
+      "rejected": true,
+      "reason": "smart_buildings/smart_control/proto/smart_control_reward_pb2.py"
+    },
+    {
+      "altered_source": "smart_buildings/smart_control/simulator/boiler_energy_balance_test.py",
+      "rejected": true,
+      "reason": "smart_buildings/smart_control/simulator/boiler_energy_balance_test.py"
+    }
+  ],
+  "reference_unchanged": true
+}

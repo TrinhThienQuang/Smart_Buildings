@@ -1,0 +1,14 @@
+{
+  "baseline_v22_score": 0.013593441850620338,
+  "aligned_score": 0.013537601238076893,
+  "predictive_score": 0.013537601238076893,
+  "relative_reduction_vs_v22": 0.004107908295565066,
+  "relative_reduction_vs_aligned": 0.0,
+  "comfort_delta": -5.7701848593946396e-05,
+  "planning_calls": 10,
+  "nonbaseline_plans": 0,
+  "policy_cpu_s": 62.0744008730015,
+  "passes_gate": false,
+  "not_public_qualification": true,
+  "trajectory_sha256": "c95fe4d378866815b13a016a26456446fdf39dac537d105d7b214a1786dbb020"
+}

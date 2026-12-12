@@ -1,0 +1,87 @@
+{
+  "complete_rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "candidate": 0.048922955516969874,
+      "comfort_loss": 0.004167270031374152,
+      "references": {
+        "v22": {
+          "score": 0.04939168370582239,
+          "comfort": 0.0011080918775595212,
+          "gain": 0.009490022483223504,
+          "comfort_delta": 0.0030591781538146312
+        },
+        "aligned": {
+          "score": 0.04874234596146544,
+          "comfort": 0.00043921767909296247,
+          "gain": -0.0037053931636203963,
+          "comfort_delta": 0.00372805235228119
+        }
+      },
+      "diagnostics": {
+        "heating_timing_zone_calls": 5424,
+        "calibrated_zone_calls": 35568,
+        "pressure_frontier_choices": 1711,
+        "pressure_frontier_evaluations": 28722,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "policy_cpu_s": 18.381124272999223,
+        "minimum_room_temperature_k": 273.4900817871094
+      }
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "candidate": 0.013456351703894143,
+      "comfort_loss": 0.00012073428024681475,
+      "references": {
+        "v22": {
+          "score": 0.013588107396761492,
+          "comfort": 0.00014857643673735763,
+          "gain": 0.009696397667474321,
+          "comfort_delta": -2.7842156490542877e-05
+        },
+        "aligned": {
+          "score": 0.013515738289937771,
+          "comfort": 7.571770816004649e-05,
+          "gain": 0.0043938839869250845,
+          "comfort_delta": 4.501657208676826e-05
+        }
+      },
+      "diagnostics": {
+        "heating_timing_zone_calls": 0,
+        "calibrated_zone_calls": 43992,
+        "pressure_frontier_choices": 93,
+        "pressure_frontier_evaluations": 79287,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [],
+        "policy_cpu_s": 21.20037940700099,
+        "minimum_room_temperature_k": 294.0
+      }
+    }
+  ],
+  "panel_complete": false,
+  "qualification": false
+}

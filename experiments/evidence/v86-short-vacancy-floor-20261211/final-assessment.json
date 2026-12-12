@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-11T07:47:47.333678+00:00",
+  "outcome": "Unchanged V86 variant has exactly the same fullmonth commands/rewards asV78 onall5traincases. ColdofficialfulltrajectorySHA equalsparentSHA. No additional gain and cold1%screen fails.",
+  "physical_cold_score": 0.042054280236423575,
+  "gain_vs_v78": 0.0,
+  "qualified": false,
+  "correction_to_opportunity": "The retrospective3h-to1h whole-window energy budget did not isolate heat which the short-vacancy floor could avoid. Altered lower bands never changed an executed command. The positive gross budget was not evidence of attainable saving.",
+  "next_use": "Reuse full action parity before opening further physical simulations where exact reference trajectories are available.",
+  "bindings": {
+    "report.json": "cb3db2384d1e6e0b849c91a859c76e481a1dfd17bf7ac0f8f864dbd3f9415a2d",
+    "audit.json": "c3a9f1c9614a8ea8aa4785d562f9b9128eac147c5d2eeb5bff9d8338f02030a7",
+    "transfer-parity.json": "21e6696e3c6419ed65eee96a1530e58634e59365a410e6847be0bc88fd40fadc",
+    "policy.py": "4a1ce79a0dda08f7a2940f23cb236303fce1983c5b12ea11b0fc231eb91c6be8",
+    "protocol.json": "0199a8d805dc94f9e411eed90793ac6cc4c0b13aa200ea3c4863a8d63b0cac0e"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "integrity_passes": true,
+  "verified_cases": 8,
+  "gain": 0.06171181039646345,
+  "rows": [
+    {
+      "case": "fairbanks_1-light",
+      "score": 0.04535256181674312,
+      "baseline": 0.05014313173637169,
+      "source_sha256": "ff6e444ae382224a64ba6c46d39acaaf68cd4aa3ba177d0c228ee29d6db044cd",
+      "baseline_sha256": "6252b3b3c6913024d7d142260dbd654e2834121e70fc1048a71aa63342248e7b"
+    },
+    {
+      "case": "fairbanks_1-heavy",
+      "score": 0.048584696926440706,
+      "baseline": 0.05186368483997891,
+      "source_sha256": "78e9e1efe79fa67fa4811b8c520d2cde149496ecc4801f2e28ce44c9d297428c",
+      "baseline_sha256": "c9384f4f3ba9edd85198a981f530f17ceaa546cd16b824caa878759b847a9c45"
+    },
+    {
+      "case": "phoenix_5-light",
+      "score": 0.013083801335758634,
+      "baseline": 0.013224847472297876,
+      "source_sha256": "17b63a13df898581ae9afff5e569872ac5476520d3e2a18657a2a176af3e85b1",
+      "baseline_sha256": "bf1ead5f99b98c4b72914170c3155806e7b98b78ce2ef1f8d58d1ccdc31e70b7"
+    },
+    {
+      "case": "phoenix_5-heavy",
+      "score": 0.013069168975764316,
+      "baseline": 0.01320496513524429,
+      "source_sha256": "365390cd6b6378f6e1e9e81f788e0f6e93ce1fdba82ca8032f4c5287030352c5",
+      "baseline_sha256": "090bc21dc18f344173504143670d713d82257ad6f649563e3676549f8a0c753a"
+    },
+    {
+      "case": "fairbanks_1-one-person-seed1729",
+      "score": 0.046457835563475984,
+      "baseline": 0.049944797192526695,
+      "source_sha256": "2d35bfb2ffd5e76b3b3c02c34d546686c5e9d6d51a8acbde6e8ca61d10785a33",
+      "baseline_sha256": "7c9994d049d4d1f9c244d714ca129fbeb44f697f8385f06c85053c225136fed8"
+    },
+    {
+      "case": "fairbanks_1-one-person-seed2026",
+      "score": 0.04616710687543622,
+      "baseline": 0.049737222968701644,
+      "source_sha256": "2c12ada2d6586b0f4feebb38c3d2bd3da73a01941b0fd7dd7d3227ee605ba815",
+      "baseline_sha256": "dbfc7e48b59f9fdedb1b4e55ac766f11c855134ac342e05e52e64a80377b9ac3"
+    },
+    {
+      "case": "phoenix_5-one-person-seed1729",
+      "score": 0.013309713220969065,
+      "baseline": 0.013485770002022137,
+      "source_sha256": "58c987b16a6a6e36808a3f23e85f60cfb3f269d8c5e8451b9e35fd76e2fa77a7",
+      "baseline_sha256": "9ab315dcdeaae496677f6da4693de5a9f740c48d4de5608b1e144254e7b7c89d"
+    },
+    {
+      "case": "phoenix_5-one-person-seed2026",
+      "score": 0.013319653104581953,
+      "baseline": 0.013481960798281357,
+      "source_sha256": "613671295b512c876df2a0a4f6393cf12566ed19916f6933aea26c917912a6b5",
+      "baseline_sha256": "f61b1b2a2e1ac62173fc79784d33f5f2f259f8d3c8f9b0d6c9cd75a3b0976b97"
+    }
+  ],
+  "scope": "Separate raw-score/component/exogenous audit. Runner performs complete own action replay and frozen source verification. No hidden or Kaggle inference.",
+  "correction": "Initial independent aggregation used Python sum and differed from NumPy reduction by1.1e-16. Rebuilt with runner arithmetic after all per-case raw checks passed. No score or gate was changed.",
+  "script_sha256": "beb15522275af268cfd3675e248818656e4e38ef2186fa3e4e2149f18e46b068",
+  "panel_sha256": "ceb02fff1bda5224eaad7394ac9ea1f613a312fa6d7f1e84e1fa7182f6d4b5bd"
+}

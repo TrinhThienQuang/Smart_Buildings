@@ -1,0 +1,834 @@
+{
+  "rows": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "events": [
+        {
+          "start": 288,
+          "end": 444,
+          "history": [],
+          "planned": 0,
+          "first_positive": null,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 576,
+          "end": 732,
+          "history": [],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 864,
+          "end": 1020,
+          "history": [
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1152,
+          "end": 1308,
+          "history": [
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1440,
+          "end": 1596,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2304,
+          "end": 2460,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2592,
+          "end": 2748,
+          "history": [
+            1,
+            1,
+            2
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2880,
+          "end": 3036,
+          "history": [
+            1,
+            2,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3168,
+          "end": 3324,
+          "history": [
+            2,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3456,
+          "end": 3612,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 4320,
+          "end": 4476,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": null,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        }
+      ],
+      "loss_sum": 214.91271982944454,
+      "reference_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "events": [
+        {
+          "start": 288,
+          "end": 444,
+          "history": [],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 576,
+          "end": 732,
+          "history": [
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 864,
+          "end": 1020,
+          "history": [
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1152,
+          "end": 1308,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1440,
+          "end": 1596,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2304,
+          "end": 2460,
+          "history": [
+            1,
+            1,
+            2
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2592,
+          "end": 2748,
+          "history": [
+            1,
+            2,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2880,
+          "end": 3036,
+          "history": [
+            2,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3168,
+          "end": 3324,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3456,
+          "end": 3612,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 4320,
+          "end": 4476,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": false,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        }
+      ],
+      "loss_sum": 61.92603263998171,
+      "reference_sha256": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "events": [
+        {
+          "start": 288,
+          "end": 444,
+          "history": [],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 576,
+          "end": 732,
+          "history": [
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 864,
+          "end": 1020,
+          "history": [
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1152,
+          "end": 1308,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1440,
+          "end": 1596,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2304,
+          "end": 2460,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2592,
+          "end": 2748,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2880,
+          "end": 3036,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3168,
+          "end": 3324,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3456,
+          "end": 3612,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 4320,
+          "end": 4476,
+          "history": [
+            1,
+            1,
+            2
+          ],
+          "planned": 0,
+          "first_positive": null,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        }
+      ],
+      "loss_sum": 20.17366843399941,
+      "reference_sha256": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "events": [
+        {
+          "start": 288,
+          "end": 444,
+          "history": [],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 576,
+          "end": 732,
+          "history": [
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 864,
+          "end": 1020,
+          "history": [
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1152,
+          "end": 1308,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1440,
+          "end": 1596,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2304,
+          "end": 2460,
+          "history": [
+            1,
+            1,
+            2
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2592,
+          "end": 2748,
+          "history": [
+            1,
+            2,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2880,
+          "end": 3036,
+          "history": [
+            2,
+            1,
+            2
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3168,
+          "end": 3324,
+          "history": [
+            1,
+            2,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3456,
+          "end": 3612,
+          "history": [
+            2,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 4320,
+          "end": 4476,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 2,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        }
+      ],
+      "loss_sum": 20.72847679156257,
+      "reference_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd"
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "events": [
+        {
+          "start": 288,
+          "end": 444,
+          "history": [],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 576,
+          "end": 732,
+          "history": [
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 864,
+          "end": 1020,
+          "history": [
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1152,
+          "end": 1308,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 1440,
+          "end": 1596,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2304,
+          "end": 2460,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2592,
+          "end": 2748,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 2880,
+          "end": 3036,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3168,
+          "end": 3324,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 3456,
+          "end": 3612,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": 1,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        },
+        {
+          "start": 4320,
+          "end": 4476,
+          "history": [
+            1,
+            1,
+            1
+          ],
+          "planned": 0,
+          "first_positive": null,
+          "early_sensor": false,
+          "early_reward_count": null,
+          "preceding_energy_carbon": 0.0,
+          "opening_energy_carbon": 0.0
+        }
+      ],
+      "loss_sum": 18.984858103634906,
+      "reference_sha256": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886"
+    }
+  ],
+  "eligible_pairs": 0,
+  "early_sessions": 0,
+  "gross_fraction": 0.0,
+  "passes": false
+}

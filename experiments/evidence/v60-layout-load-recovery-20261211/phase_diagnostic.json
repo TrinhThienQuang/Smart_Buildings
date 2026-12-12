@@ -1,0 +1,150 @@
+{
+  "reference": "V54 with identical repayment extension",
+  "scope": "Accounting for the same two evolved trajectories. Later windows include carryover from earlier actions.",
+  "rows": [
+    {
+      "label": "pre_intervention",
+      "start": 0,
+      "end": 2280,
+      "occupancy_peak": 74.0,
+      "weighted_loss_contribution": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "total_contribution": 0.0
+    },
+    {
+      "label": "first_ramp",
+      "start": 2280,
+      "end": 2304,
+      "occupancy_peak": 0.0,
+      "weighted_loss_contribution": [
+        0.0,
+        0.0001480356752757489,
+        0.0003311887435201142
+      ],
+      "total_contribution": 0.0004792244146279071
+    },
+    {
+      "label": "first_opening_12h",
+      "start": 2304,
+      "end": 2448,
+      "occupancy_peak": 74.0,
+      "weighted_loss_contribution": [
+        -0.0002929597997102988,
+        -0.00012192740220070621,
+        -0.00027653232538773695
+      ],
+      "total_contribution": -0.0006914195291307054
+    },
+    {
+      "label": "first_following_12h",
+      "start": 2448,
+      "end": 2592,
+      "occupancy_peak": 14.0,
+      "weighted_loss_contribution": [
+        -8.448625538693266e-07,
+        -3.838543147768503e-06,
+        -9.459945269756846e-06
+      ],
+      "total_contribution": -1.4143346314444954e-05
+    },
+    {
+      "label": "between_openings",
+      "start": 2592,
+      "end": 4296,
+      "occupancy_peak": 74.0,
+      "weighted_loss_contribution": [
+        -1.7669334444305576e-07,
+        -1.063886465325831e-05,
+        -2.4184683611060287e-05
+      ],
+      "total_contribution": -3.500023634797451e-05
+    },
+    {
+      "label": "holiday_ramp",
+      "start": 4296,
+      "end": 4320,
+      "occupancy_peak": 0.0,
+      "weighted_loss_contribution": [
+        0.0,
+        0.00014128559225894236,
+        0.0003220115917631322
+      ],
+      "total_contribution": 0.00046329717777014056
+    },
+    {
+      "label": "holiday_opening_12h",
+      "start": 4320,
+      "end": 4464,
+      "occupancy_peak": 0.0,
+      "weighted_loss_contribution": [
+        0.0,
+        -2.651990222305212e-05,
+        -6.191496069709782e-05
+      ],
+      "total_contribution": -8.84348675001856e-05
+    },
+    {
+      "label": "to_next_ramp",
+      "start": 4464,
+      "end": 4584,
+      "occupancy_peak": 0.0,
+      "weighted_loss_contribution": [
+        0.0,
+        -4.861139285945504e-06,
+        -1.20989944897937e-05
+      ],
+      "total_contribution": -1.696013448986097e-05
+    },
+    {
+      "label": "second_ramp",
+      "start": 4584,
+      "end": 4608,
+      "occupancy_peak": 2.0,
+      "weighted_loss_contribution": [
+        -3.5122412912271635e-05,
+        0.00013271094433514886,
+        0.00030276061058688315
+      ],
+      "total_contribution": 0.0004003491374106365
+    },
+    {
+      "label": "second_opening_12h",
+      "start": 4608,
+      "end": 4752,
+      "occupancy_peak": 69.0,
+      "weighted_loss_contribution": [
+        -0.0003227780968239971,
+        -0.00019079053251325718,
+        -0.00043598773233868463
+      ],
+      "total_contribution": -0.0009495563744739802
+    },
+    {
+      "label": "second_following_12h",
+      "start": 4752,
+      "end": 4896,
+      "occupancy_peak": 13.0,
+      "weighted_loss_contribution": [
+        -1.1679595714937291e-07,
+        -5.100169334054729e-06,
+        -1.2677346850618904e-05
+      ],
+      "total_contribution": -1.789431122166139e-05
+    },
+    {
+      "label": "last_day",
+      "start": 4896,
+      "end": 5184,
+      "occupancy_peak": 67.0,
+      "weighted_loss_contribution": [
+        -5.868673751342191e-07,
+        -1.4810522380112498e-05,
+        -3.3257867462565135e-05
+      ],
+      "total_contribution": -4.865526060723228e-05
+    }
+  ]
+}

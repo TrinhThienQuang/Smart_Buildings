@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_4",
+    "denver_2"
+  ],
+  "steps": 4608,
+  "method": "exact V32 trajectory replay",
+  "source": "results/v32-joint-without-pressure-20261210/screen-building_train_4-denver_2/trajectory.npz",
+  "source_hash": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd",
+  "score": 0.0044983673592800715,
+  "components": [
+    5.056687984762812e-05,
+    0.0012817231417835096,
+    0.0031660773308544777
+  ],
+  "references": {
+    "v22": [
+      0.005057641223113289,
+      0.00020770896686978326
+    ],
+    "aligned": [
+      0.004858641815448866,
+      1.0418842212326732e-05
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": false
+}

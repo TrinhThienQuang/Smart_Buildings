@@ -1,0 +1,16 @@
+fairbanks_1 576
+fairbanks_1 1152
+fairbanks_1 1728
+fairbanks_1 2304
+fairbanks_1 2880
+fairbanks_1 3456
+fairbanks_1 4032
+fairbanks_1 4608
+fairbanks_1 5184
+fairbanks_1 5760
+fairbanks_1 6336
+fairbanks_1 6912
+fairbanks_1 7488
+fairbanks_1 8064
+fairbanks_1 8640
+{'pair': ['building_train_1', 'fairbanks_1'], 'steps': 8640, 'score': 0.042054280236423575, 'comparisons': {'v78': {'score': 0.042054280236423575, 'gain': 0.0, 'component_deltas': [0.0, 0.0, 0.0]}, 'v22': {'score': 0.04489411922375573, 'gain': 0.06325636935158885, 'component_deltas': [-0.0004683107011196833, -0.0007813800337013774, -0.0015901482794679013]}}, 'raw_sha256': '6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88', 'manifest_sha256': 'f492a4b8f15635b408d98e64356dbc383439b700c5576ffa36b20787f5e55a60', 'exact_replayed_commands': 8640, 'short_floor_zone_calls': 14040, 'passes_cold_gate': False, 'scope': 'Fullmonth known cold local experiment. No notebook or Kaggle qualification. Candidate unchanged and all original parent behavior retained on longer vacancies.'}

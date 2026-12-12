@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-17",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_2",
+    "profile_index": 17,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261209/full-building_train_2-fairbanks_2/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261209/full-building_train_2-fairbanks_2/trajectory.npz"
+  },
+  "rows": 101405,
+  "rooms": 85,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "3903d46ab6e01d1d2c82542c6f9487f4051feb3e89e913f5e33fcc1edbe5cf23",
+  "elapsed_s": 8.808469171999604,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "3d0b7a2dc695e7aea0074d50dfecb9e45c4162e9260d93c6bc282aa3b4ca8711"
+}

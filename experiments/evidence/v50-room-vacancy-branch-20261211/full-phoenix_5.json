@@ -1,0 +1,15 @@
+{
+  "name": "full-phoenix_5",
+  "score": 0.014145174191475639,
+  "base": 0.014407516737130074,
+  "gain": 0.01820872746087765,
+  "component_deltas": [
+    2.0785508063959744e-05,
+    -0.00023231423024467571,
+    -5.081379982854102e-05
+  ],
+  "active_calls": 4682,
+  "repayment_delta": 0.0004461749332323153,
+  "raw_sha256": "dca2664dbc8e12b8614541b04d1bdafbd3b82333437cddcbb31a7aa3c8f50661",
+  "exogenous_and_all_zone_counts_verified": true
+}

@@ -1,0 +1,18 @@
+{
+  "status": "Rationale corrected; original raw physical measurement is preserved.",
+  "original_formula": "N/39",
+  "error": "This omitted the energy-normalization denominators proportional to K, the number of AHUs.",
+  "correct_relative_size_factor": "4*N/(39*K)",
+  "tropical_case": {
+    "N": 85,
+    "K": 9,
+    "naive_factor": 2.1794871794871793,
+    "correct_size_factor": 0.9686609686609686
+  },
+  "primary_sources": [
+    "smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin:362",
+    "smart_buildings/smart_control/reward/energy_scale.py"
+  ],
+  "interpretation": "The recorded +0.2086% loss rejects only the naive N/39 candidate. It does not reject correctly normalized economic allocation. The correct size-only factor is near1, so this is not presently a strong remaining-gain hypothesis.",
+  "notebook_modified": false
+}

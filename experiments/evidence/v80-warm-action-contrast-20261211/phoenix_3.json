@@ -1,0 +1,54 @@
+{
+  "pair": [
+    "building_train_7",
+    "phoenix_3"
+  ],
+  "origins": [
+    300,
+    900
+  ],
+  "rows": [
+    {
+      "origin": 300,
+      "scale": 0.8,
+      "response_rms": 0.126219218401758,
+      "metrics": {
+        "raw": 0.017226773471307702,
+        "full": 0.006066956508584479,
+        "ablation": 0.017226773471307702
+      }
+    },
+    {
+      "origin": 300,
+      "scale": 1.2,
+      "response_rms": 0.1277014431600031,
+      "metrics": {
+        "raw": 0.016448356835638497,
+        "full": 0.016808883024359622,
+        "ablation": 0.016448356835638497
+      }
+    },
+    {
+      "origin": 900,
+      "scale": 0.8,
+      "response_rms": 0.07563028569150804,
+      "metrics": {
+        "raw": 0.008066761725893932,
+        "full": 0.014476139221703953,
+        "ablation": 0.008066761725893932
+      }
+    },
+    {
+      "origin": 900,
+      "scale": 1.2,
+      "response_rms": 0.07797212230153165,
+      "metrics": {
+        "raw": 0.008484153791658011,
+        "full": 0.008556485888232766,
+        "ablation": 0.008484153791658011
+      }
+    }
+  ],
+  "verified_baseline_branches": true,
+  "scope": "Local paired action contrast, no control or Kaggle score claim"
+}

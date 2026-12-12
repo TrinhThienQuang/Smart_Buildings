@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032,
+      "forecast_room_calls": 13649,
+      "raw_rmse": 0.07957147024117726,
+      "corrected_rmse": 0.03559662783056859,
+      "rmse_reduction": 0.5526458450160976
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 4032,
+      "forecast_room_calls": 16377,
+      "raw_rmse": 0.024739330672240212,
+      "corrected_rmse": 0.011741177298243909,
+      "rmse_reduction": 0.5254044075081392
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 4032,
+      "forecast_room_calls": 13860,
+      "raw_rmse": 0.05778807884040186,
+      "corrected_rmse": 0.03237297232329182,
+      "rmse_reduction": 0.4397984329484469
+    }
+  ],
+  "scope": "Fixed reference actual-command chronological forecast check only. No score, new action outcome or Kaggle gain inferred."
+}

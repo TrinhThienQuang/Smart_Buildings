@@ -1,0 +1,15 @@
+{
+  "source_raw_parent_checks_in_worker": true,
+  "error_hash_and_metrics_independently_recomputed": true,
+  "multistep_branches": 5,
+  "onestep_branches": 60,
+  "room_targets": 9360,
+  "metrics": [
+    1.0826115345800481e-05,
+    3.0406700602725323e-05,
+    0.0
+  ],
+  "passes_original_gate": true,
+  "water_validation_limited_to_recorded_regimes": true,
+  "full_observation_reward_or_public_not_qualified": true
+}

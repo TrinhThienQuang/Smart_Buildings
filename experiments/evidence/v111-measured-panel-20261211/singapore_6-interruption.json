@@ -1,0 +1,20 @@
+{
+  "case": [
+    "building_train_7",
+    "singapore_6"
+  ],
+  "old_session": 19161,
+  "handle_status": "write_stdin: Unknown process id19161",
+  "last_saved_progress": {
+    "pair": [
+      "building_train_7",
+      "singapore_6"
+    ],
+    "steps": 6048,
+    "total_steps": 8640,
+    "elapsed_seconds": 375.49716330799856
+  },
+  "stale_seconds": 456.08092880249023,
+  "completed_score_present": false,
+  "decision": "Treat missing handle plus unchanging partial progress as interrupted. Preserve old partial files; repeat from reset with the same fixed controller, official environment, seed42 and exogenous reference, under a distinct retry output. Partial data is never counted as a monthly result."
+}

@@ -1,0 +1,58 @@
+{
+  "eligible_rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "one_hour": {
+        "rmse_k": 0.13584372609569983,
+        "absolute_error_p95_k": 0.2736282204939015,
+        "samples": 275
+      },
+      "three_hour": {
+        "rmse_k": 0.3340340070428206,
+        "absolute_error_p95_k": 0.7237919676451154,
+        "samples": 275
+      },
+      "passes": true
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "one_hour": {
+        "rmse_k": 0.1301334569291848,
+        "absolute_error_p95_k": 0.30285853277119934,
+        "samples": 275
+      },
+      "three_hour": {
+        "rmse_k": 0.2605697782936874,
+        "absolute_error_p95_k": 0.596474624191279,
+        "samples": 275
+      },
+      "passes": true
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "one_hour": {
+        "rmse_k": 0.09277802704366792,
+        "absolute_error_p95_k": 0.21807113610208262,
+        "samples": 114
+      },
+      "three_hour": {
+        "rmse_k": 0.21445856478995085,
+        "absolute_error_p95_k": 0.4602868598975789,
+        "samples": 114
+      },
+      "passes": true
+    }
+  ],
+  "total_samples": 664,
+  "passes_warm_model_gate": true,
+  "scope": "Qualifies prototype planning research in observed warm regimes only. Future commands were prescribed in model audit; deployed planner must generate its own commands. Long18h uncertainty remains material; no Public or score guarantee."
+}

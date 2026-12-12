@@ -1,0 +1,17 @@
+{
+  "pid": 25214,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/run_pulsed_cooling.py",
+    "--building",
+    "building_train_1",
+    "--weather",
+    "phoenix_5",
+    "--options",
+    "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true, \"cooling_pulse_k\": 0.5}",
+    "--steps",
+    "2016",
+    "--output",
+    "results/v26-pulsed-cooling-20261210/screen-phoenix5"
+  ]
+}

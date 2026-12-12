@@ -1,0 +1,1285 @@
+{
+  "scope": "Diagnose forcing error only after all intervention inputs are observed.\n\nOracle weather/count values are retrospective diagnostic interventions and\nnever enter the original guard decisions or controller. Compare original\ncausal predictions with independently substituted exogenous histories.\n",
+  "rows": [
+    {
+      "origin": 2280,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.18298651685908682,
+        "max_error_k": 0.37564488886766867
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.18678915228685997,
+        "max_error_k": 0.38185273634877603
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.18298651685908682,
+        "max_error_k": 0.37564488886766867
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.18678915228685997,
+        "max_error_k": 0.38185273634877603
+      }
+    },
+    {
+      "origin": 2292,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 1.5680500383689318,
+        "max_error_k": 6.037187888239259
+      },
+      "weather_oracle_error": {
+        "rmse_k": 1.5821973238241642,
+        "max_error_k": 6.067536061071564
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 1.5680500383689318,
+        "max_error_k": 6.037187888239259
+      },
+      "all_oracle_error": {
+        "rmse_k": 1.5821973238241642,
+        "max_error_k": 6.067536061071564
+      }
+    },
+    {
+      "origin": 2280,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 1.7351353636614752,
+        "max_error_k": 7.050294638125706
+      },
+      "weather_oracle_error": {
+        "rmse_k": 1.7286283230907142,
+        "max_error_k": 7.029672315764799
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 1.7336362563561851,
+        "max_error_k": 7.042739054551191
+      },
+      "all_oracle_error": {
+        "rmse_k": 1.7271374793313932,
+        "max_error_k": 7.022116732190227
+      }
+    },
+    {
+      "origin": 2292,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 2.464302403172595,
+        "max_error_k": 8.211176831806483
+      },
+      "weather_oracle_error": {
+        "rmse_k": 2.4503506512104645,
+        "max_error_k": 8.182664493993627
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 2.466096540766146,
+        "max_error_k": 8.221278528802316
+      },
+      "all_oracle_error": {
+        "rmse_k": 2.452125568103848,
+        "max_error_k": 8.192766190989573
+      }
+    },
+    {
+      "origin": 2568,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.1932854709101344,
+        "max_error_k": 0.507694772705463
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.16531118423588634,
+        "max_error_k": 0.4284665379853436
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.1932854709101344,
+        "max_error_k": 0.507694772705463
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.16531118423588634,
+        "max_error_k": 0.4284665379853436
+      }
+    },
+    {
+      "origin": 2580,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.4158329616434841,
+        "max_error_k": 1.1971140509415932
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.42120235535178363,
+        "max_error_k": 1.2279389877617177
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.4158329616434841,
+        "max_error_k": 1.1971140509415932
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.42120235535178363,
+        "max_error_k": 1.2279389877617177
+      }
+    },
+    {
+      "origin": 2568,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.24081724983527034,
+        "max_error_k": 0.4937630530855017
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.32199001538185434,
+        "max_error_k": 0.6199260191879716
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.24399558308014516,
+        "max_error_k": 0.4937626505918047
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3251871531619652,
+        "max_error_k": 0.620023110332852
+      }
+    },
+    {
+      "origin": 2580,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.13886467540269642,
+        "max_error_k": 0.4988955873012628
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.26767605253930066,
+        "max_error_k": 0.7358589449562487
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.14800383928885863,
+        "max_error_k": 0.5419540855922946
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.27753639278339476,
+        "max_error_k": 0.7789254278581552
+      }
+    },
+    {
+      "origin": 2856,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.1934630743745788,
+        "max_error_k": 0.5253294408772149
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.1887223545186399,
+        "max_error_k": 0.4919967108078822
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.1934630743745788,
+        "max_error_k": 0.5253294408772149
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.1887223545186399,
+        "max_error_k": 0.4919967108078822
+      }
+    },
+    {
+      "origin": 2868,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.4818744746798853,
+        "max_error_k": 1.4446946242109675
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.48044755473734435,
+        "max_error_k": 1.4047476810658281
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.4818744746798853,
+        "max_error_k": 1.4446946242109675
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.48044755473734435,
+        "max_error_k": 1.4047476810658281
+      }
+    },
+    {
+      "origin": 2856,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2783525668611009,
+        "max_error_k": 0.6299936439682483
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.21034137127726765,
+        "max_error_k": 0.6011126827407907
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.27708555276361807,
+        "max_error_k": 0.6237703433974957
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.20878364962126733,
+        "max_error_k": 0.5948893821699244
+      }
+    },
+    {
+      "origin": 2868,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.5197462520990929,
+        "max_error_k": 1.0866470346758774
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.2565673106437198,
+        "max_error_k": 0.8461405896202336
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.5226578609920928,
+        "max_error_k": 1.1004199873604534
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.2606540837240714,
+        "max_error_k": 0.8599147972026913
+      }
+    },
+    {
+      "origin": 3144,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.2517678248707971,
+        "max_error_k": 0.5117336028551449
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.22761058449827945,
+        "max_error_k": 0.5129258097026081
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2517678248707971,
+        "max_error_k": 0.5117336028551449
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.22761058449827945,
+        "max_error_k": 0.5129258097026081
+      }
+    },
+    {
+      "origin": 3156,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.49129774980307267,
+        "max_error_k": 1.4898775614117312
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.496466613290621,
+        "max_error_k": 1.5318890131840703
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.49129774980307267,
+        "max_error_k": 1.4898775614117312
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.496466613290621,
+        "max_error_k": 1.5318890131840703
+      }
+    },
+    {
+      "origin": 3144,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.31934095210325764,
+        "max_error_k": 0.8166773553242024
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.2692427791247717,
+        "max_error_k": 0.7813798358646977
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.3149716194816033,
+        "max_error_k": 0.7946092125902169
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.264477921345842,
+        "max_error_k": 0.7593116931305985
+      }
+    },
+    {
+      "origin": 3156,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.34052603880217497,
+        "max_error_k": 1.1783495615431434
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.34709355801836833,
+        "max_error_k": 1.2008591532900823
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.3447376869012451,
+        "max_error_k": 1.1930075549967114
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.35134359577004615,
+        "max_error_k": 1.215512677383856
+      }
+    },
+    {
+      "origin": 3432,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.19116431884644444,
+        "max_error_k": 0.531239285625702
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.22077712621768394,
+        "max_error_k": 0.5152000220400623
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.19116431884644444,
+        "max_error_k": 0.531239285625702
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.22077712621768394,
+        "max_error_k": 0.5152000220400623
+      }
+    },
+    {
+      "origin": 3444,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.4208948010191995,
+        "max_error_k": 1.2835274729868047
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.39577001636330095,
+        "max_error_k": 1.250206952756571
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.4208948010191995,
+        "max_error_k": 1.2835274729868047
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.39577001636330095,
+        "max_error_k": 1.250206952756571
+      }
+    },
+    {
+      "origin": 3432,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.1929466918347601,
+        "max_error_k": 0.4351070236444343
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3302155352916932,
+        "max_error_k": 0.6387976433021549
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.19325928615071722,
+        "max_error_k": 0.4351070236444343
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.32999107254603743,
+        "max_error_k": 0.6387463935203073
+      }
+    },
+    {
+      "origin": 3444,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.16548446519760682,
+        "max_error_k": 0.3681405221317391
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.2467473157523235,
+        "max_error_k": 0.48619844109026644
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.17079546455640304,
+        "max_error_k": 0.3681402645447065
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.25222446423934897,
+        "max_error_k": 0.4866456262061547
+      }
+    },
+    {
+      "origin": 4296,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.17623234274054397,
+        "max_error_k": 0.4303793807603711
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.1714758195289091,
+        "max_error_k": 0.4416806937154547
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.17623234274054397,
+        "max_error_k": 0.4303793807603711
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.1714758195289091,
+        "max_error_k": 0.4416806937154547
+      }
+    },
+    {
+      "origin": 4308,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.7637888691637092,
+        "max_error_k": 2.6547632091574656
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.7637888691637092,
+        "max_error_k": 2.6547632091574656
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.7637888691637092,
+        "max_error_k": 2.6547632091574656
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.7637888691637092,
+        "max_error_k": 2.6547632091574656
+      }
+    },
+    {
+      "origin": 4296,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 1.8968968757516245,
+        "max_error_k": 5.892204093294367
+      },
+      "weather_oracle_error": {
+        "rmse_k": 1.8775008338953998,
+        "max_error_k": 5.858088547944988
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 1.8808280755570201,
+        "max_error_k": 5.832581404103621
+      },
+      "all_oracle_error": {
+        "rmse_k": 1.8613593692468313,
+        "max_error_k": 5.798354950694886
+      }
+    },
+    {
+      "origin": 4308,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 2.4771278024902954,
+        "max_error_k": 8.367354549582387
+      },
+      "weather_oracle_error": {
+        "rmse_k": 2.4771278024902954,
+        "max_error_k": 8.367354549582387
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 2.427779932053523,
+        "max_error_k": 8.329847278582918
+      },
+      "all_oracle_error": {
+        "rmse_k": 2.427779932053523,
+        "max_error_k": 8.329847278582918
+      }
+    },
+    {
+      "origin": 4584,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.13033501393901756,
+        "max_error_k": 0.23306562684047094
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.1610500102328192,
+        "max_error_k": 0.2455346363337867
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.13033501393901756,
+        "max_error_k": 0.23306562684047094
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.1610500102328192,
+        "max_error_k": 0.2455346363337867
+      }
+    },
+    {
+      "origin": 4596,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.18128316447659015,
+        "max_error_k": 0.49177898087498306
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.19061704207528551,
+        "max_error_k": 0.5173249626610641
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.18128316447659015,
+        "max_error_k": 0.49177898087498306
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.19061704207528551,
+        "max_error_k": 0.5173249626610641
+      }
+    },
+    {
+      "origin": 4584,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.26758801978600155,
+        "max_error_k": 0.5648860367780344
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3309757394134474,
+        "max_error_k": 0.6843518518668361
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2653151116748075,
+        "max_error_k": 0.5648860367780344
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3300458370562191,
+        "max_error_k": 0.6848139969195586
+      }
+    },
+    {
+      "origin": 4596,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.21324914191863648,
+        "max_error_k": 0.4845408412587062
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.24507213683954923,
+        "max_error_k": 0.5201183947312984
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2129146359654953,
+        "max_error_k": 0.48579813044693765
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.2451931182988311,
+        "max_error_k": 0.5217493043911645
+      }
+    },
+    {
+      "origin": 4872,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.1590919527553424,
+        "max_error_k": 0.3449856497852579
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.13304656071453816,
+        "max_error_k": 0.34862866546393434
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.1590919527553424,
+        "max_error_k": 0.3449856497852579
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.13304656071453816,
+        "max_error_k": 0.34862866546393434
+      }
+    },
+    {
+      "origin": 4884,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.4604798878329087,
+        "max_error_k": 1.3283087865876269
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.4697642338305296,
+        "max_error_k": 1.3139295451215958
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.4604798878329087,
+        "max_error_k": 1.3283087865876269
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.4697642338305296,
+        "max_error_k": 1.3139295451215958
+      }
+    },
+    {
+      "origin": 4872,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.6538038827073857,
+        "max_error_k": 1.0208404299271479
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.26740130242237276,
+        "max_error_k": 0.8897005444066508
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.6258360972432303,
+        "max_error_k": 0.947772532300462
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.21286650369872218,
+        "max_error_k": 0.713721993893671
+      }
+    },
+    {
+      "origin": 4884,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.3736161507614679,
+        "max_error_k": 1.0111097877228303
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.27556360361420745,
+        "max_error_k": 0.9555400049412697
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.35203268676814176,
+        "max_error_k": 0.9228988374919709
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.24925066166703433,
+        "max_error_k": 0.8673290547103534
+      }
+    },
+    {
+      "origin": 5160,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.12618051196230884,
+        "max_error_k": 0.2848448391208649
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.11956378792417206,
+        "max_error_k": 0.2760054148219524
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.12618051196230884,
+        "max_error_k": 0.2848448391208649
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.11956378792417206,
+        "max_error_k": 0.2760054148219524
+      }
+    },
+    {
+      "origin": 5172,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.436122201379056,
+        "max_error_k": 1.3160994752406623
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.4345302988334096,
+        "max_error_k": 1.3358634851607576
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.436122201379056,
+        "max_error_k": 1.3160994752406623
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.4345302988334096,
+        "max_error_k": 1.3358634851607576
+      }
+    },
+    {
+      "origin": 5160,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.21440951529216992,
+        "max_error_k": 0.571113003037226
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3176308080672949,
+        "max_error_k": 0.6053123273966321
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.19393581241638652,
+        "max_error_k": 0.45808947314759507
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3014165028487692,
+        "max_error_k": 0.5743126017957252
+      }
+    },
+    {
+      "origin": 5172,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.15890333318700886,
+        "max_error_k": 0.463106010977981
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.28261833797464775,
+        "max_error_k": 0.5114607355981207
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.1352066975630186,
+        "max_error_k": 0.2697246226974812
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.2625834342420068,
+        "max_error_k": 0.48836829727429176
+      }
+    },
+    {
+      "origin": 5448,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.14508275909006063,
+        "max_error_k": 0.3105811993691532
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.15322070169916202,
+        "max_error_k": 0.33060986659126
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.14508275909006063,
+        "max_error_k": 0.3105811993691532
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.15322070169916202,
+        "max_error_k": 0.33060986659126
+      }
+    },
+    {
+      "origin": 5460,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.42310555673834693,
+        "max_error_k": 1.3232178247080242
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.4226300793932965,
+        "max_error_k": 1.3200691275747545
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.42310555673834693,
+        "max_error_k": 1.3232178247080242
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.4226300793932965,
+        "max_error_k": 1.3200691275747545
+      }
+    },
+    {
+      "origin": 5448,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.3002173996429395,
+        "max_error_k": 0.5737814555567411
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3497338528687106,
+        "max_error_k": 0.6037334252241067
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.3010518870225383,
+        "max_error_k": 0.5783076493986528
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3504813775439637,
+        "max_error_k": 0.6037743204524872
+      }
+    },
+    {
+      "origin": 5460,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2823597889699079,
+        "max_error_k": 0.5848959209554323
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.32115806513717265,
+        "max_error_k": 0.5969919046398218
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2675745761364025,
+        "max_error_k": 0.4996454034653084
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.30769612504697924,
+        "max_error_k": 0.511741387149641
+      }
+    },
+    {
+      "origin": 6312,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.19036887235185435,
+        "max_error_k": 0.33900392180026984
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.2441625090594922,
+        "max_error_k": 0.43947970038419726
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.19036887235185435,
+        "max_error_k": 0.33900392180026984
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.2441625090594922,
+        "max_error_k": 0.43947970038419726
+      }
+    },
+    {
+      "origin": 6324,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.39667788760666733,
+        "max_error_k": 1.2487781773351685
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3916149628242987,
+        "max_error_k": 1.3282457462283332
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.39667788760666733,
+        "max_error_k": 1.2487781773351685
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3916149628242987,
+        "max_error_k": 1.3282457462283332
+      }
+    },
+    {
+      "origin": 6312,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.5827558940991896,
+        "max_error_k": 1.9421132776216723
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.5991687915049374,
+        "max_error_k": 2.042948682173005
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.5747224459038085,
+        "max_error_k": 1.919676218998461
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.5906143161480593,
+        "max_error_k": 2.020829130815912
+      }
+    },
+    {
+      "origin": 6324,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.5443591879870128,
+        "max_error_k": 2.0109026567661203
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.5460289998622531,
+        "max_error_k": 1.9924941559584113
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.5410732580835622,
+        "max_error_k": 2.0004419280231787
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.5427586215334875,
+        "max_error_k": 1.9820313524447783
+      }
+    },
+    {
+      "origin": 6600,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.11537569020643784,
+        "max_error_k": 0.21851946722216553
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.07909641240869004,
+        "max_error_k": 0.18439883364857224
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.11537569020643784,
+        "max_error_k": 0.21851946722216553
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.07909641240869004,
+        "max_error_k": 0.18439883364857224
+      }
+    },
+    {
+      "origin": 6612,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.4131349965220805,
+        "max_error_k": 1.1732005563051757
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.412393755108114,
+        "max_error_k": 1.1579533990989717
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.4131349965220805,
+        "max_error_k": 1.1732005563051757
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.412393755108114,
+        "max_error_k": 1.1579533990989717
+      }
+    },
+    {
+      "origin": 6600,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2781495618187187,
+        "max_error_k": 0.5563287929380181
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.23402479069400217,
+        "max_error_k": 0.4806263480041366
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2807517465532346,
+        "max_error_k": 0.5564189580875336
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.23704426700993345,
+        "max_error_k": 0.4807172687805519
+      }
+    },
+    {
+      "origin": 6612,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.5344024063626249,
+        "max_error_k": 0.8796061835077467
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.20560870322778677,
+        "max_error_k": 0.388780449003832
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.5382462486008106,
+        "max_error_k": 0.8798846452735347
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.2107887593350264,
+        "max_error_k": 0.38905891076962007
+      }
+    },
+    {
+      "origin": 6888,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.11568978486616698,
+        "max_error_k": 0.2754798306645512
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.1391210158587991,
+        "max_error_k": 0.28379705118635457
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.11568978486616698,
+        "max_error_k": 0.2754798306645512
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.1391210158587991,
+        "max_error_k": 0.28379705118635457
+      }
+    },
+    {
+      "origin": 6900,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.3708572407384489,
+        "max_error_k": 1.079148243951522
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3763339671247775,
+        "max_error_k": 1.0638022640077338
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.3708572407384489,
+        "max_error_k": 1.079148243951522
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3763339671247775,
+        "max_error_k": 1.0638022640077338
+      }
+    },
+    {
+      "origin": 6888,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.24942815759508735,
+        "max_error_k": 0.4654637586835406
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.10812195000363028,
+        "max_error_k": 0.18031918388584245
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.25076802878861193,
+        "max_error_k": 0.4653942878583166
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.11375457218532933,
+        "max_error_k": 0.20004639503332555
+      }
+    },
+    {
+      "origin": 6900,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2192007011917853,
+        "max_error_k": 0.394783572026995
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.14136073953586917,
+        "max_error_k": 0.340863262529183
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.21914912331321812,
+        "max_error_k": 0.39478439374539676
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.14126167642600132,
+        "max_error_k": 0.3405652851743639
+      }
+    },
+    {
+      "origin": 7176,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.07392200509755922,
+        "max_error_k": 0.1564072802332248
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.05770047721140785,
+        "max_error_k": 0.14899359682283375
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.07392200509755922,
+        "max_error_k": 0.1564072802332248
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.05770047721140785,
+        "max_error_k": 0.14899359682283375
+      }
+    },
+    {
+      "origin": 7188,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.28528102549671464,
+        "max_error_k": 0.8625889298136826
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.28716764444967374,
+        "max_error_k": 0.9003660835750793
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.28528102549671464,
+        "max_error_k": 0.8625889298136826
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.28716764444967374,
+        "max_error_k": 0.9003660835750793
+      }
+    },
+    {
+      "origin": 7176,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.1696347910833217,
+        "max_error_k": 0.36037378258373565
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.42001453079886625,
+        "max_error_k": 0.6882887748296866
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.15886387085107434,
+        "max_error_k": 0.3207175334365502
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.4184923799789651,
+        "max_error_k": 0.6885570059090469
+      }
+    },
+    {
+      "origin": 7188,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.23303564304650753,
+        "max_error_k": 0.4985984244349311
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.4968529993862121,
+        "max_error_k": 0.7206304689203762
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.21317335976754936,
+        "max_error_k": 0.44021208533786194
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.4925106033285508,
+        "max_error_k": 0.7211769662495726
+      }
+    },
+    {
+      "origin": 7464,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.23701334041008182,
+        "max_error_k": 0.4869371842199257
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.20862128307061514,
+        "max_error_k": 0.4310842019999086
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.23701334041008182,
+        "max_error_k": 0.4869371842199257
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.20862128307061514,
+        "max_error_k": 0.4310842019999086
+      }
+    },
+    {
+      "origin": 7476,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.36498168083783183,
+        "max_error_k": 1.1280494569665507
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.35052726378607985,
+        "max_error_k": 1.1045458459430506
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.36498168083783183,
+        "max_error_k": 1.1280494569665507
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.35052726378607985,
+        "max_error_k": 1.1045458459430506
+      }
+    },
+    {
+      "origin": 7464,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.6187933960358104,
+        "max_error_k": 0.9684086283456281
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.37751861462974534,
+        "max_error_k": 0.6324426217391874
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.616245384175171,
+        "max_error_k": 0.9681864240841378
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3744194812513514,
+        "max_error_k": 0.6322204174775834
+      }
+    },
+    {
+      "origin": 7476,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.5427973130273132,
+        "max_error_k": 0.8650428203392835
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.3068766887425808,
+        "max_error_k": 0.5030171013245877
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.5390479246486574,
+        "max_error_k": 0.8647261333456413
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3020279142247343,
+        "max_error_k": 0.5027004143310023
+      }
+    },
+    {
+      "origin": 8328,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.039661051251232704,
+        "max_error_k": 0.07278281670068054
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.053903451302719826,
+        "max_error_k": 0.13066865633925318
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.039661051251232704,
+        "max_error_k": 0.07278281670068054
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.053903451302719826,
+        "max_error_k": 0.13066865633925318
+      }
+    },
+    {
+      "origin": 8340,
+      "horizon": 12,
+      "causal_error": {
+        "rmse_k": 0.16622757491818008,
+        "max_error_k": 0.40171150989863236
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.17099988377237496,
+        "max_error_k": 0.42730716528717494
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.16622757491818008,
+        "max_error_k": 0.40171150989863236
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.17099988377237496,
+        "max_error_k": 0.42730716528717494
+      }
+    },
+    {
+      "origin": 8328,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2906885831929738,
+        "max_error_k": 1.0205493793195046
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.4017589304096917,
+        "max_error_k": 0.9978727065358157
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.2968441929215507,
+        "max_error_k": 1.0349021530649338
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.40558267014133753,
+        "max_error_k": 1.01244223867252
+      }
+    },
+    {
+      "origin": 8340,
+      "horizon": 36,
+      "causal_error": {
+        "rmse_k": 0.2155875189300005,
+        "max_error_k": 0.6731922444107568
+      },
+      "weather_oracle_error": {
+        "rmse_k": 0.33037397672571095,
+        "max_error_k": 0.7522872284068853
+      },
+      "occupancy_oracle_error": {
+        "rmse_k": 0.22061694252304467,
+        "max_error_k": 0.6955561644483623
+      },
+      "all_oracle_error": {
+        "rmse_k": 0.3325468123812685,
+        "max_error_k": 0.7516260305133642
+      }
+    }
+  ]
+}

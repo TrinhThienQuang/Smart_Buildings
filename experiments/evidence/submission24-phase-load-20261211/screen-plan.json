@@ -1,0 +1,15 @@
+{
+  "purpose": "Coarse physical reward comparison with notebook 23, as clarified by the user. No parameter sweep or exhaustive micro-tests.",
+  "candidate": "The unchanged 24_candidate_phase_load.ipynb, SHA256 recorded by each worker",
+  "baseline": "The exact 23_candidate_startup_load.ipynb already handed to the user",
+  "seed": 42,
+  "cases": [
+    {"building": "building_train_1", "weather": "fairbanks_1", "steps": 8640, "reason": "Cold weather, long recovery and heating energy"},
+    {"building": "building_train_1", "weather": "phoenix_5", "steps": 8640, "reason": "Hot weather and cooling energy"},
+    {"building": "building_train_7", "weather": "atlanta_8", "steps": 4032, "reason": "Different layout and two full weekly cycles; temperate startup/absence behavior"}
+  ],
+  "evidence": "Official unchanged environment and reward, actual endogenous observations, normalized valid float32/int32 actions, full requested horizon. Sum of weighted comfort, energy and carbon must reconstruct actual reward. Compare identical seeds, exogenous observations and scenario files after completion.",
+  "selection": "Require actual total reward improvement versus notebook 23 without a material regression in another case. Forecast RMSE is diagnostic only. If gains are too small to support the remaining target, retain the failed experiment and continue the search rather than describe it as high confidence.",
+  "public_anchor": {"submitted_v22": 0.01028, "target": 0.0095, "required_relative_gain": 0.07587548638132291},
+  "limitations": "These previously examined local scenarios are not an independent hidden test. A local/public score projection is arithmetic sensitivity, not a measured Kaggle result or a statistical probability of success. Different horizons must be reported separately, not silently averaged into a common full-month panel."
+}

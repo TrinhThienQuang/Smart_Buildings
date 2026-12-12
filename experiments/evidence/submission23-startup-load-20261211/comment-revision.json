@@ -1,0 +1,11 @@
+{
+  "updated_utc": "2026-12-11T09:06:59.346668+00:00",
+  "comments_updated": 46,
+  "documentation_strings_updated": 27,
+  "previous_notebook_sha256": "af6c0a9b3323fc7582ff7194cddee2d643037150f4a37faed426fe0b6ed02f94",
+  "notebook_sha256": "79f5042a41de4fd402c697ce8a7c33260420f56ec99ec9b5b967bc564fc2ce35",
+  "controller_sha256": "1608210eab9de2047709f915848028b892ecf6a30374289d7a2e8a53a7c95ee2",
+  "logic_ast_identical": true,
+  "markdown_setup_and_gateway_unchanged": true,
+  "scope": "Only comments and standalone documentation strings were edited. All statements, expressions, parameter values, model constants and control flow match after documentation is removed."
+}

@@ -1,0 +1,7 @@
+{
+  "path": "results/stored-cooling-20261208/runtime_probe.ipynb",
+  "sha256": "735cf161c9ff80623fc504d114a5f56e9988d4dc5f772e6396046d92612cc6b5",
+  "controller_source_sha256": "033e79efce10638839b4492b0725d0ab2a266004cab98fdde1a433fb2baccfa4",
+  "submission_authorized": false,
+  "scope": "Private runtime test only; user intends to submit final candidate themself"
+}

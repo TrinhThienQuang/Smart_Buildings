@@ -1,0 +1,27 @@
+{
+  "label": "dev-fairbanks_8-candidate",
+  "case": "fairbanks_8",
+  "pair": [
+    "building_train_8",
+    "fairbanks_8"
+  ],
+  "steps": 8640,
+  "sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+  "config_sha256": "9b66ad48ad40d477f9d5c18ecde294deb7c8c1c4ddc9a5813bd0d31cb3253f61",
+  "score": 0.020086001728107778,
+  "components": [
+    0.00012884677765990263,
+    0.005349320502646488,
+    0.014607834441794022
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.022816785620276885,
+  "baseline_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+  "gain": 0.11968311126797393,
+  "component_deltas": [
+    -0.0005858151552708009,
+    -0.0007129917580149837,
+    -0.0014319769915797469
+  ]
+}

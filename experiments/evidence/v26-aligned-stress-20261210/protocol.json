@@ -1,0 +1,118 @@
+{
+  "declared_utc": "2026-12-10T13:32:13.899959+00:00",
+  "scope": "Fixed known geometry/weather, fabric heat-capacity0.5x and1.5x. Diagnostic robustness only; no independent hidden test and no change to failed earlier gates.",
+  "start_condition": "Aligned full-train fixed gate passes after all5episodes verified.",
+  "steps": 2880,
+  "seed": 42,
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true
+  },
+  "cases": [
+    {
+      "name": "fairbanks_1-light",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-light/config.gin",
+      "config_sha256": "0647c0e67d01c0754e03c6fdead5a41f15761cc888fd760c94c6eef6930bf5f9",
+      "material_capacity_multiplier": 0.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      }
+    },
+    {
+      "name": "fairbanks_1-heavy",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-heavy/config.gin",
+      "config_sha256": "3aa6f642608830fe320fa22c863bd0b1b6be658def891ade8ba9277541b90fa8",
+      "material_capacity_multiplier": 1.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      }
+    },
+    {
+      "name": "phoenix_5-light",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-light/config.gin",
+      "config_sha256": "896760978a93be891152baaa3cb5adafc8145555957d4d86ca489926ade144cc",
+      "material_capacity_multiplier": 0.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      }
+    },
+    {
+      "name": "phoenix_5-heavy",
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-heavy/config.gin",
+      "config_sha256": "74c946e2ff79933de9ce7671e31bff172e9ded3839e96c2ef868b87a5cf6a385",
+      "material_capacity_multiplier": 1.5,
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      }
+    }
+  ],
+  "reference_report": "experiments/evidence/v23-audit-20261209/synthetic_baseline_report.json",
+  "gate": {
+    "maximum_pair_relative_regression": 0.01,
+    "maximum_absolute_comfort_increase": 2e-05
+  },
+  "selection_use": "An unchanged component must retain reward and comfort under declared thermal-inertia stress. Never tune parameters from stress outcomes.",
+  "final_export_required_reduction": 0.1,
+  "public_guaranteed": false,
+  "sources": {
+    "scripts/run_aligned_stress.py": "44aac9b5f60c444f67bcf586cf9e717f5c7d54c82229ca101b0fca32821d9a90",
+    "smart_buildings/learning/aligned_band_policy.py": "3877f9940896a253d29b0c4113a46ddf041764286b43fd75e0336c6262c4d994"
+  }
+}

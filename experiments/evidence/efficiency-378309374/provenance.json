@@ -1,0 +1,16 @@
+{
+  "notebook": "https://www.kaggle.com/code/soraking2k6/exp-quang-optimize?scriptVersionId=378309374",
+  "script_version_id": 378309374,
+  "runtime_seconds": 7768,
+  "archive_sha256": "afa0f801a2549255b00750ae7cd2bbb1fe57c7734cc2c34a712044d00d1a8544",
+  "manifest_sha256": "6e085bd651b67a235054eb59dc00ae72c5b2fe5a2fde9fdc1ea3120ea1bb38b4",
+  "verified_episode_receipts": 20,
+  "steps_per_episode": 8640,
+  "panel": "train5; not development10 or Public leaderboard",
+  "bundle_exported": false,
+  "validation10_executed": false,
+  "evidence_sha256": {
+    "report.json": "94f4fae86cda21eec5117dd6b1820ccc2e8b74a209f4e78bf6903add2ffdd81a",
+    "per_scenario.csv": "a4fa9511f8650349926fa37f1d601e55ba9e306cd2aa232149c1c6cee756c5f3"
+  }
+}

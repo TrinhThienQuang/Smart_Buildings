@@ -1,0 +1,80 @@
+{
+  "recorded_utc": "2026-12-10T18:06:45.563897+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v36_terminal": {
+    "original_single_source_map_reconstruction_failed_rmse_k": 0.2992893278636001,
+    "corrected_two_source_map_reconstruction_rmse_k": 1.6297867767136644e-05,
+    "corrected_max_error_k": 5.284321354581678e-05,
+    "unchanged0_05K_tolerance_passed": true,
+    "coil_uniform_map_and_air_diffuser_map_are_distinct_in_current_physics": true,
+    "source_maps_verified_against_actual_method_all39VAVs": true,
+    "private_geometry_future_forcing_and_shuffle_not_deployable_inputs": true,
+    "independent_metrics_and_sources_verified": true,
+    "not_an_actual_score_improvement": true
+  },
+  "v37_terminal": {
+    "new_observer_only": true,
+    "unit_tests_passed": 4,
+    "disabled8639_predictions_and_theta_exact": true,
+    "recovery_old_end_rmse_k": 0.14244245438510236,
+    "recovery_new_end_rmse_k": 0.16589278521283732,
+    "relative_recovery_rmse_reduction": -0.1646302075386561,
+    "passes_cold_prescreen": false,
+    "independent_source_raw_environment_errors_metrics_gate_verified": true,
+    "input_absolute_correlation_at_least0_98_rooms": 38,
+    "input_correlation_median": -0.9879455062905516,
+    "remaining4train_not_started": true,
+    "control_rollout_not_started": true
+  },
+  "v38_terminal": {
+    "samples": 20,
+    "eligible": 18,
+    "converged_eligible": 17,
+    "algebraic_sampled_headroom_fraction": 0.0004357394649141533,
+    "device_verified_headroom_fraction": 0.00043575111503957277,
+    "passes_fixed5percent_gate": false,
+    "maximum_device_temperature_error_k": 1.2758061416207056e-06,
+    "source_raw_geometry_matrices_commands_device_power_verified": true,
+    "no_actual_new_reward_trajectory_or_notebook": true
+  },
+  "live_workers": [],
+  "free_disk_bytes": 42154045440,
+  "resource_policy": "PYTHONDONTWRITEBYTECODE=1 for all future Python. New simulation trajectories keep8GiB guard; current free slightly below8. Read-only in-memory replay/algebra can use a64MiB report guard with <=16MiB outputs, prospectively stated before evaluation. uv cache prune offline removed0; pip cache purge removed17HTTP download files35MB, no installed/source/raw files changed. Cache now offers little additional headroom.",
+  "diary_through_milestone": 65,
+  "diary_receipt": "experiments/evidence/diary-v38-20261211/update_receipt.json",
+  "research_log": "experiments/2026-12-11-v38-research.md",
+  "browser_diary": {
+    "browser": "iab",
+    "browser_id": "2",
+    "tab_id": "1",
+    "handle": "journalV38"
+  },
+  "user_constraints": "No official simulator/reward/notebook22 changes. No Kaggle browser/upload/submission; user does manual Public actions. All trials in Nh\u1eadt k\u00fd Quang. No outside solution code or subagents.",
+  "next_steps": [
+    "V38 failed its frozen5%headroom gate (only0.0436%). Do not repeat this fixed-temperature/fixed-topology/recirc/SAT flow optimization with more starts or relaxed gates. V37 observer remains failed; no tuning/rollout on its evaluated cold reference. No qualified new submission artifact exists.",
+    "Material direction must change multi-step temperature trajectories. Before more costly root-replayed branches, build a matched counterfactual branch evaluator starting at an existing reference origin, with future baseline tape restricted to ENVIRONMENT internals. This is testing infrastructure using privileged geometry, never a predictive model/controller exported to competition. No such evaluator is implemented yet.",
+    "V36 forced response already exactly reproduces V35matched response using realized future heat, but a new evaluator must compute NEW coil/air heat ENDOGENOUSLY from issued commands, counterfactual current temperature/water, and solve implicit air feedback, without reading future candidate branch sensors/heat. Reuse existing V35five origins (baseline/excited38steps each) and V30sixtyone-step oracle commands as strict validation targets BEFORE new experiments. Preserve immutable original simulator/reward/source hashes.",
+    "Useful difference equation for private geometry: let baseline true start/end room means from reference obs[t+1]/obs[t+2], delta field/mass initially0 at chosen origin. Form F=C*delta_air_prev+M*delta_mass_prev+Pc*(coil_new-coil_base)+Pa*(g_new*Ts_new-g_base*Ts_base-(g_new-g_base)*baseline_end). Solve (A+Pa*diag(g_new)*Q)*delta_air_end=F; official solver._add_air_side(lu,AinvF,g_new,zeros) implements the inverse air feedback. Then mass=retained*mass+gained*delta_air_end, apply same absolute-time convection permutation, and observe delta room mean. Start physical mean is baseline start+current delta mean; policy delayed next sensor must be baseline obs[t+1]room+delta START mean, not just-computed end mean.",
+    "Compute canonical physical channels withrho*cp1207.2, actual water pressure/valves,350Kdischarge caps, shared air cap; initialize water tank from current recorded sensor and integrate official boiler apply_heat_draw under new coil draw. Baseline/exogenous weather/occupancy/internal gains cancel in difference field; they must remain exact. Regenerate convection RNG by running index-label permutations from seed/config through origin (cheap, no solver warmup); its swaps are temperature-independent. Both maps Pc_uniform and Pa_diffuser required.",
+    "First validate temperatures/water on fixed recorded commands only. Future baseline states are environment reference, never policy input. New candidate future states are validation labels read AFTER step. Full observation/reward compatibility is NOT established by room-temp reconstruction; audit controller input subset and sensor timing. Existing Thermal/Aligned family reads delayed roomT, OAT, per-zone bands, clock, count, water; other command-related fields need actual device-derived reconstruction or explicit unused-input scope.",
+    "Once endogenous state reproduction passes prospectively fixed tolerances, separately validate reward. V22 full physical audits at results/v23-audit-20261209/{full-fairbanks_1,full-phoenix_5} provide per-room occupancy labels for OFFLINE ENVIRONMENT grade only; occupancy/weather do not depend on HVAC. Inspect simulator get_zone_reward_infos for exact comfort-window timestamp alignment and verify official raw reward on full baseline/known branch records. Do not expose room occupancy labels to policy or claim exact reward before checks pass.",
+    "Only after infrastructure validation, consider a distinct causal multi-step mechanism such as limited late-day heat storage within comfort band under warmest observed cold-weather hours, accounting overnight repayment in matched>=24hbranches; current old instantaneous/pulse/earlier-heating variants have weak headroom. A storage protocol must be prospectively fixed and tested by total official reward; no new storage policy/protocol has been chosen or run.",
+    "Resource caution: ~7.95GiBfree fluctuating, official NEW simulator trajectories still8GiBguard. Existing-data in-memory algebra/replay outputs<=16MiB can use64MiBreport guard. Keep PYTHONDONTWRITEBYTECODE=1; uv prune0, pip HTTP cache alreadycleared. Never delete/source-bound raw data. Actual CUA journal browser2/tab1; kernel may reset on inactivity, reinitialize exactly one entry call if needed. Keep all experiments in Nh\u1eadt k\u00fd Quang, verify saved prefix."
+  ],
+  "superseded_by": "experiments/evidence/v39-continuation-20261211/state.json"
+}

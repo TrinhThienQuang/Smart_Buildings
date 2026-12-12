@@ -1,0 +1,7 @@
+{
+  "pid": 478308,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/diagnose_zone_vacancy_signal.py"
+  ]
+}

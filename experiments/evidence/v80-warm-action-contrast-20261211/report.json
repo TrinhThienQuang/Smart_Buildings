@@ -1,0 +1,51 @@
+{
+  "geometries": {
+    "phoenix_3": {
+      "metrics": {
+        "raw": 0.013269925368357378,
+        "full": 0.012269052197759029,
+        "ablation": 0.013269925368357378
+      },
+      "gain": 0.07542417480244223,
+      "response_rms": 0.10492680978792113
+    },
+    "singapore_7": {
+      "metrics": {
+        "raw": 0.015106567797455171,
+        "full": 0.01166124800059117,
+        "ablation": 0.015106567797455171
+      },
+      "gain": 0.22806767513692916,
+      "response_rms": 0.1704235668495224
+    }
+  },
+  "pooled_rmse": {
+    "raw": 0.014134379327744225,
+    "full": 0.011996595636961769,
+    "ablation": 0.014134379327744225
+  },
+  "pooled_gain": 0.15124708635675455,
+  "checks": {
+    "pooled_gain_at_least10pct": true,
+    "each_geometry_improves": true,
+    "each_response_over001k": true
+  },
+  "passes": true,
+  "contrasts": 8,
+  "scope": "Two origins per warm geometry and two damper alternatives only. Reused normal profiles, frozen model, isolated matched action responses. No closed-loop score or broad ranking qualification.",
+  "verifier_sha256": "cd4fe38b71766e39bfd8745dd56b43594a949434bd179c812080de7f5ccc03c9",
+  "files": {
+    "singapore_7.json": "ce3704dea426893f1449abfcb1768868999dae97e6f9a99fe20b19f9bbbc23ce",
+    "phoenix_3-300-1.2.npz": "ad0ed37562524aa9e38a8e480365d1309463aef164ec5cb902118964e7acf86b",
+    "singapore_7-300-0.8.npz": "62a424402bcb53aa32ef0e0ee7e5cccf1b4a54e0a4fc9800de0033f955ecaae0",
+    "protocol.json": "be728502edb128e046d032f6e317ad7175d2bae500f764a5235889edbf92d1fa",
+    "phoenix_3-300-0.8.npz": "5510875b904fbdea22e6ddfca58a31f778c681935c1e4e856991aa51aee5479c",
+    "manifest.json": "3be10ce46ed0289b1e91fda7db293eddc925dde8bfd225116c016987c800caa8",
+    "singapore_7-900-1.2.npz": "2ede4f0fe835fa49c1fa02a2dbadf0b58729b2a044797406438733b995c63c92",
+    "phoenix_3.json": "1d1bb449c8d7891f85a9e52373b1b9ebbb6a410f1152907863ea6c73cefe09dd",
+    "phoenix_3-900-0.8.npz": "203c2e1ba6928ea4a0d3e29d7bb0e9acdf1b199d3edfa260c9859c04a9d08db4",
+    "singapore_7-900-0.8.npz": "c6e933e8bc11f50d8b87f211ae3fc99f863351947892ea613fed96a45dddec9f",
+    "phoenix_3-900-1.2.npz": "f86fbcb34a220db6a8c20527694861183095a55d2d2052aa2b50e34df0666ee9",
+    "singapore_7-300-1.2.npz": "617b51708eae52ce9d75d7bae8a749a1e5f8d8a00b72fc35096dcd8be0ef9a88"
+  }
+}

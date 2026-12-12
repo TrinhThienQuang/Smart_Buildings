@@ -1,0 +1,32 @@
+{
+  "document_url": "https://docs.google.com/document/d/1SCMpxPBIKTViorR_-ry1XxWO6ssqhk10e0wdSNTqZ9w/edit?tab=t.53s2vfun2i8i",
+  "date": "2026-12-10",
+  "new_milestones": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "remote_save_status": "Da luu vao Drive, observed in browser",
+  "verification": {
+    "old_content_preserved_except_header_date": true,
+    "header_date_updated": true,
+    "new_milestones_once": true,
+    "has_pause_status": true,
+    "has_negative_results": true,
+    "has_final_predictive_score": true,
+    "has_public_score": true
+  },
+  "export_sha256": "9d63da573bbbc5745365f4b6f5044b79ba5d24820e517421de7fd97faa1d9bf2",
+  "optimization_resumed": false,
+  "controller_changes": false,
+  "simulations_launched": false
+}

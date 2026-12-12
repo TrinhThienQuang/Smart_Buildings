@@ -1,0 +1,40 @@
+{
+  "scope": "Own recorded train trajectories; descriptive loss attribution, not a counterfactual score",
+  "rows": [
+    {
+      "profile": "fairbanks1",
+      "empty_comfort_segments": 2,
+      "longest_initial_zero_steps_on_other_days": 2,
+      "loss_on_empty_segments_after24steps": 0.0017653226565690367,
+      "full_score": 0.05436798144751012
+    },
+    {
+      "profile": "phoenix5",
+      "empty_comfort_segments": 0,
+      "longest_initial_zero_steps_on_other_days": 2,
+      "loss_on_empty_segments_after24steps": 0.0,
+      "full_score": 0.016593709704557112
+    },
+    {
+      "profile": "singapore1",
+      "empty_comfort_segments": 1,
+      "longest_initial_zero_steps_on_other_days": 2,
+      "loss_on_empty_segments_after24steps": 0.00015794984302138564,
+      "full_score": 0.005901529362784878
+    },
+    {
+      "profile": "denver2",
+      "empty_comfort_segments": 0,
+      "longest_initial_zero_steps_on_other_days": 2,
+      "loss_on_empty_segments_after24steps": 0.0,
+      "full_score": 0.007092606921881699
+    },
+    {
+      "profile": "atlanta6",
+      "empty_comfort_segments": 1,
+      "longest_initial_zero_steps_on_other_days": 1,
+      "loss_on_empty_segments_after24steps": 0.0001707349857531005,
+      "full_score": 0.004856993445258326
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-11T12:43:17.196964+00:00",
+  "notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "sources": {
+    "notebooks/23_candidate_startup_load.ipynb": "79f5042a41de4fd402c697ce8a7c33260420f56ec99ec9b5b967bc564fc2ce35",
+    "experiments/evidence/submission24-phase-load-20261211/phase_load_policy.py": "8bff35f600eec02b4d95c1ea6debe102fb302ebc664d20a9e49ad32eaa41cd3e",
+    "experiments/evidence/submission27-opening-reserve-20261211/opening_reserve.py": "d4c66d84b9b0324dc3481e4c333b8780136eeac7685f9e197f9dc7049f54840b",
+    "experiments/evidence/submission28-adaptive-opening-20261211/adaptive_opening.py": "4d9e7322c1c4e344033d8d134c18e66b49dbcf8f17aae9fae5d26e577ca23677",
+    "scripts/build_adaptive_opening_submission.py": "36a2ba468ebb7d5d573a1bf1c12a681a4051e068d6f7356985524cdbaa87e2f6"
+  },
+  "selection": "Complete official physical reward comparisons plus prospective attendance timing evaluation. Exact combined-command replay is still required before assigning component experiment scores to this notebook.",
+  "public_score_verified": false,
+  "kaggle_submission_performed": false,
+  "final_assessment_sha256": "90f0421a069d099e7caa86a38aa78d1e24b040093d613edc2a6872211c16b73e",
+  "cold_gain_vs23": 0.001568273961414124
+}

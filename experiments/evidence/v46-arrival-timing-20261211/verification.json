@@ -1,0 +1,10 @@
+{
+  "complete_sessions": 55,
+  "first_positive_after_5m": 45,
+  "first_positive_after_10m": 6,
+  "unattended": 4,
+  "independent_groups_match": true,
+  "eligible_sessions": 0,
+  "script_sha256": "619eeca04c7508c44c361a067d40404cb8e311db0d4411128edd33e952c787b3",
+  "initial_reader_error": "First metadata lookup referenced absent building field, corrected using referenced trajectory metadata and hash before any report was produced."
+}

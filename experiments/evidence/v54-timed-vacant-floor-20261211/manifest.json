@@ -1,0 +1,7 @@
+{
+  "experiments/evidence/v54-timed-vacant-floor-20261211/protocol.json": "31eb1d2ea0e3b666cec6453b021ef695ebef0dbc691bd3aeebcccd397bb7dea6",
+  "experiments/evidence/v32-joint-without-pressure-20261210/protocol.json": "951d2bdbe5fce36c1e0de39533e4e6839b6322497ef41a39814a1e757302a12a",
+  "scripts/screen_timed_vacant_floor.py": "4df2886e4d8c323eab2d33e6c51a963bedfddf712a8fa6e75ce14ef6ed6def0e",
+  "smart_buildings/learning/timed_vacant_floor_policy.py": "62a0bbe09ccc0d58c51c02dc7d4aec69e4c14e3f5c251e4e25245239a4c6b8d2",
+  "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31"
+}

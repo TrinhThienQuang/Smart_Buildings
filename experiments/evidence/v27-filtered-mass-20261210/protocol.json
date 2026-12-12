@@ -1,0 +1,38 @@
+{
+  "declared_utc": "2026-12-10T13:41:27.604945+00:00",
+  "hypothesis": "The4hour room smoother is a biased proxy for latent fabric temperature. Correct its state from past air-temperature innovations after parameter fitting, without fitting to the corrected target or accessing simulator mass.",
+  "steps": 8640,
+  "warmup_steps": 2016,
+  "sampling_interval_steps": 24,
+  "horizon_steps": [
+    1,
+    12,
+    36
+  ],
+  "profiles": [
+    "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+    "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+    "results/vacancy-thermal-20261208/full-building_train_2-singapore_1",
+    "results/vacancy-thermal-20261208/full-building_train_4-denver_2",
+    "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6"
+  ],
+  "gate": {
+    "minimum_mean_rmse_reduction": 0.1,
+    "improvement_horizons": [
+      12,
+      36
+    ],
+    "maximum_pair_relative_regression": 0.05
+  },
+  "parameters": {
+    "process_variance_k2": 0.0004,
+    "model_variance_k2": 0.01,
+    "maximum_state_correction_k": 0.5
+  },
+  "scope": "Offline conditional model diagnosis under oracle future forcing, not deployed forecasts or reward savings. Passing requires a later causal-forcing audit and closed-loop reward screen. No new notebook.",
+  "sources": {
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "scripts/evaluate_filtered_mass.py": "6aabb4883efbc955c884c4a23b4c64843daf9afd2d1b64d2542abb24c7d8aa71"
+  }
+}

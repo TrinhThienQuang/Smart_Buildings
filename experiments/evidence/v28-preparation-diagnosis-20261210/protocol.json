@@ -1,0 +1,43 @@
+{
+  "declared_utc": "2026-12-10T14:13:14.815900+00:00",
+  "scope": "Diagnostic only on known Fairbanks train case, after guard rejects all32preparation windows. Isolate phase/zone errors and verify retrospective replay matches original forward audit at matching origins.",
+  "hypothesis": "Matched preparation-phase histories may identify windows with reliably low model error, while retaining useful early recovery decisions. A guard rejecting nearly all planning opportunities must fail.",
+  "profiles": [
+    "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1"
+  ],
+  "steps": 8640,
+  "calibration_start": 1440,
+  "scoring_start": 2016,
+  "stride": 12,
+  "guard_parameters": {
+    "history": 32,
+    "minimum_samples": 12,
+    "margin_k": 0.05,
+    "limits_k": [
+      0.6,
+      1.1
+    ],
+    "phase": "not comfortable now; forecast opening within next2h"
+  },
+  "gate": {
+    "minimum_preparation_eligibility_fraction": 0.3,
+    "minimum_eligible_preparation_days": 5,
+    "minimum_eligible_preparation_origins": 8,
+    "maximum_p95_k": {
+      "12": 0.6,
+      "36": 1.1
+    },
+    "minimum_interval_coverage": 0.95,
+    "maximum_relative_rmse_regression": 0.05
+  },
+  "maturity_invariant": "An h-step target enters calibration only at origin+h+1 or later. Commands used in replay must have been recorded at their actual execution call. No future arrays are passed into the validator.",
+  "next_if_passes": "Freeze and audit unchanged guard on additional5weather combinations before any reward screen. All earlier failed model gates remain failed.",
+  "sources": {
+    "smart_buildings/learning/rolling_forecast_guard.py": "9f8c4607916949cb72ffab0e1299f809463f6984c17fd255770ab3aae5396abe",
+    "scripts/evaluate_rolling_forecast_guard.py": "4ba2047ffa1d2893027b8cf2e800798c481edafdb79816d5c14b3ee2aacbaef4",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f",
+    "scripts/diagnose_preparation_forecasts.py": "69d4cb23d490ec547e2f8240fc4fdd54fd64721432214a4f4e2987ce12366274"
+  },
+  "reference_report": "experiments/evidence/v27-rapid-filtered-20261210/forecast_report.json"
+}

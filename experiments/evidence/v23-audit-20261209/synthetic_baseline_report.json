@@ -1,0 +1,33 @@
+{
+  "scope": "Four10day synthetic v22 baselines; altered fabric heat capacity only. Paired candidate tests are still needed.",
+  "rows": [
+    {
+      "case": "fairbanks_1-light",
+      "score": 0.05014313173637169,
+      "comfort_loss": 0.0009400569611320482,
+      "trajectory_sha256": "6252b3b3c6913024d7d142260dbd654e2834121e70fc1048a71aa63342248e7b",
+      "profile": "results/v23-stress-20261209/v22-fairbanks_1-light"
+    },
+    {
+      "case": "fairbanks_1-heavy",
+      "score": 0.05186368483997891,
+      "comfort_loss": 0.0016726240996301081,
+      "trajectory_sha256": "c9384f4f3ba9edd85198a981f530f17ceaa546cd16b824caa878759b847a9c45",
+      "profile": "results/v23-stress-20261209/v22-fairbanks_1-heavy"
+    },
+    {
+      "case": "phoenix_5-light",
+      "score": 0.013224847472297876,
+      "comfort_loss": 0.00011940159643321143,
+      "trajectory_sha256": "bf1ead5f99b98c4b72914170c3155806e7b98b78ce2ef1f8d58d1ccdc31e70b7",
+      "profile": "results/v23-stress-20261209/v22-phoenix_5-light"
+    },
+    {
+      "case": "phoenix_5-heavy",
+      "score": 0.01320496513524429,
+      "comfort_loss": 0.0001345036628963688,
+      "trajectory_sha256": "090bc21dc18f344173504143670d713d82257ad6f649563e3676549f8a0c753a",
+      "profile": "results/v23-stress-20261209/v22-phoenix_5-heavy"
+    }
+  ]
+}

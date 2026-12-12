@@ -1,0 +1,25 @@
+{
+  "variant": "23",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "score": 0.04208479707793871,
+  "components": [
+    0.0008680061148223177,
+    0.011807794125966718,
+    0.02940899682835826
+  ],
+  "notebook_sha256": "79f5042a41de4fd402c697ce8a7c33260420f56ec99ec9b5b967bc564fc2ce35",
+  "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+  "runner_sha256": "11d1bf9c5a4a31f34f0db4f4d94033c6d31f189d1500ff9f989b84404033bca1",
+  "raw_sha256": "291660e1144c53e0b641fc24cdf090131c39b0de7f00dd1e9f85b835bf25f033",
+  "elapsed_seconds": 1658.3344778909998,
+  "phase_zone_calls": 0,
+  "phase_matured_calls": 0,
+  "phase_raw_sse": 0.0,
+  "phase_corrected_sse": 0.0,
+  "public_score": false
+}

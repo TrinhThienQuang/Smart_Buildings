@@ -1,0 +1,9 @@
+{
+  "origins": [564,852,1140],
+  "calls_per_origin": 36,
+  "inputs": "Existing V35 fit branch commands and matching V36 canonical coil and air forcing. No test origin trajectories, response labels or model fitting.",
+  "scope": "Necessary excitation screen for unrestricted separate valve/damper spatial effects across 39 rooms. Rank of the uncentered command contrast and realized two-source contrasts after per-column L2 normalization. Zero columns remain zero.",
+  "required_dimensions": 78,
+  "minimum_singular_ratio": 0.001,
+  "decision": "Both designs must have all 78 singular directions at or above the ratio to continue to fitting. Otherwise collect independent valve and damper interventions. Passing this check alone cannot establish identification."
+}

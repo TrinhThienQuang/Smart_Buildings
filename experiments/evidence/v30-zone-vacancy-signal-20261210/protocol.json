@@ -1,0 +1,38 @@
+{
+  "declared_utc": "2026-12-10T15:58:28.875288+00:00",
+  "hypothesis": "Per-zone75W/person heat may leave a causal residual signal even when only aggregate count is available. Predict emptiness at the current call from already arrived telemetry; do not use true room occupancy as input.",
+  "scope": "Offline predictability prescreen only, two known same-geometry train-weather audits. No independent building, control, actual gain or Public guarantee. Do not export a policy even if this screen passes.",
+  "audits": [
+    "results/v23-audit-20261209/full-fairbanks_1",
+    "results/v23-audit-20261209/full-phoenix_5"
+  ],
+  "splits": {
+    "fit": "zero-based days0..13",
+    "purge": "days14 and20",
+    "calibrate": "days15..19",
+    "test": "days21..29"
+  },
+  "labels": "Privileged current per-room occupancy, exclusively supervised diagnostic labels. No deployed label access.",
+  "features": "Current/past observations, controller predictions/parameters no later than t-2; no zone ID, scenario ID, future command/weather or simulator state. Exclude whole-building-vacant and noncomfort records. Clock/global-count-only control isolates value of room thermal signals.",
+  "calibration": "Threshold chosen only on calibration records: empty precision>=99.5%, false-empty occupied rate<=0.1%, at least100classifications. Whole probability ties must be selected together.",
+  "test_gate": {
+    "minimum_precision": 0.995,
+    "minimum_recall": 0.2,
+    "minimum_classifications": 100,
+    "minimum_days": 5,
+    "minimum_day_precision": 0.98
+  },
+  "sources": {
+    "smart_buildings/learning/economic_thermal_policy.py": "7ea7aaa8c81d9a1b9f7c5a3e2811326a5c37be641a094475e88b45ac78ac0e6f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "scripts/diagnose_zone_vacancy_signal.py": "ec48035e327ccc605700e5c06ef96288687b3eae8fddd8a15ce39106f89c2bc6",
+    "smart_buildings/learning/vacancy_aware_thermal_policy.py": "56f5065fb94a51bf1155248f58e87c022e4c29b72202f35a04c2e4e04a34ce4c",
+    "smart_buildings/learning/stored_cooling_policy.py": "2de6a38d980de1166ef577b37fc423fb3a7be62ddb69b16dc22f0bf52ae8eae6",
+    "smart_buildings/learning/ramped_thermal_policy.py": "d0293ef5981824bc0bfd7d6b5a974a47506501a856b9a85ae2055931bff232f8",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/night_band_thermal_policy.py": "4022218082bbfed73713447225a46cd504ee0e2f1c9416526aa1118e519f4360"
+  },
+  "next_if_passes": "Require new geometries/weather/occupancy seeds and prospective closed-loop comfort/reward qualification before any policy use; failed result ends this unchanged classifier."
+}

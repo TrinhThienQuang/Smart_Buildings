@@ -1,0 +1,19 @@
+{
+  "status": "Rejected unchanged V91 for promotion at original fulltrain gate",
+  "paired_prescreen_gain_vs_v78": 0.02207592797829183,
+  "cold_gain_vs_v78": -0.001089911029365842,
+  "fulltrain_gain_vs_v22": 0.049607853544705094,
+  "fulltrain_gain_vs_v78": -0.000654944661133694,
+  "fulltrain_passes": false,
+  "notebook_created": false,
+  "kaggle_action": false,
+  "evidence": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/policy.py": "a71e6ad67b866c08c6ebb4534d0d0df31f8d641a397498b3196a2913cd434bef",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/protocol.json": "9b74fa4977b3de4cfa50ed09e58bc7c7131b92032a828955ee55dd022c7c630d",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/manifest.json": "b746108619caff9fedf24a2d41b938cd76028346ea456166321bed7dafed61b5",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/report.json": "909d394c4abb5daf40d6da515d34fa508848aaf220bfb15aa7d30ee91f9db54e",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/train-assessment.json": "a145a25279db3b99af561335b47c46703d957022d0abe189c19e4ab72705bd75",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/train-manifest.json": "d94636b82e26a10e0680f2adf38ad6900870bbda689fa10ca8ec671f683772c5"
+  },
+  "scope": "Historical-presence condition preserves both V89 dev gains exactly, but cold fullmonth still regresses0.10899% versusV78. All four other train cases exactly reuse V78. Fulltrain4.96079%gainvsV22 misses unchanged5%gate. No stress/dev expansion for this unchanged candidate."
+}

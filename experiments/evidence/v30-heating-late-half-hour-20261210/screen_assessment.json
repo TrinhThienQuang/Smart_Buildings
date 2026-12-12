@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04874234596146544,
+      "candidate_score": 0.047618247016051406,
+      "relative_reduction": 0.02306206078596873,
+      "comfort_delta": 0.0003557747353720941,
+      "energy_carbon_reduction": 0.0014798736434815732,
+      "policy_diagnostics": {
+        "heating_timing_zone_calls": 2808,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "policy_cpu_s": 12.02339462300231,
+        "minimum_room_temperature_k": 273.5412292480469
+      },
+      "trajectory_sha256": "febc086580e975c772e1237181557f5770652d7e2cc9db2fe72f89f2becf4d64"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.004858641815448866,
+      "candidate_score": 0.004601732775772878,
+      "relative_reduction": 0.052876719345538614,
+      "comfort_delta": 9.521849240930677e-08,
+      "energy_carbon_reduction": 0.00025700425821323977,
+      "policy_diagnostics": {
+        "heating_timing_zone_calls": 3888,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "policy_cpu_s": 15.941904464999656,
+        "minimum_room_temperature_k": 277.7972106933594
+      },
+      "trajectory_sha256": "c9700aaedd7c8d51927aa25fccb1950dcd683076c60ef4443c0ddf88b842d27a"
+    }
+  ],
+  "mean_score_reduction": 0.02576459954129451,
+  "engagement": {
+    "heating_trigger_zone_calls": 0,
+    "held_cooling_zone_calls": 0
+  },
+  "mechanism_coverage": {
+    "pair": [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    "recovery_days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15
+    ],
+    "passes_gate": true
+  },
+  "passes_screen": false,
+  "not_public_qualification": true,
+  "submission_exported": false
+}

@@ -1,0 +1,195 @@
+{
+  "anchors": {
+    "public21": 0.01269,
+    "public22": 0.01028,
+    "local21_development10": 0.00962810762440434,
+    "local22_development10": 0.0076005645393838,
+    "historical_log_elasticity": 0.8906804774256551
+  },
+  "development_panel": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.005773772675998198,
+      "kind": "Measured unchanged notebook24 full30days, Python3.12 isolated runtime",
+      "receipt": "experiments/evidence/v104-notebook24-panel-fill-20261211/atlanta_8.json"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.004290959339703106,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007116683851092131,
+      "kind": "Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.00560731939724856,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.005599971217701068,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004016886770455972,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.0032118973402593502,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.020076682514012713,
+      "kind": "Measured unchanged notebook24 full30days, Python3.12 isolated runtime",
+      "receipt": "experiments/evidence/v104-notebook24-panel-fill-20261211/fairbanks_8.json"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009400463806763702,
+      "kind": "Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005368849841276865,
+      "kind": "Older V78 proxy, NOT a measured final24 result"
+    }
+  ],
+  "measured_month_rows": 4,
+  "remaining_v78_proxy_rows": 6,
+  "mixed_panel_mean": 0.007046348675451166,
+  "direct_projection": 0.009530405801870952,
+  "historical_adjusted_projection": 0.00960961541671502,
+  "informal_midpoint": 0.009570010609292986,
+  "informal_range_retained": [
+    0.0093,
+    0.01
+  ],
+  "required_more_relative_reduction_direct": 0.003190399496418417,
+  "required_more_local_reduction_historical": 0.01279789540674725,
+  "scope": "Updated rough unchanged-notebook24 estimate; six rows are still older V78 proxies. Added two actual monthly rows do not make this a statistical confidence interval or a new optimized controller.",
+  "previous_projection_sha256": "95854b3f3f60d26e2d1723b5f494a6b87eedaa8efa061e3be130ff304254c687",
+  "added_actual_measurements": [
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640,
+      "seed": 42,
+      "score": 0.020076682514012713,
+      "baseline_v22": 0.022816785620276885,
+      "gain_vs_v22": 0.12009154803247524,
+      "components": [
+        0.00013534395259387426,
+        0.005338782928323512,
+        0.014602555653726557
+      ],
+      "component_deltas_vs_v22": [
+        -0.0005793179803368294,
+        -0.0007235293323379598,
+        -0.001437255779647212
+      ],
+      "raw_sha256": "78e7ada22e6759629026e6fc95b90829007f7d601d254f74c0a019e52d13e1bc",
+      "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "b4cdd823d2ff671bd9fdfb82015bec68e2e8f01585b05f2cc55537152e2ba408",
+      "baseline_v22_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 475.0076207940001,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 7,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640,
+      "seed": 42,
+      "score": 0.005773772675998198,
+      "baseline_v22": 0.006557105898818244,
+      "gain_vs_v22": 0.11946325633710175,
+      "components": [
+        4.2712203963877946e-05,
+        0.001658253562765687,
+        0.004072806896980453
+      ],
+      "component_deltas_vs_v22": [
+        -0.00015417467783400695,
+        -0.00022443973927423652,
+        -0.00040471882055768477
+      ],
+      "raw_sha256": "1b396c9c4a357c4d5c7403c38bbf12bc5624815fb3d0cc4c123b50733143b39f",
+      "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "f226b1c78a519d432a9f19298c50a1ed537e3c28b1b9f3a11779fb7c940e5851",
+      "baseline_v22_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 507.05997776799995,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 7,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false
+    }
+  ],
+  "submission_modified": false,
+  "actual_kaggle_score_verified": false
+}

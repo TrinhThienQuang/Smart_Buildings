@@ -1,0 +1,439 @@
+{
+  "timestamp_utc": "2026-12-11T04:33:07.869339+00:00",
+  "scope": "Independent read-only audit of current completed stress receipts, actual raw arrays, reward algebra, pair inputs and frozen source bindings. Policy full replay inspected in runner, not independently repeated. No hidden or Public inference.",
+  "passed": true,
+  "complete": true,
+  "verified_cases": 8,
+  "pending": [],
+  "errors": [],
+  "source_manifest_files": [
+    "experiments/evidence/v65-layout-transfer-20261211/manifest.json",
+    "experiments/evidence/v56-attended-repayment-20261211/manifest.json",
+    "experiments/evidence/v54-timed-vacant-floor-20261211/manifest.json"
+  ],
+  "verified_source_bindings": 31,
+  "canonical_v22_options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12
+  },
+  "runner_sha256": "116098c3714ce1dfe1f62875616028209dd039aebc71fe51507d83d4e9cfaa54",
+  "rows": [
+    {
+      "case": "fairbanks_1-light",
+      "steps": 2880,
+      "observation_shape": [
+        2881,
+        352
+      ],
+      "action_shape": [
+        2880,
+        92
+      ],
+      "discrete_shape": [
+        2880,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.04535256181674312,
+      "baseline_score": 0.05014313173637169,
+      "gain": 0.09553790825860409,
+      "components": [
+        0.0005804291907169734,
+        0.012833127808774712,
+        0.0319390047694833
+      ],
+      "component_deltas": [
+        -0.0003596277704150748,
+        -0.0013695656263906925,
+        -0.0030613765515631122
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 1.788139347702611e-08,
+        "max_allowed_bound": 3.874302087317367e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.2782554670873765e-08,
+        "max_allowed_bound": 5.215406640544066e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "ff6e444ae382224a64ba6c46d39acaaf68cd4aa3ba177d0c228ee29d6db044cd",
+      "baseline_sha256": "6252b3b3c6913024d7d142260dbd654e2834121e70fc1048a71aa63342248e7b"
+    },
+    {
+      "case": "fairbanks_1-heavy",
+      "steps": 2880,
+      "observation_shape": [
+        2881,
+        352
+      ],
+      "action_shape": [
+        2880,
+        92
+      ],
+      "discrete_shape": [
+        2880,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.048584696926440706,
+      "baseline_score": 0.05186368483997891,
+      "gain": 0.06322319603119697,
+      "components": [
+        0.0012779132364458808,
+        0.013512884688820526,
+        0.03379389901286534
+      ],
+      "component_deltas": [
+        -0.0003947108631842274,
+        -0.0009195892683328578,
+        -0.0019646877999305937
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.9802322387695312e-08,
+        "max_allowed_bound": 5.2154066104765164e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.5762786843029915e-08,
+        "max_allowed_bound": 5.662441509870728e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "78e9e1efe79fa67fa4811b8c520d2cde149496ecc4801f2e28ce44c9d297428c",
+      "baseline_sha256": "c9384f4f3ba9edd85198a981f530f17ceaa546cd16b824caa878759b847a9c45"
+    },
+    {
+      "case": "phoenix_5-light",
+      "steps": 2880,
+      "observation_shape": [
+        2881,
+        352
+      ],
+      "action_shape": [
+        2880,
+        92
+      ],
+      "discrete_shape": [
+        2880,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.013083801335758634,
+      "baseline_score": 0.013224847472297876,
+      "gain": 0.01066523729931046,
+      "components": [
+        4.728856298295151e-05,
+        0.01061381885301671,
+        0.0024226939143490098
+      ],
+      "component_deltas": [
+        -7.211303345025993e-05,
+        -5.54998166141258e-05,
+        -1.3433297851103785e-05
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.960464483090178e-09,
+        "max_allowed_bound": 1.4901161744139922e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 8.754432206936613e-09,
+        "max_allowed_bound": 1.4901161744139922e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "17b63a13df898581ae9afff5e569872ac5476520d3e2a18657a2a176af3e85b1",
+      "baseline_sha256": "bf1ead5f99b98c4b72914170c3155806e7b98b78ce2ef1f8d58d1ccdc31e70b7"
+    },
+    {
+      "case": "phoenix_5-heavy",
+      "steps": 2880,
+      "observation_shape": [
+        2881,
+        352
+      ],
+      "action_shape": [
+        2880,
+        92
+      ],
+      "discrete_shape": [
+        2880,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.013069168975764316,
+      "baseline_score": 0.01320496513524429,
+      "gain": 0.010283719653112366,
+      "components": [
+        8.814404875498856e-05,
+        0.010562516574055837,
+        0.0024185083736827234
+      ],
+      "component_deltas": [
+        -4.635961414138024e-05,
+        -7.200857258996864e-05,
+        -1.742796585959801e-05
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.725290298461914e-09,
+        "max_allowed_bound": 7.45058093979125e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.960464483090178e-09,
+        "max_allowed_bound": 1.234002456697183e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "365390cd6b6378f6e1e9e81f788e0f6e93ce1fdba82ca8032f4c5287030352c5",
+      "baseline_sha256": "090bc21dc18f344173504143670d713d82257ad6f649563e3676549f8a0c753a"
+    },
+    {
+      "case": "fairbanks_1-one-person-seed1729",
+      "steps": 4608,
+      "observation_shape": [
+        4609,
+        352
+      ],
+      "action_shape": [
+        4608,
+        92
+      ],
+      "discrete_shape": [
+        4608,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.046457835563475984,
+      "baseline_score": 0.049944797192526695,
+      "gain": 0.06981631371150043,
+      "components": [
+        0.0009888793807053986,
+        0.013013804302442445,
+        0.03245515189539674
+      ],
+      "component_deltas": [
+        -0.0004355407328381724,
+        -0.0009794977215089318,
+        -0.0020719231195850396
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.5762786843029915e-08,
+        "max_allowed_bound": 6.556511218447896e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.172325140938682e-08,
+        "max_allowed_bound": 5.6624415236985e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "2d35bfb2ffd5e76b3b3c02c34d546686c5e9d6d51a8acbde6e8ca61d10785a33",
+      "baseline_sha256": "7c9994d049d4d1f9c244d714ca129fbeb44f697f8385f06c85053c225136fed8"
+    },
+    {
+      "case": "fairbanks_1-one-person-seed2026",
+      "steps": 4608,
+      "observation_shape": [
+        4609,
+        352
+      ],
+      "action_shape": [
+        4608,
+        92
+      ],
+      "discrete_shape": [
+        4608,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.04616710687543622,
+      "baseline_score": 0.049737222968701644,
+      "gain": 0.07177956227093751,
+      "components": [
+        0.000708499677384126,
+        0.013010029880229645,
+        0.03244857729242641
+      ],
+      "component_deltas": [
+        -0.0005137731532793401,
+        -0.0009819049568288093,
+        -0.0020744379483757167
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.9802322387695312e-08,
+        "max_allowed_bound": 5.662441487343547e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.5762786843029915e-08,
+        "max_allowed_bound": 5.662441507371603e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "2c12ada2d6586b0f4feebb38c3d2bd3da73a01941b0fd7dd7d3227ee605ba815",
+      "baseline_sha256": "dbfc7e48b59f9fdedb1b4e55ac766f11c855134ac342e05e52e64a80377b9ac3"
+    },
+    {
+      "case": "phoenix_5-one-person-seed1729",
+      "steps": 4608,
+      "observation_shape": [
+        4609,
+        352
+      ],
+      "action_shape": [
+        4608,
+        92
+      ],
+      "discrete_shape": [
+        4608,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.01332585247199505,
+      "baseline_score": 0.013485770002022137,
+      "gain": 0.011858242429101828,
+      "components": [
+        9.058883190930325e-05,
+        0.010772067857967867,
+        0.0024631957745264626
+      ],
+      "component_deltas": [
+        -8.082971526004459e-05,
+        -6.361680787247449e-05,
+        -1.547100402553422e-05
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.960464483090178e-09,
+        "max_allowed_bound": 7.450580984647068e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 9.126961214578344e-09,
+        "max_allowed_bound": 1.2386590710630406e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "e70efd4e5d5631f1c8aaf4f3f85331a02a50486869ee34a1601be09cb03923b0",
+      "baseline_sha256": "9ab315dcdeaae496677f6da4693de5a9f740c48d4de5608b1e144254e7b7c89d"
+    },
+    {
+      "case": "phoenix_5-one-person-seed2026",
+      "steps": 4608,
+      "observation_shape": [
+        4609,
+        352
+      ],
+      "action_shape": [
+        4608,
+        92
+      ],
+      "discrete_shape": [
+        4608,
+        5
+      ],
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "score": 0.013319653104581953,
+      "baseline_score": 0.013481960798281357,
+      "gain": 0.01203887892331612,
+      "components": [
+        7.819794536944406e-05,
+        0.010777108555910471,
+        0.0024643466227871613
+      ],
+      "component_deltas": [
+        -8.285883364245183e-05,
+        -6.388013236775965e-05,
+        -1.5568705200369112e-05
+      ],
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.842877390776046e-09,
+        "max_allowed_bound": 7.450580984667007e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.470348369256527e-09,
+        "max_allowed_bound": 1.2386590716452732e-08
+      },
+      "exogenous_fields": 55,
+      "all_exogenous_equal": true,
+      "all_initial_observations_equal": true,
+      "canonical_v22_options_equal": true,
+      "raw_sha256": "613671295b512c876df2a0a4f6393cf12566ed19916f6933aea26c917912a6b5",
+      "baseline_sha256": "f61b1b2a2e1ac62173fc79784d33f5f2f259f8d3c8f9b0d6c9cd75a3b0976b97"
+    }
+  ],
+  "code_audit": {
+    "pairing": "Thermal baseline is old canonical V22 on identical config/assets, seed42, exact participant metadata. Sparse controls run separately using canonical V22 meta options and candidate runs the identical synthetic config. Initial obs and every weather/clock/mode/aggregate occupancy observation compared exactly. Independent audit verifies these same arrays and canonical options.",
+    "reward": "Captured response from same official compute_reward invocation used by step; no second reward query. Each step reward asserted identical to captured agent scalar. Independent audit confirms float32 protobuf serialization, ULP reconstruction bound, score, weighted components and relative gains.",
+    "parity": "Runner creates new same controller from current facing metadata, replay invokes get_action on each stored own observation, compares all continuous and discrete arrays with np.array_equal for every command; assertion precedes receipt publication. Audit inspects this implementation and receipt counts, does not independently re-execute full policy replay.",
+    "source_bindings": "Runner sources validates top manifest at start/end. This audit additionally recurses nested manifest files and canonical V22 physical source metadata. Frozen protocols may contain historical unused source references, which are evidence context rather than imports.",
+    "scope_limit": "Aggregate count equality establishes participant-facing occupant tape equality. Per-room private occupancy identity additionally follows same fixed simulation config/RNG seeds and code, but the raw public trajectories do not directly capture per-room counts.",
+    "gates": "Stress worst relative regression <=5% each. Development launch guarded by full stress report passes. Reused ten-case development >=10% reduction, >=8wins, <=3%regression and every LOO difference<=0. No candidate parameters tuned on stress."
+  },
+  "panel_aggregation": {
+    "score_gain": 0.06164854064832248,
+    "wins": 8,
+    "worst_relative_regression": -0.010283719653112366,
+    "worst_leave_one_out_delta": -0.0015621618793714355,
+    "passes": true,
+    "panel_sha256": "0fbeb4fff9ce612103d1e6744af61ae5d1f987ee8845560d5e522d93b45fe8db",
+    "all_rows_exact": true
+  }
+}

@@ -1,0 +1,7 @@
+full-fairbanks_1 288
+full-fairbanks_1 576
+full-fairbanks_1 864
+full-fairbanks_1 1152
+full-fairbanks_1 1440
+full-fairbanks_1 1728
+{'name': 'full-fairbanks_1', 'score': 0.04615134508801728, 'base': 0.04626980487416774, 'gain': 0.002560196362889844, 'component_deltas': [2.530464922124843e-05, -3.155525687530085e-07, -0.00014344882521847332], 'active_calls': 3073, 'repayment_delta': 0.001547447030639483, 'raw_sha256': 'ed6d40c5ee25f5885f72bb27e40052b64989e000e1805d7cda5d23592ae30ade', 'exogenous_and_all_zone_counts_verified': True}

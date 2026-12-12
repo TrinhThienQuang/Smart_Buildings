@@ -1,0 +1,232 @@
+{
+  "scope": "Offline causal observer diagnostics; no policy or simulator changes",
+  "clipped_innovation_count": 29,
+  "events": [
+    {
+      "step": 278,
+      "zone": "VAV_27",
+      "innovation_k": 6.388516158902226,
+      "observed_delta_k": 9.370147585868835,
+      "coil_w": 38850.961642717375
+    },
+    {
+      "step": 279,
+      "zone": "VAV_1",
+      "innovation_k": -2.871653470095207,
+      "observed_delta_k": 0.559692420065403,
+      "coil_w": 20538.125174204913
+    },
+    {
+      "step": 280,
+      "zone": "VAV_27",
+      "innovation_k": -3.645745168756102,
+      "observed_delta_k": -4.998291060328484,
+      "coil_w": 0.0
+    },
+    {
+      "step": 566,
+      "zone": "VAV_27",
+      "innovation_k": 4.165458227772101,
+      "observed_delta_k": 10.253021232783794,
+      "coil_w": 39509.65591188331
+    },
+    {
+      "step": 854,
+      "zone": "VAV_27",
+      "innovation_k": 3.81557156514927,
+      "observed_delta_k": 10.535431206226349,
+      "coil_w": 43519.5175990813
+    },
+    {
+      "step": 1022,
+      "zone": "VAV_1",
+      "innovation_k": -2.4015789288895166,
+      "observed_delta_k": -3.772827237844467,
+      "coil_w": 0.0
+    },
+    {
+      "step": 1142,
+      "zone": "VAV_27",
+      "innovation_k": 4.179803925921955,
+      "observed_delta_k": 10.952484011650085,
+      "coil_w": 44324.02934495166
+    },
+    {
+      "step": 1310,
+      "zone": "VAV_1",
+      "innovation_k": -2.5395254498936355,
+      "observed_delta_k": -4.013488739728928,
+      "coil_w": 0.0
+    },
+    {
+      "step": 1430,
+      "zone": "VAV_1",
+      "innovation_k": 4.710701983609717,
+      "observed_delta_k": 9.841277599334717,
+      "coil_w": 44711.91636220134
+    },
+    {
+      "step": 1598,
+      "zone": "VAV_1",
+      "innovation_k": -2.5633685756601823,
+      "observed_delta_k": -4.181121736764908,
+      "coil_w": 0.0
+    },
+    {
+      "step": 2294,
+      "zone": "VAV_37",
+      "innovation_k": 8.204444796531414,
+      "observed_delta_k": 8.929961919784546,
+      "coil_w": 46148.77921497751
+    },
+    {
+      "step": 2295,
+      "zone": "VAV_1",
+      "innovation_k": 2.151179117197797,
+      "observed_delta_k": 3.7862855195999146,
+      "coil_w": 42563.16196993879
+    },
+    {
+      "step": 2306,
+      "zone": "VAV_37",
+      "innovation_k": -3.6122663005123963,
+      "observed_delta_k": -4.45043932646513,
+      "coil_w": 3438.4407519634397
+    },
+    {
+      "step": 2307,
+      "zone": "VAV_37",
+      "innovation_k": 2.1966608018227833,
+      "observed_delta_k": 3.623107820749283,
+      "coil_w": 40204.74351864328
+    },
+    {
+      "step": 2462,
+      "zone": "VAV_1",
+      "innovation_k": -2.547054169715743,
+      "observed_delta_k": -3.5545960068702698,
+      "coil_w": 0.0
+    },
+    {
+      "step": 2582,
+      "zone": "VAV_1",
+      "innovation_k": 5.828663762734355,
+      "observed_delta_k": 9.425384402275085,
+      "coil_w": 42919.66796665993
+    },
+    {
+      "step": 2594,
+      "zone": "VAV_1",
+      "innovation_k": -2.292437587754046,
+      "observed_delta_k": -4.5933228731155396,
+      "coil_w": 6827.926551684285
+    },
+    {
+      "step": 2595,
+      "zone": "VAV_1",
+      "innovation_k": 2.3664429171627006,
+      "observed_delta_k": 3.8345947861671448,
+      "coil_w": 40850.53675943665
+    },
+    {
+      "step": 2750,
+      "zone": "VAV_1",
+      "innovation_k": -2.299948883896429,
+      "observed_delta_k": -3.725585788488388,
+      "coil_w": 0.0
+    },
+    {
+      "step": 2870,
+      "zone": "VAV_1",
+      "innovation_k": 4.994626954344384,
+      "observed_delta_k": 9.744842052459717,
+      "coil_w": 44022.6478800233
+    },
+    {
+      "step": 3038,
+      "zone": "VAV_1",
+      "innovation_k": -2.1799024057290746,
+      "observed_delta_k": -4.155547842383385,
+      "coil_w": 0.0
+    },
+    {
+      "step": 3158,
+      "zone": "VAV_1",
+      "innovation_k": 4.234538800675791,
+      "observed_delta_k": 10.029357671737671,
+      "coil_w": 45552.630379987524
+    },
+    {
+      "step": 3326,
+      "zone": "VAV_1",
+      "innovation_k": -2.395975055475705,
+      "observed_delta_k": -3.9100341498851776,
+      "coil_w": 0.0
+    },
+    {
+      "step": 3446,
+      "zone": "VAV_1",
+      "innovation_k": 4.461869214854928,
+      "observed_delta_k": 9.60339367389679,
+      "coil_w": 41848.73311163557
+    },
+    {
+      "step": 3459,
+      "zone": "VAV_1",
+      "innovation_k": 2.001127284158617,
+      "observed_delta_k": 4.120270013809204,
+      "coil_w": 39590.17036147966
+    },
+    {
+      "step": 4310,
+      "zone": "VAV_37",
+      "innovation_k": 7.206721141156594,
+      "observed_delta_k": 8.184661865234375,
+      "coil_w": 46605.84890622318
+    },
+    {
+      "step": 4322,
+      "zone": "VAV_37",
+      "innovation_k": -3.18251339952653,
+      "observed_delta_k": -4.562713876366615,
+      "coil_w": 449.34831787947354
+    },
+    {
+      "step": 4323,
+      "zone": "VAV_37",
+      "innovation_k": 2.3810841156216034,
+      "observed_delta_k": 4.22381617128849,
+      "coil_w": 41023.08613951974
+    },
+    {
+      "step": 4333,
+      "zone": "VAV_1",
+      "innovation_k": -3.346978534271442,
+      "observed_delta_k": -8.23757916688919,
+      "coil_w": 0.0
+    }
+  ],
+  "convergence_checks": [
+    {
+      "step": 2280,
+      "max_parameter_gap": 0.009140227410259869,
+      "max_objective_gap": 0.0029477702365632297,
+      "maximum_b_gap": 0.008273522634260821
+    },
+    {
+      "step": 2292,
+      "max_parameter_gap": 0.008350908885567526,
+      "max_objective_gap": 0.0023685382161389157,
+      "maximum_b_gap": 0.007557603587950723
+    },
+    {
+      "step": 4308,
+      "max_parameter_gap": 0.004635363781894747,
+      "max_objective_gap": 0.00046312558762195977,
+      "maximum_b_gap": 0.0024347614453970046
+    }
+  ],
+  "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+  "solver_comparison_sweeps": 1000,
+  "innovation_clipping_k": 2.0
+}

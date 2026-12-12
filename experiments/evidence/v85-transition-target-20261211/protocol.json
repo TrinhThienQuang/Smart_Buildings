@@ -1,0 +1,25 @@
+{
+  "declared_utc": "2026-12-11T07:29:58.948912+00:00",
+  "scope": "Prospective fixed conditional source correction around preparation/opening. Original train geometry plus reused warm control, no hidden evidence.",
+  "seed": 42,
+  "steps": 2880,
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "hypothesis": "V83steadyoccupied target compensation saved only0.0301%pooled and failed. Frozen V79 currentaction residuals are larger around preparation/opening in original normal fit profiles. Test continuous inverse target compensation exclusively in these transient phases, preserving all steadyoperation baseline decisions.",
+  "policy": "Original frozen V78 baseline and identicalprecall alternative. Enable after288historycalls only, nonvacant and either preparing or comfortable first36calls. Existing36settling length retained. Signed frozenresidual clipped\u00b12K shifts both internalbands, alternative rescored bysamefrozen currentactionmodel andoriginalcost proxy on actualbaselineallocationbands. Capture actual .1/.25 margin fromeffective returned scheduleflags, not rawmode. Baseline wins ties. Retain chosen completecontrollerstate andactualcommand/rawpredictionhistories. Outside eligibility originalbaseline command. No refit/search.",
+  "fit_diagnosis": "V84 is explicitly in-sample originaltrainphase diagnosis, not a forecastqualification. V79 and V80 qualify only limited currentaction prediction. This official feedback test must determine actualbenefit.",
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_regression": 0.01
+  },
+  "decision": "Failure stops unchanged transientpolicy. Passing requires full30daytrain, stress/development10 andruntime before notebook. No comfortgate override from previousfailedvariants and no model tuning onresults.",
+  "verification": "Disabled exact17280monthlycommands, validenabledhistories1152calls, causalparent/enginecurrentstate equality andactualcommandhistory equality asserted throughout. Official same rewardcapture andULP, matchedseed/configinitial/exogenous, fullownhistory replay before publication. Every code/model dependency bound before physicalsteps."
+}

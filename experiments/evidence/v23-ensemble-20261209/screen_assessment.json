@@ -1,0 +1,42 @@
+{
+  "assessed_utc": "2026-12-09T07:58:36.571523+00:00",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04106489824394769,
+      "candidate_score": 0.04092432377171015,
+      "relative_reduction": 0.0034232270929407393,
+      "comfort_delta": 1.7024049260986164e-05,
+      "trajectory_sha256": "1162aa1966b47740ea99f41b9381fd7048f312757d76ee19553b9e392409f3c3"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.0035169510321021147,
+      "candidate_score": 0.0034948218264458223,
+      "relative_reduction": 0.0062921563178732764,
+      "comfort_delta": 2.2078609098181534e-06,
+      "trajectory_sha256": "1d2261cf3a6f64a79de68d2f25da0995da42afd42c08384e35f818ebc59b0e18"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.012349300060397207,
+      "candidate_score": 0.012362233728968672,
+      "relative_reduction": -0.001047319970217675,
+      "comfort_delta": 1.5249223607887485e-05,
+      "trajectory_sha256": "15e113808c94b0946ec9853c3a1afc5dcbe22652a8f771fd03ece73e3a893f65"
+    }
+  ],
+  "mean_score_reduction": 0.00263072168870615,
+  "passes_screen": false,
+  "decision": "Reject for submission: closed-loop score improvement below declared3% threshold",
+  "forecast_accuracy_does_not_imply_score_improvement": true
+}

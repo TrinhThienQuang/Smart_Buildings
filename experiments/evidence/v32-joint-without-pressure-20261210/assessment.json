@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "candidate_score": 0.046639045101875984,
+      "baseline_scores": {
+        "v22": 0.04939168370582239,
+        "aligned": 0.04874234596146544
+      },
+      "relative_reductions": {
+        "v22": 0.05573081129084734,
+        "aligned": 0.043151408043680894
+      },
+      "comfort_loss": 0.0008449784698973912,
+      "comfort_deltas": {
+        "v22": -0.00026311340766213,
+        "aligned": 0.00040576079080442874
+      },
+      "energy_loss": 0.013102197502300645,
+      "carbon_loss": 0.032691869094403754,
+      "diagnostics": {
+        "heating_timing_zone_calls": 5424,
+        "calibrated_zone_calls": 35568,
+        "pressure_frontier_choices": 0,
+        "pressure_frontier_evaluations": 0,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "policy_cpu_s": 12.29433142900066,
+        "minimum_room_temperature_k": 273.4900207519531
+      },
+      "trajectory_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "candidate_score": 0.013438809166662699,
+      "baseline_scores": {
+        "v22": 0.013588107396761492,
+        "aligned": 0.013515738289937771
+      },
+      "relative_reductions": {
+        "v22": 0.010987419052514658,
+        "aligned": 0.005691818058680909
+      },
+      "comfort_loss": 7.907233444199117e-05,
+      "comfort_deltas": {
+        "v22": -6.950410229536646e-05,
+        "aligned": 3.3546262819446755e-06
+      },
+      "energy_loss": 0.010872908424713994,
+      "carbon_loss": 0.0024868284145895814,
+      "diagnostics": {
+        "heating_timing_zone_calls": 0,
+        "calibrated_zone_calls": 43992,
+        "pressure_frontier_choices": 0,
+        "pressure_frontier_evaluations": 0,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [],
+        "policy_cpu_s": 12.026710223000086,
+        "minimum_room_temperature_k": 294.0
+      },
+      "trajectory_sha256": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "candidate_score": 0.004377966240017233,
+      "baseline_scores": {
+        "v22": 0.004452936076019241,
+        "aligned": 0.004424255255906296
+      },
+      "relative_reductions": {
+        "v22": 0.016836045863256044,
+        "aligned": 0.010462555438515486
+      },
+      "comfort_loss": 0.00012059931640856317,
+      "comfort_deltas": {
+        "v22": -2.449418285732455e-05,
+        "aligned": 5.507116648056923e-06
+      },
+      "energy_loss": 0.0034269646024666952,
+      "carbon_loss": 0.0008304023167978712,
+      "diagnostics": {
+        "heating_timing_zone_calls": 0,
+        "calibrated_zone_calls": 86700,
+        "pressure_frontier_choices": 0,
+        "pressure_frontier_evaluations": 0,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [],
+        "policy_cpu_s": 21.39638378000013,
+        "minimum_room_temperature_k": 294.0
+      },
+      "trajectory_sha256": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "candidate_score": 0.0044983673592800715,
+      "baseline_scores": {
+        "v22": 0.005057641223113289,
+        "aligned": 0.004858641815448866
+      },
+      "relative_reductions": {
+        "v22": 0.11057997971017608,
+        "aligned": 0.07415126898699165
+      },
+      "comfort_loss": 5.056687984762812e-05,
+      "comfort_deltas": {
+        "v22": -0.00015714208702215514,
+        "aligned": 4.014803763530139e-05
+      },
+      "energy_loss": 0.0012817231417835096,
+      "carbon_loss": 0.0031660773308544777,
+      "diagnostics": {
+        "heating_timing_zone_calls": 5568,
+        "calibrated_zone_calls": 60912,
+        "pressure_frontier_choices": 0,
+        "pressure_frontier_evaluations": 0,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "policy_cpu_s": 16.95177120000086,
+        "minimum_room_temperature_k": 278.0602111816406
+      },
+      "trajectory_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "candidate_score": 0.004119977887073547,
+      "baseline_scores": {
+        "v22": 0.00418732730491299,
+        "aligned": 0.004166914451535004
+      },
+      "relative_reductions": {
+        "v22": 0.016084106384619656,
+        "aligned": 0.011264105612767361
+      },
+      "comfort_loss": 9.411161504991511e-05,
+      "comfort_deltas": {
+        "v22": -1.7446579344437843e-05,
+        "aligned": 5.744100762483648e-06
+      },
+      "energy_loss": 0.003273240799123123,
+      "carbon_loss": 0.0007526254735359494,
+      "diagnostics": {
+        "heating_timing_zone_calls": 0,
+        "calibrated_zone_calls": 80580,
+        "pressure_frontier_choices": 0,
+        "pressure_frontier_evaluations": 0,
+        "vacancy_grace_steps": 3,
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 0,
+        "recovery_days": [],
+        "policy_cpu_s": 17.02850844600212,
+        "minimum_room_temperature_k": 294.0
+      },
+      "trajectory_sha256": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886"
+    }
+  ],
+  "primary_reference": "v22",
+  "mean_score_reduction": 0.04699580391026692,
+  "wins": 5,
+  "worst_leave_one_out_mean_delta": -0.00021272283694336535,
+  "passes_joint_total_reward_gate": false,
+  "standalone_component_gates_unchanged": true,
+  "comfort_is_in_official_reward_and_reported_separately": true,
+  "requires_full_train_stress_development_runtime": true,
+  "submission_exported": false,
+  "public_target_verified": false
+}

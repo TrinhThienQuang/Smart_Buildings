@@ -1,0 +1,31 @@
+{
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "code_changed": false,
+  "blocking_issues": [],
+  "checks": [
+    "Independent source review: constructor/get_action and local competition server ABI match",
+    "Independent runtime smoke on building1/Fairbanks and building8/Phoenix,60observations each",
+    "Reset replay matches fresh actions",
+    "MRO, two-call sensor queues and finally-restored flags coherent",
+    "Controller only needs NumPy and standard library; no external weights or workspace files",
+    "Server recreates Policy at each scenario metadata boundary"
+  ],
+  "limits": [
+    "The actual remote Kaggle RPC was not executed locally",
+    "Arrival window learned from last5sessions may under-protect an unusual late/sparse arrival",
+    "Cold existing local case has ~6.3%higher weighted comfort penalty; total score nevertheless improves; no promise all components improve"
+  ],
+  "server_reference": "/home/sora/Downloads/smart_buildings_inference_server.py",
+  "arrival_logic_cell": 2,
+  "arrival_logic_lines": [
+    1918,
+    1925
+  ],
+  "final_notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "notebook_unchanged": true,
+  "new_full_month_cases": 2,
+  "new_full_month_steps": 17280,
+  "full_month_runtime_passed": true,
+  "recommendation": "Technically ready for submission; keep the exact tested notebook. The predicted Kaggle central score remains near0.0096, so the<0.0095target is plausible but not a high-confidence promise."
+}

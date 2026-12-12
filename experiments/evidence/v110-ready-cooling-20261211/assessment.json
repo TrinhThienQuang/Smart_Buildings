@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.012151366069918453,
+      "gain_vs24": 0.0032332988382086647,
+      "gain_vs108": -0.00010873922922982615,
+      "components": [
+        6.462520991197791e-05,
+        0.009827755251991754,
+        0.002258985612905466
+      ],
+      "raw_sha256": "b6a220e9e5525edb646b2c03a0d8f8425be88af36bed88170fdbe00a7d8e777a"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "score": 0.004342558882651954,
+      "gain_vs24": -0.0023688797805123674,
+      "gain_vs108": -0.0011505276956707,
+      "components": [
+        8.061448736121859e-05,
+        0.003427207259341635,
+        0.000834737139759079
+      ],
+      "raw_sha256": "4d2031e35e452d42946bb63e2fe2b39bd543cdb9100a6d27a90073b1ea419724"
+    }
+  ],
+  "decision": "No promotion: the opening-buffer rule retains only0.3233% hot gain and worsens tropical loss0.2369%, more than V108. Keep fixed V108 for the actual measured panel.",
+  "notebook_exported": false,
+  "public_score": false
+}

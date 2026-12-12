@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-12-10T16:05:13.842685+00:00",
+  "original_protocol_retained": true,
+  "correction": "Protocol hypothesis text says75W/person; official simulator default is70W/person at simulator_flexible_floor_plan.py constructor.",
+  "source": "smart_buildings/smart_control/simulator/simulator_flexible_floor_plan.py:95",
+  "numeric_model_dependency": false,
+  "reason": "The classifier never uses a fixed W/person constant; it fits observed residual features and offline occupancy labels. Source/report/thresholds remain unchanged.",
+  "rerun_required_for_this_wording_correction": false
+}

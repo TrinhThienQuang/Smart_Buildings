@@ -1,0 +1,11 @@
+{"pair": ["building_train_8", "atlanta_1"], "steps": 864, "total_steps": 8640, "elapsed_seconds": 62.63771889700001}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 1728, "total_steps": 8640, "elapsed_seconds": 113.40507351600036}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 2592, "total_steps": 8640, "elapsed_seconds": 162.5125923110004}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 3456, "total_steps": 8640, "elapsed_seconds": 224.8815246500003}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 4320, "total_steps": 8640, "elapsed_seconds": 266.73131415800026}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 5184, "total_steps": 8640, "elapsed_seconds": 311.1100582480003}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 6048, "total_steps": 8640, "elapsed_seconds": 366.47869500900015}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 6912, "total_steps": 8640, "elapsed_seconds": 405.756318234}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 7776, "total_steps": 8640, "elapsed_seconds": 450.1084152360004}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 8640, "total_steps": 8640, "elapsed_seconds": 505.6210617920001}
+{"pair": ["building_train_8", "atlanta_1"], "steps": 8640, "seed": 42, "score": 0.003962774255060393, "baseline_v22": 0.004700259871119501, "gain_vs_v22": 0.1569031577574147, "components": [3.43909136933165e-05, 0.001206116569160932, 0.002722266773705289], "component_deltas_vs_v22": [-0.00017401851569500887, -0.00020278321117125927, -0.00036068389080035697], "raw_sha256": "04777f44165ab2453cac6aea904bb726f74b6f0f95f2211a236245b32b057fb7", "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f", "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b", "inputs_sha256": "3d48a606874f85fc0336609f1486b7f26fa44445897142311e5ac87c1d118ffe", "baseline_v22_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407", "identical_initial_and_exogenous": true, "elapsed_seconds": 505.818887765, "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]", "packages": {"numpy": "2.0.2", "numba": "0.60.0", "scipy": "1.16.3", "pandas": "2.3.3", "gymnasium": "1.2.0"}, "counters": {"arrival_expired_calls": 6, "reserve_zone_calls": 0}, "submission_modified": false, "public_score": false}

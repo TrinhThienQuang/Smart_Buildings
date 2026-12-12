@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "baseline24": 0.042018796586509984,
+      "eligible_ahu_calls": 13905,
+      "positive_meter_credit_calls": 10,
+      "upper_score_credit": 2.2662431006798e-05,
+      "upper_fraction": 0.0005393403154738066,
+      "raw_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "steps": 8640,
+      "baseline24": 0.007116683851092131,
+      "eligible_ahu_calls": 13093,
+      "positive_meter_credit_calls": 51,
+      "upper_score_credit": 1.5114823143659803e-05,
+      "upper_fraction": 0.0021238576083916208,
+      "raw_sha256": "66a93668217041043aa4d32b54d1b67ec3c81a22ed1b900215bc74282e6f9555"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640,
+      "baseline24": 0.020076682514012713,
+      "eligible_ahu_calls": 10586,
+      "positive_meter_credit_calls": 33,
+      "upper_score_credit": 2.7882960867504305e-05,
+      "upper_fraction": 0.0013888231209535304,
+      "raw_sha256": "78e7ada22e6759629026e6fc95b90829007f7d601d254f74c0a019e52d13e1bc"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640,
+      "baseline24": 0.005773772675998198,
+      "eligible_ahu_calls": 11461,
+      "positive_meter_credit_calls": 53,
+      "upper_score_credit": 1.1431649796125518e-05,
+      "upper_fraction": 0.001979927239540853,
+      "raw_sha256": "1b396c9c4a357c4d5c7403c38bbf12bc5624815fb3d0cc4c123b50733143b39f"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "steps": 8640,
+      "baseline24": 0.009400463806763702,
+      "eligible_ahu_calls": 0,
+      "positive_meter_credit_calls": 0,
+      "upper_score_credit": 3.5975128843414564e-06,
+      "upper_fraction": 0.00038269525401002233,
+      "raw_sha256": "d7886a4c9aae53e129c9917e60009e0bd61e9903e49ef64eaa222555f90183ae"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016,
+      "baseline24": 0.004332296193795281,
+      "eligible_ahu_calls": 0,
+      "positive_meter_credit_calls": 0,
+      "upper_score_credit": 0.0,
+      "upper_fraction": 0.0,
+      "raw_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71"
+    }
+  ],
+  "scope": "Retrospective fixed-trajectory optimistic budget: ideal305K setpoint when actual start mixed-air supply is already below the original command, heating active. Future temperatures are grading only, no runtime policy. All energy/carbon loss on the last step is granted as a generous tail credit.",
+  "coefficient_bound": "Electricity normalized weighted price <= (energy_weight+carbon_weight)/(80000*K), because both normalizers include at least the electrical maximum and nonnegative gas terms.",
+  "limitation": "This is not a bound on arbitrary changed thermal trajectories or a deployable score. Runtime model gating may select different states.",
+  "source_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "notebook_modified": false,
+  "public_score": false
+}

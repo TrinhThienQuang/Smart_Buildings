@@ -1,0 +1,7 @@
+{
+  "pid": 499242,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/probe_exact_allocation_headroom.py"
+  ]
+}

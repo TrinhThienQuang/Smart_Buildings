@@ -1,0 +1,11 @@
+{
+  "weather": "phoenix_5",
+  "baseline": 0.014408632463046498,
+  "ideal_cooling_credit": 0.00018460249182940779,
+  "ideal_heating_credit": 0.0,
+  "optimistic_fraction": 0.012811937031696361,
+  "max_weighted_meter_errors": [
+    1.3877787807814457e-17,
+    0.0
+  ]
+}

@@ -1,0 +1,5 @@
+{"origin": 564, "completed_origins": [564]}
+{"origin": 852, "completed_origins": [564, 852]}
+{"origin": 1140, "completed_origins": [564, 852, 1140]}
+{"origin": 2292, "completed_origins": [564, 852, 1140, 2292]}
+{"origin": 4308, "completed_origins": [564, 852, 1140, 2292, 4308]}

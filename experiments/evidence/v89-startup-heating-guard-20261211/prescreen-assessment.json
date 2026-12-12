@@ -1,0 +1,100 @@
+{
+  "integrity_passes": true,
+  "each_pair_strictly_improves": true,
+  "pooled_gain": 0.02207592797829183,
+  "passes_prescreen": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "gain_vs_v78": 0.03300679491450775,
+      "targeted_calls": [
+        578,
+        5186,
+        6339,
+        6340,
+        6626,
+        6627,
+        8357,
+        8358
+      ],
+      "previous_comfort": [
+        0.04020629972219467,
+        0.058477784693241115,
+        0.37220581769943234,
+        0.443829345703125,
+        0.002476806566119194,
+        0.01624755822122097,
+        0.5135672450065613,
+        0.5587233066558838
+      ],
+      "actual_comfort": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "corrected_targeted_mean_comfort": 0.00023214515790136324,
+      "all_month_component_deltas": [
+        -0.00023311937491986688,
+        7.361149606973858e-06,
+        2.7128409942465267e-05
+      ],
+      "raw_sha256": "6a7305ff65bd84c84d577ec55aec24275c399271bea42d656e214367ffba4dca"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "gain_vs_v78": 0.012999738662809568,
+      "targeted_calls": [
+        578,
+        4898,
+        5475,
+        5476,
+        6338,
+        6339,
+        7493,
+        7494
+      ],
+      "previous_comfort": [
+        0.0320892333984375,
+        0.22211426496505737,
+        0.2350762903690338,
+        0.2938458323478699,
+        0.07288574427366257,
+        0.12221069633960724,
+        0.10239745974540711,
+        0.10867584049701691
+      ],
+      "actual_comfort": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.002657470665872097,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "corrected_targeted_mean_comfort": 0.00013734234852664587,
+      "all_month_component_deltas": [
+        -0.00013657196383128282,
+        8.90084074921145e-06,
+        3.345467290543011e-05
+      ],
+      "raw_sha256": "84bb7f975de087f7f2c3ef1aa0e04e823682def1adeee5ddd4abf881a675cf2f"
+    }
+  ],
+  "scope": "Independent raw/reward/input and originally diagnosed arrival-call check. Reused local diagnostic pairs, no hidden or Kaggle inference. Own action replay performed by frozen runner.",
+  "stricter_gate_note": "The frozen generic assessor permits zero regression on a pair. This independent check also enforces the protocol requirement of strictly positive gain on each pair.",
+  "report_sha256": "da7cd02ac14a776b8754ab13d43bc50c0b9f5e8c8421e7f314487d14de6ce8f3",
+  "script_sha256": "eaab620fb0ea3f2610238dc43872fb15506bc17d81be2ae47e1819cc6c67a031"
+}

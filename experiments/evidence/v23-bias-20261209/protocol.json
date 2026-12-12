@@ -1,0 +1,23 @@
+{
+  "declared_utc": "2026-12-09T07:48:53.791938+00:00",
+  "rates": [
+    0.02,
+    0.1,
+    0.25
+  ],
+  "maximum_bias_k": 0.5,
+  "warmup_steps": 288,
+  "now_correction_multiplier": 0.5,
+  "end_correction_multiplier": 1.0,
+  "causal_score_delay": 2,
+  "select_by_recent_mse": {
+    "rate": 0.02,
+    "required_reduction": 0.1
+  },
+  "eligibility": {
+    "minimum_mean_rmse_reduction": 0.05,
+    "maximum_pair_regression": 0.02
+  },
+  "selection": "Only eligible candidates; prefer smallest mean RMSE across five existing train profiles. Still requires closed-loop reward improvement.",
+  "scope": "Forecast on actual v22 commands, not new reward tests"
+}

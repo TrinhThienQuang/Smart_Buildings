@@ -1,0 +1,5 @@
+{
+  "first_attempt": "Allsource/raw/reward/metric and4608actionreplay assertions passed, then writing JSON receipt failed on numpy.bool_ gatevalues",
+  "error": "TypeError: Object of type bool is not JSON serializable",
+  "correction": "Convert receipt gate values to native bool; no simulation, policy, protocol, metric or gate changes. Re-run verification for saved receipt."
+}

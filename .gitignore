@@ -6,6 +6,8 @@ __pycache__/
 build/
 dist/
 .venv/
+.venv-kaggle-check/
+.venv-final24/
 venv/
 env/
 
@@ -52,3 +54,7 @@ artifacts/
 *.tar.gz
 .pytest_cache/
 .ruff_cache/
+
+# Large local experiment arrays. Keep reports, seeds, hashes and source in Git.
+experiments/evidence/**/*.npz
+experiments/evidence/**/*.npy

@@ -1,0 +1,50 @@
+{
+  "checks": [
+    {
+      "case": "fairbanks_1-one-person-seed1729",
+      "constructed": true,
+      "people_per_zone": 1,
+      "initial_occupancy_rng_word": 1729,
+      "participant_metadata_shapes": [
+        92,
+        5
+      ],
+      "rollout_started": false
+    },
+    {
+      "case": "fairbanks_1-one-person-seed2026",
+      "constructed": true,
+      "people_per_zone": 1,
+      "initial_occupancy_rng_word": 2026,
+      "participant_metadata_shapes": [
+        92,
+        5
+      ],
+      "rollout_started": false
+    },
+    {
+      "case": "phoenix_5-one-person-seed1729",
+      "constructed": true,
+      "people_per_zone": 1,
+      "initial_occupancy_rng_word": 1729,
+      "participant_metadata_shapes": [
+        92,
+        5
+      ],
+      "rollout_started": false
+    },
+    {
+      "case": "phoenix_5-one-person-seed2026",
+      "constructed": true,
+      "people_per_zone": 1,
+      "initial_occupancy_rng_word": 2026,
+      "participant_metadata_shapes": [
+        92,
+        5
+      ],
+      "rollout_started": false
+    }
+  ],
+  "simulator_or_reward_sources_changed": false,
+  "rollouts_started": false
+}

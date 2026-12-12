@@ -1,0 +1,7 @@
+{
+  "pid": 553210,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/finish_joint_energy_screen.py"
+  ]
+}

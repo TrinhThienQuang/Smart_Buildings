@@ -1,0 +1,6 @@
+{
+  "candidate": "Frozen V60, identical to V63 monthly policy. The learned map-aware model and the 36 h vacancy rule stay enabled for the whole episode. No test-specific parameters.",
+  "sequence": "Start eight synthetic tests only after verified V63 five-pair full-train pass. Four existing fabric-capacity cases at 2880 calls, four existing sparse occupancy cases at 4608 calls. Compare each with V22 on identical configuration, assets, seed, weather, schedule and occupant tape. Maximum 5% regression per case. Start the ten existing 8640-call development cases only after all eight stress cases pass. A failure stops promotion, with no parameter tuning on those results.",
+  "development": "Same ten pairs and seed 42 as V27. Apply the stronger V32 final gate vs V22: >=10% reduction in mean loss, >=8/10 wins, <=3% regression per pair, nonpositive leave-one-out difference for every omission. Record component differences. This is reused local development, not a hidden holdout, and no Kaggle action is authorized.",
+  "replay": "Require checksummed baseline and candidate raw trajectory, each score rebuilt from official reward captures and each candidate command reproduced from its own history. Synthetic sparse V22 controls are run separately, verified and paired. Preserve the existing fixed environment and protocol files."
+}

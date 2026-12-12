@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "1": {
+      "mean_relative_rmse_reduction": -4.513749207846264,
+      "worst_pair_regression": 14.510958476312716
+    },
+    "12": {
+      "mean_relative_rmse_reduction": -1.1584519493530663,
+      "worst_pair_regression": 5.126322284021146
+    },
+    "36": {
+      "mean_relative_rmse_reduction": -0.09597764290649617,
+      "worst_pair_regression": 1.5390954999396866
+    }
+  },
+  "passes_gate": false,
+  "decision": "Reject standalone mass observer. Large cold-weather errors and one-step regressions violate the declared gate. Do not build a planning controller on this model without correcting identification and revalidating."
+}

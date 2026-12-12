@@ -1,0 +1,24 @@
+{
+  "purpose": "Replace two especially relevant V78 proxy rows with actually measured notebook24 monthly results. This is baseline evidence, not a new improved controller.",
+  "cases": [
+    [
+      "building_train_8",
+      "fairbanks_8"
+    ],
+    [
+      "building_train_7",
+      "atlanta_8"
+    ]
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "controller": "experiments/evidence/final24-local-audit-20261211/frozen_controller.py",
+  "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+  "notebook_sha256": "c4cd9bc4d3562c0f15e6347c796bca86f48026bb478e6ea7937962ec12bb7081",
+  "controller_ast_equal": true,
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "limitations": "Both development layouts have been used in prior research. These are additional actual fullmonth measurements, not new independent holdouts. Other remaining V78 proxies cannot be relabeled as notebook24.",
+  "submission_modified": false,
+  "public_score": false
+}

@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04489411922375573,
+      "candidate_score": 0.04415077105003278,
+      "relative_reduction": 0.016557807271327607,
+      "comfort_delta": -0.000747717845155825,
+      "trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.014408632463046498,
+      "candidate_score": 0.014333775793767456,
+      "relative_reduction": 0.005195265371021551,
+      "comfort_delta": -7.468346396152014e-05,
+      "trajectory_sha256": "627ac7ca7aed4f53de7a7656a099409144ce371ee188694b2021db56acae70d2"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "baseline_score": 0.004823880778188591,
+      "candidate_score": 0.004782619293225434,
+      "relative_reduction": 0.008553587217520642,
+      "comfort_delta": -4.2089148597912956e-05,
+      "trajectory_sha256": "3f28a3025861ea3cca755e307338d502594f1fabed76f6880206b05f1b75ffb3"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.005288840732615191,
+      "candidate_score": 0.005094359612538331,
+      "relative_reduction": 0.036771975166038695,
+      "comfort_delta": -0.00019089331847478913,
+      "trajectory_sha256": "eb3b3ca8a88c46affe9822eb18a9491e2886991e21811c49993cda3f1d8bc41c"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "baseline_score": 0.004269368091921633,
+      "candidate_score": 0.004215319368287272,
+      "relative_reduction": 0.012659654185505853,
+      "comfort_delta": -5.421086411997479e-05,
+      "trajectory_sha256": "16a7f1744b5e9feb3d8065133463cdeb67918cc731172b3a7a42b7f568cc619f"
+    }
+  ],
+  "mean_score_reduction": 0.015036962179544533,
+  "passes_gate": true,
+  "not_public_qualification": true
+}

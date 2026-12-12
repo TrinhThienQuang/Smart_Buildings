@@ -1,0 +1,9 @@
+{
+  "pid": 619825,
+  "argv": [
+    "/home/sora/Downloads/Smart_Buildings/.venv/bin/python",
+    "scripts/run_v25_detached_queue.py",
+    "--directory",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210"
+  ]
+}

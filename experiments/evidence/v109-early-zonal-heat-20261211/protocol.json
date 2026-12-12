@@ -1,0 +1,33 @@
+{
+  "hypothesis": "The old max-target flow denominator erased the ventilation-efficiency benefit of gradually heating colder rooms. With zonal flow allocation, start a2h ramp in cold rooms, then account for all later heat and holiday costs over30days.",
+  "rationale": "At a35C discharge limit a colder target room accepts more net heat per unit airflow. Earlier low-target heating may use less outside air and spread recovery, despite longer envelope heat loss; actual total loss determines the answer.",
+  "mechanism": "Add explicit ramp_two_hours option. Use observed per-zone occupied lower target, allow raise during remaining2..1h only for rooms initially below it. Initially warm rooms retain the old1h preparation. Existing selective recovery, vacancy guards and all cooling/storage settings remain unchanged.",
+  "prior_failure": "V43 fixed3h/4K cold-debt rule on the old allocator worsened loss. This is a different joint mechanism with zonal airflow, explicit2h heating targets and no fitted debt threshold. The old failure is not relabeled as passed.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640
+    }
+  ],
+  "seed": 42,
+  "initial_evaluation": "Run B8/Fairbanks8 full30days first. Compare actual weighted loss with both original24 and the measured V108 allocation controller; require a useful additional gain before expanding to more cases. No single firstweek promotion.",
+  "handoff": "No notebook from this isolated test. Need robust measured climate/layout/seed transfer and a reasonable Kaggle projection with margin below0.0095.",
+  "controller_sha256": "bd35ec9bf75a93ba5689c6532d2215b78cfe7a1d0f28eb8be0d7677b13a301b6",
+  "wrapper_sha256": "bc074777794aa8deb0ab54578d6ce06d5f4222683dd1df4c6a59b1e01f8ed625",
+  "helper_sha256": "f78fd8f1509f453cccf60501c778c37b3cf7bbaaa05bde3be83cbdc222e23b8f",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "parent_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "submission_modified": false,
+  "public_score": false
+}

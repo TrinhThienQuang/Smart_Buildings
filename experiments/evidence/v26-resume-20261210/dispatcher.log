@@ -1,0 +1,10 @@
+{"label": "alignment-fairbanks_1", "status": "running", "pid": 17124}
+{"label": "alignment-phoenix_5", "status": "running", "pid": 17126}
+{"label": "alignment-denver_2", "status": "running", "pid": 17127}
+{"label": "alignment-fairbanks_1", "status": "complete"}
+{"label": "alignment-phoenix_5", "status": "complete"}
+{"label": "alignment-singapore_1", "status": "running", "pid": 50667}
+{"label": "alignment-atlanta_6", "status": "running", "pid": 50668}
+{"label": "alignment-denver_2", "status": "complete"}
+{"label": "alignment-atlanta_6", "status": "complete"}
+{"label": "alignment-singapore_1", "status": "complete"}

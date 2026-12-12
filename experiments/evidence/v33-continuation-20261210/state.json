@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-12-10T16:53:25.374551+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "verified_wait",
+  "previous_wait_evidence": "Exact /proc/590333,/619825,/644661 command lines confirmed live in previous goal turn; latest V32 terminal status/decision now complete.",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v33_terminal": {
+    "scope": "Offline exploratory reused known-geometry validation; not closed-loop control",
+    "optimizer_converged": false,
+    "fixed_iterations": 300,
+    "fit_records": 114777,
+    "calibration_records": 54405,
+    "neither_model_has_valid_calibration_threshold": true,
+    "classifications": 0,
+    "passes_predictability_gate": false,
+    "checkpoint_sources_audits_metrics_independently_verified": true,
+    "tests_passed": 4,
+    "deployed_or_control_rollouts_started": false
+  },
+  "live_workers": [],
+  "diary_through_milestone": 54,
+  "diary_receipt": "experiments/evidence/diary-v33-20261210/update_receipt.json",
+  "research_log": "experiments/2026-12-10-v33-research.md",
+  "frozen_sources_preserved": true,
+  "current_source_and_verifier_invariants": "Keep official simulator/reward, notebook22, completed experiment source hashes and all terminal failures intact. No external solution code, Kaggle browser/upload/submission; user does manual Public actions.",
+  "next_steps": [
+    "Do not run V32 fulltrain/stress/dev after failed frozen5% gate; do not lower this gate or claim Public gain. Preserve V33 failed bounded architecture; no optimizer extension or tuning on examined test days.",
+    "Inspect remaining official weighted energy/carbon by schedule, command regime and pair on validated raw trajectories before proposing another controller. Prioritize measured energy headroom that can support final10%development, rather than another proxy-only model metric.",
+    "Audit the remaining allocation objective against the actual reward cost/comfort weights and observed sensor delay. Prior PressureFrontier standalone and exact-state one-step probes already showed limited headroom, so do not repeat unchanged pressure/grid variants.",
+    "Any distinct proposed mechanism needs a causal-input budget and a prospective source-bound protocol before fresh rollouts. Respect disk headroom (~8.2GiB remaining), max3simworkers and no restart of interrupted output without actual process inspection.",
+    "Update Nhật ký Quang for every subsequent trial, preserving current54milestones and checking remote saved content by readback. Goal remains active; no qualified new notebook yet."
+  ],
+  "superseded_by": "experiments/evidence/v34-continuation-20261211/state.json"
+}

@@ -1,0 +1,42 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "exact_reference_commands": 8640,
+      "raw_and_corrected_forecast_metrics_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 1482,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "exact_reference_commands": 8640,
+      "raw_and_corrected_forecast_metrics_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 1482,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "exact_reference_commands": 8640,
+      "raw_and_corrected_forecast_metrics_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 3230,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    }
+  ],
+  "check_sha256": "9b7cfbee5247ee007c73112e8ca2d7b68215d34190220245a0c098d6204d2a63",
+  "script_sha256": "63e26b8ce0ff94c0288e9403c398ed829d3d474b8ac7fa969d2f60c7295ab04c",
+  "policy_sha256": "46414d8ecc1f04dcb1da0106ded74ce518a2899490f92ef25faafad8940ce38b",
+  "scope": "Independent forecast metric reconstruction without importing V94 policy, using timestamp-qualified V78 events. Control or Kaggle performance still unverified."
+}

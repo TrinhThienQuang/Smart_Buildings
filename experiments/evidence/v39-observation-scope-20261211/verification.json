@@ -1,0 +1,9 @@
+{
+  "sources_and_complete_report_checked": true,
+  "steps": 8640,
+  "variants": 3,
+  "kept": 129,
+  "unused": 223,
+  "full_reference_actions_exact": true,
+  "does_not_qualify_new_policy_code": true
+}

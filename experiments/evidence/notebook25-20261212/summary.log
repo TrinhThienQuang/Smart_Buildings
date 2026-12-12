@@ -1,0 +1,71 @@
+fairbanks_8 0.01991302 0.01984815 0.3258 % component savings x1e6 [ 0.24 16.81 47.82] 
+atlanta_8 0.00573529 0.00569489 0.7043 % component savings x1e6 [ 0.8   4.98 34.61] 
+denver_5 0.00426572 0.00415868 2.5094 % component savings x1e6 [ 9.18 28.77 69.09] 
+singapore_6 0.00550305 0.00548245 0.3744 % component savings x1e6 [8.65 9.72 2.23] 
+phoenix_3 0.00556793 0.00546017 1.9353 % component savings x1e6 [ 6.51 35.2  66.04] 
+singapore_7 0.00526649 0.00525186 0.2777 % component savings x1e6 [3.18 9.24 2.21] 
+atlanta_1 0.0040197 0.00398073 0.9693 % component savings x1e6 [ 3.35  3.96 31.65] 
+denver_6 0.00319481 0.00305233 4.4595 % component savings x1e6 [16.86 38.29 87.32] 
+fairbanks_7 0.00707221 0.00703013 0.595 % component savings x1e6 [ 0.89  4.05 37.14] 
+phoenix_4 0.00930791 0.00928192 0.2792 % component savings x1e6 [ 1.22 20.11  4.66] 
+{'controller_sha256': '3646410f25d3fcc4d53f3de2bd570ef18bc39fce1570ac64d58a573c81d49a54', 'n': 10, 'before': 0.00698461109931098, 'after': 0.0069241319717731455, 'gain': 0.008658911237563571, 'n_better': 10, 'component_savings': [5.0892026806584266e-06, 1.7112892596065276e-05, 3.827703443117467e-05], 'projection_relative': 0.009497047630344141, 'projection_absolute': 0.009519520872462165, 'projection_by_building': {'building_train_7': 0.009471801175362931, 'building_train_8': 0.009514086198736648}, 'actual_public': False, 'reference_public': 0.00958, 'source': 'Actual paired 8640-step local episodes, development buildings 7 and 8. Forecast sensitivities only.'}
+fairbanks_8 0.01991302 0.01987209 0.2056 % component savings x1e6 [ 0.24 10.83 29.85] 0
+atlanta_8 0.00573529 0.00570067 0.6036 % component savings x1e6 [ 0.8   5.91 27.91] 178
+atlanta_1 0.0040197 0.00396277 1.4161 % component savings x1e6 [ 3.35 18.36 35.21] 345
+fairbanks_7 0.00707221 0.00704342 0.407 % component savings x1e6 [ 0.89  0.91 26.98] 0
+phoenix_4 0.00930791 0.00923799 0.7512 % component savings x1e6 [ 1.22 56.15 12.54] 336
+{'controller_sha256': 'f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f', 'n': 5, 'before': 0.009209623527447735, 'after': 0.009163389293701054, 'gain': 0.0050202088726958305, 'n_better': 5, 'component_savings': [1.3026290022904633e-06, 1.8433488531122275e-05, 2.64981185509567e-05]}
+{
+  "n": 10,
+  "old": 0.00698461109931098,
+  "new": 0.006911735586548846,
+  "gain": 0.010433725188983445,
+  "better": 10,
+  "relative": 0.00948004491268954,
+  "absolute": 0.009507124487237867,
+  "matched": {
+    "n": 6,
+    "old": 0.008207154001763165,
+    "new": 0.008137569120277804,
+    "gain": 0.008478564124715149,
+    "better": 6,
+    "relative": 0.009498775355685229,
+    "absolute": 0.009510415118514639
+  },
+  "direct": {
+    "n": 5,
+    "old": 0.009209623527447735,
+    "new": 0.009163389293701054,
+    "gain": 0.0050202088726958305,
+    "better": 5,
+    "relative": 0.009531906398999574,
+    "absolute": 0.009533765766253319
+  },
+  "water_closing_measured": 0.0069241319717731455,
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "by_building": {
+    "building_train_7": {
+      "n": 5,
+      "old": 0.005628838033688021,
+      "new": 0.0055601153921275535,
+      "gain": 0.01220902807101032,
+      "better": 5,
+      "relative": 0.009463037511079722,
+      "absolute": 0.009511277358439534
+    },
+    "building_train_8": {
+      "n": 5,
+      "old": 0.00834038416493394,
+      "new": 0.00826335578097014,
+      "gain": 0.009235591843317903,
+      "better": 5,
+      "relative": 0.009491523030141015,
+      "absolute": 0.009502971616036198
+    }
+  },
+  "public24": 0.00958,
+  "public25": null,
+  "note": "Forecast using public24 as anchor. Use the midpoint of proportional and absolute transfer as a rough estimate. Only direct and verified_all_actions have matching full simulator rewards. Other values use measured room trajectories and recompute fan and cooling energy, with no adjustment at the last step if temperature unavailable.",
+  "rough_projection": 0.009493584699963704,
+  "no_extra_air_gain_on_estimated_rows": 0.009488441978987927
+}

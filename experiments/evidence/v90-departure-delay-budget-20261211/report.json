@@ -1,0 +1,213 @@
+{
+  "rows": [
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.042054280236423575,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.01425497381918393,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.004764831156368098,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.00472149613367155,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97"
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.004188077704863036,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.006017846174769922,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.004290959339703106,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.007247565414575176,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.00560731939724856,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "7b7d0c3fda826e50ff85e4369e002659a5f4d8368786f9895bdf48a60b4d669a"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.005599971217701068,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.004016886770455972,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.0032118973402593502,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "23ff82043199341b8e14865a68daa9d470b2bca5214cf0c51e2a69d8be5fed20"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.020086001728107778,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.009433206113583658,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "fc9a487877ffb9e3ed03b1c123e3e31af1c9c57907f782c0a602879ec63fdad6"
+    },
+    {
+      "stage": "dev",
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "calls": [],
+      "future_positive_count_violations": [],
+      "gross_energy_mean_score": 0.0,
+      "reference_score": 0.005368849841276865,
+      "gross_energy_fraction": 0.0,
+      "source_sha256": "46f3aaa75c23f5b852a7f19a943849be5063a9ae8f58d062b3d20bf3ad1b8955"
+    }
+  ],
+  "aggregates": {
+    "train": {
+      "gross_energy_fraction": 0.0,
+      "eligible_calls": 0,
+      "future_positive_count_violations": 0
+    },
+    "dev": {
+      "gross_energy_fraction": 0.0,
+      "eligible_calls": 0,
+      "future_positive_count_violations": 0
+    }
+  },
+  "scope": "Exploratory instantaneous energy window. Future count is grader only. No prediction/control implementation or attainable saving/global bound claimed. Thermal rebound/recovery and shared plant effects remain.",
+  "script_sha256": "f8c534025281becf9fa74d2fa436a1aa8c4ee8a0d18cbc4a198d4c6a3fa5631a"
+}

@@ -1,0 +1,1 @@
+{'verified': True, 'gate_components': {'gain_vs_joint': False, 'gain_vs_v22': False, 'comfort_vs_joint': True, 'coverage_zone_calls': True, 'weekend_recovery_days': True}}

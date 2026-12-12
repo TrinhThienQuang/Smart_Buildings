@@ -1,0 +1,8 @@
+{
+  "all_root_steps_and_baseline_branches_exact": true,
+  "all_exogenous_branch_inputs_exact": true,
+  "baseline_root_steps": 4309,
+  "branch_simulation_steps": 380,
+  "no_model_control_or_submission": true,
+  "reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+}

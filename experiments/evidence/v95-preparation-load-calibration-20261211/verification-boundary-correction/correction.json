@@ -1,0 +1,7 @@
+{
+  "declared_utc": "2026-12-11T08:36:43.514922+00:00",
+  "cause": "Verifier graded action8639usingobservation8641outside the finite8641observationtape. The controller check only matures errors at calls0..8639, excluding the lasttwoissued packets.",
+  "fix": "Keep all preparationcalls in coverage denominator but grade onlyissue+2<8640 to reproduce actually matured packet statistics. No policy, forecast gate, source baseline or physical run changed.",
+  "old_sha256": "fea6ae9fbcf265ec2fe5d2752680fb31afaa48214f8161b8e93073da16f1f1ee",
+  "new_sha256": "4ee5bc782f85bf3aeba2fedfb2639b7d3c277ad1e538a4c637f86adea2d57427"
+}

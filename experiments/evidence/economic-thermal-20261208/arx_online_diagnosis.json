@@ -1,0 +1,248 @@
+{
+  "scope": "Own train telemetry only. Time-held-out one-step prediction with observed current temperature; not a delayed-observer or closed-loop score test.",
+  "hypothesis": "Add persistent HVAC load and current outside-to-room heat exchange to our difference ARX, with positive physical bounds.",
+  "parameter_order": [
+    "a_delta_temperature",
+    "b_delta_hvac",
+    "d_persistent_hvac",
+    "e_outside_exchange",
+    "c_drift"
+  ],
+  "rows": [
+    {
+      "profile": "fairbanks1",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 39,
+      "sensor_actual_alignment_max_k": 1.549708895254298e-05,
+      "rmse_k": {
+        "difference_arx": 0.024600342462523576,
+        "exchange_arx": 0.02236222680397745
+      },
+      "relative_rmse_reduction": 0.0909790447818235,
+      "online_delayed_observer": {
+        "current_state": {
+          "rmse_all_k": 0.02720218063103906,
+          "rmse_after_first_week_k": 0.026876765168985482,
+          "absolute_error_quantiles_k": [
+            0.004383161073349129,
+            0.01961928919138245,
+            0.060873649784843255,
+            0.5226273013735749
+          ]
+        },
+        "next_state": {
+          "rmse_all_k": 0.05460383407858436,
+          "rmse_after_first_week_k": 0.05437679678914475,
+          "absolute_error_quantiles_k": [
+            0.011423435431595408,
+            0.04996769324924344,
+            0.2661069724399108,
+            0.7676235716585893
+          ]
+        }
+      },
+      "online_final_parameter_median": [
+        0.5662028651393203,
+        0.31755065085017165,
+        -0.0010595602754260814
+      ],
+      "exchange_parameter_median": [
+        0.5260085448698238,
+        0.3116479591539933,
+        0.007816766952507659,
+        0.011286067760463855,
+        0.007449192916728968
+      ],
+      "trajectory_sha256": "3b6a508eb55710f30262d7c0e7074d0a0e095dd5fcfe60f4e1b851000c231ac1"
+    },
+    {
+      "profile": "phoenix5",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 39,
+      "sensor_actual_alignment_max_k": 1.537785175287354e-05,
+      "rmse_k": {
+        "difference_arx": 0.022568938953978147,
+        "exchange_arx": 0.022485819972986692
+      },
+      "relative_rmse_reduction": 0.003682892720873965,
+      "online_delayed_observer": {
+        "current_state": {
+          "rmse_all_k": 0.024989748569592605,
+          "rmse_after_first_week_k": 0.024701483124620026,
+          "absolute_error_quantiles_k": [
+            0.001130098495934817,
+            0.0046925820931278395,
+            0.024535268617739737,
+            0.4659665782583602
+          ]
+        },
+        "next_state": {
+          "rmse_all_k": 0.04550722978251075,
+          "rmse_after_first_week_k": 0.045194858081364364,
+          "absolute_error_quantiles_k": [
+            0.00284411790306649,
+            0.01208504221841622,
+            0.1389050309125399,
+            0.7448103295093347
+          ]
+        }
+      },
+      "online_final_parameter_median": [
+        0.5467414823021268,
+        0.35783348164383,
+        -0.00021334219036328237
+      ],
+      "exchange_parameter_median": [
+        0.5469864040434742,
+        0.36222334668183637,
+        0.0037780104894279613,
+        1.3185447585301013e-09,
+        0.005031521243346614
+      ],
+      "trajectory_sha256": "4b352247fb5c0cf46676edf81c49400810a497e4e90a57dded808dc87b8d77ee"
+    },
+    {
+      "profile": "singapore1",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 85,
+      "sensor_actual_alignment_max_k": 1.537776046234285e-05,
+      "rmse_k": {
+        "difference_arx": 0.022798843586755577,
+        "exchange_arx": 0.02257652643012087
+      },
+      "relative_rmse_reduction": 0.009751247066051127,
+      "online_delayed_observer": {
+        "current_state": {
+          "rmse_all_k": 0.025230171432939884,
+          "rmse_after_first_week_k": 0.024846274651375438,
+          "absolute_error_quantiles_k": [
+            0.0020021907396881033,
+            0.006555973144952531,
+            0.028794350286761947,
+            0.515342291587217
+          ]
+        },
+        "next_state": {
+          "rmse_all_k": 0.04588377273746756,
+          "rmse_after_first_week_k": 0.04565711556786075,
+          "absolute_error_quantiles_k": [
+            0.00475457277877922,
+            0.01675954056836417,
+            0.1473408090308108,
+            0.8372498855492836
+          ]
+        }
+      },
+      "online_final_parameter_median": [
+        0.5497420238224155,
+        0.5147669715717983,
+        -6.671458857442748e-05
+      ],
+      "exchange_parameter_median": [
+        0.5351402424012954,
+        0.5211475996570069,
+        0.009221634649570983,
+        0.011023094386245748,
+        0.0035450126625544216
+      ],
+      "trajectory_sha256": "f8f843041215b23637500f92eeca5582968d02b23e8f3d806cac77bb47c5ab18"
+    },
+    {
+      "profile": "denver2",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 54,
+      "sensor_actual_alignment_max_k": 1.5496993512442714e-05,
+      "rmse_k": {
+        "difference_arx": 0.02574236440730064,
+        "exchange_arx": 0.02399884982873873
+      },
+      "relative_rmse_reduction": 0.06772938767300818,
+      "online_delayed_observer": {
+        "current_state": {
+          "rmse_all_k": 0.028644643211732428,
+          "rmse_after_first_week_k": 0.02797295204971551,
+          "absolute_error_quantiles_k": [
+            0.005039253693922774,
+            0.015543054560708924,
+            0.040540896511245955,
+            1.0588276929719882
+          ]
+        },
+        "next_state": {
+          "rmse_all_k": 0.054713494181582806,
+          "rmse_after_first_week_k": 0.05389228119006743,
+          "absolute_error_quantiles_k": [
+            0.013047643539522369,
+            0.03978775670796608,
+            0.2739289768897128,
+            1.0812663123143125
+          ]
+        }
+      },
+      "online_final_parameter_median": [
+        0.5726441430973566,
+        0.3247855699214954,
+        -0.00045472364093375505
+      ],
+      "exchange_parameter_median": [
+        0.5451064103634242,
+        0.33283084068801316,
+        0.010885548410862936,
+        0.012432653204485365,
+        0.009987364031459754
+      ],
+      "trajectory_sha256": "68b67881e27a5926f13a5f199871b708ebd27701c2a0cab876d2bf9dabd17ee4"
+    },
+    {
+      "profile": "atlanta6",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 79,
+      "sensor_actual_alignment_max_k": 1.5377716863440583e-05,
+      "rmse_k": {
+        "difference_arx": 0.021862787056108703,
+        "exchange_arx": 0.021657014155089315
+      },
+      "relative_rmse_reduction": 0.009412015974509136,
+      "online_delayed_observer": {
+        "current_state": {
+          "rmse_all_k": 0.024157626930718608,
+          "rmse_after_first_week_k": 0.023725288910488685,
+          "absolute_error_quantiles_k": [
+            0.0016818906744333617,
+            0.005061950892695677,
+            0.03439947557657183,
+            0.706555209293299
+          ]
+        },
+        "next_state": {
+          "rmse_all_k": 0.04246318611174378,
+          "rmse_after_first_week_k": 0.042039698166086804,
+          "absolute_error_quantiles_k": [
+            0.004161751537537839,
+            0.01297000291998529,
+            0.18587524571038927,
+            1.2573852581818983
+          ]
+        }
+      },
+      "online_final_parameter_median": [
+        0.47997316886443603,
+        0.48125282041179396,
+        -0.0009098523058735236
+      ],
+      "exchange_parameter_median": [
+        0.49744151006021353,
+        0.5265923583328734,
+        0.007029798485594077,
+        0.011309130119556664,
+        0.0025802214637776614
+      ],
+      "trajectory_sha256": "f5c8d9775be9ca91eacfcd2769b76ba9c895bdbff0f98ca5f031b5c4250f8797"
+    }
+  ]
+}

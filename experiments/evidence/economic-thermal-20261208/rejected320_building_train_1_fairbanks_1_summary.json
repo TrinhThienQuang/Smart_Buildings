@@ -1,0 +1,21 @@
+{
+  "building": "building_train_1",
+  "weather": "fairbanks_1",
+  "seed": 42,
+  "steps": 8640,
+  "baseline": false,
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 320,
+    "comfort_margin": 0.1
+  },
+  "score": 0.050265312294348205,
+  "comfort_loss": 0.0076553304587409655,
+  "energy_loss": 0.012322004413698677,
+  "carbon_loss": 0.03028797742929412,
+  "elapsed_s": 989.1284081449999,
+  "trajectory_sha256": "b46904a9d4bfa552c04e3057506cc0af4c9571641e373d43401ab836366aab41",
+  "metadata_sha256": "192956bb1900391f6c886c1365af3a14b3b96a83fcefb147a30b727976c0caa6"
+}

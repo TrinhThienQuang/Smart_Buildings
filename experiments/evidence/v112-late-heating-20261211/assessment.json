@@ -1,0 +1,17 @@
+{
+  "candidate": 0.04196634532092031,
+  "parent_v108": 0.041734540411248924,
+  "gain_vs_parent": -0.005554270093481417,
+  "component_deltas_vs_parent": [
+    0.00035869669969186026,
+    -3.937862599505751e-05,
+    -8.751315261583403e-05
+  ],
+  "passes_declared_gate": false,
+  "expanded_case1": false,
+  "decision": "Reject slower-start one-hour heating: energy/carbon decrease but comfort penalty increases more; fullmonth total loss is worse.",
+  "raw_sha256": "aed2fccb07f6d4531b08590dfb462a2340974c582a4a13b5772237c861d461a5",
+  "controller_sha256": "aa3113e57ff983b0a8a706b603f455e1332ebe1f07690a96b79ef1871fdf1d8d",
+  "notebook_exported": false,
+  "public_score": false
+}

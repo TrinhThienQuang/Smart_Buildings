@@ -1,0 +1,10 @@
+{"label": "building_train_1-fairbanks_1", "status": "running", "pid": 553252}
+{"label": "building_train_1-phoenix_5", "status": "running", "pid": 553253}
+{"label": "building_train_2-singapore_1", "status": "running", "pid": 553254}
+{"label": "building_train_1-fairbanks_1", "status": "complete"}
+{"label": "building_train_4-denver_2", "status": "running", "pid": 576145}
+{"label": "building_train_1-phoenix_5", "status": "complete"}
+{"label": "building_train_5-atlanta_6", "status": "running", "pid": 576429}
+{"label": "building_train_2-singapore_1", "status": "complete"}
+{"label": "building_train_4-denver_2", "status": "complete"}
+{"label": "building_train_5-atlanta_6", "status": "complete"}

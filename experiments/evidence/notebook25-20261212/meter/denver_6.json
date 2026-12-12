@@ -1,0 +1,19 @@
+{
+  "weather": "denver_6",
+  "steps": 8640,
+  "base_sha": "3297f95c5423833df8dfd239807e3143abedf171e77400235a20dfd19909741a",
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "changed": 872,
+  "only_recirculation_changed": true,
+  "min_gap_K": 0.0666809231042862,
+  "excluded_last_step_changes": 0,
+  "before": 0.00305233339295712,
+  "meter_delta": 4.384690885209741e-05,
+  "estimated_score": 0.0030084864841050224,
+  "kind": "Recalculated fan and compressor power on recorded balanced thermal history, not an independent rollout.",
+  "meter_check_mean_abs_error": 2.09109630877252e-08,
+  "measured_score": 0.0030084682531615406,
+  "verified_identical_actions": 8640,
+  "matched_source": "air/denver_6.json",
+  "measured_raw_sha256": "e06d52efe6a8d3bf88c578dadd4b544df9b9a364521df81703b5b9991674731a"
+}

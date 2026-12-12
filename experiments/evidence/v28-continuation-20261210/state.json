@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-12-10T14:43:15.173737+00:00",
+  "previous_goal_turn_classification": "progress",
+  "goal_status": "active",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "completed": {
+    "aligned_train5_gate_pass": true,
+    "aligned_synthetic4_gate_pass": true,
+    "aligned_development10_gate_pass": true,
+    "aligned_development_mean": 0.007439642909620475,
+    "aligned_development_reduction": 0.021172325940984837,
+    "wins_development": 10,
+    "final10percent_target_met": false,
+    "rolling_guard_gate_pass": false,
+    "gain_anchor_prescreen_pass": false,
+    "oracle_clone_weekday_exact_parity": true
+  },
+  "active_headroom_worker": {
+    "pid": 237437,
+    "verified_live": false,
+    "argv": [
+      ".venv/bin/python",
+      "scripts/run_oracle_recovery_headroom.py"
+    ],
+    "directory": "experiments/evidence/v28-oracle-headroom-20261210",
+    "terminal_status": "complete; all15branches independently verified in v28-oracle-headroom/independent_assessment.json"
+  },
+  "research_log": "experiments/2026-12-10-v28-research.md",
+  "next_steps": [
+    "Poll headroom PID/worker.log/progress/report; preserve live work and never restart solely for observation timeout.",
+    "Headroom is non-deployable oracle selection among fixed manual baseline/1.5h/2h profiles. Planning disabled. Root and baseline branches must match completed aligned reference exactly.",
+    "Do not sum matched24h branches into a full-month score; inspect energy/carbon, comfort, and end internal-mass/room temperatures for shifted heat. This is restricted-profile headroom, not a physical global bound.",
+    "If restricted-profile oracle gains are too small, stop investing in this planner path and investigate other energy strategies. If material, require prospective broad model/guard qualification plus full closed-loop train/development/stress gates before exporting any controller.",
+    "All previous failed forecast/guard/gain-anchor gates remain failed. No predictive controller reward qualification or notebook export occurred.",
+    "Keep official simulator/reward and v22 notebook unchanged. No Kaggle upload/submission, no external solution code."
+  ],
+  "superseded_by": "experiments/evidence/v30-continuation-20261210/state.json"
+}

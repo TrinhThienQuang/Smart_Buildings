@@ -1,0 +1,91 @@
+{
+  "panel": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.00573528637248307,
+      "kind": "Actually measured combined controller full30days",
+      "receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-2.json"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.004290959339703106,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007116683851092131,
+      "kind": "Borrowed placeholder for this candidate: Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.00560731939724856,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.005599971217701068,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004016886770455972,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.0032118973402593502,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.019913022397117352,
+      "kind": "Actually measured combined controller full30days",
+      "receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-1.json"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009400463806763702,
+      "kind": "Borrowed placeholder for this candidate: Measured final24 full30days in isolated Python3.12 runtime"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005368849841276865,
+      "kind": "Borrowed placeholder for this candidate: Older V78 proxy, NOT a measured final24 result"
+    }
+  ],
+  "actually_measured_candidate_rows": 2,
+  "direct_projection": 0.009503064869614511,
+  "historical_adjusted_projection": 0.009585057131761781,
+  "scope": "Partial sensitivity only. Unmeasured candidate rows retain explicitly labeled baseline24/V78 placeholders; not evidence for a high-probability handoff.",
+  "actual_kaggle_score_verified": false
+}

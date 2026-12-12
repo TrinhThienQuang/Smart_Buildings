@@ -1,0 +1,45 @@
+{
+  "row": {
+    "label": "scaled",
+    "pair": [
+      "building_train_2",
+      "singapore_1"
+    ],
+    "steps": 2016,
+    "seed": 42,
+    "score": 0.004341333899612928,
+    "baseline24": 0.004332296193795281,
+    "gain": -0.0020861237120837206,
+    "components": [
+      7.513571953716502e-05,
+      0.0034309524490030497,
+      0.0008352457355209077
+    ],
+    "component_deltas": [
+      1.0103157018582196e-05,
+      -8.705067138799206e-07,
+      -1.949367475708938e-07
+    ],
+    "raw_sha256": "7014201830becec7fbd6caaa125b5b44744015671879fa63df0d4f830931b828",
+    "baseline_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71",
+    "controller_sha256": "d2e3ae61e03e870c1f77729560aa315ed601933b262bc140329e6a105080f7ac",
+    "protocol_sha256": "c65a3fca77c4f65d69358339fe64452cf6153b1c0f150dcfa0db30961a7b9b77",
+    "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+    "scenario_sha256": "a259a6b3da0e352ec335d3bed7b65328ffb6341d0209629445e99f0138230253",
+    "elapsed_seconds": 213.71079269700022,
+    "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+    "packages": {
+      "numpy": "2.0.2",
+      "numba": "0.60.0",
+      "pandas": "2.3.3"
+    },
+    "identical_initial_and_exogenous": true,
+    "scope": "Seven-day training-climate physical screen; not a Kaggle score or submission qualification."
+  },
+  "passes": false,
+  "decision": "Reject naive N/39 candidate. Do not generalize its result to the correct factor4*N/(39*K). No notebook export.",
+  "notebook_modified": false,
+  "public_target_verified": false,
+  "normalization_rationale_corrected": true,
+  "correction_receipt": "normalization-correction.json"
+}

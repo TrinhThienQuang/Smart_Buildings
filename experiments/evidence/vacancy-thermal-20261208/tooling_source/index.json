@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-08T08:15:59.408103+00:00",
+  "purpose": "Recovery copies of our own tooling after ENOSPC truncated dispatcher; does not alter live policy sources",
+  "sha256": {
+    "scripts/validate_economic_thermal.py": "9963462b4e2cb614e43f82a9f60de750d53f211046749abb97005af6d7781f00",
+    "scripts/build_economic_submission.py": "e8a59fba613b0b2028c78fb59df9912e28c493cfc635d53a1aad87787e6b31db",
+    "scripts/check_economic_runtime.py": "a8dc8902ef90d6fcdc0e5a9797c1a1b809c10b8c22f87ec1068facc11a3fc4ff",
+    "scripts/run_vacancy_thermal.py": "a2a0beb39770591f03ddaea8c3a3d7b880ec01c55f022e1badf672fc23a4a1fd",
+    "scripts/run_two_step_thermal.py": "8b5aa8dfa31627218e1aba33f8bef5c65d27ce68154f29326d4e2e10d1715a96"
+  }
+}

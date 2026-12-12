@@ -1,0 +1,29 @@
+{
+  "declared_utc": "2026-12-11T08:06:53.908667+00:00",
+  "scope": "Prospective monthly train3 mechanism test. All cases reused, not independent holdout. V89 and V91 findings do not qualify this candidate.",
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ]
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "hypothesis": "V92 finds remaining comfort loss at early opening steps and immediately preceding opening. Finish existing preparation trajectories one action interval earlier, accounting for interval-end scoring. Starting times, actual clocks, windows, margins, models and storage depths remain parent V78.",
+  "implementation": "Parent zoneband first initializes original ramp origins/durations at actual remaining time. During preparation only, evaluate same parent zoneband again with remaining=max(0,original-1/12hours), then restore exact original remaining. Returned shifted band advances heating/cooling/storage/recovery ramps by one 300s interval. No future sensor or count, simulator state, date or ID. Parent diagnostic counters may count the second evaluation; they are not decision inputs.",
+  "risk": "Earlier conditioning can waste energy on holidays or cool too far. Evaluate complete months including all days and all weighted reward components.",
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_relative_regression": 0.002
+  },
+  "decision": "Only prospective pooled>=.5%gain and no pair worse>.2% proceeds originalfulltrain5/stress8/dev10/runtime. Preserve failures. No notebook or Kaggle claim from this mechanism screen.",
+  "verification": "Disabled wholemonth exactV78commands, enabled finitecommands scope onlypreparing, actual remaining restored exactly, origin duration original, reset. Bind sources and canonicalmetadata, rewardsULP, fullown8640replay and exact exogenous inputs."
+}

@@ -1,0 +1,25 @@
+{
+  "declared_utc": "2026-12-11T07:23:34.067960+00:00",
+  "scope": "Fixed prospective official feedback test of learned per-room target correction. Reused pairs, no hidden or Kaggle claim.",
+  "seed": 42,
+  "steps": 2880,
+  "pairs": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_7",
+      "singapore_6"
+    ]
+  ],
+  "policy": "At the identical pre-call state generate frozen V78 baseline and one target-corrected alternative. Signed V79 prediction residual clipped\u00b12K shifts both lower/upper internal allocation targets by minus that residual. Only occupied steady>=36calls, nonvacant, notpreparing. Rank baseline versus proposal by fixed learned next-temperature + original totalcost proxy on original bands. Baseline wins ties. Retain chosen controller history, commit actual command and raw margin prediction coherently. No learning/refit.",
+  "change_from_failed_V81": "Continuous inverse allocation via per-room target shift creates a new full command proposal; failed V81 used only three wholebuilding damper scales, changed0commands on both10daycases and is retained as failed.",
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_regression": 0.01
+  },
+  "decision": "Require both fixed gates after two complete official10dayepisodes. Failure stops unchanged candidate. Passing justifies30day/generalization/runtime verification, never immediate notebook qualification.",
+  "verification": "Disabled17280commands exact. Enabled histories1152calls valid. Metadata snapshot optimization exact576commands including18changes. Source/model/check/reference arrays frozen before simulation. Same official simulator/reward captures and exact exogenous paired baseline, full own-command replay before receipt.",
+  "risk": "A learned one-step residual can misrank actuator changes and accumulating states. Two warm normalintervention origins provided limited evidence only. Public score remains unverified. No parameter changes from this evaluation."
+}

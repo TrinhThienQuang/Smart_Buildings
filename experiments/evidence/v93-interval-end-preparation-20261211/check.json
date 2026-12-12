@@ -1,0 +1,53 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_commands": 8640,
+      "original_remaining_exactly_restored": true,
+      "original_initial_durations_retained": true,
+      "preparation_bands_only_advance": true,
+      "first_reference_command_difference": 276,
+      "changed_zone_calls": 12072,
+      "reset": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_commands": 8640,
+      "original_remaining_exactly_restored": true,
+      "original_initial_durations_retained": true,
+      "preparation_bands_only_advance": true,
+      "first_reference_command_difference": 276,
+      "changed_zone_calls": 29919,
+      "reset": true,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_commands": 8640,
+      "original_remaining_exactly_restored": true,
+      "original_initial_durations_retained": true,
+      "preparation_bands_only_advance": true,
+      "first_reference_command_difference": 276,
+      "changed_zone_calls": 65208,
+      "reset": true,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    }
+  ],
+  "policy_sha256": "685e99ce086313fc6b067ce488abd0a03b7318f5bc1bb875b6c341c3371eee29",
+  "script_sha256": "e15bd0b085802430b837c44b69617bb490c526e1c829d3c20cbc5cfc598aaff7",
+  "scope": "Read-only technical preflight on past reference observations, not physical candidate reward. Probe invokes an extra original band evaluation only for verification; diagnostic counters do not drive decisions."
+}

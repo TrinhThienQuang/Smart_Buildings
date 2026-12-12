@@ -1,0 +1,21 @@
+{
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 8640,
+  "score": 0.014192196475052562,
+  "baseline": 0.01425497381918393,
+  "gain": 0.004403890524645071,
+  "component_deltas": [
+    -6.467900500933154e-05,
+    1.6672947121723625e-06,
+    2.343596642511575e-07
+  ],
+  "guard_zone_calls": 1482,
+  "exact_replayed_commands": 8640,
+  "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+  "baseline_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+  "raw_sha256": "4cb87cdf6ef49c9aec3d4e5a17ee97079784d405e908d8c3b68447a1da31de58",
+  "manifest_sha256": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb"
+}

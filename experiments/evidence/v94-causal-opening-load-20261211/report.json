@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "score": 0.0420394297903756,
+      "baseline": 0.042054280236423575,
+      "gain": 0.0003531256738787958,
+      "component_deltas": [
+        3.2168676948489404e-06,
+        -6.907456410300273e-06,
+        -1.1159851958469914e-05
+      ],
+      "guard_zone_calls": 1482,
+      "exact_replayed_commands": 8640,
+      "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "baseline_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "raw_sha256": "4c277914271d13cf0256c580e56e8d6ee451af0c00da0642aed5d1b4e07fa2bf",
+      "manifest_sha256": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb",
+      "changed_command_steps": 3348,
+      "first_changed_command": 864,
+      "components": [
+        0.0009372131573321615,
+        0.011768022164760287,
+        0.029334194469839633
+      ],
+      "raw": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/fairbanks_1.npz"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 8640,
+      "score": 0.014192196475052562,
+      "baseline": 0.01425497381918393,
+      "gain": 0.004403890524645071,
+      "component_deltas": [
+        -6.467900500933154e-05,
+        1.6672947121723625e-06,
+        2.343596642511575e-07
+      ],
+      "guard_zone_calls": 1482,
+      "exact_replayed_commands": 8640,
+      "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "baseline_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "raw_sha256": "4cb87cdf6ef49c9aec3d4e5a17ee97079784d405e908d8c3b68447a1da31de58",
+      "manifest_sha256": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb",
+      "changed_command_steps": 3630,
+      "first_changed_command": 864,
+      "components": [
+        1.3766784180542718e-05,
+        0.011539946724676864,
+        0.002638482959602563
+      ],
+      "raw": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/phoenix_5.npz"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 8640,
+      "score": 0.004661039509662778,
+      "baseline": 0.004764831156368098,
+      "gain": 0.02178285930795365,
+      "component_deltas": [
+        -0.0001053837440887653,
+        1.3514827405823605e-06,
+        2.406154521007037e-07
+      ],
+      "guard_zone_calls": 3230,
+      "exact_replayed_commands": 8640,
+      "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.npz",
+      "baseline_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98",
+      "raw_sha256": "ea8980b6a18e1a0651bf5e92b5a3f0dca9117c4b3fde45c7eb558bdffab83508",
+      "manifest_sha256": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb",
+      "changed_command_steps": 3483,
+      "first_changed_command": 865,
+      "components": [
+        2.1326233267140696e-05,
+        0.0037359264272185696,
+        0.0009037868473594741
+      ],
+      "raw": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/singapore_1.npz"
+    }
+  ],
+  "integrity_passes": true,
+  "passes_screen": false,
+  "pooled_gain": 0.0029704814448713313,
+  "cold_gain_vs_v78": 0.0003531256738787958,
+  "scope": "Reused monthly train3 mechanism screen. No generalization or Kaggle score claim. Original fulltrain5 still required.",
+  "script_sha256": "4cd1ebb5cdc9efb41b5b807d922abdd697c83c2d6e6bfb1d3cb16e55ded73510"
+}

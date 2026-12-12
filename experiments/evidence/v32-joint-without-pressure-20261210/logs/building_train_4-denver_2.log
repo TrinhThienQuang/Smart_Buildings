@@ -1,0 +1,17 @@
+{"steps": 288, "score": 0.002190081392301282, "elapsed_s": 32.8, "pid": 619828}
+{"steps": 576, "score": 0.004844392404227922, "elapsed_s": 63.6, "pid": 619828}
+{"steps": 864, "score": 0.004393595030091159, "elapsed_s": 97.0, "pid": 619828}
+{"steps": 1152, "score": 0.004221146784611089, "elapsed_s": 127.8, "pid": 619828}
+{"steps": 1440, "score": 0.003921034850266855, "elapsed_s": 160.0, "pid": 619828}
+{"steps": 1728, "score": 0.003629118874431259, "elapsed_s": 198.1, "pid": 619828}
+{"steps": 2016, "score": 0.0031227895513056287, "elapsed_s": 238.5, "pid": 619828}
+{"steps": 2304, "score": 0.003120944627242908, "elapsed_s": 273.0, "pid": 619828}
+{"steps": 2592, "score": 0.0042491024281125535, "elapsed_s": 306.5, "pid": 619828}
+{"steps": 2880, "score": 0.004247116223925534, "elapsed_s": 335.2, "pid": 619828}
+{"steps": 3168, "score": 0.004354302554828691, "elapsed_s": 364.0, "pid": 619828}
+{"steps": 3456, "score": 0.004858715352097702, "elapsed_s": 392.2, "pid": 619828}
+{"steps": 3744, "score": 0.004971696657745098, "elapsed_s": 420.5, "pid": 619828}
+{"steps": 4032, "score": 0.0046221792384127216, "elapsed_s": 448.7, "pid": 619828}
+{"steps": 4320, "score": 0.004423056585444471, "elapsed_s": 476.4, "pid": 619828}
+{"steps": 4608, "score": 0.0044983673592800715, "elapsed_s": 504.5, "pid": 619828}
+{"building": "building_train_4", "weather": "denver_2", "seed": 42, "steps": 4608, "baseline": false, "options": {"setback_k": 15, "pump_reset": true, "full_precondition": true, "water_temperature": 350, "comfort_margin": 0.1, "cooling_setback_k": 15, "demand_water": true, "recovery_hours": 3, "storage_k": 2.5, "vacancy_grace_steps": 3, "align_bands": true, "calibrate_margins": true, "margin_history": 144, "margin_min_samples": 72, "margin_recent_samples": 12, "margin_settle_steps": 36, "minimum_margin_k": 0.01, "margin_padding_k": 0.01, "heating_timing": "ramp_one_hour", "pressure_frontier": false}, "policy_diagnostics": {"heating_timing_zone_calls": 5568, "calibrated_zone_calls": 60912, "pressure_frontier_choices": 0, "pressure_frontier_evaluations": 0, "vacancy_grace_steps": 3, "heating_trigger_zone_calls": 0, "held_cooling_zone_calls": 0, "recovery_days": [0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 14, 15], "policy_cpu_s": 16.95177120000086, "minimum_room_temperature_k": 278.0602111816406}, "score": 0.0044983673592800715, "comfort_loss": 5.056687984762812e-05, "energy_loss": 0.0012817231417835096, "carbon_loss": 0.0031660773308544777, "elapsed_s": 504.73394802999974, "trajectory_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd", "metadata_sha256": "1e536fe43c6b6e213883c8ddf991a6e08e17260e45ba27ef9d64c7450e2880c9"}

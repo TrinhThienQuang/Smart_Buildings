@@ -1,0 +1,42 @@
+{
+  "recorded_utc": "2026-12-10T16:21:01.046161+00:00",
+  "goal_status": "active",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "completed_v30": {
+    "pressure_proxy_gate": false,
+    "heating_timing_standalone_gates": false,
+    "room_vacancy_classifier_gate": false,
+    "exact_allocation_oracle_gate": false,
+    "oracle_local_gain": 0.021798561253420834,
+    "all60_oracle_branches_independently_verified": true
+  },
+  "new_joint_scope": "New combined policy under official total reward; does not relabel standalone failures. Five16day train screens, primary5% vs v22, then fulltrain/thermal+sparse stress/development10%. Explicit comfort component reporting.",
+  "live_workers": [],
+  "queue_directory": "experiments/evidence/v31-joint-candidate-20261210",
+  "pending_jobs": [
+    "building_train_4-denver_2",
+    "building_train_5-atlanta_6"
+  ],
+  "protocol": "experiments/evidence/v31-joint-candidate-20261210/protocol.json",
+  "diary_through_milestone": 49,
+  "diary_receipt": "experiments/evidence/diary-v31-20261210/update_receipt.json",
+  "sparse_stress_manifest": "experiments/synthetic/v31-sparse-arrival-20261210/manifest.json",
+  "sparse_stress_rollouts_started": false,
+  "next_steps": [
+    "Poll same joint worker commands/progress/status; source must stay frozen. Do not restart because an observation timed out. Keep3sim workers and8GiB disk guard.",
+    "Finisher553210 assesses only after all5terminalcomplete. Inspect assessment.json/decision.json; raw/source/metadata/exogenous/float32 reward checks cover both v22 and aligned reference prefixes.",
+    "If screen fails, keep failure; no fulltrain, no export, no per-pair hindsight mixing or lowering5% gate. Old standalone gates remain failed.",
+    "If screen passes unchanged candidate, run fulltrain5 under same5%/wins/pair/LOO gates. Only after that run existing four thermal-capacity stress cases and four prebuilt sparse-arrival configs (seeds1729/2026,1person/zone) with paired unchangedv22. Config/assets/manifest already bound before screen completion.",
+    "Only after fulltrain/stress pass, development10 final>=10% vs v22,>=8wins,max3%pair regression,allLOO improve; repeateddevelopment is not hidden test. No automatic notebook export; runtime/raw source checks needed.",
+    "Diary has final V30 and current V31 design. Update with actual joint result when terminal; never turn current partial progress into a final score. No Kaggle actions, no external solution code, official simulator/reward and notebook22 unchanged."
+  ],
+  "research_log": "experiments/2026-12-10-v31-research.md",
+  "superseded_by": "experiments/evidence/v32-continuation-20261210/state.json",
+  "queue_terminal": true,
+  "terminal_screen_reduction": 0.017096498481668165,
+  "terminal_gate_pass": false
+}

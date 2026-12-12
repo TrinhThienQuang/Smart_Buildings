@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.04210011566028529,
+      "v78": 0.042054280236423575,
+      "v22": 0.04489411922375573,
+      "aligned": 0.04415077105003278,
+      "components": [
+        0.0008651035402645668,
+        0.01181478504909339,
+        0.02942022707545726
+      ],
+      "method": "new monthly official feedback; own8640replay already independently verified",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/fairbanks_1.npz",
+      "sha256": "53dc99135dc5624176cf9004cc5bb31ac61130b5cb54944a0839bac06e7df6d1"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.01425497381918393,
+      "v78": 0.01425497381918393,
+      "v22": 0.014408632463046498,
+      "aligned": 0.014333775793767456,
+      "components": [
+        7.844578918987426e-05,
+        0.011538279429964693,
+        0.002638248599938312
+      ],
+      "method": "all8640commands exactly equal parent, trajectory reused",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "score": 0.004764831156368098,
+      "v78": 0.004764831156368098,
+      "v22": 0.004823880778188591,
+      "aligned": 0.004782619293225434,
+      "components": [
+        0.000126709977355906,
+        0.003734574944477987,
+        0.0009035462319073734
+      ],
+      "method": "all8640commands exactly equal parent, trajectory reused",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.npz",
+      "sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "score": 0.00472149613367155,
+      "v78": 0.00472149613367155,
+      "v22": 0.005288840732615191,
+      "aligned": 0.005094359612538331,
+      "components": [
+        4.5488097089076974e-05,
+        0.0013464803561969855,
+        0.0033295276745479055
+      ],
+      "method": "all8640commands exactly equal parent, trajectory reused",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "score": 0.004188077704863036,
+      "v78": 0.004188077704863036,
+      "v22": 0.004269368091921633,
+      "aligned": 0.004215319368287272,
+      "components": [
+        0.0001155476163795753,
+        0.003296694403551128,
+        0.0007758356850203014
+      ],
+      "method": "all8640commands exactly equal parent, trajectory reused",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-atlanta_6.npz",
+      "sha256": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898"
+    }
+  ],
+  "gain_vs_v22": 0.049607853544705094,
+  "gain_vs_v78": -0.000654944661133694,
+  "wins": 5,
+  "worst_loo": -0.00021533581292132475,
+  "criteria": {
+    "gain": false,
+    "wins": true,
+    "loo": true,
+    "regression": true,
+    "aligned_regression": true
+  },
+  "passes": false,
+  "gate": {
+    "minimum_mean_score_reduction": 0.05,
+    "minimum_pair_wins": 4,
+    "maximum_pair_relative_regression": 0.05,
+    "maximum_pair_relative_regression_vs_aligned": 0.05,
+    "worst_leave_one_out_mean_delta_max": 0.0
+  },
+  "manifest_sha256": "d94636b82e26a10e0680f2adf38ad6900870bbda689fa10ca8ec671f683772c5",
+  "script_sha256": "0d8ba3f5ea09c466ee8be0e7dd05ace6b5014f376a50d9e64a2552d9f6252a1b",
+  "scope": "Fullmonthly reusedtrain5, exact reward and warm action parity. Still not a Kaggle score. Original gate preserved."
+}

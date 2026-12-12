@@ -1,0 +1,61 @@
+{
+  "declared_utc": "2026-12-09T17:56:53.991233+00:00",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true,
+    "planning": true,
+    "planning_warmup_steps": 2016,
+    "planning_min_gain": 0.1,
+    "planning_cpu_seconds": 12
+  },
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 4032,
+  "seed": 42,
+  "model_gate_evidence": "experiments/evidence/v24-causal-planning-20261209/assessment.json",
+  "scope": "Warm-regime preparation profile selection using causal participant telemetry. The ordinary aligned controller executes all actions. No simulator state, future weather or future occupants enter the controller.",
+  "planning_profiles": [
+    "baseline",
+    "coast",
+    "hold_low",
+    "hold_mid",
+    "hold_late",
+    "ramp_long"
+  ],
+  "maximum_planning_rounds_per_workday": 2,
+  "gate": {
+    "minimum_score_reduction_vs_v22": 0.05,
+    "minimum_score_reduction_vs_aligned": 0.03,
+    "maximum_absolute_comfort_increase": 2e-05,
+    "minimum_nonbaseline_choices": 1,
+    "all_planning_first_actions_must_match_execution": true
+  },
+  "final_goal_unchanged": {
+    "public_target": 0.0095,
+    "combined_and_development_required_reduction_vs_v22": 0.1,
+    "public_guaranteed_by_local_tests": false
+  },
+  "model_limitations": [
+    "Long forecasts remain uncertain; benefits must be verified in closed-loop episodes.",
+    "Warm water held at current observed value in planning.",
+    "Billing uses published hourly defaults, mean gas price and per-AHU normalizers; no absolute date or private reward data."
+  ],
+  "sources": {
+    "smart_buildings/learning/predictive_storage_policy.py": "b99dea0dd165e6c76b7215ee0b9ba7c8c5baa6d087d85e69ff1d6db6f2fdb2bb",
+    "smart_buildings/learning/aligned_band_policy.py": "3877f9940896a253d29b0c4113a46ddf041764286b43fd75e0336c6262c4d994",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff",
+    "scripts/run_predictive_storage.py": "45471031f422a18cc540a132cea03bd7048a4d8e21e5b3dcf34c058dda187a53"
+  }
+}

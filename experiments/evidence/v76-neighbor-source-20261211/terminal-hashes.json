@@ -1,0 +1,10 @@
+{
+  "models.npz": "772c9ef65c1c6c6ebbb7198d627aba65c904e6287ff2c5e0e8ab3a93a7a14092",
+  "protocol.json": "146a2844b509ae208228a0f7e679399ca35fe846da4fd1dde2d98b63c7a42667",
+  "report.json": "e53c466612c50b23bb1ee6ca0ddf97d105f5f4e6ff11f8f63c68b58ebabb85e9",
+  "run.py": "e941cf970e553426aaa3c5df53e88e273a02ef186b3fa7e82659a891e4cfb0fa",
+  "verification.json": "b6ec9b1ff262a0cfe3b2d5fc82fe66062ae6121d6090edf38f19013646f411cd",
+  "verify.log": "b6ec9b1ff262a0cfe3b2d5fc82fe66062ae6121d6090edf38f19013646f411cd",
+  "verify.py": "6cf869e1e8a5da1c645a9ec3eff1f3b854b6113d707545efa43841291ea49d37",
+  "worker.log": "b654e523c70ff5882bf52be191de93bd94927073eb46db9c6ed3fdf41da39d38"
+}

@@ -1,0 +1,138 @@
+{
+  "status": "complete_full_episodes",
+  "steps": 8640,
+  "scenario_count": 5,
+  "comparisons": {
+    "champion": {
+      "mean_score": 0.0304400968928411,
+      "relative_improvement": 0.0,
+      "wins": 0,
+      "worst_relative_regression": 0.0,
+      "worst_leave_one_out_delta": 0.0,
+      "passes_gate": false
+    },
+    "load_v2": {
+      "mean_score": 0.017762564176398425,
+      "relative_improvement": 0.41647478196510523,
+      "wins": 5,
+      "worst_relative_regression": -0.33970168415529356,
+      "worst_leave_one_out_delta": -0.008854283013317355,
+      "passes_gate": true
+    }
+  },
+  "target_score": 0.01,
+  "metric": "mean(abs(total_reward / 8640)); lower is better",
+  "note": "Local development only. No new Kaggle Public/private score.",
+  "rows": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "policy": "champion",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.08233851297645406,
+      "comfort_loss": 0.031694371187800746,
+      "energy_loss": 0.015491742695128239,
+      "carbon_loss": 0.03515239909406706
+    },
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "policy": "load_v2",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.05436798144751012,
+      "comfort_loss": 0.003619705598239188,
+      "energy_loss": 0.015125949150219304,
+      "carbon_loss": 0.03562232670546497
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "policy": "champion",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.03758988649998684,
+      "comfort_loss": 0.013355989518840816,
+      "energy_loss": 0.01961646186275028,
+      "carbon_loss": 0.00461743511637052
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "policy": "load_v2",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.016593709704557112,
+      "comfort_loss": 0.0004189827971923579,
+      "energy_loss": 0.013155442748301775,
+      "carbon_loss": 0.0030192841721105247
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "policy": "load_v2",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.005901529362784878,
+      "comfort_loss": 0.00048474277833722424,
+      "energy_loss": 0.004353968723294602,
+      "carbon_loss": 0.0010628178641439736
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "policy": "load_v2",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.007092606921881699,
+      "comfort_loss": 0.0006395013271993674,
+      "energy_loss": 0.002000681095864568,
+      "carbon_loss": 0.004452424507050165
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "policy": "champion",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.011089458552794071,
+      "comfort_loss": 0.004583168973703672,
+      "energy_loss": 0.0021916555846433787,
+      "carbon_loss": 0.004314633995172404
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "policy": "champion",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.010138709807405008,
+      "comfort_loss": 0.00276045088002181,
+      "energy_loss": 0.005908426073694098,
+      "carbon_loss": 0.0014698328491000137
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "policy": "champion",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.011043916627565514,
+      "comfort_loss": 0.004057469060192069,
+      "energy_loss": 0.005553970000175155,
+      "carbon_loss": 0.0014324775716061647
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "policy": "load_v2",
+      "seed": 42,
+      "steps": 8640,
+      "score": 0.004856993445258326,
+      "comfort_loss": 0.0003682124617221739,
+      "energy_loss": 0.0036368963969652494,
+      "carbon_loss": 0.0008518845877244986
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "n": 5,
+  "before": 0.009209623527447735,
+  "after": 0.009163389293701054,
+  "gain": 0.0050202088726958305,
+  "n_better": 5,
+  "rows": [
+    {
+      "weather": "fairbanks_8",
+      "building": "building_train_8",
+      "before": 0.019913022397117352,
+      "after": 0.019872089662832573,
+      "gain": 0.0020555761686233964,
+      "savings_comfort_energy_carbon": [
+        2.448271145993788e-07,
+        1.0834475882195993e-05,
+        2.9853448561848947e-05
+      ],
+      "savings_at_closing": 5.8593197704121174e-05,
+      "savings_elsewhere": -1.766046341934405e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 349.20062255859375,
+      "closing_comfort": 0.0,
+      "raw_sha256": "b029a7558e94f8c456f2d1b942855663509efe668d4017ad4a085ddf64c076ce",
+      "original_sha256": "60dcf68ae4da029c0e8e008a47844c433f12b1113ba6bf2068d714d17f5555e5",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-1.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/final/fairbanks_8.json",
+      "gain_vs_water_closing": -0.00120617101399767,
+      "recirc_changes": 0,
+      "max_room_temperature_change_vs_balanced": 0.0
+    },
+    {
+      "weather": "atlanta_8",
+      "building": "building_train_7",
+      "before": 0.00573528637248307,
+      "after": 0.0057006688795291265,
+      "gain": 0.006035878717413623,
+      "savings_comfort_energy_carbon": [
+        8.02529331076743e-07,
+        5.905246903660337e-06,
+        2.7909708737584686e-05
+      ],
+      "savings_at_closing": 1.7274764506206945e-05,
+      "savings_elsewhere": 1.7342728447736726e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 322.0113830566406,
+      "closing_comfort": 0.0,
+      "raw_sha256": "ef56e2b074e01811ae6a54cbc351ba2efa9d60658412474319ab64be6ff85ef0",
+      "original_sha256": "c2c5846c5af6cff5d7f5bb5a84ce751e40782c26fe69f16f2a05738da3cc240e",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-2.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/final/atlanta_8.json",
+      "gain_vs_water_closing": -0.0010142301329496561,
+      "recirc_changes": 178,
+      "max_room_temperature_change_vs_balanced": 0.0
+    },
+    {
+      "weather": "atlanta_1",
+      "building": "building_train_8",
+      "before": 0.004019697719021914,
+      "after": 0.003962774255060393,
+      "gain": 0.014161130497984842,
+      "savings_comfort_energy_carbon": [
+        3.3535214583797044e-06,
+        1.8364326112734787e-05,
+        3.520560986224313e-05
+      ],
+      "savings_at_closing": 4.939908431980358e-06,
+      "savings_elsewhere": 5.19835555295416e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 318.9931945800781,
+      "closing_comfort": 0.0,
+      "raw_sha256": "04777f44165ab2453cac6aea904bb726f74b6f0f95f2211a236245b32b057fb7",
+      "original_sha256": "5cc4cb66f9b15f5a8e7c0ae438d95840db18d865106beeba035d52b0a8b01b3b",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/atlanta_1.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/final/atlanta_1.json",
+      "gain_vs_water_closing": 0.0045115847927065245,
+      "recirc_changes": 345,
+      "max_room_temperature_change_vs_balanced": 0.0
+    },
+    {
+      "weather": "fairbanks_7",
+      "building": "building_train_7",
+      "before": 0.007072205374842505,
+      "after": 0.007043424570737342,
+      "gain": 0.004069565655932861,
+      "savings_comfort_energy_carbon": [
+        8.890377606165782e-07,
+        9.14845505845972e-07,
+        2.6976934864419988e-05
+      ],
+      "savings_at_closing": 2.344016930414404e-05,
+      "savings_elsewhere": 5.3406348010193374e-06,
+      "closing_count": 21,
+      "mean_water_target_K": 324.1033020019531,
+      "closing_comfort": 0.0,
+      "raw_sha256": "7bcdd12d68dcf99eea7ce3049e4c02cc97f3a56bb28dd589f7e80e28b58b20fc",
+      "original_sha256": "06b26efd386470f08a188329f2e54c8d509d842f39ea862a4c504b4d1a4a6a98",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/fairbanks_7.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/final/fairbanks_7.json",
+      "gain_vs_water_closing": -0.0018913021693065524,
+      "recirc_changes": 0,
+      "max_room_temperature_change_vs_balanced": 0.0
+    },
+    {
+      "weather": "phoenix_4",
+      "building": "building_train_8",
+      "before": 0.009307905773773833,
+      "after": 0.009237989100345845,
+      "gain": 0.007511536443029709,
+      "savings_comfort_energy_carbon": [
+        1.2232293467799114e-06,
+        5.614854825117428e-05,
+        1.2544890728686739e-05
+      ],
+      "savings_at_closing": 4.5759293587050504e-05,
+      "savings_elsewhere": 2.4157379840938087e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "e5057b99b80503cc8c4e1d4a351e1543a81477e181255ef1bd1cae110644fbfc",
+      "original_sha256": "1427fe9dfd781fa4ca4d0d6a2bf57e1c9fefd8b9d491fb05b83e924ded66a4aa",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/phoenix_4.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/final/phoenix_4.json",
+      "gain_vs_water_closing": 0.0047328616609275675,
+      "recirc_changes": 336,
+      "max_room_temperature_change_vs_balanced": 0.0
+    }
+  ],
+  "component_savings": [
+    1.3026290022904633e-06,
+    1.8433488531122275e-05,
+    2.64981185509567e-05
+  ]
+}

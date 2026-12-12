@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-11T11:55:15.327962+00:00",
+  "notebook": "notebooks/24_candidate_phase_load.ipynb",
+  "notebook_sha256": "b6f9fb8842dc57002d88c587272f5ecedbf94e04775449ee2e39be93e567f404",
+  "controller_sha256": "dd332cc5aaf5d1fb8b121c1ede014e6e4dfe90511eea854af29618ad495db924",
+  "sources": {
+    "notebooks/23_candidate_startup_load.ipynb": "79f5042a41de4fd402c697ce8a7c33260420f56ec99ec9b5b967bc564fc2ce35",
+    "experiments/evidence/submission24-phase-load-20261211/phase_load_policy.py": "8bff35f600eec02b4d95c1ea6debe102fb302ebc664d20a9e49ad32eaa41cd3e",
+    "scripts/build_phase_load_submission.py": "7f8f7c70aad17a9364e29f5127db4d2dec347f16c781824016bb36dc1ad35ec6"
+  },
+  "change": "Phase-matched signed load calibration during preparation and opening calls 3..36, using delayed actual-command forecasts, separate absence histories and robust shrinkage.",
+  "public_score_verified": false,
+  "kaggle_submission_performed": false,
+  "full_panel_run": false,
+  "scope": "User requested one best-effort next notebook, without extensive local sweeps or testing. Local forecast or runtime checks cannot establish a Kaggle score."
+}

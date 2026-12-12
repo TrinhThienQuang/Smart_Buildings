@@ -1,0 +1,11 @@
+{
+  "pending": [
+    "results/v24-aligned-band-detached-20261210/full-building_train_1-fairbanks_1",
+    "results/v24-aligned-band-detached-20261210/full-building_train_1-phoenix_5",
+    "results/v24-aligned-band-detached-20261210/full-building_train_2-singapore_1",
+    "results/v24-aligned-band-detached-20261210/full-building_train_4-denver_2",
+    "results/v24-aligned-band-detached-20261210/full-building_train_5-atlanta_6",
+    "predictive episode and/or full aligned Phoenix reference"
+  ],
+  "verified_completed_aligned_rows": 0
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "Recorded-observation full-month branch reachability/action replay; not a fresh rollout",
+  "steps": 8640,
+  "precool_active_steps": 0,
+  "action_changed_steps": 0,
+  "max_delta": 0.0,
+  "same_actions": true,
+  "source_sha256": "f33118fe231ebe0b12f4a5b2e90295ee33e04781985db307b3138ed863e7e32e",
+  "profile": "results/economic-thermal-20261208/full-building_train_1-phoenix_5"
+}

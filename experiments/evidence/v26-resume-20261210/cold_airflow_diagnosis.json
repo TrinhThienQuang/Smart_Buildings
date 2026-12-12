@@ -1,0 +1,33 @@
+{
+  "scope": "Verified v22 cold-weather offline diagnosis; no counterfactual saving claimed",
+  "rows": [
+    {
+      "ahu": "ahu_1",
+      "occupied_running_steps": 2961,
+      "mean_fraction_at_minimum_damper": 0.22418101992570078,
+      "mean_fraction_requesting_heat": 0.7638297872340426,
+      "median_free_deficit_k": 0.9097864198500076
+    },
+    {
+      "ahu": "ahu_2",
+      "occupied_running_steps": 2957,
+      "mean_fraction_at_minimum_damper": 0.14504565437943862,
+      "mean_fraction_requesting_heat": 0.9089279675346638,
+      "median_free_deficit_k": 1.6123687797444006
+    },
+    {
+      "ahu": "ahu_3",
+      "occupied_running_steps": 2961,
+      "mean_fraction_at_minimum_damper": 0.2695035460992908,
+      "mean_fraction_requesting_heat": 0.8413073661300612,
+      "median_free_deficit_k": 1.2950936517116816
+    },
+    {
+      "ahu": "ahu_4",
+      "occupied_running_steps": 2954,
+      "mean_fraction_at_minimum_damper": 0.24678402166553826,
+      "mean_fraction_requesting_heat": 0.8089031821259308,
+      "median_free_deficit_k": 0.9273739458533043
+    }
+  ]
+}

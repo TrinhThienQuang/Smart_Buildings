@@ -1,0 +1,217 @@
+{
+  "sources": [
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+      "sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+      "sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_2-singapore_1",
+      "sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_4-denver_2",
+      "sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6",
+      "sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c",
+      "predicted_openings": 1,
+      "confirmed": 1,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_7-atlanta_8",
+      "sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+      "predicted_openings": 19,
+      "confirmed": 19,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_7-denver_5",
+      "sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd",
+      "predicted_openings": 6,
+      "confirmed": 6,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_7-fairbanks_7",
+      "sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_7-phoenix_3",
+      "sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_7-singapore_6",
+      "sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_8-atlanta_1",
+      "sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407",
+      "predicted_openings": 19,
+      "confirmed": 19,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_8-denver_6",
+      "sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966",
+      "predicted_openings": 13,
+      "confirmed": 13,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_8-fairbanks_8",
+      "sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_8-phoenix_4",
+      "sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_8-singapore_7",
+      "sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/v23-additional-reference-20261209/full-building_train_2-atlanta_3",
+      "sha256": "8ef88f10954d7b19fe214a104cc8e3a854d59e3a2770c5391e9775a6b8b176e6",
+      "predicted_openings": 11,
+      "confirmed": 11,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/v23-additional-reference-20261208/full-building_train_1-denver_7",
+      "sha256": "352cd3bac3937c79745b8dc8077fdcec620cf5745e12173f9d89cf811a7f70d0",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/v23-additional-reference-20261209/full-building_train_2-fairbanks_2",
+      "sha256": "3d0b7a2dc695e7aea0074d50dfecb9e45c4162e9260d93c6bc282aa3b4ca8711",
+      "predicted_openings": 20,
+      "confirmed": 20,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/v23-additional-reference-20261208/full-building_train_4-phoenix_8",
+      "sha256": "85cdcb5f8849077ab26769254bf71048cfb5df3e7ccac31a384241e3d6557bd0",
+      "predicted_openings": 19,
+      "confirmed": 19,
+      "false_schedule_edges": 0
+    },
+    {
+      "profile": "results/v23-additional-reference-20261208/full-building_train_5-singapore_4",
+      "sha256": "a1608757f6e68b5e329884e46c889cdaa24b7ccf1a705a2d922c954eb6553820",
+      "predicted_openings": 0,
+      "confirmed": 0,
+      "false_schedule_edges": 0
+    }
+  ],
+  "training_events": 111,
+  "training_room_rows": 6380,
+  "test": [
+    {
+      "building": null,
+      "baseline": {
+        "rmse": 0.14591207668266104,
+        "mae": 0.053445933533989395,
+        "severe": 406,
+        "recall": 0.6527725148414802,
+        "selected_fraction": 0.24182389937106918,
+        "events": 97,
+        "room_calls": 3180
+      },
+      "enhanced": {
+        "rmse": 0.10900335355562682,
+        "mae": 0.04414040738323064,
+        "severe": 406,
+        "recall": 0.6625615763546798,
+        "selected_fraction": 0.24182389937106918,
+        "events": 97,
+        "room_calls": 3180
+      },
+      "relative_gain": 0.2529518047180268
+    },
+    {
+      "building": 7,
+      "baseline": {
+        "rmse": 0.04669341713748718,
+        "mae": 0.03253826156123811,
+        "severe": 128,
+        "recall": 0.916015625,
+        "selected_fraction": 0.25,
+        "events": 45,
+        "room_calls": 1620
+      },
+      "enhanced": {
+        "rmse": 0.038962125640685165,
+        "mae": 0.029760689006564846,
+        "severe": 128,
+        "recall": 0.921875,
+        "selected_fraction": 0.25,
+        "events": 45,
+        "room_calls": 1620
+      },
+      "relative_gain": 0.1655756200930314
+    },
+    {
+      "building": 8,
+      "baseline": {
+        "rmse": 0.2028186266243564,
+        "mae": 0.0751577467364619,
+        "severe": 278,
+        "recall": 0.5315670540490685,
+        "selected_fraction": 0.23333333333333334,
+        "events": 52,
+        "room_calls": 1560
+      },
+      "enhanced": {
+        "rmse": 0.15047929479958283,
+        "mae": 0.059073191851306654,
+        "severe": 278,
+        "recall": 0.5431654676258992,
+        "selected_fraction": 0.23333333333333334,
+        "events": 52,
+        "room_calls": 1560
+      },
+      "relative_gain": 0.2580597881757285
+    }
+  ],
+  "passes": true,
+  "predictions_sha256": "3c4df961ad9b7febeee5d391e4f8f1248bd280684ce103c81ca25cb58a1dbcab",
+  "script_sha256": "ab1a039a23e2519c71111eb8502992d5ecec092ac1868c5fb8e0f5282f0f024b"
+}

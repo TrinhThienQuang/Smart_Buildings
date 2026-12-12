@@ -1,0 +1,6 @@
+{
+  "experiments/evidence/v56-attended-repayment-20261211/protocol.json": "3cea0d0a430cea6a9766a81074c9db0ea73105363cb4cd4e7765f453b5c188e3",
+  "scripts/measure_attended_repayment.py": "af8a180655bb673cfaf425540eae0bc27250832b0e7b269c2d361be870483b11",
+  "smart_buildings/learning/timed_vacant_floor_policy.py": "62a0bbe09ccc0d58c51c02dc7d4aec69e4c14e3f5c251e4e25245239a4c6b8d2",
+  "experiments/evidence/v54-timed-vacant-floor-20261211/manifest.json": "640f00a28e1bac7511d4c58c4b454426f81126b636c9b6f32367f25bd33e9ce4"
+}

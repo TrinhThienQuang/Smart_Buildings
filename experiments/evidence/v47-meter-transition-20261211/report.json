@@ -1,0 +1,144 @@
+{
+  "candidate_score": 0.046511608175323876,
+  "joint_score": 0.046639045101875984,
+  "v22_score": 0.04939168370582239,
+  "relative_gain_vs_joint": 0.0027324085704100165,
+  "relative_gain_vs_v22": 0.05831094051485042,
+  "weighted_component_deltas": [
+    -5.840532193860377e-05,
+    -1.9657317977817e-05,
+    -4.937429053673559e-05
+  ],
+  "correct_openings_closings": [
+    10,
+    9
+  ],
+  "false_transitions": 0,
+  "events": [
+    {
+      "step": 575,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 731,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 863,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 1019,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 1151,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 1307,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 1439,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 1595,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 2303,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 2459,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 2591,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 2747,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 2879,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 3035,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 3167,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 3323,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 3455,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 3611,
+      "opening": false,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    },
+    {
+      "step": 4319,
+      "opening": true,
+      "max_window_error_k": 0.0,
+      "confirmed": true
+    }
+  ],
+  "checks": {
+    "gain_joint": false,
+    "gain_v22": true,
+    "comfort": true,
+    "openings": true,
+    "closings": true,
+    "false_transitions": true
+  },
+  "passes": false,
+  "trajectory_sha256": "32be532d308467689e3d63e198dd8afd24221a6ec9179eaea806a11926e768ff",
+  "new_public_score": false
+}

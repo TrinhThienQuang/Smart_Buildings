@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-08T08:08:42.659222+00:00",
+  "purpose": "Use spare CPU while three full train simulations finish; source and options already frozen. Compute only; do not inspect development score or adapt parameters before full train gate.",
+  "manifest_sha256": "7c4c0d64dfeed39e84c403ab72f6b5945370ff0427382e3c62420db73f760881",
+  "pairs": [
+    [
+      "building_train_7",
+      "atlanta_8"
+    ],
+    [
+      "building_train_7",
+      "denver_5"
+    ],
+    [
+      "building_train_7",
+      "fairbanks_7"
+    ],
+    [
+      "building_train_8",
+      "atlanta_1"
+    ]
+  ],
+  "parameters_may_change": false,
+  "train_gate_unchanged": true,
+  "export_mean_reduction_unchanged": 0.25,
+  "on_train_failure": "Discard precomputed development from selection, do not use its scores to revise this candidate",
+  "scope": "Prospective scheduling change; not new evidence of generalization or independence"
+}

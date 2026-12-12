@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-09T08:38:52.352034+00:00",
+  "events": [
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "status": "Already complete; not used to override failed train gate"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "status": "Already complete; not used to override failed train gate"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "status": "Already complete; not used to override failed train gate"
+    }
+  ],
+  "selection_decision": "No development adjudication or export for this failed standalone candidate."
+}

@@ -1,0 +1,120 @@
+{
+  "scope": "Exploratory retrospective timing partition only, no causal gain or global bound. Clock rules reproduce the existing deep-floor next-opening calendar. Actual reward captures include every physical load; no private state or new simulator rollout.",
+  "rows": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "controller": "V78",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "score": 0.042054280236423575,
+      "parts": {
+        "ramp6to3": {
+          "calls": 756,
+          "active_calls": 756,
+          "gross_energy_carbon_share": 0.003635995763176346,
+          "gross_mean_score": 0.00015290918476306686
+        },
+        "last3to1": {
+          "calls": 504,
+          "active_calls": 504,
+          "gross_energy_carbon_share": 0.024949782351496082,
+          "gross_mean_score": 0.0010492451388475913
+        },
+        "deep_before6": {
+          "calls": 3545,
+          "active_calls": 3545,
+          "gross_energy_carbon_share": 0.0017065459877310314,
+          "gross_mean_score": 7.176756320438506e-05
+        }
+      }
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "controller": "V78",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "score": 0.00472149613367155,
+      "parts": {
+        "ramp6to3": {
+          "calls": 756,
+          "active_calls": 756,
+          "gross_energy_carbon_share": 0.001629987630569904,
+          "gross_mean_score": 7.695980295668252e-06
+        },
+        "last3to1": {
+          "calls": 504,
+          "active_calls": 504,
+          "gross_energy_carbon_share": 0.002902982676666321,
+          "gross_mean_score": 1.3706421483995523e-05
+        },
+        "deep_before6": {
+          "calls": 3543,
+          "active_calls": 3543,
+          "gross_energy_carbon_share": 0.0072760663053615705,
+          "gross_mean_score": 3.43539189291025e-05
+        }
+      }
+    },
+    {
+      "building": "building_train_7",
+      "weather": "fairbanks_7",
+      "controller": "V60",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v65-layout-transfer-20261211/dev-fairbanks_7-candidate.npz",
+      "sha256": "330a237fb06a24a52ae1522179f7fb887c621061d9be2d6d8ce36f65c35ba029",
+      "score": 0.007245549907885881,
+      "parts": {
+        "ramp6to3": {
+          "calls": 756,
+          "active_calls": 756,
+          "gross_energy_carbon_share": 0.0015052542550318443,
+          "gross_mean_score": 1.0906394828890809e-05
+        },
+        "last3to1": {
+          "calls": 504,
+          "active_calls": 504,
+          "gross_energy_carbon_share": 0.004421917567256196,
+          "gross_mean_score": 3.2039224422112095e-05
+        },
+        "deep_before6": {
+          "calls": 3544,
+          "active_calls": 3544,
+          "gross_energy_carbon_share": 0.006754132808730536,
+          "gross_mean_score": 4.893740635014655e-05
+        }
+      }
+    },
+    {
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "controller": "V60",
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v65-layout-transfer-20261211/dev-fairbanks_8-candidate.npz",
+      "sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+      "score": 0.020086001728107778,
+      "parts": {
+        "ramp6to3": {
+          "calls": 756,
+          "active_calls": 756,
+          "gross_energy_carbon_share": 0.008641909295316308,
+          "gross_mean_score": 0.00017358140503987403
+        },
+        "last3to1": {
+          "calls": 504,
+          "active_calls": 504,
+          "gross_energy_carbon_share": 0.03977469737816327,
+          "gross_mean_score": 0.0007989146402727514
+        },
+        "deep_before6": {
+          "calls": 3544,
+          "active_calls": 3544,
+          "gross_energy_carbon_share": 0.004157207945166477,
+          "gross_mean_score": 8.350168597071724e-05
+        }
+      }
+    }
+  ],
+  "script_sha256": "a33214715a8abfe594068d6cbc799c963f9e1a2a4fd98ff9f569b1ab1c235463",
+  "decision": "The 6h-to3h restoration window holds only0.15\u20130.86%ofobserved coldcase loss. Gross opportunity is too small to justify another fixed restoration-timing variant for the remaining target. No physical run opened. This is not a global bound on all recovery strategies.",
+  "implementation_correction": "Clock column names use the public first harmonics hod_sin_000/hod_cos_000/dow_sin_000/dow_cos_000. Initial missing-name read failed before producing any result."
+}

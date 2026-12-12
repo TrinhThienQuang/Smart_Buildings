@@ -1,0 +1,174 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "reference_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf",
+      "events": [
+        {
+          "opening": 576,
+          "long_gap": false,
+          "scored": false
+        },
+        {
+          "opening": 864,
+          "long_gap": false,
+          "scored": false
+        },
+        {
+          "opening": 1152,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 1440,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 2304,
+          "long_gap": true,
+          "scored": false
+        },
+        {
+          "opening": 2592,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 2880,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 3168,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 3456,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 4320,
+          "long_gap": true,
+          "scored": false
+        }
+      ],
+      "n": 234,
+      "scored_openings": 6,
+      "rmse_k": [
+        0.23603258267392413,
+        0.2303617212417277
+      ]
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "reference_sha256": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe",
+      "events": [],
+      "n": 0,
+      "scored_openings": 0,
+      "rmse_k": null
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "reference_sha256": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a",
+      "events": [],
+      "n": 0,
+      "scored_openings": 0,
+      "rmse_k": null
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "reference_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd",
+      "events": [
+        {
+          "opening": 576,
+          "long_gap": false,
+          "scored": false
+        },
+        {
+          "opening": 864,
+          "long_gap": false,
+          "scored": false
+        },
+        {
+          "opening": 1152,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 1440,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 2304,
+          "long_gap": true,
+          "scored": false
+        },
+        {
+          "opening": 2592,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 2880,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 3168,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 3456,
+          "long_gap": false,
+          "scored": true
+        },
+        {
+          "opening": 4320,
+          "long_gap": true,
+          "scored": false
+        }
+      ],
+      "n": 324,
+      "scored_openings": 6,
+      "rmse_k": [
+        0.005245645136683153,
+        0.0037823743315256366
+      ]
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "reference_sha256": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886",
+      "events": [],
+      "n": 0,
+      "scored_openings": 0,
+      "rmse_k": null
+    }
+  ],
+  "pooled_rmse_k": [
+    0.15290132210662777,
+    0.14920459090655624
+  ],
+  "relative_gain": 0.024177235024125943,
+  "material_fraction": 0.06272401433691756,
+  "passes": false
+}

@@ -1,0 +1,6 @@
+{
+  "initial_output_directory": "experiments/evidence/v28-oracle-clone-20261210",
+  "initial_probe_success_preserved": true,
+  "source_snapshot": "experiments/evidence/v28-oracle-clone-fixed-20261210/initial_source.py",
+  "correction": "Fix output/protocol directory and bind protocol hash. Next probe also covers first weekday recovery, rather than weekend only."
+}

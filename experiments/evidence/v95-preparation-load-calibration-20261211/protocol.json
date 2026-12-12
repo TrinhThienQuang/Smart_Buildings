@@ -1,0 +1,35 @@
+{
+  "declared_utc": "2026-12-11T08:31:00.647219+00:00",
+  "scope": "New prospective signed preparation calibration over frozen V94 opening mechanism. Neither forecast accuracy nor a joint hypothesis reverses any failed older controller gate.",
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ]
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "hypothesis": "V92traces show repeated signed temperature errors during preparation. V94 shows simple phase-matched matured residuals can outperform generic offline residual ranking at the opening. Test the same physical free-temperature residual during preparation, with separate unknown/short/long presence gaps to avoid mixing distinct thermal histories.",
+  "policy": "V94opening code byte-identical. During parent preparing only, key=(roundedremaining5mininterval1..36,gapcategory). Gap0=neverobservedpresence,1=lastpresence<36h,2=lastpresence>=36h, using existing parent state/cut. After2previous matured samples of samekey, add signed median of last3 clipped[-2,2K] free-temperature residuals to each group free before unchanged allocation. Raw forecast under actualcommand from existing V94packet gives residual=(temperature[t+2]-rawprediction)*(1+b*g). No future labels/counts, private geometry, rewards, dates or IDs as inputs. Bands/timing/margins/models stay parent.",
+  "forecast_gate": {
+    "minimum_pooled_preparation_rmse_reduction": 0.2,
+    "require_each_case_improves": true,
+    "minimum_evaluated_room_calls": 10000,
+    "minimum_fraction_preparation_calls_evaluated": 0.5
+  },
+  "feedback_gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "minimum_pooled_gain_vs_v94": 0.0025,
+    "maximum_pair_relative_regression_vs_v78": 0.002
+  },
+  "decision": "First disabled exactV78monthly parity with both compensators off, plus opening-only exactV94monthly command parity on known baseline observations, timing/scope/reset and timestamp reconstruction. Evaluate all3chronologicalforecastcases, requiring useful coverage. Only after forecast pass and all V94monthly reference outputs exist may frozen V95threecase30dayfeedback launch. Require declared incremental and totalreward gates, then unchanged originalfulltrain5/stress8/dev10/runtime before notebook consideration. User submits Kaggle.",
+  "scope_limits": "No controller score attributed to baseline forecast replay. Signed preparation estimate is a causal hypothesis, not a guarantee of energy savings. Wrong estimates, holidays and later rebound included in fullmonth feedback."
+}

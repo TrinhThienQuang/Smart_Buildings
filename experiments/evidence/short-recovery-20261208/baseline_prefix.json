@@ -1,0 +1,11 @@
+{
+  "steps": 2016,
+  "score": 0.012349300060397207,
+  "components": [
+    0.0001208549887321299,
+    0.009946346659553311,
+    0.002282098404155852
+  ],
+  "profile": "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+  "trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f"
+}

@@ -1,0 +1,7 @@
+{
+  "building": "building_train_1",
+  "weather": "denver_7",
+  "source_sha256": "352cd3bac3937c79745b8dc8077fdcec620cf5745e12173f9d89cf811a7f70d0",
+  "features_sha256": "c711e346d2d9a0bc4c456b51e6ddceac897e2d55e1b2587786b487c2a45df225",
+  "rows": 46527
+}

@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_2",
+    "singapore_1"
+  ],
+  "steps": 8640,
+  "method": "official feedback",
+  "source": "experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz",
+  "source_hash": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a",
+  "score": 0.00475623131417451,
+  "components": [
+    0.00012696998211045023,
+    0.003727422483530242,
+    0.00090183884209702
+  ],
+  "references": {
+    "v22": [
+      0.004823880778188591,
+      0.0001638267973563264
+    ],
+    "aligned": [
+      0.004782619293225434,
+      0.00012173764875841344
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": true
+}

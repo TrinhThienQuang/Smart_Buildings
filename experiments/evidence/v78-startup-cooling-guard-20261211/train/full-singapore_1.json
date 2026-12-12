@@ -1,0 +1,41 @@
+{
+  "pair": [
+    "building_train_2",
+    "singapore_1"
+  ],
+  "steps": 8640,
+  "method": "official full feedback",
+  "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.npz",
+  "source_hash": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98",
+  "score": 0.004764831156368098,
+  "components": [
+    0.000126709977355906,
+    0.003734574944477987,
+    0.0009035462319073734
+  ],
+  "references": {
+    "v22": [
+      0.004823880778188591,
+      0.0001638267973563264
+    ],
+    "aligned": [
+      0.004782619293225434,
+      0.00012173764875841344
+    ]
+  },
+  "first_nonmatching_v63_step": 4322,
+  "exact_replayed_commands": 8640,
+  "config_sha256": "a259a6b3da0e352ec335d3bed7b65328ffb6341d0209629445e99f0138230253",
+  "train_manifest_sha256": "6694bf182badf956dfa5badf00bc39c77e97cfef2ac64bbd4546be6f24cb4e98",
+  "canonical_metadata_sha256": "77ca79e7cc830a17bbac97515b4fc80cd70ac0073a3ae4e70e324ce92b363a78",
+  "prescreen_bindings": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-panel.json": "0d44a91cee97d60d6ef341c781c76fd9c5844c6535fe091208df06ce443f1e6c",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.json": "b063876ca85030004dfb8c475c65e9302710f587c80ada612e9dbf5980544221",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.json": "12fb3023fde3d80bc5849ce84b65985dbae125174882c076b6e0e33969fbff1d",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.npz": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.npz": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1"
+  },
+  "official_full_episode": true,
+  "previous_v63_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz",
+  "previous_v63_sha256": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a"
+}

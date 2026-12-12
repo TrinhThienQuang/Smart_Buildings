@@ -1,0 +1,16 @@
+atlanta_8 576 0
+atlanta_8 1152 36
+atlanta_8 1728 36
+atlanta_8 2304 36
+atlanta_8 2880 36
+atlanta_8 3456 396
+atlanta_8 4032 396
+atlanta_8 4608 396
+atlanta_8 5184 396
+atlanta_8 5760 432
+atlanta_8 6336 432
+atlanta_8 6912 612
+atlanta_8 7488 612
+atlanta_8 8064 612
+atlanta_8 8640 792
+{'pair': ['building_train_7', 'atlanta_8'], 'steps': 8640, 'score': 0.005819216360252236, 'baseline': 0.006017846174769922, 'gain': 0.03300679491450775, 'component_deltas': [-0.00023311937491986688, 7.361149606973858e-06, 2.7128409942465267e-05], 'guard_zone_calls': 792, 'exact_replayed_commands': 8640, 'baseline_source': '/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/transfer/dev-atlanta_8-candidate.npz', 'baseline_sha256': '3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974', 'raw_sha256': '6a7305ff65bd84c84d577ec55aec24275c399271bea42d656e214367ffba4dca', 'manifest_sha256': '7d12dd8f8311bb8203bf5ed7700ce3954962613e4618a131ba5deb0396a7467e'}

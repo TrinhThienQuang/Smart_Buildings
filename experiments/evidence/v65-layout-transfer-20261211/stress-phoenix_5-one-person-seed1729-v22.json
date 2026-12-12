@@ -1,0 +1,19 @@
+{
+  "label": "stress-phoenix_5-one-person-seed1729-v22",
+  "case": "phoenix_5-one-person-seed1729",
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 4608,
+  "sha256": "9ab315dcdeaae496677f6da4693de5a9f740c48d4de5608b1e144254e7b7c89d",
+  "config_sha256": "11cf2d9061d961ae3aafb2eaf7845311c400464b8913a45129c7506c9d480ba3",
+  "score": 0.013485770002022137,
+  "components": [
+    0.00017141854716934784,
+    0.010835684665840341,
+    0.0024786667785519968
+  ],
+  "control": "v22",
+  "replayed_commands": 4608
+}

@@ -1,0 +1,36 @@
+{
+  "declared_utc": "2026-12-08T15:30:16.791757+00:00",
+  "purpose": "Causal forecast-only evaluation on fixed v22 actual commands; not reward evaluation or a new submission",
+  "profiles": [
+    "building_train_1/fairbanks_1",
+    "building_train_1/phoenix_5",
+    "building_train_2/singapore_1",
+    "building_train_4/denver_2",
+    "building_train_5/atlanta_6"
+  ],
+  "exchange_prior": [
+    0.55,
+    0.35,
+    0.01,
+    0.01,
+    0.0
+  ],
+  "forgetting": 0.998,
+  "causal_selector": {
+    "warmup_steps": 288,
+    "error_rate": 0.02,
+    "required_mse_reduction": 0.1,
+    "observation_delay_calls": 2
+  },
+  "eligibility_before_closed_loop": {
+    "standalone_mean_rmse_reduction": 0.05,
+    "standalone_max_pair_regression": 0.1,
+    "causal_mix_mean_rmse_reduction": 0.03,
+    "causal_mix_max_pair_regression": 0.02
+  },
+  "all_candidates_still_require_closed_loop_score_improvement": true,
+  "sources": {
+    "smart_buildings/learning/exchange_thermal_observer.py": "20874f82e0c6e3c16f50f3fe57a7480529af01d9d8de20e8338acf4afe121d61",
+    "scripts/evaluate_exchange_observer.py": "08824d76614aa31f9d9989235034f0b98856960319648ee6cf9fcac83619580f"
+  }
+}

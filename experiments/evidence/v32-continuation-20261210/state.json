@@ -1,0 +1,109 @@
+{
+  "recorded_utc": "2026-12-10T16:45:01.988201+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v31_terminal": {
+    "all5_raw_sources_metadata_exogenous_reward_verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.01507335511968064,
+    "relative_reduction": 0.017096498481668165,
+    "wins": 5,
+    "passes_fixed5percent_gate": false,
+    "full_train_started": false
+  },
+  "v32_cold_prescreen": {
+    "complete": true,
+    "only_option_changed": "pressure_frontier=True→False",
+    "score": 0.046639045101875984,
+    "reduction_vs_v22": 0.05573081129084734,
+    "reduction_vs_with_pressure": 0.04668381930240639,
+    "comfort_delta_vs_v22": -0.00026311340766213,
+    "comfort_delta_vs_aligned": 0.00040576079080442874,
+    "passes_fixed_cold5percent_gate": true,
+    "whole_panel_qualification": false
+  },
+  "source_hashes_currently_match": true,
+  "runtime_core_python": "3.13.15",
+  "runtime_core_numpy": "2.1.3",
+  "runtime_with_pressure_all13824_actions_exact": true,
+  "runtime_without_pressure_all4608_actions_exact": true,
+  "runtime_reset_first288_each_profile_exact": true,
+  "runtime_is_action_replay_not_simulator_RPC_or_export": true,
+  "queue_directory": "experiments/evidence/v32-joint-without-pressure-20261210",
+  "live_workers": [
+    {
+      "pid": 619827,
+      "label": "building_train_2-singapore_1",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_2",
+        "--weather",
+        "singapore_1",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_2-singapore_1"
+      ],
+      "verified_live": true
+    },
+    {
+      "pid": 644661,
+      "label": "building_train_5-atlanta_6",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_5",
+        "--weather",
+        "atlanta_6",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_5-atlanta_6"
+      ],
+      "verified_live": true
+    },
+    {
+      "pid": 590333,
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_pressure_ablation.py"
+      ],
+      "verified_live": true
+    },
+    {
+      "pid": 619825,
+      "argv": [
+        "/home/sora/Downloads/Smart_Buildings/.venv/bin/python",
+        "scripts/run_v25_detached_queue.py",
+        "--directory",
+        "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210"
+      ],
+      "verified_live": true
+    }
+  ],
+  "pending_jobs": [],
+  "research_log": "experiments/2026-12-10-v32-research.md",
+  "diary_through_milestone": 52,
+  "diary_receipt": "experiments/evidence/diary-v32-20261210/update_receipt.json",
+  "next_steps": [
+    "Poll exact same V32controller/dispatcher/workers and latest status/progress, never restart merely because observation times out. Preserve all frozen policy/runner/assessor/controller sources. Max3sim workers, diskguard8GiB.",
+    "Controller automatically completes remaining4sixteen-day cases and invokes assess_joint_energy.py. Read assessment.json/decision.json; do not call cold prescreen a whole-panel result.",
+    "If all5pass fixed5%/4wins/pair5%/allLOO criteria, run unchanged candidate fulltrain5x8640 with SAME gates before any stress or development; no automatic export. If whole screen fails, keep it failed, no fulltrain and no gate reduction/per-pair mixing.",
+    "If fulltrain5passes, run8paired stress cases defined in stress_plan.json (4thermal capacity and4sparse arrivals), all4608steps using fresh matchedv22baselines. Old2880thermal references cannot be called4608step episodes. Only afterward development10>=10%vs v22,8wins,max3%pair regression,allLOOimprove.",
+    "Current reusable core already matches both flags underPython3.13/NumPy2.1. Any actual notebook/SDK export must still pass artifact/gates/runtime wrapping and manual Kaggle remains with user. No new notebook produced.",
+    "Diary has final V31and current V32cold/runtime evidence. Update final whole-panel decision when complete. Future alternatives must address measured mechanisms; avoid rerunning failed tiny headroom variants or claiming local metrics guaranteePublic. One potential larger untested direction is room-vacancy inference with spatially centered causal thermal residuals/nonlinear model and aggregate-arrival guard; old linear classifier remains failed, and any such model would require separate strict calibration/unseen-geometry and closed-loop gates before use."
+  ],
+  "superseded_by": "experiments/evidence/v33-continuation-20261210/state.json"
+}

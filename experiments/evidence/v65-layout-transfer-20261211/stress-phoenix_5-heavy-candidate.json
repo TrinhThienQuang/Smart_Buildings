@@ -1,0 +1,27 @@
+{
+  "label": "stress-phoenix_5-heavy-candidate",
+  "case": "phoenix_5-heavy",
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 2880,
+  "sha256": "365390cd6b6378f6e1e9e81f788e0f6e93ce1fdba82ca8032f4c5287030352c5",
+  "config_sha256": "74c946e2ff79933de9ce7671e31bff172e9ded3839e96c2ef868b87a5cf6a385",
+  "score": 0.013069168975764316,
+  "components": [
+    8.814404875498856e-05,
+    0.010562516574055837,
+    0.0024185083736827234
+  ],
+  "control": "candidate",
+  "replayed_commands": 2880,
+  "baseline": 0.01320496513524429,
+  "baseline_sha256": "090bc21dc18f344173504143670d713d82257ad6f649563e3676549f8a0c753a",
+  "gain": 0.010283719653112366,
+  "component_deltas": [
+    -4.635961414138024e-05,
+    -7.200857258996864e-05,
+    -1.742796585959801e-05
+  ]
+}

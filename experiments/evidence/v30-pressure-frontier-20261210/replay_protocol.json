@@ -1,0 +1,58 @@
+{
+  "declared_utc": "2026-12-10T15:47:15.347987+00:00",
+  "scope": "Causal reference replay only; proxy comparisons are not actual score improvements. Old failed gates retained. No simulation or export follows from a failed proxy screen.",
+  "base_options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true
+  },
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ],
+    [
+      "building_train_4",
+      "denver_2"
+    ],
+    [
+      "building_train_5",
+      "atlanta_6"
+    ]
+  ],
+  "reference_root": "results/v26-aligned-band-resume-20261210",
+  "sources": {
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/pressure_frontier_policy.py": "c45e92ea5e20f2ef02b8f26bfbbf4641cc4f19ce7a15b641ecc45b185976ac2a",
+    "smart_buildings/learning/ramped_thermal_policy.py": "d0293ef5981824bc0bfd7d6b5a974a47506501a856b9a85ae2055931bff232f8",
+    "smart_buildings/learning/aligned_band_policy.py": "3877f9940896a253d29b0c4113a46ddf041764286b43fd75e0336c6262c4d994",
+    "smart_buildings/learning/night_band_thermal_policy.py": "4022218082bbfed73713447225a46cd504ee0e2f1c9416526aa1118e519f4360",
+    "smart_buildings/learning/vacancy_aware_thermal_policy.py": "56f5065fb94a51bf1155248f58e87c022e4c29b72202f35a04c2e4e04a34ce4c",
+    "scripts/diagnose_pressure_frontier.py": "93d55ea68649c06d3d36466438b2023159a39746b354b0528eeade1526e94fef",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/stored_cooling_policy.py": "2de6a38d980de1166ef577b37fc423fb3a7be62ddb69b16dc22f0bf52ae8eae6",
+    "smart_buildings/learning/economic_thermal_policy.py": "7ea7aaa8c81d9a1b9f7c5a3e2811326a5c37be641a094475e88b45ac78ac0e6f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85"
+  },
+  "proxy_screen_gate": {
+    "minimum_panel_proxy_reduction": 0.02,
+    "minimum_changed_allocations": 100
+  },
+  "next_if_passes": "Fixed16day cold/warm actual reward screen, min2% mean reduction vs aligned, no pair >1% regression, comfort increase <=0.00002 per pair, then fulltrain and development/stress before export; final combined10% and Public<0.0095 remain unverified."
+}

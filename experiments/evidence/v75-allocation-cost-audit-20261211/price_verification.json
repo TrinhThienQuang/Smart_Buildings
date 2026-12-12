@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "max_electric_coefficient_abs_error": 2.117582368135751e-22,
+      "max_gas_coefficient_abs_error": 1.0587911840678754e-22,
+      "audit_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "weather": "phoenix_5",
+      "max_electric_coefficient_abs_error": 2.117582368135751e-22,
+      "max_gas_coefficient_abs_error": 0.0,
+      "audit_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "all_prices_match": true
+}

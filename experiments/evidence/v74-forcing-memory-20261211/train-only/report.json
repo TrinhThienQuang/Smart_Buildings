@@ -1,0 +1,559 @@
+{
+  "scope": {
+    "scope": "Train-only V73 representation diagnosis. Never load original held labels744/2292/4308. Five leave-one-origin-out folds among historical fit V45[216,468],V35[564,852,1140]. Conditional actual source heat from matured recorded temperatures is an oracle forcing input during recursive validation, diagnostic only. No control or deployment qualification.",
+    "models": "Graph current-source model reproduces V73 fit. Lag-source model adds separate previous coil/air powers, initialized0 at common branch origin, coefficients[-3,0]. Keep existing k,m,c,bc,ba bounds, equalweightperorigin, ridge.001 and RMSscaling unchanged. Per-room nonpositive lag terms represent hiddenmass/inputmemory without fixed equality to currentweight. No model/hyperparameter selection on originalheld.",
+    "metrics": "Record one-step residual lag1correlations, blockedzero-state recursive6/12/fullerrors with identical knownheatforcing, first12 gain, peroriginfamily. Check passive spectralradius and coefficientratios, count unstablemodels. Existing current/lagstepmodels frozen and preserved separately. Better trainCV may justify an independently reviewed prospective inference experiment but never automaticpromotion.",
+    "novelty_limit": "V35 exponentials had implicit inputmemory; V37 observer explicitly used source differences with tied current/previous gain. This is free separate current/previous coil/air coefficient diagnosis in graphAR2."
+  },
+  "protocol_sha256": "3c9cb520f5495226e4fcffa451aee68cd5078eca1b8b062a7a8da5b38ff863f5",
+  "script_sha256": "4283b83efdfe59fde5fb1c5999801350a92d46815621abd4a39dfda74f996db7",
+  "source_v73_sha256": "0271194aa10252ff3c14882d9760991280357e23a5e9620ce5dc1f6a368e9fb7",
+  "fold_models_sha256": "5372601ed1e7c4943da8dc9533d7472d4b054699f5b620575000f485916a0774",
+  "inputs": {
+    "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-216/baseline.npz": "3685a5ed784cf1c771e858ee2318200bd9b5a957ac5dd252b7a27d68250c6c18",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-216/excited.npz": "cf90ee310d5a69a5b96b2ce6dd16c470205efb7fdedceb410c570008dd7c9c44",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-468/baseline.npz": "e368e0ad2fc075675557d6dac99980c651e089251ef35add355652c0774eb0ff",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-468/excited.npz": "cbfdbaf603cfb65e3b4571f795e79860de413ca257255acc83a1496d0b8b7395",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-564/baseline.npz": "effe4b13dcc932f81a8dc0ac598d7219db3de72e81c4e1e30262df0d354f9283",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-564/excited.npz": "561de8d8789263cd4252c6b1279eaa5f1b38d272288b8daa0f877483e3e7e185",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-852/baseline.npz": "69fe05ec2d245d37e7715f1fd7942ee0c4fc36cd387054b9c3d7bc1bcec3f202",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-852/excited.npz": "f093f47b78423f1c596ea1795ac57a6a16b95cacedf9015e8e528ee92ecc654f",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-1140/baseline.npz": "877e9c221018c070409db0b2a9049cf9044693225daf3f04232edf1141fedbc1",
+    "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-1140/excited.npz": "fb19cea5bf73c01346ed1e8e196e1d6f7b4899428f5f34ed61f8afd513a8fe82"
+  },
+  "per_origin": [
+    {
+      "fold": "v45-216",
+      "fit_origins": [
+        "v45-468",
+        "v35-564",
+        "v35-852",
+        "v35-1140"
+      ],
+      "metrics": {
+        "current": {
+          "train_residual_lag1_quantiles": [
+            0.43972577255399636,
+            0.6849367639101682,
+            0.8394626672797529
+          ],
+          "passive_spectral_radius": 0.8979975980688653,
+          "errors": {
+            "6": {
+              "rmse_k": 0.10509185881683217,
+              "p95_k": 0.20660454779038387,
+              "worst_room_p95_k": 0.32295955602143045,
+              "response_rms_k": 0.3030593696207832,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.11350467253663088,
+              "p95_k": 0.2288280891562599,
+              "worst_room_p95_k": 0.42363673418930303,
+              "response_rms_k": 0.3044759675502281,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.1261009925233742,
+              "p95_k": 0.25871992725708853,
+              "worst_room_p95_k": 0.6863654467892176,
+              "response_rms_k": 0.2812340925401778,
+              "samples": 6240
+            }
+          }
+        },
+        "lag": {
+          "train_residual_lag1_quantiles": [
+            -0.0823430858853882,
+            0.19080593829936582,
+            0.40456483937148346
+          ],
+          "passive_spectral_radius": 0.9812583728098628,
+          "errors": {
+            "6": {
+              "rmse_k": 0.05795942839851141,
+              "p95_k": 0.12941589649517957,
+              "worst_room_p95_k": 0.27658439005889146,
+              "response_rms_k": 0.3030593696207832,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.06235890077079366,
+              "p95_k": 0.1370727544002811,
+              "worst_room_p95_k": 0.270647673782685,
+              "response_rms_k": 0.3044759675502281,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.07087290222956034,
+              "p95_k": 0.15661575696911795,
+              "worst_room_p95_k": 0.28229089157725734,
+              "response_rms_k": 0.2812340925401778,
+              "samples": 6240
+            }
+          }
+        }
+      },
+      "first12_gain": 0.45060498940544635
+    },
+    {
+      "fold": "v45-468",
+      "fit_origins": [
+        "v45-216",
+        "v35-564",
+        "v35-852",
+        "v35-1140"
+      ],
+      "metrics": {
+        "current": {
+          "train_residual_lag1_quantiles": [
+            0.44214045987841033,
+            0.7001538952392952,
+            0.8403407320757106
+          ],
+          "passive_spectral_radius": 0.9063526910223375,
+          "errors": {
+            "6": {
+              "rmse_k": 0.11648365816208714,
+              "p95_k": 0.24237381627001456,
+              "worst_room_p95_k": 0.28543140646738635,
+              "response_rms_k": 0.3310149361131947,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.1237090266702406,
+              "p95_k": 0.24885051996586613,
+              "worst_room_p95_k": 0.3988515407655342,
+              "response_rms_k": 0.33135523083530527,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.133199783896995,
+              "p95_k": 0.2752688492552314,
+              "worst_room_p95_k": 0.5295221319501741,
+              "response_rms_k": 0.30161748612524514,
+              "samples": 6240
+            }
+          }
+        },
+        "lag": {
+          "train_residual_lag1_quantiles": [
+            -0.13328816665129598,
+            0.20699232403586565,
+            0.41977117621571086
+          ],
+          "passive_spectral_radius": 0.981570561298124,
+          "errors": {
+            "6": {
+              "rmse_k": 0.04702321968838167,
+              "p95_k": 0.09748057287380969,
+              "worst_room_p95_k": 0.22601592537366944,
+              "response_rms_k": 0.3310149361131947,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.057403249842452354,
+              "p95_k": 0.1217680542137189,
+              "worst_room_p95_k": 0.2870942566186726,
+              "response_rms_k": 0.33135523083530527,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.07768096122819594,
+              "p95_k": 0.1659330799690507,
+              "worst_room_p95_k": 0.30171760883935894,
+              "response_rms_k": 0.30161748612524514,
+              "samples": 6240
+            }
+          }
+        }
+      },
+      "first12_gain": 0.5359817194628267
+    },
+    {
+      "fold": "v35-564",
+      "fit_origins": [
+        "v45-216",
+        "v45-468",
+        "v35-852",
+        "v35-1140"
+      ],
+      "metrics": {
+        "current": {
+          "train_residual_lag1_quantiles": [
+            0.4149618798033106,
+            0.6277318205278557,
+            0.8667292501931788
+          ],
+          "passive_spectral_radius": 0.8549220493953573,
+          "errors": {
+            "6": {
+              "rmse_k": 0.43666320114511487,
+              "p95_k": 0.9492818859684801,
+              "worst_room_p95_k": 1.2793470647704892,
+              "response_rms_k": 4.770495918166827,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.4063256575103242,
+              "p95_k": 0.8560255384876404,
+              "worst_room_p95_k": 1.4190108757242939,
+              "response_rms_k": 4.809893361006481,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.6046322065406535,
+              "p95_k": 1.0200586847465836,
+              "worst_room_p95_k": 1.167628440036874,
+              "response_rms_k": 2.9034413139026296,
+              "samples": 1404
+            }
+          }
+        },
+        "lag": {
+          "train_residual_lag1_quantiles": [
+            -0.22537195003111044,
+            0.13194832079707555,
+            0.3536147128009099
+          ],
+          "passive_spectral_radius": 0.9767026952710437,
+          "errors": {
+            "6": {
+              "rmse_k": 0.23443984824665992,
+              "p95_k": 0.48325711406077626,
+              "worst_room_p95_k": 0.7853321094301191,
+              "response_rms_k": 4.770495918166827,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.2636891125742432,
+              "p95_k": 0.5466402027081517,
+              "worst_room_p95_k": 0.9127790569892437,
+              "response_rms_k": 4.809893361006481,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.31936948405533677,
+              "p95_k": 0.6176275630616006,
+              "worst_room_p95_k": 0.8518278606668941,
+              "response_rms_k": 2.9034413139026296,
+              "samples": 1404
+            }
+          }
+        }
+      },
+      "first12_gain": 0.3510399658492075
+    },
+    {
+      "fold": "v35-852",
+      "fit_origins": [
+        "v45-216",
+        "v45-468",
+        "v35-564",
+        "v35-1140"
+      ],
+      "metrics": {
+        "current": {
+          "train_residual_lag1_quantiles": [
+            0.4699007660589025,
+            0.6369245431671031,
+            0.8386956597075301
+          ],
+          "passive_spectral_radius": 0.8344914308858172,
+          "errors": {
+            "6": {
+              "rmse_k": 0.4816915266905852,
+              "p95_k": 0.8871390208056601,
+              "worst_room_p95_k": 1.6674984833792088,
+              "response_rms_k": 6.652196124644672,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.5263039564289792,
+              "p95_k": 0.9873655506927911,
+              "worst_room_p95_k": 1.9112294506771286,
+              "response_rms_k": 6.3043789276716184,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.7701881431203937,
+              "p95_k": 1.2916188979533374,
+              "worst_room_p95_k": 1.6541027446268122,
+              "response_rms_k": 3.7554694028801916,
+              "samples": 1404
+            }
+          }
+        },
+        "lag": {
+          "train_residual_lag1_quantiles": [
+            -0.20998770170951087,
+            0.14058737593366447,
+            0.3401883266534722
+          ],
+          "passive_spectral_radius": 0.9827904934871421,
+          "errors": {
+            "6": {
+              "rmse_k": 0.27461369132059316,
+              "p95_k": 0.49076548811584914,
+              "worst_room_p95_k": 1.0425488941640406,
+              "response_rms_k": 6.652196124644672,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.3659937485936539,
+              "p95_k": 0.7408186516668875,
+              "worst_room_p95_k": 1.2474605363515465,
+              "response_rms_k": 6.3043789276716184,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.4642178489889484,
+              "p95_k": 0.8962407016111155,
+              "worst_room_p95_k": 1.1758619472347789,
+              "response_rms_k": 3.7554694028801916,
+              "samples": 1404
+            }
+          }
+        }
+      },
+      "first12_gain": 0.30459624305894417
+    },
+    {
+      "fold": "v35-1140",
+      "fit_origins": [
+        "v45-216",
+        "v45-468",
+        "v35-564",
+        "v35-852"
+      ],
+      "metrics": {
+        "current": {
+          "train_residual_lag1_quantiles": [
+            0.46425202108674196,
+            0.646883084531984,
+            0.8664176271547461
+          ],
+          "passive_spectral_radius": 0.8484930548622553,
+          "errors": {
+            "6": {
+              "rmse_k": 0.6127958984039256,
+              "p95_k": 1.2271105656037804,
+              "worst_room_p95_k": 1.8847952721275818,
+              "response_rms_k": 6.895673396611281,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.5733889917004512,
+              "p95_k": 1.132890687474208,
+              "worst_room_p95_k": 1.865289187122846,
+              "response_rms_k": 6.927649270149973,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.8812361386765201,
+              "p95_k": 1.4995455249193053,
+              "worst_room_p95_k": 1.8157511405509763,
+              "response_rms_k": 4.152783520631174,
+              "samples": 1404
+            }
+          }
+        },
+        "lag": {
+          "train_residual_lag1_quantiles": [
+            -0.12758880385870136,
+            0.14322089322297324,
+            0.3950480207506868
+          ],
+          "passive_spectral_radius": 0.9769539690320302,
+          "errors": {
+            "6": {
+              "rmse_k": 0.2629956054959492,
+              "p95_k": 0.5237769475981396,
+              "worst_room_p95_k": 1.0356423545005669,
+              "response_rms_k": 6.895673396611281,
+              "samples": 234
+            },
+            "12": {
+              "rmse_k": 0.3322683356280548,
+              "p95_k": 0.6334226434043416,
+              "worst_room_p95_k": 1.4658057311040635,
+              "response_rms_k": 6.927649270149973,
+              "samples": 468
+            },
+            "full": {
+              "rmse_k": 0.4715534785256276,
+              "p95_k": 0.9551229424971275,
+              "worst_room_p95_k": 1.4558501963011756,
+              "response_rms_k": 4.152783520631174,
+              "samples": 1404
+            }
+          }
+        }
+      },
+      "first12_gain": 0.4205184605259429
+    }
+  ],
+  "pooled": {
+    "v45": {
+      "6": {
+        "current": {
+          "rmse_k": 0.11093408269868858,
+          "p95_k": 0.23280734446069373,
+          "worst_room_p95_k": 0.2912036918490731,
+          "response_rms_k": 0.31734513502255624,
+          "samples": 468
+        },
+        "lag": {
+          "rmse_k": 0.05277536608183773,
+          "p95_k": 0.11430825166303547,
+          "worst_room_p95_k": 0.26500522937911075,
+          "response_rms_k": 0.31734513502255624,
+          "samples": 468
+        },
+        "gain": 0.5242637357431215
+      },
+      "12": {
+        "current": {
+          "rmse_k": 0.11871654048056259,
+          "p95_k": 0.24475544336838295,
+          "worst_room_p95_k": 0.3943967436111402,
+          "response_rms_k": 0.3181995473107764,
+          "samples": 936
+        },
+        "lag": {
+          "rmse_k": 0.059932318484339886,
+          "p95_k": 0.13324852825595263,
+          "worst_room_p95_k": 0.26554180040477005,
+          "response_rms_k": 0.3181995473107764,
+          "samples": 936
+        },
+        "gain": 0.49516454706534696
+      },
+      "full": {
+        "current": {
+          "rmse_k": 0.12969896442452084,
+          "p95_k": 0.2693151747062802,
+          "worst_room_p95_k": 0.6580609016230907,
+          "response_rms_k": 0.29160394608390483,
+          "samples": 12480
+        },
+        "lag": {
+          "rmse_k": 0.07435489226600124,
+          "p95_k": 0.16190313304835052,
+          "worst_room_p95_k": 0.2862567589191379,
+          "response_rms_k": 0.29160394608390483,
+          "samples": 12480
+        },
+        "gain": 0.4267117505840029
+      }
+    },
+    "v35": {
+      "6": {
+        "current": {
+          "rmse_k": 0.5158230611428949,
+          "p95_k": 1.0285620425817534,
+          "worst_room_p95_k": 1.8457831021181104,
+          "response_rms_k": 6.179526847548457,
+          "samples": 702
+        },
+        "lag": {
+          "rmse_k": 0.2579027015606337,
+          "p95_k": 0.5002042857308583,
+          "worst_room_p95_k": 1.0467343188646128,
+          "response_rms_k": 6.179526847548457,
+          "samples": 702
+        },
+        "gain": 0.5000171163553528
+      },
+      "12": {
+        "current": {
+          "rmse_k": 0.5069093706989624,
+          "p95_k": 1.027715225795621,
+          "worst_room_p95_k": 1.8157511405509763,
+          "response_rms_k": 6.079270576259777,
+          "samples": 1404
+        },
+        "lag": {
+          "rmse_k": 0.323463351329979,
+          "p95_k": 0.6563851692199628,
+          "worst_room_p95_k": 1.4558501963011756,
+          "response_rms_k": 6.079270576259777,
+          "samples": 1404
+        },
+        "gain": 0.36189115840576214
+      },
+      "full": {
+        "current": {
+          "rmse_k": 0.760558350402072,
+          "p95_k": 1.3355570085532464,
+          "worst_room_p95_k": 1.6594810842876324,
+          "response_rms_k": 3.6413886027389686,
+          "samples": 4212
+        },
+        "lag": {
+          "rmse_k": 0.4242081885801348,
+          "p95_k": 0.8334005015167648,
+          "worst_room_p95_k": 1.2430440692831946,
+          "response_rms_k": 3.6413886027389686,
+          "samples": 4212
+        },
+        "gain": 0.4422411004285528
+      }
+    },
+    "all": {
+      "6": {
+        "current": {
+          "rmse_k": 0.40566809897473555,
+          "p95_k": 0.8734636460197944,
+          "worst_room_p95_k": 1.8238627081768828,
+          "response_rms_k": 4.790846940743599,
+          "samples": 1170
+        },
+        "lag": {
+          "rmse_k": 0.20253981778749772,
+          "p95_k": 0.4326620391485336,
+          "worst_room_p95_k": 1.040862794945116,
+          "response_rms_k": 4.790846940743599,
+          "samples": 1170
+        },
+        "gain": 0.5007253015472838
+      },
+      "12": {
+        "current": {
+          "rmse_k": 0.39976457178559494,
+          "p95_k": 0.8984691568436143,
+          "worst_room_p95_k": 1.576295620677511,
+          "response_rms_k": 4.713281110265994,
+          "samples": 2340
+        },
+        "lag": {
+          "rmse_k": 0.25340457160780705,
+          "p95_k": 0.5370881672977905,
+          "worst_room_p95_k": 1.294014006729301,
+          "response_rms_k": 4.713281110265994,
+          "samples": 2340
+        },
+        "gain": 0.3661154852318551
+      },
+      "full": {
+        "current": {
+          "rmse_k": 0.39817186008751604,
+          "p95_k": 1.0196866008479744,
+          "worst_room_p95_k": 1.3331681342050357,
+          "response_rms_k": 1.846478904085687,
+          "samples": 16692
+        },
+        "lag": {
+          "rmse_k": 0.22258069745870857,
+          "p95_k": 0.5435394348296093,
+          "worst_room_p95_k": 0.9354231143296596,
+          "response_rms_k": 1.846478904085687,
+          "samples": 16692
+        },
+        "gain": 0.4409934006642596
+      }
+    }
+  },
+  "no_original_held_labels_loaded": true
+}

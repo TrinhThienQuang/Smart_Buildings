@@ -1,0 +1,51 @@
+{
+  "recorded_utc": "2026-12-09T08:05:30.754687+00:00",
+  "equivalence_proof_sha256": "7bbdf2de7156a2c219219f36ba70706bbb79ef74994528b0884fe5bb85765164",
+  "stops": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "pid": 23245,
+      "last_progress": {
+        "steps": 4896,
+        "score": 0.013631641080911066,
+        "elapsed_s": 1305.4,
+        "pid": 23245
+      },
+      "directory": "results/v23-deep-heating-20261209/full-building_train_1-phoenix_5",
+      "reason": "Redundant rollout stopped after all8640 commands were verified identical to the completed v22 reference. Reuse the verified reference explicitly; this partial run is not a completed episode."
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "pid": 23249,
+      "last_progress": {
+        "steps": 2592,
+        "score": 0.004588445711878767,
+        "elapsed_s": 1304.4,
+        "pid": 23249
+      },
+      "directory": "results/v23-deep-heating-20261209/full-building_train_2-singapore_1",
+      "reason": "Redundant rollout stopped after all8640 commands were verified identical to the completed v22 reference. Reuse the verified reference explicitly; this partial run is not a completed episode."
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "pid": 23252,
+      "last_progress": {
+        "steps": 3744,
+        "score": 0.004935350258487871,
+        "elapsed_s": 1292.8,
+        "pid": 23252
+      },
+      "directory": "results/v23-deep-heating-20261209/full-building_train_5-atlanta_6",
+      "reason": "All8640 commands verified identical; use completed v22 reference explicitly. Partial redundant run is excluded."
+    }
+  ]
+}

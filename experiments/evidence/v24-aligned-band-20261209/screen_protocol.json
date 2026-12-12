@@ -1,0 +1,39 @@
+{
+  "declared_utc": "2026-12-09T08:50:19.159600+00:00",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true
+  },
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "hypothesis": "At comfort-flag transitions, reconcile one-step delayed zone setpoint telemetry using only past observed windows and public metadata. Preserve original raw observations/history and per-zone offsets. Remove erroneous eco target on the first occupied step.",
+  "gate": {
+    "minimum_mean_score_reduction": 0.01,
+    "maximum_pair_relative_regression": 0.005,
+    "maximum_absolute_comfort_increase": 1e-05
+  },
+  "gate_scope": "Prospective correctness-fix screen, not replacement of earlier3% gates or the final10% combined/development improvement target. Passing this screen is insufficient for submission.",
+  "sources": {
+    "smart_buildings/learning/aligned_band_policy.py": "3877f9940896a253d29b0c4113a46ddf041764286b43fd75e0336c6262c4d994",
+    "scripts/run_aligned_band.py": "a6ac4b61be4fcad186a0c4790fd325f09d41001e0d767831551f013a5a4bb4db"
+  }
+}

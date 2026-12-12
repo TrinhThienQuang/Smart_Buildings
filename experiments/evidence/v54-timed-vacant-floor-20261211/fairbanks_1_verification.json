@@ -1,0 +1,21 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "official": true,
+  "steps_checked": 4608,
+  "first_difference": null,
+  "all_actions_exact": true,
+  "maximum_extra_setback_k": 15.0,
+  "reference_hash": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf",
+  "score": 0.045537736150132936,
+  "same_internal_state_direct_change_days": [
+    6,
+    7,
+    13,
+    14,
+    15
+  ],
+  "passes_cold_gate": false
+}

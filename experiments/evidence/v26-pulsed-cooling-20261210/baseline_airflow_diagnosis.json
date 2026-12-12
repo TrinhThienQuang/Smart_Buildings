@@ -1,0 +1,29 @@
+{
+  "scope": "Offline diagnostic on previously verified v22 Phoenix audit; not new reward or counterfactual savings",
+  "rows": [
+    {
+      "ahu": "ahu_1",
+      "occupied_running_steps": 3264,
+      "mean_fraction_zones_at_minimum_damper": 0.0037377450980392154,
+      "mean_fraction_zones_requesting_cooling": 0.9972120098039214
+    },
+    {
+      "ahu": "ahu_2",
+      "occupied_running_steps": 3259,
+      "mean_fraction_zones_at_minimum_damper": 0.0011966861000306842,
+      "mean_fraction_zones_requesting_cooling": 0.9995090518563977
+    },
+    {
+      "ahu": "ahu_3",
+      "occupied_running_steps": 3260,
+      "mean_fraction_zones_at_minimum_damper": 0.011758691206543968,
+      "mean_fraction_zones_requesting_cooling": 0.9985003408316291
+    },
+    {
+      "ahu": "ahu_4",
+      "occupied_running_steps": 3259,
+      "mean_fraction_zones_at_minimum_damper": 0.0458729671678429,
+      "mean_fraction_zones_requesting_cooling": 0.9988339981589444
+    }
+  ]
+}

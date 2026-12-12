@@ -1,0 +1,9 @@
+{
+  "pid": 553208,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/run_v25_detached_queue.py",
+    "--directory",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v31-joint-candidate-20261210"
+  ]
+}

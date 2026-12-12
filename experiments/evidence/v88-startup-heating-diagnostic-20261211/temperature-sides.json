@@ -1,0 +1,310 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 578,
+      "day": 2,
+      "current_count": 0.0,
+      "next_count": 2.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 21,
+      "cold_max": 3.2566832900047302,
+      "cold_mean": 0.9290754550860988,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.04020629972219467,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 5186,
+      "day": 18,
+      "current_count": 0.0,
+      "next_count": 1.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 16,
+      "cold_max": 1.6887208223342896,
+      "cold_mean": 0.3828396279778745,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.058477784693241115,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 6339,
+      "day": 22,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 31,
+      "cold_max": 6.208404541015625,
+      "cold_mean": 2.820365063018269,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.37220581769943234,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 6340,
+      "day": 22,
+      "current_count": 0.0,
+      "next_count": 2.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 31,
+      "cold_max": 7.2289427518844604,
+      "cold_mean": 3.343998380419281,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.443829345703125,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 6626,
+      "day": 23,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 24,
+      "cold_max": 2.8452759385108948,
+      "cold_mean": 0.8239296736816565,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.002476806566119194,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 6627,
+      "day": 23,
+      "current_count": 0.0,
+      "next_count": 3.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 25,
+      "cold_max": 4.164550542831421,
+      "cold_mean": 1.407232487367259,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.01624755822122097,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 8357,
+      "day": 29,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 35,
+      "cold_max": 12.200104236602783,
+      "cold_mean": 6.286185342404577,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.5135672450065613,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "step": 8358,
+      "day": 29,
+      "current_count": 0.0,
+      "next_count": 3.0,
+      "second_next_count": 4.0,
+      "cold_room_count": 35,
+      "cold_max": 12.510315418243408,
+      "cold_mean": 6.556044692794482,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.5587233066558838,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 578,
+      "day": 2,
+      "current_count": 0.0,
+      "next_count": 2.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 19,
+      "cold_max": 3.3232423067092896,
+      "cold_mean": 0.9080776588784324,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.0320892333984375,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 4898,
+      "day": 17,
+      "current_count": 0.0,
+      "next_count": 1.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 25,
+      "cold_max": 4.6894224882125854,
+      "cold_mean": 1.4706174863709345,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.22211426496505737,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 5475,
+      "day": 19,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 25,
+      "cold_max": 5.975494623184204,
+      "cold_mean": 2.1020482314957514,
+      "hot_room_count": 1,
+      "hot_max": 0.03411862254142761,
+      "hot_mean": 0.0009477395150396558,
+      "official_comfort": 0.2350762903690338,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 5476,
+      "day": 19,
+      "current_count": 0.0,
+      "next_count": 2.0,
+      "second_next_count": 2.0,
+      "cold_room_count": 25,
+      "cold_max": 6.7230530977249146,
+      "cold_mean": 2.499828781518671,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.2938458323478699,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 6338,
+      "day": 22,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 32,
+      "cold_max": 5.247314214706421,
+      "cold_mean": 2.2638922606905303,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.07288574427366257,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 6339,
+      "day": 22,
+      "current_count": 0.0,
+      "next_count": 3.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 33,
+      "cold_max": 7.585907220840454,
+      "cold_mean": 3.6180394631293087,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.12221069633960724,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 7493,
+      "day": 26,
+      "current_count": 0.0,
+      "next_count": 0.0,
+      "second_next_count": 3.0,
+      "cold_room_count": 25,
+      "cold_max": 5.644226312637329,
+      "cold_mean": 2.1029290184378624,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.10239745974540711,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "step": 7494,
+      "day": 26,
+      "current_count": 0.0,
+      "next_count": 3.0,
+      "second_next_count": 4.0,
+      "cold_room_count": 25,
+      "cold_max": 5.820465326309204,
+      "cold_mean": 2.1726142118374505,
+      "hot_room_count": 0,
+      "hot_max": 0.0,
+      "hot_mean": 0.0,
+      "official_comfort": 0.10867584049701691,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    }
+  ],
+  "scope": "Future delayed reports are grader-only room temperature diagnostics. No per-room occupancy or future data reaches the controller.",
+  "script_sha256": "f5f48966c2f22cb0df8f8775b02f0fbf8ede249d453a0a8156214ca589cb5f58"
+}

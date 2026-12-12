@@ -1,0 +1,6 @@
+{'kind': 'multistep', 'origin': 564, 'steps': 36, 'rmse_k': 1.2449076987514315e-05, 'maximum_abs_error_k': 3.0406700602725323e-05, 'maximum_water_error_k': 0.0}
+{'kind': 'multistep', 'origin': 852, 'steps': 36, 'rmse_k': 1.2406155724114011e-05, 'maximum_abs_error_k': 2.9759449887478695e-05, 'maximum_water_error_k': 0.0}
+{'kind': 'multistep', 'origin': 1140, 'steps': 36, 'rmse_k': 1.237232109221754e-05, 'maximum_abs_error_k': 2.9260995574986737e-05, 'maximum_water_error_k': 0.0}
+{'kind': 'multistep', 'origin': 2292, 'steps': 36, 'rmse_k': 1.2503882182465569e-05, 'maximum_abs_error_k': 3.0404151345919672e-05, 'maximum_water_error_k': 0.0}
+{'kind': 'multistep', 'origin': 4308, 'steps': 36, 'rmse_k': 1.2769163637577891e-05, 'maximum_abs_error_k': 3.0155395620568015e-05, 'maximum_water_error_k': 0.0}
+{'passes_frozen_state_gate': True, 'rmse_k': 1.0826115345800481e-05}

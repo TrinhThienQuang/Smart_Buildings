@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04106489824394769,
+      "candidate_score": 0.03988570853061901,
+      "relative_reduction": 0.028715271771128092,
+      "comfort_delta": -2.816028704511961e-06
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.0035169510321021147,
+      "candidate_score": 0.0035229071666774887,
+      "relative_reduction": -0.0016935506127344624,
+      "comfort_delta": -1.1867974405634237e-06
+    }
+  ],
+  "mean_score_reduction": 0.026316395524301095,
+  "passes_screen": false,
+  "decision": "Do not export; below declared screen gate"
+}

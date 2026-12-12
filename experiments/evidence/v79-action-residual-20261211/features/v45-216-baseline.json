@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "v45-216-baseline",
+    "kind": "branch",
+    "split": "train",
+    "family": "v45",
+    "origin": 216,
+    "arm": "baseline",
+    "building": "building_train_1",
+    "horizon": 160,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-216/baseline.npz",
+    "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+  },
+  "rows": 6240,
+  "rooms": 39,
+  "issues": 160,
+  "features": 42,
+  "sha256": "642b561261bf8a471660004bb5bf87d856bf43ea5c42e4404822cd417a1beb97",
+  "elapsed_s": 0.20396343999891542,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "3685a5ed784cf1c771e858ee2318200bd9b5a957ac5dd252b7a27d68250c6c18"
+}

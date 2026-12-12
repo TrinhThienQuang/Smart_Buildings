@@ -1,0 +1,17 @@
+{
+  "declared_utc": "2026-12-10T15:14:45.802283+00:00",
+  "scope": "Frozen-policy deterministic equivalence on warm train references only, while long mechanism coverage screen runs. No promotion before long-screen adjudication. Exact full8640actions required for reuse; mismatch requires a new actual rollout. No development selection or export.",
+  "argv": [
+    ".venv/bin/python",
+    "scripts/check_triggered_heating_equivalence.py",
+    "--protocol",
+    "experiments/evidence/v29-triggered-heating-long-20261210/screen_protocol.json",
+    "--profiles",
+    "results/v26-aligned-band-resume-20261210/full-building_train_1-phoenix_5",
+    "results/v26-aligned-band-resume-20261210/full-building_train_2-singapore_1",
+    "results/v26-aligned-band-resume-20261210/full-building_train_5-atlanta_6",
+    "--output",
+    "experiments/evidence/v29-triggered-equivalence-20261210/report.json"
+  ],
+  "checker_sha256": "361d91e70ae672994dce6b4cd3c593409bc33e9136336ee253b173ef2120796d"
+}

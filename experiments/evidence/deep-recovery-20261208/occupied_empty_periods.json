@@ -1,0 +1,89 @@
+{
+  "scope": "Own train5 only; objective equation assigns zero comfort regret with zero total occupants. No policy or external solution code imported.",
+  "rows": [
+    {
+      "profile": "full-building_train_1-fairbanks_1",
+      "hours": [
+        6,
+        19
+      ],
+      "comfort_steps": 3276,
+      "zero_count_comfort_steps": 332,
+      "zero_count_comfort_loss_contribution": 0.004786931931305473,
+      "score": 0.04557319049525648,
+      "first_positive_steps": [
+        1,
+        2
+      ],
+      "max_tail_zero_steps": 0,
+      "empty_days": 2
+    },
+    {
+      "profile": "full-building_train_5-atlanta_6",
+      "hours": [
+        6,
+        19
+      ],
+      "comfort_steps": 3276,
+      "zero_count_comfort_steps": 176,
+      "zero_count_comfort_loss_contribution": 0.0002938435509015057,
+      "score": 0.004333157251387516,
+      "first_positive_steps": [
+        1
+      ],
+      "max_tail_zero_steps": 0,
+      "empty_days": 1
+    },
+    {
+      "profile": "full-building_train_1-phoenix_5",
+      "hours": [
+        6,
+        19
+      ],
+      "comfort_steps": 3276,
+      "zero_count_comfort_steps": 22,
+      "zero_count_comfort_loss_contribution": 0.00011020226224058274,
+      "score": 0.014408632463046498,
+      "first_positive_steps": [
+        1,
+        2
+      ],
+      "max_tail_zero_steps": 0,
+      "empty_days": 0
+    },
+    {
+      "profile": "full-building_train_4-denver_2",
+      "hours": [
+        6,
+        19
+      ],
+      "comfort_steps": 3276,
+      "zero_count_comfort_steps": 25,
+      "zero_count_comfort_loss_contribution": 0.00021990587348581257,
+      "score": 0.005288840732615191,
+      "first_positive_steps": [
+        1,
+        2
+      ],
+      "max_tail_zero_steps": 0,
+      "empty_days": 0
+    },
+    {
+      "profile": "full-building_train_2-singapore_1",
+      "hours": [
+        6,
+        19
+      ],
+      "comfort_steps": 3276,
+      "zero_count_comfort_steps": 177,
+      "zero_count_comfort_loss_contribution": 0.00029900901255507084,
+      "score": 0.004896373150971608,
+      "first_positive_steps": [
+        1,
+        2
+      ],
+      "max_tail_zero_steps": 0,
+      "empty_days": 1
+    }
+  ]
+}

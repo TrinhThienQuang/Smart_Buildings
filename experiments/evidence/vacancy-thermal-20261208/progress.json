@@ -1,0 +1,7 @@
+{
+  "stage": "development",
+  "completed": 10,
+  "total": 10,
+  "workers": 6,
+  "running": []
+}

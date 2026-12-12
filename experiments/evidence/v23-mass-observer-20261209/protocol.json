@@ -1,0 +1,32 @@
+{
+  "declared_utc": "2026-12-09T08:32:35.640320+00:00",
+  "purpose": "Conditional response model audit, not deployable forecast or reward. Future commands/weather/water/occupancy are supplied only as prescribed forcing to every model; future room temperatures never feed back. No policy may use these oracle inputs.",
+  "prior_parameters": [
+    0.02,
+    0.3,
+    0.35,
+    0.3,
+    0.1,
+    0.01
+  ],
+  "parameter_order": [
+    "outside_exchange",
+    "fabric_exchange",
+    "hvac_gain",
+    "schedule_gain",
+    "people_gain",
+    "drift"
+  ],
+  "mass_rate": 0.020833333333333332,
+  "forgetting": 0.998,
+  "profiles": "Original five train profiles, not development or hidden buildings",
+  "gate_before_mpc_research": {
+    "three_hour_mean_rmse_reduction": 0.25,
+    "one_hour_mean_rmse_reduction": 0.15,
+    "maximum_pair_rmse_regression_each_horizon": 0.1
+  },
+  "sources": {
+    "smart_buildings/learning/mass_thermal_observer.py": "cadfde5f8f78667991e2dc5a15fd5508e58aaea0412daa9c5aaf1eb9db235373",
+    "scripts/evaluate_mass_horizon.py": "c896f569c2b5323b4f37843b9edc13885bc9054cf92e41830789a6a688242df4"
+  }
+}

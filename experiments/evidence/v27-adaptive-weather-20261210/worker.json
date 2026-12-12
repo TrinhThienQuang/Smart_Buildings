@@ -1,0 +1,15 @@
+{
+  "pid": 84303,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/evaluate_adaptive_weather_planning.py",
+    "--profiles",
+    "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+    "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+    "results/vacancy-thermal-20261208/full-building_train_2-singapore_1",
+    "results/vacancy-thermal-20261208/full-building_train_4-denver_2",
+    "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6",
+    "--output",
+    "experiments/evidence/v27-adaptive-weather-20261210/forecast_report.json"
+  ]
+}

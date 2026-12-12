@@ -1,0 +1,8 @@
+Waiting confirmed preflight 111699
+Launched monthly worker fairbanks_1 117690
+Launched monthly worker phoenix_5 117691
+Launched monthly worker singapore_1 117692
+{'integrity_passes': True, 'passes_screen': False, 'pooled_gain': 0.0007276100175329647, 'cold_gain_vs_v78': 0.0014487878063170756, 'scope': 'Reused monthly train3 mechanism screen. No generalization or Kaggle score claim. Original fulltrain5 still required.', 'script_sha256': '53219610ed654efb6670038c5e0c65e171e518b76de6a5ea3eb01d0cad536c85'}
+['building_train_1', 'fairbanks_1'] 0.0419933525080136 0.0014487878063170756 [-0.00017989932484576112, 4.110911571404835e-05, 7.786252192292787e-05]
+['building_train_1', 'phoenix_5'] 0.01427875502721926 -0.0016682744098293067 [-1.1783185101074241e-05, 3.0075387586731006e-05, 5.48900480141501e-06]
+['building_train_2', 'singapore_1'] 0.0047575395605308456 0.0015302946941797568 [-1.1731004163197458e-05, 3.7012143885531425e-06, 7.381968894739494e-07]

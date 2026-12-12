@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "baseline_score": 0.006557105898818244,
+      "candidate_score": 0.006355568592213482,
+      "relative_reduction": 0.03073571019206578,
+      "comfort_delta": -0.00019685094492665988,
+      "trajectory_sha256": "3a0ee898ee8cef54065d8d006fe254cc4b4d9611bc4c3a7f1375e4013932db98"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "baseline_score": 0.004341530779193245,
+      "candidate_score": 0.0043310195174761385,
+      "relative_reduction": 0.002421095749794433,
+      "comfort_delta": -1.0906072540747647e-05,
+      "trajectory_sha256": "859c91aa68a1ba58e14201f79dd99bbc4e81eee8afdeb9fb39031fb77174c1a3"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "baseline_score": 0.007907383596095012,
+      "candidate_score": 0.00771624523152965,
+      "relative_reduction": 0.024172137628400203,
+      "comfort_delta": -0.0001828119669878308,
+      "trajectory_sha256": "31f1561a9c85605e2ded65d3b65d26412df127460ba08a9f7ea5f5246f52b2a7"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "baseline_score": 0.005691200978507941,
+      "candidate_score": 0.005643624034651448,
+      "relative_reduction": 0.008359737081182095,
+      "comfort_delta": -4.744196253679118e-05,
+      "trajectory_sha256": "a050779acc85183d6ac99222d6a0f2e071959d749332ba9f2d599e8cf5a82bea"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "baseline_score": 0.005687106513046703,
+      "candidate_score": 0.00563451226835166,
+      "relative_reduction": 0.009247979543619889,
+      "comfort_delta": -5.448483856172162e-05,
+      "trajectory_sha256": "e8f4f8bece7f098c1684c979feb3287ca907b724287020663f081bd018d947c8"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "baseline_score": 0.004700259871119501,
+      "candidate_score": 0.004498303309675841,
+      "relative_reduction": 0.042967105432738295,
+      "comfort_delta": -0.00019983423170363794,
+      "trajectory_sha256": "2629443da923a1af087c3471fcd40bfed975ac3bb2adff8fee1360b43f3f2735"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "baseline_score": 0.00328826269367255,
+      "candidate_score": 0.0032439288239831713,
+      "relative_reduction": 0.013482459833482396,
+      "comfort_delta": -4.417067963907407e-05,
+      "trajectory_sha256": "6697086f8705dd5a175e95753cb651882cd5deef83c389c4dd06e18261dd5129"
+    }
+  ],
+  "pending": [
+    "building_train_8-fairbanks_8",
+    "building_train_8-phoenix_4",
+    "building_train_8-singapore_7"
+  ],
+  "all10_required_before_adjudication": true,
+  "passes_component_gate": null,
+  "public_target_verified": false
+}

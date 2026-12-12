@@ -1,0 +1,506 @@
+{
+  "scope": "Actual recorded v22 rewards grouped by participant current occupancy and comfort flags. Early learned preparation remains in outside_comfort_other; this grouping is descriptive, not a bound on achievable savings.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.04489411922375573,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 2944,
+          "score_contribution": 0.033469306770065384,
+          "comfort_contribution": 0.0006905162406433697,
+          "energy_carbon_contribution": 0.032778790549642445
+        },
+        "scheduled_empty": {
+          "steps": 332,
+          "score_contribution": 0.0014261498249804087,
+          "comfort_contribution": 0.0006908074142928753,
+          "energy_carbon_contribution": 0.0007353424125617662
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.008165244862471742,
+          "comfort_contribution": 2.0983335820751055e-05,
+          "energy_carbon_contribution": 0.008144261529324232
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.001833417766238199,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0018334177646095297
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.014408632463046498,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3254,
+          "score_contribution": 0.011576800573729324,
+          "comfort_contribution": 5.024383462973169e-05,
+          "energy_carbon_contribution": 0.011526556733060042
+        },
+        "scheduled_empty": {
+          "steps": 22,
+          "score_contribution": 0.00011020226224058274,
+          "comfort_contribution": 9.959813543698853e-05,
+          "energy_carbon_contribution": 1.0604126833236983e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0015127064879548184,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0015127064953170098
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0012089231391217725,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0012089231371296425
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "score": 0.004823880778188591,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3099,
+          "score_contribution": 0.003977913173299317,
+          "comfort_contribution": 7.888811434200862e-05,
+          "energy_carbon_contribution": 0.0038990250584706875
+        },
+        "scheduled_empty": {
+          "steps": 177,
+          "score_contribution": 0.00011476614787376868,
+          "comfort_contribution": 8.493868301431777e-05,
+          "energy_carbon_contribution": 2.9827467816066593e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.00035337693371494187,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0003533769340713291
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0003778245233005632,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0003778245226028735
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "score": 0.005288840732615191,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3251,
+          "score_contribution": 0.003278057662673409,
+          "comfort_contribution": 3.536754132558902e-06,
+          "energy_carbon_contribution": 0.003274520911569804
+        },
+        "scheduled_empty": {
+          "steps": 25,
+          "score_contribution": 0.00021990587348581257,
+          "comfort_contribution": 0.00019474857338031546,
+          "energy_carbon_contribution": 2.5157300820629406e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0017339757540159755,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0017339757590606397
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 5.6901442439993845e-05,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 5.690144226971623e-05
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "score": 0.004269368091921633,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3100,
+          "score_contribution": 0.0037140374525026546,
+          "comfort_contribution": 8.002763511098484e-05,
+          "energy_carbon_contribution": 0.0036340098185230043
+        },
+        "scheduled_empty": {
+          "steps": 176,
+          "score_contribution": 9.791797441515107e-05,
+          "comfort_contribution": 8.295776296613944e-05,
+          "energy_carbon_contribution": 1.4960213629893607e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.00024235080611308352,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00024235080605640859
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.00021506185889074282,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0002150618590629047
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.006557105898818244,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3078,
+          "score_contribution": 0.003906476110548991,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.003906476112237283
+        },
+        "scheduled_empty": {
+          "steps": 198,
+          "score_contribution": 0.00042292576318787823,
+          "comfort_contribution": 0.00019688688179788489,
+          "energy_carbon_contribution": 0.0002260388838082387
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.002148686258482889,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0021486862569172105
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 7.901776659848649e-05,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 7.901776661532899e-05
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.004341530779193245,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3078,
+          "score_contribution": 0.004057500455897517,
+          "comfort_contribution": 2.5693302615399617e-05,
+          "energy_carbon_contribution": 0.004031807154849587
+        },
+        "scheduled_empty": {
+          "steps": 198,
+          "score_contribution": 4.4247978747888636e-05,
+          "comfort_contribution": 2.7768170346260175e-05,
+          "energy_carbon_contribution": 1.6479808648034153e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.00012219287934419333,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.000122192878781654
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.00011758946520364622,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00011758946485618558
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007907383596095012,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3078,
+          "score_contribution": 0.005059315235094228,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.005059315232825207
+        },
+        "scheduled_empty": {
+          "steps": 198,
+          "score_contribution": 0.0004219248855583323,
+          "comfort_contribution": 0.00018288119152809183,
+          "energy_carbon_contribution": 0.00023904369493080868
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0023481602508885163,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.002348160253044356
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 7.79832245539351e-05,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 7.798322447915444e-05
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.005691200978507941,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3232,
+          "score_contribution": 0.005266309100737224,
+          "comfort_contribution": 4.3177991460778586e-05,
+          "energy_carbon_contribution": 0.005223131113426732
+        },
+        "scheduled_empty": {
+          "steps": 44,
+          "score_contribution": 9.52446678689335e-05,
+          "comfort_contribution": 7.980586825093876e-05,
+          "energy_carbon_contribution": 1.5438799536140223e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.00014225336098779397,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0001422533608117899
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0001873938489139888,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00018739384887339839
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.005687106513046703,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3078,
+          "score_contribution": 0.004804243363657776,
+          "comfort_contribution": 3.917812765141409e-05,
+          "energy_carbon_contribution": 0.004765065236780276
+        },
+        "scheduled_empty": {
+          "steps": 198,
+          "score_contribution": 0.00016779563595740137,
+          "comfort_contribution": 0.00011461777142459241,
+          "energy_carbon_contribution": 5.317786497896661e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.00035723827480709316,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0003572382742088478
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0003578292386244318,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00035782923755720583
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004700259871119501,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3092,
+          "score_contribution": 0.002362787372765996,
+          "comfort_contribution": 8.414185301527748e-06,
+          "energy_carbon_contribution": 0.0023543731865410577
+        },
+        "scheduled_empty": {
+          "steps": 184,
+          "score_contribution": 0.00035407187076122714,
+          "comfort_contribution": 0.00019999524408679763,
+          "energy_carbon_contribution": 0.00015407663013084622
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0018776079614528701,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0018776079620915378
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.00010579266613940828,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00010579266607439625
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.00328826269367255,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3092,
+          "score_contribution": 0.003036159998023154,
+          "comfort_contribution": 3.0230383454118562e-05,
+          "energy_carbon_contribution": 0.0030059296173836902
+        },
+        "scheduled_empty": {
+          "steps": 184,
+          "score_contribution": 8.785354794882652e-05,
+          "comfort_contribution": 7.98062761209116e-05,
+          "energy_carbon_contribution": 8.047270492305096e-06
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 5.511264282042113e-05,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 5.5112642515908835e-05
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0001091365048801486,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00010913650482995798
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.022816785620276885,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3092,
+          "score_contribution": 0.013788522709014445,
+          "comfort_contribution": 3.238347816130095e-05,
+          "energy_carbon_contribution": 0.01375613923434651
+        },
+        "scheduled_empty": {
+          "steps": 184,
+          "score_contribution": 0.0010895289699773356,
+          "comfort_contribution": 0.0006759781289535264,
+          "energy_carbon_contribution": 0.0004135508310058935
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.006384887520430816,
+          "comfort_contribution": 6.300325815876325e-06,
+          "energy_carbon_contribution": 0.006378587208584779
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0015538464208542859,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0015538464200980581
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009548394374107419,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3092,
+          "score_contribution": 0.0073329647407970495,
+          "comfort_contribution": 1.2653596082511993e-05,
+          "energy_carbon_contribution": 0.007320311147767051
+        },
+        "scheduled_empty": {
+          "steps": 184,
+          "score_contribution": 0.0001477051944806152,
+          "comfort_contribution": 8.25245897158311e-05,
+          "energy_carbon_contribution": 6.518060391331178e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0011032853529926528,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0011032853482605856
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0009644390858371013,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0009644390846178207
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005467615069000502,
+      "phases": {
+        "scheduled_occupied": {
+          "steps": 3092,
+          "score_contribution": 0.0044625833854230156,
+          "comfort_contribution": 4.8938621588755875e-05,
+          "energy_carbon_contribution": 0.004413644762923165
+        },
+        "scheduled_empty": {
+          "steps": 184,
+          "score_contribution": 0.0001573986772135177,
+          "comfort_contribution": 0.00013524152361141104,
+          "energy_carbon_contribution": 2.215715271707571e-05
+        },
+        "outside_comfort_soon": {
+          "steps": 264,
+          "score_contribution": 0.0004200887921426868,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.0004200887933283984
+        },
+        "outside_comfort_other": {
+          "steps": 5100,
+          "score_contribution": 0.0004275442142212821,
+          "comfort_contribution": 0.0,
+          "energy_carbon_contribution": 0.00042754421418519706
+        }
+      }
+    }
+  ],
+  "aggregate_loss_fraction": {
+    "scheduled_occupied": 0.7354707740185573,
+    "scheduled_empty": 0.0331192675268962,
+    "outside_comfort_soon": 0.1801528523029194,
+    "outside_comfort_other": 0.051257106151627034
+  }
+}

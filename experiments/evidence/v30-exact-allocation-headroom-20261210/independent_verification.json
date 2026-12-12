@@ -1,0 +1,586 @@
+{
+  "all60_branches_raw_sources_actions_exogenous_reward_verified": true,
+  "all20_baseline_rows_exact_to_reference": true,
+  "all_oracle_choices_reconstructed": true,
+  "sampled_actual_oracle_reduction": 0.021798561253420834,
+  "phases": {
+    "off_hours": {
+      "samples": 8,
+      "baseline_loss_sum": 1.7392194322601426,
+      "best_loss_sum": 1.6591402921185363
+    },
+    "comfort": {
+      "samples": 12,
+      "baseline_loss_sum": 3.390917792916298,
+      "best_loss_sum": 3.3591673225164413
+    }
+  },
+  "local_reduced_model_prediction_rmse_k": 0.5439326905284076,
+  "local_reduced_model_absolute_error_p95_k": 1.1153599769312355,
+  "passes_research_headroom_gate": false,
+  "rows": [
+    {
+      "step": 2280,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.02381579950451851,
+      "best_allowed_loss": 0.020092688500881195,
+      "local_reduction": 0.15632945696116307,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.028403498232364655,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0015378072008616073
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.023359671235084534,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00016918779635943793
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.020092688500881195,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.0013173722763895057
+        }
+      ]
+    },
+    {
+      "step": 2286,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.0236581489443779,
+      "best_allowed_loss": 0.019966932013630867,
+      "local_reduction": 0.1560230658546179,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.028208717703819275,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0015308121281805143
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.023202501237392426,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00016965641560773292
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.019966932013630867,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.001310177822517744
+        }
+      ]
+    },
+    {
+      "step": 2292,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.5330111384391785,
+      "best_allowed_loss": 0.5330111384391785,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.5330129265785217,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -2.904912548729044e-06
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.5330129265785217,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -2.904912548729044e-06
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.5330129265785217,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -2.904912548729044e-06
+        }
+      ]
+    },
+    {
+      "step": 2298,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.46590566635131836,
+      "best_allowed_loss": 0.4497409760951996,
+      "local_reduction": 0.03469519995906145,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.4689315855503082,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.00023790933624923127
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.46550431847572327,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00010817319270017833
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.4497409760951996,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.0019413276278896774
+        }
+      ]
+    },
+    {
+      "step": 2304,
+      "comfortable": true,
+      "occupants_positive": false,
+      "baseline_loss": 0.44190874695777893,
+      "best_allowed_loss": 0.4310927987098694,
+      "local_reduction": 0.024475524239720325,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.4526495933532715,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0010754047211776196
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.4310927987098694,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.001359524809515733
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.5045323967933655,
+          "comfort_loss": 0.10151733756065369,
+          "mass_delta_k": -0.005035175017724214
+        }
+      ]
+    },
+    {
+      "step": 2310,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.48641282320022583,
+      "best_allowed_loss": 0.48641282320022583,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.5113106966018677,
+          "comfort_loss": 0.07865535020828247,
+          "mass_delta_k": 0.002981751144034206
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.47665807604789734,
+          "comfort_loss": 0.07932072579860687,
+          "mass_delta_k": -0.0013972097189594024
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.5007480978965759,
+          "comfort_loss": 0.1364256888628006,
+          "mass_delta_k": -0.005934622433755976
+        }
+      ]
+    },
+    {
+      "step": 2316,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.4350075423717499,
+      "best_allowed_loss": 0.4350075423717499,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.464850515127182,
+          "comfort_loss": 0.05766225457191467,
+          "mass_delta_k": 0.003700062657799208
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.42552489042282104,
+          "comfort_loss": 0.05832656174898147,
+          "mass_delta_k": -0.0014226178033140968
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.44297221302986145,
+          "comfort_loss": 0.11641655266284942,
+          "mass_delta_k": -0.007263769987048363
+        }
+      ]
+    },
+    {
+      "step": 2322,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.3798210918903351,
+      "best_allowed_loss": 0.3798210918903351,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.41593924164772034,
+          "comfort_loss": 0.03292999193072319,
+          "mass_delta_k": 0.004673691171376504
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.36776304244995117,
+          "comfort_loss": 0.033344218879938124,
+          "mass_delta_k": -0.0018192629799500537
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.3792935311794281,
+          "comfort_loss": 0.09014831185340881,
+          "mass_delta_k": -0.008483887546788083
+        }
+      ]
+    },
+    {
+      "step": 2328,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.342974990606308,
+      "best_allowed_loss": 0.342974990606308,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.38655030727386475,
+          "comfort_loss": 0.030214519053697583,
+          "mass_delta_k": 0.005914408596026988
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.33115866780281067,
+          "comfort_loss": 0.03049674555659294,
+          "mass_delta_k": -0.0018017739501487995
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.33601114153862,
+          "comfort_loss": 0.0796210080385208,
+          "mass_delta_k": -0.008301769079309906
+        }
+      ]
+    },
+    {
+      "step": 2334,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.31341540813446045,
+      "best_allowed_loss": 0.31341540813446045,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.3587169051170349,
+          "comfort_loss": 0.029399773478507994,
+          "mass_delta_k": 0.006148721947511149
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.30228856205940247,
+          "comfort_loss": 0.029601332545280454,
+          "mass_delta_k": -0.0016631759770575627
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.30442726612091064,
+          "comfort_loss": 0.07388003915548325,
+          "mass_delta_k": -0.007935741555684217
+        }
+      ]
+    },
+    {
+      "step": 2568,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.00019181089010089636,
+      "best_allowed_loss": 0.00019181089010089636,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.00019181089010089636,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.00019181089010089636,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.00019181089010089636,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        }
+      ]
+    },
+    {
+      "step": 2574,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.00019029356190003455,
+      "best_allowed_loss": 0.00019029356190003455,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.00019029356190003455,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.00019029356190003455,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.00019029356190003455,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0
+        }
+      ]
+    },
+    {
+      "step": 2580,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.4471031427383423,
+      "best_allowed_loss": 0.4339238703250885,
+      "local_reduction": 0.029477029243265007,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.45790737867355347,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.0012233806971266858
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.4467940628528595,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -9.650718322973262e-05
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.4339238703250885,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.001646288373592597
+        }
+      ]
+    },
+    {
+      "step": 2586,
+      "comfortable": false,
+      "occupants_positive": false,
+      "baseline_loss": 0.2453434318304062,
+      "best_allowed_loss": 0.20202258229255676,
+      "local_reduction": 0.1765722816162244,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.28410863876342773,
+          "comfort_loss": -0.0,
+          "mass_delta_k": 0.004836256369287639
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.23733775317668915,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.0011114246390206972
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.20202258229255676,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00585689300140757
+        }
+      ]
+    },
+    {
+      "step": 2592,
+      "comfortable": true,
+      "occupants_positive": false,
+      "baseline_loss": 0.22737479209899902,
+      "best_allowed_loss": 0.22737479209899902,
+      "local_reduction": 0.0,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.2588397264480591,
+          "comfort_loss": 0.08664184212684631,
+          "mass_delta_k": -0.010301019913754317
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.19763560593128204,
+          "comfort_loss": 0.005971069447696209,
+          "mass_delta_k": -0.00475412605527481
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.20846542716026306,
+          "comfort_loss": 0.04878936856985092,
+          "mass_delta_k": -0.00922803141526174
+        }
+      ]
+    },
+    {
+      "step": 2598,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.1789296269416809,
+      "best_allowed_loss": 0.1730014830827713,
+      "local_reduction": 0.03313114748091317,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.19369292259216309,
+          "comfort_loss": 0.035320763289928434,
+          "mass_delta_k": -0.005453206502579633
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.1730014830827713,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.0008067236294664326
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.1700480729341507,
+          "comfort_loss": 0.02748948410153389,
+          "mass_delta_k": -0.005034101306023331
+        }
+      ]
+    },
+    {
+      "step": 2604,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.1641351282596588,
+      "best_allowed_loss": 0.15910060703754425,
+      "local_reduction": 0.030673027008271125,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.2154833972454071,
+          "comfort_loss": 0.0693476065993309,
+          "mass_delta_k": -0.004893629129469446
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.15910060703754425,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.000694592363117863
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.15693414211273193,
+          "comfort_loss": 0.02563154250383377,
+          "mass_delta_k": -0.004615320701930159
+        }
+      ]
+    },
+    {
+      "step": 2610,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.15122583508491516,
+      "best_allowed_loss": 0.1470901221036911,
+      "local_reduction": 0.027347926225051444,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.18956540524959564,
+          "comfort_loss": 0.054654349386692044,
+          "mass_delta_k": -0.004476018904483681
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.1470901221036911,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.0006282500889938092
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.14470958709716797,
+          "comfort_loss": 0.02319122403860092,
+          "mass_delta_k": -0.004279499384040264
+        }
+      ]
+    },
+    {
+      "step": 2616,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.13948644697666168,
+      "best_allowed_loss": 0.1362731158733368,
+      "local_reduction": 0.023036869695752804,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.18166619539260864,
+          "comfort_loss": 0.05658604502677917,
+          "mass_delta_k": -0.004007147077686568
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.1362731158733368,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00048167616540695235
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.13448120653629303,
+          "comfort_loss": 0.021791093051433563,
+          "mass_delta_k": -0.00391675971212635
+        }
+      ]
+    },
+    {
+      "step": 2622,
+      "comfortable": true,
+      "occupants_positive": true,
+      "baseline_loss": 0.13022536039352417,
+      "best_allowed_loss": 0.12760254740715027,
+      "local_reduction": 0.02014056999687386,
+      "variants": [
+        {
+          "gain_scale": 0.8,
+          "actual_loss": 0.1739475280046463,
+          "comfort_loss": 0.0568931981921196,
+          "mass_delta_k": -0.0036612956531598684
+        },
+        {
+          "gain_scale": 1.0,
+          "actual_loss": 0.12760254740715027,
+          "comfort_loss": -0.0,
+          "mass_delta_k": -0.00038875773600466346
+        },
+        {
+          "gain_scale": 1.2,
+          "actual_loss": 0.12678289413452148,
+          "comfort_loss": 0.021150346845388412,
+          "mass_delta_k": -0.003641595887643234
+        }
+      ]
+    }
+  ],
+  "scope": "20matched single-step origins; privileged inputs, unequal terminal storage, no full-month/deployable/global-bound claim.",
+  "public_target_verified": false,
+  "submission_exported": false
+}

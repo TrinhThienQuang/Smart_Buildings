@@ -1,0 +1,11 @@
+{
+  "source": "Own previously captured tool output in this thread; no external source",
+  "intact_candidates_found": 3,
+  "restored_bytes": 10409,
+  "sha256": "9963462b4e2cb614e43f82a9f60de750d53f211046749abb97005af6d7781f00",
+  "reapplied_changes": [
+    "worker limit option",
+    "both new runner identities",
+    "development25% export gate"
+  ]
+}

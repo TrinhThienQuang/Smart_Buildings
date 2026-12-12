@@ -1,0 +1,16 @@
+{
+  "observed_on": "2026-12-08",
+  "source": "Chrome read-only competition Overview/Evaluation",
+  "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+  "scenario_steps": 8640,
+  "step_minutes": 5,
+  "metric": "Mean across scenarios of absolute mean per-step non-positive reward",
+  "final_evaluation": "6 unseen buildings x5 unseen weather stations;30 equally weighted scenarios",
+  "determinism": "Competition states same policy/scenario returns bit for bit; each pair run once",
+  "code_limits": {
+    "cpu_notebook_hours_max": 9,
+    "gpu_notebook_hours_max": 9,
+    "internet_enabled": false
+  },
+  "local_validation_scope": "Same8640-step metric on released scenarios; not a hidden-score guarantee"
+}

@@ -1,0 +1,19 @@
+{
+  "declared_utc": "2026-12-11T08:49:35.383670+00:00",
+  "confirmed_missing_pids": [
+    172514,
+    178944,
+    178945,
+    178946
+  ],
+  "authoritative_checks": "ps -p and pgrep show no old worker; old tool handle33102 is unknown. Singapore has no final raw or receipt, logends6336/8640. Both other cases have complete validated receipts/raw.",
+  "action": "Rerun only missing Singapore index2fromreset with byte-identical frozen policy/protocol/runner and seed42; preserve interrupted logs. Reuse complete cold/hot cases only after raw SHA and reward verification. No partial Singapore score accepted.",
+  "sources": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/policy.py": "7f0f30c652e5988f2a88a3f06fdc1e27690937e86d7215b0ca9a7feeb0367743",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/opening_load_policy.py": "46414d8ecc1f04dcb1da0106ded74ce518a2899490f92ef25faafad8940ce38b",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/run.py": "9c31977917ef621a1a29e5b5aa73c572a5f9a45f14877ecad554dbd684fcba43",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/protocol.json": "f840487648d907d3969d6fc57e20b5bde0a1dff674d98b79d195bd32456a3041",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/manifest.json": "28c5e8d1100338f4f29c31538f9babf3f27cde826c143339bb14329e9d36b8f7",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v95-preparation-load-calibration-20261211/recovery-20261211T0848Z/recover.py": "9fe663b77485f8b4927e4cac9979a1a8f0d752bb039e6826c964cbefbd524e05"
+  }
+}

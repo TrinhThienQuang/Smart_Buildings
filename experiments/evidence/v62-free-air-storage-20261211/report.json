@@ -1,0 +1,302 @@
+{
+  "groups": {
+    "train": [
+      {
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "score": 0.04489411922375573,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": [
+          0.004310223463107832,
+          0.04050545670452266
+        ]
+      },
+      {
+        "pair": [
+          "building_train_1",
+          "phoenix_5"
+        ],
+        "score": 0.014408632463046498,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": [
+          0.0037121725326869637,
+          0.05817864337586798
+        ]
+      },
+      {
+        "pair": [
+          "building_train_2",
+          "singapore_1"
+        ],
+        "score": 0.004823880778188591,
+        "gross_credit": 0.00015457139716034115,
+        "gross_fraction": 0.03204295550985488,
+        "eligible_ahu_calls": 1062,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 234.96894228999278,
+        "matched_compressor_kwh": 463.4158670288694,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_4",
+          "denver_2"
+        ],
+        "score": 0.005288840732615191,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_5",
+          "atlanta_6"
+        ],
+        "score": 0.004269368091921633,
+        "gross_credit": 0.0001473795395696104,
+        "gross_fraction": 0.034520223226588834,
+        "eligible_ahu_calls": 1240,
+        "occupied_ahu_calls": 8,
+        "added_fan_kwh": 286.90056875364684,
+        "matched_compressor_kwh": 375.47695878791586,
+        "audit_errors_w": null
+      }
+    ],
+    "development": [
+      {
+        "pair": [
+          "building_train_7",
+          "atlanta_8"
+        ],
+        "score": 0.006557105898818244,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_7",
+          "denver_5"
+        ],
+        "score": 0.004341530779193245,
+        "gross_credit": 2.41283914776354e-05,
+        "gross_fraction": 0.0055575769710698684,
+        "eligible_ahu_calls": 331,
+        "occupied_ahu_calls": 4,
+        "added_fan_kwh": 69.34523544564793,
+        "matched_compressor_kwh": 30.806323315146535,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_7",
+          "fairbanks_7"
+        ],
+        "score": 0.007907383596095012,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_7",
+          "phoenix_3"
+        ],
+        "score": 0.005691200978507941,
+        "gross_credit": 4.073712241068111e-05,
+        "gross_fraction": 0.007157913165344082,
+        "eligible_ahu_calls": 376,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 78.65872876181793,
+        "matched_compressor_kwh": 49.987050368284926,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_7",
+          "singapore_6"
+        ],
+        "score": 0.005687106513046703,
+        "gross_credit": 5.628662708006931e-07,
+        "gross_fraction": 9.897234551690395e-05,
+        "eligible_ahu_calls": 59,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 12.086927945532473,
+        "matched_compressor_kwh": 0.7346515444270566,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_8",
+          "atlanta_1"
+        ],
+        "score": 0.004700259871119501,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_8",
+          "denver_6"
+        ],
+        "score": 0.00328826269367255,
+        "gross_credit": 2.222414571474709e-05,
+        "gross_fraction": 0.0067586284263456125,
+        "eligible_ahu_calls": 482,
+        "occupied_ahu_calls": 9,
+        "added_fan_kwh": 112.90502460749326,
+        "matched_compressor_kwh": 20.532637965392247,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_8",
+          "fairbanks_8"
+        ],
+        "score": 0.022816785620276885,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_8",
+          "phoenix_4"
+        ],
+        "score": 0.009548394374107419,
+        "gross_credit": 8.231981875673023e-05,
+        "gross_fraction": 0.008621325799022148,
+        "eligible_ahu_calls": 106,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 24.829735702062827,
+        "matched_compressor_kwh": 80.21471034646646,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_8",
+          "singapore_7"
+        ],
+        "score": 0.005467615069000502,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 530,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 124.14867851031417,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      }
+    ],
+    "additional": [
+      {
+        "pair": [
+          "building_train_2",
+          "atlanta_3"
+        ],
+        "score": 0.003079644651558266,
+        "gross_credit": 1.724211402272397e-05,
+        "gross_fraction": 0.00559873491053575,
+        "eligible_ahu_calls": 1719,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 383.1720128686544,
+        "matched_compressor_kwh": 48.373938173275405,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_1",
+          "denver_7"
+        ],
+        "score": 0.0018556857609475493,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_2",
+          "fairbanks_2"
+        ],
+        "score": 0.011539236473930082,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_4",
+          "phoenix_8"
+        ],
+        "score": 0.001546057084351981,
+        "gross_credit": 2.727060483644474e-10,
+        "gross_fraction": 1.7638808497084067e-07,
+        "eligible_ahu_calls": 9,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 1.8505180381726072,
+        "matched_compressor_kwh": 0.000447659065943551,
+        "audit_errors_w": null
+      },
+      {
+        "pair": [
+          "building_train_5",
+          "singapore_4"
+        ],
+        "score": 0.005579184238573836,
+        "gross_credit": 0.0,
+        "gross_fraction": 0.0,
+        "eligible_ahu_calls": 0,
+        "occupied_ahu_calls": 0,
+        "added_fan_kwh": 0.0,
+        "matched_compressor_kwh": 0.0,
+        "audit_errors_w": null
+      }
+    ]
+  },
+  "gross_fractions": {
+    "train": 0.00409787049066856,
+    "development": 0.0022363121022109587,
+    "additional": 0.0007306155446607621
+  },
+  "screen_passes": false
+}

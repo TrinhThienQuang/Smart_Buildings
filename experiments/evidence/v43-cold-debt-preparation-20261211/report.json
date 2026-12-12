@@ -1,0 +1,37 @@
+{
+  "scope": "Private cold-debt preparation prescreen with all old qualification gates.\n\nCandidate current participant sensors drive feedback. Future baseline tape,\nper-room occupancy labels and private geometry stay inside the test environment.\nThis is not an official new simulator rollout or a Public score.\n",
+  "candidate_shadow_loss": 0.047076272238873194,
+  "actual_joint_reference_loss": 0.046639045101875984,
+  "actual_v22_reference_loss": 0.04939168370582239,
+  "relative_reduction_vs_joint": -0.009374701734183422,
+  "relative_reduction_vs_v22": 0.04687856928991985,
+  "absolute_comfort_increase_vs_joint": -0.0005746264776623433,
+  "cold_debt_zone_calls": 12006,
+  "cold_debt_days": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14
+  ],
+  "gate_components_passed": {
+    "gain_vs_joint": false,
+    "gain_vs_v22": false,
+    "comfort_vs_joint": true,
+    "coverage_zone_calls": true,
+    "weekend_recovery_days": true
+  },
+  "passes_shadow_prescreen": false,
+  "trajectory_sha256": "06605bfb173219482347b3ab12d8657214902e0fb434705afcdaaf61e48e84c0",
+  "final24h_new_early_ramps_disabled": true,
+  "terminal_room_delta_vs_aligned_min_k": -1.823566978883254,
+  "terminal_mass_delta_vs_aligned_min_k": -2.6330611607120034,
+  "old_joint_failed5percent_panel_and_final10percent_gates_unchanged": true,
+  "new_actual_official_reward_or_public_score": false,
+  "elapsed_s": 155.12235196900008
+}

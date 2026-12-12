@@ -1,0 +1,426 @@
+{
+  "comparison": {
+    "pairs": 10,
+    "baseline_mean": 0.00962810762440434,
+    "candidate_mean": 0.0076005645393838,
+    "relative_reduction": 0.21058583515220897,
+    "wins": 10,
+    "worst_relative_regression": -0.0894946684927207,
+    "worst_leave_one_out_delta": -0.0015273876897111394,
+    "gate_stage": "development",
+    "required_mean_reduction": 0.25,
+    "passes_gate": false
+  },
+  "rows": [
+    {
+      "baseline": {
+        "building": "building_train_7",
+        "weather": "atlanta_8",
+        "score": 0.008896052233248393,
+        "comfort_loss": 0.0005015349630513002,
+        "energy_loss": 0.0026343082055290392,
+        "carbon_loss": 0.00576020906058619,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_7__atlanta_8__load_v2",
+        "trajectory_sha256": "8ea634a7514d691bf745d668a1dd4e42e15e03f74846184c316a3f5f6d4a57ed",
+        "metadata_sha256": "45ddfe20d85a2c0ca78fb03c699a672a04a31fde5836e22785cfbb3431630d41",
+        "action_proof_sha256": "2613ee712f5a8c8bbe7d3126db1ebc0605ead1e962ef6dd4d244bfd7e884da28"
+      },
+      "candidate": {
+        "building": "building_train_7",
+        "weather": "atlanta_8",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.006557105898818244,
+        "comfort_loss": 0.00019688688179788489,
+        "energy_loss": 0.0018826933020399236,
+        "carbon_loss": 0.004477525717538137,
+        "elapsed_s": 1120.4241808670013,
+        "trajectory_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+        "metadata_sha256": "a3fc9b7ca7cb4b0503ac18741e00309e6f52f7d1d1a4be36f3b9141b4f30a430"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_7",
+        "weather": "denver_5",
+        "score": 0.004817901910406821,
+        "comfort_loss": 0.00016257098153144196,
+        "energy_loss": 0.00375439969987004,
+        "carbon_loss": 0.0009009312310545453,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_7__denver_5__load_v2",
+        "trajectory_sha256": "31971e9f8c4c8e176325bd52671cec10b630290fb7f3703561d0afd6497fc414",
+        "metadata_sha256": "9e911de3bc624e34effab115fb5da5d20e8991ca42a627402aa62d409c88df9a",
+        "action_proof_sha256": "f3efb1e3bfc61c8e216653fcf925f15259588a39fe9c1dbe5deae06f8a41643c"
+      },
+      "candidate": {
+        "building": "building_train_7",
+        "weather": "denver_5",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.004341530779193245,
+        "comfort_loss": 5.3461472961659795e-05,
+        "energy_loss": 0.003402028296134934,
+        "carbon_loss": 0.0008860410110005265,
+        "elapsed_s": 1114.8853177289966,
+        "trajectory_sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd",
+        "metadata_sha256": "ea58aad058802ef527c85fec605f64afa4c330abbab5def1217abb6837cf5f3d"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_7",
+        "weather": "fairbanks_7",
+        "score": 0.010632407942918892,
+        "comfort_loss": 0.0005221599626262711,
+        "energy_loss": 0.0029277888736743522,
+        "carbon_loss": 0.0071824591174079085,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_7__fairbanks_7__load_v2",
+        "trajectory_sha256": "90606f156f5e59ba8409b04d18c714cccf1cec8fe25e12eb22f890b9a582ee53",
+        "metadata_sha256": "73aed7b48a9448aff968ae125b14994b30e18b669179136b119d99914316bf55",
+        "action_proof_sha256": "b1980324a67de8d2db655167a197b63f30f566ede98366d843627315cbbc83c1"
+      },
+      "candidate": {
+        "building": "building_train_7",
+        "weather": "fairbanks_7",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.007907383596095012,
+        "comfort_loss": 0.00018288119152809183,
+        "energy_loss": 0.002064953744289192,
+        "carbon_loss": 0.005659548660990334,
+        "elapsed_s": 1121.9417324820024,
+        "trajectory_sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90",
+        "metadata_sha256": "2c827b58907325696a8fa44b20b77485ee8326fe4b985a2a228f738347f2cb81"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_7",
+        "weather": "phoenix_3",
+        "score": 0.00660468842816497,
+        "comfort_loss": 0.00016968132423547406,
+        "energy_loss": 0.005217141856411908,
+        "carbon_loss": 0.0012178652520439452,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_7__phoenix_3__load_v2",
+        "trajectory_sha256": "2a93a2d1f4d024cfc65766de352a38225f4015c56bc3479e9125af58e8844da9",
+        "metadata_sha256": "e0d53e722d4400cc09a471372f43e0a0dc3bb7e473f9099d079ba2f8e5b831e7",
+        "action_proof_sha256": "ba542a3022c0bb94a8f01a831e798a85ca41e304f39c6ed7765c21861c7c92e7"
+      },
+      "candidate": {
+        "building": "building_train_7",
+        "weather": "phoenix_3",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.005691200978507941,
+        "comfort_loss": 0.00012298385971171733,
+        "energy_loss": 0.0044691020138213425,
+        "carbon_loss": 0.0010991151088267173,
+        "elapsed_s": 996.7706234940015,
+        "trajectory_sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306",
+        "metadata_sha256": "9427cf020f90dc67022dea5cf5cd965bb942b75aae9e562b01d36484d58afb91"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_7",
+        "weather": "singapore_6",
+        "score": 0.007113457803905021,
+        "comfort_loss": 0.0002882082977642616,
+        "energy_loss": 0.005530543519523753,
+        "carbon_loss": 0.001294705987643536,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_7__singapore_6__load_v2",
+        "trajectory_sha256": "044ea72132eb09c8db6c7180919f236664cb8c250e91414ee618b3373ae7a4e6",
+        "metadata_sha256": "62082e229606edd8d695e167c416514c83b6aada7f1e8ec0ee383f2ec80b0d33",
+        "action_proof_sha256": "c52b57f7fe7daec19ba1417138736809c13c57258f2a12b4bba092a5a93d34f5"
+      },
+      "candidate": {
+        "building": "building_train_7",
+        "weather": "singapore_6",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.005687106513046703,
+        "comfort_loss": 0.00015379589907600652,
+        "energy_loss": 0.004487992534521414,
+        "carbon_loss": 0.0010453180790038813,
+        "elapsed_s": 994.3483102829996,
+        "trajectory_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+        "metadata_sha256": "86cc0599b74ceaf9384fdf80ea996ef523183511c6fc73ad87eeacbd7e3c1fba"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_8",
+        "weather": "atlanta_1",
+        "score": 0.006079019411687046,
+        "comfort_loss": 0.0005082968633784427,
+        "energy_loss": 0.001834193755068672,
+        "carbon_loss": 0.003736528796610367,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_8__atlanta_1__load_v2",
+        "trajectory_sha256": "a1fe5b5b9b868658368c42f2afd2b8d63de03a7dec6bff093827ba2864aa91ec",
+        "metadata_sha256": "349a0f5f1a341b0809efeb2c91327c99bc81318424b19126378d909f4be59b75",
+        "action_proof_sha256": "89adc3acf863e518a829712964440509dc13ba62cd7e6e4599246be3430fdf45"
+      },
+      "candidate": {
+        "building": "building_train_8",
+        "weather": "atlanta_1",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.004700259871119501,
+        "comfort_loss": 0.00020840942938832538,
+        "energy_loss": 0.0014088997803321911,
+        "carbon_loss": 0.003082950664505646,
+        "elapsed_s": 1024.2377785450008,
+        "trajectory_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407",
+        "metadata_sha256": "8457d1599c953e0fa5d968c668d9ba19225cb22f894b6e2a4232dc677195b59b"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_8",
+        "weather": "denver_6",
+        "score": 0.003611470004496356,
+        "comfort_loss": 0.00012774225545904806,
+        "energy_loss": 0.0027942437416697465,
+        "carbon_loss": 0.0006894840104009576,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_8__denver_6__load_v2",
+        "trajectory_sha256": "d14bafa51831174093d385c5b26073f7625a3d53339f2e1ddc1efec6059c2a05",
+        "metadata_sha256": "d47c11464c95001ecc7688b4b300cad90b716ee7689a8712192f58e3729785a5",
+        "action_proof_sha256": "fc773679fbb2b5cdd5a6c755c8ac663c14369d4eaaf6e178328a277cbd52cd7f"
+      },
+      "candidate": {
+        "building": "building_train_8",
+        "weather": "denver_6",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.00328826269367255,
+        "comfort_loss": 0.00011003665957503016,
+        "energy_loss": 0.0024824115148545326,
+        "carbon_loss": 0.0006958145203673296,
+        "elapsed_s": 966.595227662001,
+        "trajectory_sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966",
+        "metadata_sha256": "f387b10f7a45efd7553c9bc164228a26ed2eeace69f0faa35e817addbff9b654"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_8",
+        "weather": "fairbanks_8",
+        "score": 0.02934572726308202,
+        "comfort_loss": 0.0010737716091964306,
+        "energy_loss": 0.008081883426440343,
+        "carbon_loss": 0.020190072225556195,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_8__fairbanks_8__load_v2",
+        "trajectory_sha256": "d5baccbc398166545d3c890b434085721f3bd33eac9b1b279a528c60b26d6cf3",
+        "metadata_sha256": "8902adaa887708531ed120bb332a73ed1f323c764ade04e19674a11e31064fee",
+        "action_proof_sha256": "4edbea7f916c1951f30e354712a2433c27d1bba9f9eb60a341b9cdfa6664db04"
+      },
+      "candidate": {
+        "building": "building_train_8",
+        "weather": "fairbanks_8",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.022816785620276885,
+        "comfort_loss": 0.0007146619329307036,
+        "energy_loss": 0.006062312260661472,
+        "carbon_loss": 0.01603981143337377,
+        "elapsed_s": 961.8034932480004,
+        "trajectory_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+        "metadata_sha256": "c85f7095f5ad903caa16e81ab153e7eefa1a1728243c9b340503b2221a2dc652"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_8",
+        "weather": "phoenix_4",
+        "score": 0.012392809641116602,
+        "comfort_loss": 0.00032536806353972576,
+        "energy_loss": 0.009804301600794403,
+        "carbon_loss": 0.0022631399893422595,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_8__phoenix_4__load_v2",
+        "trajectory_sha256": "a45b95a339c679f548c464d7824c13955ca9cb4c80e49ce494dc7602e9c01129",
+        "metadata_sha256": "3f77dfef82020737383987dcfab06775ec224e08a3da12a10c63f1fe04f8941c",
+        "action_proof_sha256": "b23fc3f641e30b25e32a53459b5a9823c153dccbca9695fe56d6db37acd395f7"
+      },
+      "candidate": {
+        "building": "building_train_8",
+        "weather": "phoenix_4",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.009548394374107419,
+        "comfort_loss": 9.517818579834309e-05,
+        "energy_loss": 0.007691961863626636,
+        "carbon_loss": 0.0017612543209321319,
+        "elapsed_s": 962.2359338269998,
+        "trajectory_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+        "metadata_sha256": "38d8e6b120f474406ca34a282d6f70050836334a78dd28cdababfa88669a25da"
+      }
+    },
+    {
+      "baseline": {
+        "building": "building_train_8",
+        "weather": "singapore_7",
+        "score": 0.006787541605017269,
+        "comfort_loss": 0.00041540998469524005,
+        "energy_loss": 0.005145666072399317,
+        "carbon_loss": 0.0012264655448362412,
+        "steps": 8640,
+        "origin": "artifacts/thermal-paired-v1/episodes/building_train_8__singapore_7__load_v2",
+        "trajectory_sha256": "4977417200597efab3ceff13119bd05240d38c6e283bf62c1d3d29265d0db7e2",
+        "metadata_sha256": "fc6276bb0d73c68284c43f1313c6c5c25d25a73f409349c5eebbc69cd9f3b95c",
+        "action_proof_sha256": "62eeb19932b2a0a2ebdcd9add87d89ecb49efae4149dc1b017ee6812eedc8f86"
+      },
+      "candidate": {
+        "building": "building_train_8",
+        "weather": "singapore_7",
+        "seed": 42,
+        "steps": 8640,
+        "baseline": false,
+        "options": {
+          "setback_k": 15,
+          "pump_reset": true,
+          "full_precondition": true,
+          "water_temperature": 350,
+          "comfort_margin": 0.1,
+          "cooling_setback_k": 15,
+          "demand_water": true,
+          "recovery_hours": 3,
+          "storage_k": 2.5,
+          "vacancy_grace_steps": 12
+        },
+        "score": 0.005467615069000502,
+        "comfort_loss": 0.0001841801452001669,
+        "energy_loss": 0.004272089463125326,
+        "carbon_loss": 0.0010113454600285102,
+        "elapsed_s": 967.0441488110009,
+        "trajectory_sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80",
+        "metadata_sha256": "3f7a333d49b14001fa19aaf456296af18a39bb04fafb7a9475875c2d07c8dff8"
+      }
+    }
+  ]
+}

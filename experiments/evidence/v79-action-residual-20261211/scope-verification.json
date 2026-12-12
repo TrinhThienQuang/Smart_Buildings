@@ -1,0 +1,9 @@
+{
+  "case": "normal-00",
+  "issue": 289,
+  "future_suffix_poison_exact": true,
+  "candidate_base_features_exact": true,
+  "candidate_physical_features_changed": true,
+  "candidate_evaluation_pure": true,
+  "no_candidate_alternative_outcome_label_used": true
+}

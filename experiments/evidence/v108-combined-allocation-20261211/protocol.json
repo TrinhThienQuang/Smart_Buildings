@@ -1,0 +1,46 @@
+{
+  "hypothesis": "Combine the observed useful physical per-room heating allocation with backloaded cooling preparation. They operate in largely different thermal regimes, but their joint result must be directly measured.",
+  "components": "V106 preserves the legacy allocation and admits the zonal-flow option only on lower physical one-step proxy cost. V101power0.5 changes only cooling ramp curvature; original durations, stored-cooling depth, target bands and model remain unchanged.",
+  "prior_evidence": "Heating union cold14day loss0.0487706008 vs24 0.0491105033, gain0.6921%; hot2016commands exact. Late curve hot7day gain0.3342%. These gains are not added into a combined score.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016
+    }
+  ],
+  "seed": 42,
+  "search_scope": "Only building1cold/hot data selected these two simple mechanisms. The building7/8 layouts were used in older research but have not selected any new numeric coefficient for this combined controller.",
+  "decision": "Assess complete actual weighted loss on every listed horizon against same-duration notebook24 and V22 references. Preserve all regressions. Larger validation and projection work is justified only by a useful aggregate improvement with no material comfort/total-loss regression.",
+  "handoff": "No notebook from this stage alone. A final source must have broad directly measured fullmonth evidence and a reasonable Kaggle projection with margin below0.0095; legacy/proxy rows must stay explicitly labeled.",
+  "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "wrapper_sha256": "c5b38ee9ec8feeba0d671e0444446e96b25a5726e72dff6dc2dec36fce5e1f97",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "parent_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "submission_modified": false,
+  "public_score": false
+}

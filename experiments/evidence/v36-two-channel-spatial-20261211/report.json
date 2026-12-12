@@ -1,0 +1,127 @@
+{
+  "scope": "Correct two-channel spatial reconstruction; privileged diagnosis only.\n\nUse the actual finite-volume geometry/material operator, known future net-heat\nforcing, and regenerated future convection permutations. Those inputs are\nunavailable to a submitted policy. No new controller, reward, or source edit.\n",
+  "rows": [
+    {
+      "origin": 564,
+      "full_geometry_rmse_k": 1.4586288808264275e-05,
+      "diagonal_only_rmse_k": 0.3272667463466481,
+      "maximum_abs_full_geometry_error_k": 4.2410910831847115e-05,
+      "cross_room_contribution_rms_k": 0.3272664596209649,
+      "room9_peak_full_own_cross_actual_k": [
+        0.9250939566619183,
+        0.23937443912899367,
+        0.7141720583429355,
+        0.92510986328125
+      ]
+    },
+    {
+      "origin": 852,
+      "full_geometry_rmse_k": 1.5231533999892841e-05,
+      "diagonal_only_rmse_k": 0.3946146338392921,
+      "maximum_abs_full_geometry_error_k": 4.557234916546804e-05,
+      "cross_room_contribution_rms_k": 0.39461525533060793,
+      "room9_peak_full_own_cross_actual_k": [
+        1.1397839491115112,
+        0.27130812164711476,
+        0.8957490319669484,
+        1.1397705078125
+      ]
+    },
+    {
+      "origin": 1140,
+      "full_geometry_rmse_k": 1.5342984008712288e-05,
+      "diagonal_only_rmse_k": 0.46870942125676884,
+      "maximum_abs_full_geometry_error_k": 3.949148762460997e-05,
+      "cross_room_contribution_rms_k": 0.4687087927676576,
+      "room9_peak_full_own_cross_actual_k": [
+        1.2316312820785589,
+        0.34840108656701163,
+        0.9071460595244605,
+        1.23162841796875
+      ]
+    },
+    {
+      "origin": 2292,
+      "full_geometry_rmse_k": 1.8493338620392672e-05,
+      "diagonal_only_rmse_k": 0.5551716359567768,
+      "maximum_abs_full_geometry_error_k": 5.284321354581678e-05,
+      "cross_room_contribution_rms_k": 0.5551714888331656,
+      "room9_peak_full_own_cross_actual_k": [
+        11.123523209107475,
+        10.693789315121313,
+        0.9184380899632174,
+        11.123504638671875
+      ]
+    },
+    {
+      "origin": 4308,
+      "full_geometry_rmse_k": 1.7490920157820812e-05,
+      "diagonal_only_rmse_k": 0.6537182015712742,
+      "maximum_abs_full_geometry_error_k": 5.07741532711492e-05,
+      "cross_room_contribution_rms_k": 0.6537208822271026,
+      "room9_peak_full_own_cross_actual_k": [
+        12.158745697454187,
+        11.716549476375848,
+        1.2455443969361126,
+        12.15875244140625
+      ]
+    }
+  ],
+  "pooled_geometry_rmse_k": 1.6297867767136644e-05,
+  "pooled_maximum_abs_error_k": 5.284321354581678e-05,
+  "satisfies_predeclared_geometry_reconstruction_tolerance": true,
+  "room_order": [
+    "VAV_1",
+    "VAV_2",
+    "VAV_3",
+    "VAV_4",
+    "VAV_5",
+    "VAV_6",
+    "VAV_7",
+    "VAV_8",
+    "VAV_9",
+    "VAV_10",
+    "VAV_11",
+    "VAV_12",
+    "VAV_13",
+    "VAV_14",
+    "VAV_15",
+    "VAV_16",
+    "VAV_17",
+    "VAV_18",
+    "VAV_19",
+    "VAV_20",
+    "VAV_21",
+    "VAV_22",
+    "VAV_23",
+    "VAV_24",
+    "VAV_25",
+    "VAV_26",
+    "VAV_27",
+    "VAV_28",
+    "VAV_29",
+    "VAV_30",
+    "VAV_31",
+    "VAV_32",
+    "VAV_33",
+    "VAV_34",
+    "VAV_35",
+    "VAV_36",
+    "VAV_37",
+    "VAV_38",
+    "VAV_39"
+  ],
+  "result_hashes": {
+    "origin-564.npz": "80627ee198ae77d633bc5fe24f300cd213ca9b48870ac98d4570ce0678095f5a",
+    "origin-852.npz": "20f67eb629b63ccda253f1a700f17b235500ed6933cdedf279857111bc67dfe4",
+    "origin-1140.npz": "6ef98e10ee21e4ab6d42f10ea2898b8ea09b32276ed74c7536a55a59857977b0",
+    "origin-2292.npz": "98cfa65be53fe891c5210982c3b3eb062909a47a649461056531f8ce1f396e55",
+    "origin-4308.npz": "e9e6662042e4129e2c213289d898f8ec4d771eac6c233d438d2537195c8561bd"
+  },
+  "two_source_maps_used": true,
+  "coil_uniform_map_equals_sensing_transpose": true,
+  "no_model_fit_or_gate_change": true,
+  "geometry_future_forcing_and_future_shuffle_are_privileged": true,
+  "deployable_forecast_or_score_improvement_proven": false,
+  "public_target_verified": false
+}

@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 4608,
+  "method": "official V60 before shutoff",
+  "source": "experiments/evidence/v60-layout-load-recovery-20261211/fairbanks_1.npz",
+  "source_hash": "6aba081e6f2e097d03c44283e18dbf1b2e76a3bee66f095b5767b2b5bb1e7dcf",
+  "score": 0.04609676284316164,
+  "components": [
+    0.0008690362211572044,
+    0.012943976414949375,
+    0.03228375021195562
+  ],
+  "references": {
+    "v22": [
+      0.04939168370582239,
+      0.0011080918775595212
+    ],
+    "aligned": [
+      0.04874234596146544,
+      0.00043921767909296247
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": false
+}

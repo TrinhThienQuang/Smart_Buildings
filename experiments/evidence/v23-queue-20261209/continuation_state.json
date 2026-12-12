@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-12-09T08:42:02.191554+00:00",
+  "goal_status": "active",
+  "public_best_v22": 0.01028,
+  "public_target": 0.0095,
+  "target_verified": false,
+  "new_export_created": false,
+  "completed_findings": {
+    "deep_heating_train_gain": 0.019816208286077552,
+    "deep_heating_train_gate_pass": false,
+    "observer_selection_gain": 0.00263072168870615,
+    "bias_correction_gain": 0.0012821880464409796,
+    "cooling_recovery6_gain": -0.004412339343709659,
+    "night_cold_storage_gain": -0.07283258130223658,
+    "standalone_mass_model_gate_pass": false,
+    "gap8_mean_score_reduction": 0.026316395524301095,
+    "gap8_screen_pass": false
+  },
+  "queue_status_path": "experiments/evidence/v23-queue-20261209/status.json",
+  "research_log": "experiments/2026-12-09-v23-research.md",
+  "next_steps": [
+    "Test front-loaded storage near comfort lower limit instead of cooling below it; cap early precharge fan pressure to avoid transient and minimum-flow overcooling. Declare a fixed screen before running.",
+    "Diagnose failed mass observer before any MPC integration: isolate bounded least-squares fitting versus clipped RLS, and latent-state estimation versus a fixed temperature smoother. These are hypotheses, not established causes.",
+    "Keep original v22 artifact, no Kaggle browser actions or submission; user does those manually. Only own code and official simulator."
+  ],
+  "next_storage_hypothesis_physics": "For285K supply,297K room and317K outside, coil/net cooling ratio is1+.3*(317-297)/(297-285)=1.5. At292K room and303K outside it is1+.3*(303-292)/(292-285)=1.471. Deeper cooling loses much of the night ventilation advantage; hold near294.3K instead, subject to measured total reward. Ratios are simplified plant-model analysis, not rollout savings.",
+  "queue_finished": true
+}

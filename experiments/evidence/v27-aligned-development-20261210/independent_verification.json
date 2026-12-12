@@ -1,0 +1,32 @@
+{
+  "all10_raw_metadata_sources_exogenous_reward_verified": true,
+  "all_report_rows_match": true,
+  "baseline_mean": 0.0076005645393838,
+  "candidate_mean": 0.007439642909620475,
+  "relative_reduction": 0.021172325940984837,
+  "wins": 10,
+  "worst_pair_reduction": 0.002421095749794433,
+  "mean_components": {
+    "keys": [
+      "score",
+      "comfort_loss",
+      "energy_loss",
+      "carbon_loss"
+    ],
+    "baseline": [
+      0.0076005645393838,
+      0.00020224756579679295,
+      0.003822444477340696,
+      0.0035758724976566987
+    ],
+    "aligned": [
+      0.007439642909620475,
+      4.437767161850637e-05,
+      0.003820065819545377,
+      0.0035751994214099107
+    ]
+  },
+  "component_gate_pass": true,
+  "final10percent_target_met": false,
+  "public_target_verified": false
+}

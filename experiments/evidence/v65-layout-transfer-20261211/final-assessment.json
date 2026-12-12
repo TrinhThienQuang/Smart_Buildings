@@ -1,0 +1,16 @@
+{
+  "scope": "Frozen V60 full stress/development completed and independently verified. Local reused development only.",
+  "full_train_gain": 0.05040039467940516,
+  "stress_gain": 0.06164854064832248,
+  "stress_wins": 8,
+  "development_gain": 0.06286806933518141,
+  "development_wins": 8,
+  "development_passes": false,
+  "outcome": "Development fails fixed10%reduction gate. No notebook qualification follows. Two warming regressions diagnosed as early-arrival cooling vacancy gap; V78 separately frozen for causal test.",
+  "receipts": {
+    "stress-panel.json": "0fbeb4fff9ce612103d1e6744af61ae5d1f987ee8845560d5e522d93b45fe8db",
+    "dev-panel.json": "599699e5779446000c22dc26c191b70606b2dab277e14e1ae7bf7aedcd4d4933",
+    "independent-stress-audit.json": "cf52e351fa8dde489c2b7d289db522cfd859ed6c5d61940fd9f95afa37010ecf",
+    "independent-development-audit.json": "a5a2ee2b85355ea03c64f3f5d469501423e8ee27c2f7c28da9ae67ac49b068f7"
+  }
+}

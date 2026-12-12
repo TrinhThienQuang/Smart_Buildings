@@ -1,0 +1,11 @@
+{
+  "pid": 192310,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/evaluate_gain_anchored_mass.py",
+    "--protocol",
+    "experiments/evidence/v28-gain-anchor-20261210/protocol.json",
+    "--output",
+    "experiments/evidence/v28-gain-anchor-20261210/report.json"
+  ]
+}

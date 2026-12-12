@@ -1,0 +1,140 @@
+{
+  "scope": "Offline privileged diagnostics only. Inputs to the controller were unchanged participant metadata and observations.",
+  "findings": "Thermal coil and compressor energy dominate; pressure/COP/power model mismatch is small. Forecast-only gains and tank standing loss are insufficient alone for the target.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.04489411922375573,
+      "exact_full_replay": true,
+      "diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9",
+      "loss_fraction": {
+        "comfort": 0.031235872685370578,
+        "fan": 0.02937019575414321,
+        "cooling": 4.1567603125264396e-05,
+        "water_pump": 0.007248016881486466,
+        "coil_draw": 0.928119951031471,
+        "standing_loss": 0.003830859113514699,
+        "tank_storage_change": 0.00015353665074267127
+      },
+      "power_model_check": {
+        "fan": {
+          "model_mean_w": 2449.859184369698,
+          "actual_mean_w": 2449.8592062490957,
+          "mean_absolute_error_w": 7.466123968025974e-05,
+          "median_ratio_active": 0.9999999920046537
+        },
+        "cooling_cop3_5": {
+          "model_mean_w": 2.768054104900966e-12,
+          "actual_mean_w": 3.5739122671109658,
+          "mean_absolute_error_w": 3.5739122671136805,
+          "median_ratio_active": 0.0
+        },
+        "coil": {
+          "model_mean_w": 150961.15617588616,
+          "actual_mean_w": 150898.04457824482,
+          "mean_absolute_error_w": 67.10838658325676,
+          "median_ratio_active": 1.00003039185076
+        }
+      },
+      "b_quantiles_after_week": [
+        0.13606042187643774,
+        0.1982303983568021,
+        0.32359156402078304,
+        0.5024916767011272,
+        0.5892189298464189
+      ],
+      "top_comfort_zones": [
+        {
+          "zone": "room_38",
+          "loss_contribution": 7.195683423013582e-05
+        },
+        {
+          "zone": "room_18",
+          "loss_contribution": 7.27688410925487e-05
+        },
+        {
+          "zone": "room_1",
+          "loss_contribution": 0.00011152910743987314
+        },
+        {
+          "zone": "room_35",
+          "loss_contribution": 0.00014327651951021825
+        },
+        {
+          "zone": "room_39",
+          "loss_contribution": 0.00033471704775019676
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.014408632463046498,
+      "exact_full_replay": true,
+      "diagnostics_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0",
+      "loss_fraction": {
+        "comfort": 0.010399458176308513,
+        "fan": 0.05829014774968851,
+        "cooling": 0.9313103946704413,
+        "water_pump": 0.0,
+        "coil_draw": 0.0,
+        "standing_loss": 0.0012418691987569005,
+        "tank_storage_change": -0.0012418691987568572
+      },
+      "power_model_check": {
+        "fan": {
+          "model_mean_w": 1454.0158665745867,
+          "actual_mean_w": 1454.0158800284069,
+          "mean_absolute_error_w": 3.9933202974093315e-05,
+          "median_ratio_active": 0.9999999911512748
+        },
+        "cooling_cop3_5": {
+          "model_mean_w": 23108.650527390062,
+          "actual_mean_w": 23096.584227625528,
+          "mean_absolute_error_w": 92.36489483026085,
+          "median_ratio_active": 0.9990035714508898
+        },
+        "coil": {
+          "model_mean_w": 0.0,
+          "actual_mean_w": 0.0,
+          "mean_absolute_error_w": 0.0,
+          "median_ratio_active": null
+        }
+      },
+      "b_quantiles_after_week": [
+        0.15407257321328258,
+        0.22865591680198935,
+        0.3808336976853726,
+        0.5864898506381645,
+        0.6616674142112037
+      ],
+      "top_comfort_zones": [
+        {
+          "zone": "room_25",
+          "loss_contribution": 8.537013442428024e-06
+        },
+        {
+          "zone": "room_4",
+          "loss_contribution": 9.199563956555025e-06
+        },
+        {
+          "zone": "room_28",
+          "loss_contribution": 9.787488866735387e-06
+        },
+        {
+          "zone": "room_33",
+          "loss_contribution": 1.2516718230340004e-05
+        },
+        {
+          "zone": "room_1",
+          "loss_contribution": 1.6470101438922647e-05
+        }
+      ]
+    }
+  ]
+}

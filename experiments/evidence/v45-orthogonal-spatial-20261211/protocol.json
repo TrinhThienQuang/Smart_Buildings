@@ -1,0 +1,13 @@
+{
+  "parent": "experiments/evidence/v35-controlled-excitation-20261211/protocol.json",
+  "fit_origins": [216, 468], "test_origin": 744,
+  "seed": 42, "design_seed": 19371,
+  "pulse_steps": 128, "tail_steps": 32, "sensor_flush_steps": 2,
+  "pulse": "For each origin, independently shuffle Hadamard(128) rows, permute its 127 nonconstant columns and take the first 78. First 39 perturb reheat openings, remaining 39 dampers. Same order as policy.zones.",
+  "valve_base": 0.08, "valve_amplitude": 0.02, "damper_base": 0.30, "damper_amplitude": 0.06,
+  "plant": "All AHUs on, SAT command 305K, recirculation 0.7, pressure 200Pa, hot water on at 350K and 20bar. Both branches use identical constant commands in tail. Comparisons of these scripted branches are identification only.",
+  "rank_gate": "Each fit origin separately must reach rank 78 in command contrasts and reconstructed coil and air heat contrasts (per-column L2 normalized, singular ratio >=0.001). Evaluate over 128 excitation steps. Only fit if all pass.",
+  "model": "Matched branch room-temperature difference. Regress each room on two lags of its own temperature difference and all 78 current normalized-command contrasts. Zero initial state, zero intercept. Per-column RMS scaling on pooled fit rows, ridge 0.001 times row count on scaled design. Compare same method with own valve/damper only. All test predictions recursively use own predicted lags and planned command contrasts, never test temperatures or future heat.",
+  "forecast_gate": {"minimum_relative_rmse_reduction_vs_own":0.10,"maximum_rmse_k":0.30,"maximum_absolute_p95_k":0.60,"maximum_worst_room_p95_k":1.0,"minimum_fraction_rooms_with_peak_over_0_10_k":0.90},
+  "decision": "Require all forecast gates across all 160 test steps. No selection by segment or tuning on test. A pass only qualifies this conditional paired response on known geometry for further research, never a Public score or an absolute operational forecast."
+}

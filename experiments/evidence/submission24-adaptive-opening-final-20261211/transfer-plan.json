@@ -1,0 +1,10 @@
+{
+  "pair": [
+    "building_train_7",
+    "atlanta_8"
+  ],
+  "steps": 4032,
+  "seed": 42,
+  "reason": "Exact combined replay first differs from the prior phase-only physical tape at3173; cannot reuse its score. New actual combined feedback on this second geometry, against the already completed exact notebook23 fourteen-day baseline.",
+  "parameters_changed": false
+}

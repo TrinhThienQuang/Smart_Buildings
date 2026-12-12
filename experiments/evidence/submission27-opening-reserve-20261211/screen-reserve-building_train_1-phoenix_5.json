@@ -1,0 +1,26 @@
+{
+  "variant": "reserve",
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "score": 0.01219078251285412,
+  "components": [
+    4.846860931579721e-05,
+    0.009876968003513795,
+    0.002265345909524643
+  ],
+  "notebook_sha256": "efd2b64009de7ace000344afa128cda21a50a75ce3c4b45bdd7f72c965fd7b9f",
+  "scenario_sha256": "dfaa4ef2a34123e9462dc29714b69f3f167e078383158ed9e6aa44070895eb28",
+  "runner_sha256": "431033d917676367a018cb87b80002ba8f9f2dd7ee8f4300d6bf53bead9c645c",
+  "raw_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+  "elapsed_seconds": 267.52876922199994,
+  "phase_zone_calls": 5459,
+  "phase_matured_calls": 5459,
+  "phase_raw_sse": 3.666342818002649,
+  "phase_corrected_sse": 0.5821799643886924,
+  "reserve_zone_calls": 39,
+  "public_score": false
+}

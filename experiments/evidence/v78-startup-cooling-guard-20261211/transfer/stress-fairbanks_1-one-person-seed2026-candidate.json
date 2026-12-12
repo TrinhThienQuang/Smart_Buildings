@@ -1,0 +1,47 @@
+{
+  "label": "stress-fairbanks_1-one-person-seed2026-candidate",
+  "case": "fairbanks_1-one-person-seed2026",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 4608,
+  "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v65-layout-transfer-20261211/stress-fairbanks_1-one-person-seed2026-candidate.npz",
+  "sha256": "2c12ada2d6586b0f4feebb38c3d2bd3da73a01941b0fd7dd7d3227ee605ba815",
+  "score": 0.04616710687543622,
+  "components": [
+    0.000708499677384126,
+    0.013010029880229645,
+    0.03244857729242641
+  ],
+  "config_sha256": "ac518377fe3495f0d79b70c9b1e6edaaaf7fca67fac5cc203064183e1303792a",
+  "baseline": 0.049737222968701644,
+  "baseline_sha256": "dbfc7e48b59f9fdedb1b4e55ac766f11c855134ac342e05e52e64a80377b9ac3",
+  "gain": 0.07177956227093751,
+  "component_deltas": [
+    -0.00051377315327934,
+    -0.000981904956828808,
+    -0.002074437948375718
+  ],
+  "control": "candidate",
+  "replayed_commands": 4608,
+  "method": "exact V65 full command replay reuse",
+  "first_nonmatching_v65_step": null,
+  "previous_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v65-layout-transfer-20261211/stress-fairbanks_1-one-person-seed2026-candidate.npz",
+  "previous_sha256": "2c12ada2d6586b0f4feebb38c3d2bd3da73a01941b0fd7dd7d3227ee605ba815",
+  "transfer_manifest_sha256": "3a3f50cce0648d608ec9345ba197d52ea153ed6e9f6001419df5c53ff27fe993",
+  "gate_bindings": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-panel.json": "203d9c7777fafc73353a9b1c358f445e5f96db89c260dae03f367593b879d94e",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-fairbanks_1.json": "e9225ed47323f4dc61c5c9bb539da5d6f00a0ed19dd860382b0c9d2aeeb12853",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-phoenix_5.json": "c1197b215bdd3f7e1c7e84b2c548191eb17d96791dc23ed3d3abee2abb447623",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.json": "893cf9fa3438e42f861e38f2d80ae0b3683c753bb66d1bec1bbcc5d77dde8905",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.npz": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-denver_2.json": "f8108ee8c8c7447beb457fcdf5279517ad2b85bf3a58e5d031100e9ce3351c31",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-atlanta_6.json": "7e8664fef4e0eeba285d3943ecf5cf730d3160cd7064a514c865505bf680b105",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-atlanta_6.npz": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898"
+  },
+  "exogenous_observations_exact": true
+}

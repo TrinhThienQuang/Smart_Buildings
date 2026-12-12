@@ -1,0 +1,51 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "exact_agent_commands": 2880,
+      "native_floor_arrays": true,
+      "fresh_policy": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "exact_agent_commands": 1152,
+      "native_floor_arrays": true,
+      "fresh_policy": true,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "exact_agent_commands": 1152,
+      "native_floor_arrays": true,
+      "fresh_policy": true,
+      "source_sha256": "46f3aaa75c23f5b852a7f19a943849be5063a9ae8f58d062b3d20bf3ad1b8955"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "exact_agent_commands": 288,
+      "native_floor_arrays": true,
+      "fresh_policy": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    }
+  ],
+  "missing_initial_metadata_rejected": true,
+  "contract_sha256": "55ae297a780633c64d39a182144b27546c00126307ea5eb37910609adfcd95cc",
+  "core_sha256": "e2ae5ba3a2477ed2f9efb3676b775c5bedc7d0115309b3a3300a3f70a28a06b1",
+  "script_sha256": "a67f4fa404d380383fcf83a3db835b37f6f0dc61c389f52a84c730bdc1f90dc4",
+  "numpy": "2.0.2",
+  "scope": "Archived official PolicyAgent.choose_action with RemoteAgent transport stub and real gymaction spaces. Checks metadata-once, native arrays, changing dimensions, fresh scenario state and exact commands. Not an actual RPC/container/Kaggle execution."
+}

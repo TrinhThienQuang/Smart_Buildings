@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "required": true,
+      "all_actions_exact": true,
+      "first_difference": null,
+      "source_receipt": "experiments/evidence/submission28-adaptive-opening-20261211/screen-adaptive-building_train_1-fairbanks_1.json",
+      "raw_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+      "source_receipt_sha256": "21c19e1401513e3f61543aefaf1ed1b811ffab314b2102008dd1fa164749beef",
+      "reused_official_score": 0.042018796586509984,
+      "components": [
+        0.00092256016121641,
+        0.011765131272656314,
+        0.029331105177703584
+      ],
+      "attendance_expired_calls": 7,
+      "reserve_zone_calls": 0
+    }
+  ],
+  "passes": true,
+  "controller_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "scope": "Exact complete own-history command replay qualifies reuse of the measured official feedback for this combined controller. No new simulated score and no Kaggle score are invented. A nonmatching optional case is excluded."
+}

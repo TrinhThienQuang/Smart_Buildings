@@ -1,0 +1,20 @@
+{"label": "building_train_7-atlanta_8", "status": "running", "pid": 122922}
+{"label": "building_train_7-denver_5", "status": "running", "pid": 122923}
+{"label": "building_train_7-fairbanks_7", "status": "running", "pid": 122924}
+{"label": "building_train_7-atlanta_8", "status": "complete"}
+{"label": "building_train_7-denver_5", "status": "complete"}
+{"label": "building_train_7-fairbanks_7", "status": "complete"}
+{"label": "building_train_7-phoenix_3", "status": "running", "pid": 138745}
+{"label": "building_train_7-singapore_6", "status": "running", "pid": 138746}
+{"label": "building_train_8-atlanta_1", "status": "running", "pid": 138747}
+{"label": "building_train_8-atlanta_1", "status": "complete"}
+{"label": "building_train_8-denver_6", "status": "running", "pid": 152665}
+{"label": "building_train_7-phoenix_3", "status": "complete"}
+{"label": "building_train_7-singapore_6", "status": "complete"}
+{"label": "building_train_8-fairbanks_8", "status": "running", "pid": 154433}
+{"label": "building_train_8-phoenix_4", "status": "running", "pid": 154434}
+{"label": "building_train_8-denver_6", "status": "complete"}
+{"label": "building_train_8-singapore_7", "status": "running", "pid": 169911}
+{"label": "building_train_8-phoenix_4", "status": "complete"}
+{"label": "building_train_8-fairbanks_8", "status": "complete"}
+{"label": "building_train_8-singapore_7", "status": "complete"}

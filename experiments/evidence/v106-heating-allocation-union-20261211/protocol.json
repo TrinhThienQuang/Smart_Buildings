@@ -1,0 +1,30 @@
+{
+  "hypothesis": "A per-room minimum heating flow may save fan/outside-air heating, but warmer recirculated air can make a larger legacy flow cheaper than reheat. Retain both options and select using the same physical predicted comfort/energy objective.",
+  "algorithm": "Run the unchanged legacy inverse allocation; only for unequal targets with positive heating demand also calculate the per-room-gap candidate. Re-evaluate both with the existing physical_solution helper and accept only strictly lower modeled cost. No new fitted weight or temperature target.",
+  "limitations": "Monotonic one-step proxy cost is not an actual reward guarantee; future thermal coupling can differ. Actual official feedback is required. No claim that V105 unconditional variant passes.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016
+    }
+  ],
+  "selection": "Cold14day weighted loss gain vs notebook24>=1%, comfort-component increase<=0.0003. Hot7day regression<=0.5%; exact full action induction is required for any hot baseline reuse.",
+  "next": "Choose a passing heating mechanism only after actual feedback, then evaluate fullmonth on other layouts and update measured projections before notebook preparation.",
+  "controller_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+  "wrapper_sha256": "b3de14b85997291d105ab091fa6fb044e6ee33b4006195ae0e8e8e5fa228a309",
+  "helper_sha256": "f78fd8f1509f453cccf60501c778c37b3cf7bbaaa05bde3be83cbdc222e23b8f",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "source_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "submission_modified": false,
+  "public_score": false
+}

@@ -1,0 +1,21 @@
+{
+  "declared_utc": "2026-12-09T09:08:49.650457+00:00",
+  "purpose": "Audit hybrid dynamics with causal weather/occupancy/water/schedule forecasts under prescribed recorded commands. Future commands are an offline intervention only. A deployed planner must generate its own actions. No future room temperatures or future exogenous observations are read before forecasting.",
+  "weather": "Previous-day shape plus current measured level offset",
+  "occupancy": "Past working-day median at same observed clock slot",
+  "schedule": "Weekdays and opening offset learned from past comfort flags",
+  "water": "Hold currently observed supply water temperature",
+  "planning_eligibility": "Past24h minimum outside temperature > comfort lower bound+1K; cold-water forecasting is not yet qualified",
+  "warm_model_gate": {
+    "minimum_samples_per_eligible_pair": 25,
+    "minimum_total_samples": 100,
+    "one_hour_rmse_k_max": 0.3,
+    "three_hour_rmse_k_max": 0.5,
+    "three_hour_abs_error_p95_k_max": 1.5
+  },
+  "longer_6_12_18_hour_metrics": "Diagnostic only; still requires closed-loop reward tests, no Public guarantee.",
+  "sources": {
+    "scripts/evaluate_causal_planning_model.py": "b5467dd832fdff20548584c6c5a18fbca6cdfb52ffbd161c7af85fd5635e09d3",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff"
+  }
+}

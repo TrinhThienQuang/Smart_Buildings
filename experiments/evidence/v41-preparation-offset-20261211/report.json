@@ -1,0 +1,25 @@
+{
+  "scope": "Inspect known per-zone target offsets in unchanged recorded preparation.\n\nNo new controller, reward rollout or future label is used. Observed comfort\nwindows come only from previous participant observations.\n",
+  "all8640_reference_actions_exact": true,
+  "known_preparation_room_calls": 9828,
+  "significant_room_calls": 0,
+  "significant_rooms": [],
+  "target_difference_min_median_max_k": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "current_lower_min_median_max_k": [
+    294.1,
+    294.1,
+    294.1
+  ],
+  "observed_occupied_target_min_median_max_k": [
+    294.1,
+    294.1,
+    294.1
+  ],
+  "passes_mechanism_coverage": false,
+  "comparisons_sha256": "1d416cc6d271d4ddea739dad97e117d6dbc70212a8171f67d4cad533dd4c54ac",
+  "not_a_reward_gain_or_optimality_claim": true
+}

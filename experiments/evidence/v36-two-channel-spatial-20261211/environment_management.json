@@ -1,0 +1,9 @@
+{
+  "reason": "8GiB guard stopped diagnostic launch before any worker/protocol existed. Preserve guard rather than lower it.",
+  "deleted_only_regenerable_task_venv_bytecode_files": 5385,
+  "bytes_of_removed_bytecode": 134217091,
+  "free_before": 8515059712,
+  "free_after": 8661520384,
+  "sources_packages_versions_and_raw_experiment_data_unchanged": true,
+  "future_worker_python_dont_write_bytecode": true
+}

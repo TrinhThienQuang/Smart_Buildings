@@ -1,0 +1,42 @@
+{
+  "stage": "V78 fixed stress then reused development",
+  "seed": 42,
+  "cases": {
+    "stress": [
+      "fairbanks_1-light",
+      "fairbanks_1-heavy",
+      "phoenix_5-light",
+      "phoenix_5-heavy",
+      "fairbanks_1-one-person-seed1729",
+      "fairbanks_1-one-person-seed2026",
+      "phoenix_5-one-person-seed1729",
+      "phoenix_5-one-person-seed2026"
+    ],
+    "dev": [
+      "atlanta_8",
+      "denver_5",
+      "fairbanks_7",
+      "phoenix_3",
+      "singapore_6",
+      "atlanta_1",
+      "denver_6",
+      "fairbanks_8",
+      "phoenix_4",
+      "singapore_7"
+    ]
+  },
+  "declared_utc": "2026-12-11T05:02:05.974072+00:00",
+  "prerequisites": "Rebuild V78 fulltrain adjudication from all five receipts before stress. Rebuild all eight stress rows and their fixed5% gate before development.",
+  "gates": {
+    "stress_maximum_pair_relative_regression": 0.05,
+    "dev_minimum_mean_score_reduction": 0.1,
+    "dev_minimum_pair_wins": 8,
+    "dev_maximum_pair_relative_regression": 0.03,
+    "dev_worst_loo_max": 0.0
+  },
+  "reuse": "Fresh frozen V78 policy full action replay on the bound V65 case tape. Exact equality of every continuous/discrete command is required. Same fixed config/assets/seed/reference controls remain.",
+  "simulation": "Unchanged check_layout_transfer.run candidate in a private directory, runtime policy delegates frozen V78 harness.build after canonical metadata check. Fixed V22 sparse controls are hardlinks to bound prior controls. No new baseline simulation.",
+  "outputs": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/transfer",
+  "physical_stage_launched": false,
+  "public_target_verified": false
+}

@@ -1,0 +1,122 @@
+{
+  "scope": "Isolated controlled-excitation identification; no deployable model or gain.\n\nMatched local branches use prerecorded future baseline commands, unavailable\nat a real forecast origin. Conditional response fitting uses heat reconstructed\nfrom commands and matured participant temperature/water observations. This is\nan offline forcing experiment, not an absolute forecast or MPC qualification.\n",
+  "rows": [
+    {
+      "origin": 564,
+      "split": "fit",
+      "identified": {
+        "rmse_k": 0.29298783382563864,
+        "absolute_p95_k": 0.5877894246106186,
+        "worst_room_absolute_p95_k": 1.526147154578859
+      },
+      "frozen_origin_arx": {
+        "rmse_k": 0.8101258521923405,
+        "absolute_p95_k": 1.2291749711359208,
+        "worst_room_absolute_p95_k": 2.1090255661257347
+      },
+      "peak_response_k_min_median_max": [
+        0.700347900390625,
+        6.462493896484375,
+        10.704620361328125
+      ],
+      "excited_room_fraction": 1.0
+    },
+    {
+      "origin": 852,
+      "split": "fit",
+      "identified": {
+        "rmse_k": 0.40835496868769505,
+        "absolute_p95_k": 0.9015146257336729,
+        "worst_room_absolute_p95_k": 2.1592676524847674
+      },
+      "frozen_origin_arx": {
+        "rmse_k": 0.9410883832912641,
+        "absolute_p95_k": 1.4947942070669429,
+        "worst_room_absolute_p95_k": 1.786598351654327
+      },
+      "peak_response_k_min_median_max": [
+        0.85260009765625,
+        8.60723876953125,
+        13.547454833984375
+      ],
+      "excited_room_fraction": 1.0
+    },
+    {
+      "origin": 1140,
+      "split": "fit",
+      "identified": {
+        "rmse_k": 0.42977735397041156,
+        "absolute_p95_k": 0.9475544250018559,
+        "worst_room_absolute_p95_k": 2.2343398987536154
+      },
+      "frozen_origin_arx": {
+        "rmse_k": 1.0654569009032102,
+        "absolute_p95_k": 1.6390630451719537,
+        "worst_room_absolute_p95_k": 1.803079642931754
+      },
+      "peak_response_k_min_median_max": [
+        0.844482421875,
+        9.469970703125,
+        14.758941650390625
+      ],
+      "excited_room_fraction": 1.0
+    },
+    {
+      "origin": 2292,
+      "split": "test",
+      "identified": {
+        "rmse_k": 3.753356614181181,
+        "absolute_p95_k": 8.366670215070345,
+        "worst_room_absolute_p95_k": 28.593662422405345
+      },
+      "frozen_origin_arx": {
+        "rmse_k": 1.29526669534415,
+        "absolute_p95_k": 2.0265281956154824,
+        "worst_room_absolute_p95_k": 3.6178351539565132
+      },
+      "peak_response_k_min_median_max": [
+        2.268218994140625,
+        12.68829345703125,
+        16.216583251953125
+      ],
+      "excited_room_fraction": 1.0
+    },
+    {
+      "origin": 4308,
+      "split": "test",
+      "identified": {
+        "rmse_k": 3.761775661909819,
+        "absolute_p95_k": 6.968309687926982,
+        "worst_room_absolute_p95_k": 31.405548961333114
+      },
+      "frozen_origin_arx": {
+        "rmse_k": 1.4446092246845283,
+        "absolute_p95_k": 2.212377350872353,
+        "worst_room_absolute_p95_k": 2.6185532954285806
+      },
+      "peak_response_k_min_median_max": [
+        8.244140625,
+        13.65203857421875,
+        18.013336181640625
+      ],
+      "excited_room_fraction": 1.0
+    }
+  ],
+  "test_identified": {
+    "rmse_k": 3.7575684959661535,
+    "absolute_p95_k": 7.484743566623939,
+    "worst_room_absolute_p95_k": 30.800113912919773
+  },
+  "test_frozen_origin_arx": {
+    "rmse_k": 1.3719715055553066,
+    "absolute_p95_k": 2.1339040142415975,
+    "worst_room_absolute_p95_k": 2.6712339207488927
+  },
+  "test_rmse_reduction_vs_arx": -1.7388094291690663,
+  "passes_conditional_response_gate": false,
+  "research_model_sha256": "d91d01a8d290fdc5099f3ba01e83abbbec4a89f35e737a6464c7f9d20cbbcae7",
+  "absolute_forecast_or_deployable_gain_proven": false,
+  "data_excitation_is_not_established_as_sole_cause_of_prior_failure": true,
+  "public_target_verified": false,
+  "submission_exported": false
+}

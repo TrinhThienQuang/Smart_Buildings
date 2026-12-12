@@ -1,0 +1,1045 @@
+{
+  "scope": "Model response under prescribed commands and causal exogenous forecasts.\n\nRecorded future commands are a prescribed intervention for this offline model\naudit, not information available to a deployed policy. All weather, occupancy,\nschedule and water forecasts use only observations available at forecast time.\nFuture room temperatures are used only to score a completed forecast.\n",
+  "sources": {
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "scripts/evaluate_rapid_filtered_planning.py": "25b48ac1a629f9ba8a5acdaac74aef06814698a8d210061a3eab63aa72a4f7e5",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d"
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_2",
+        "atlanta_3"
+      ],
+      "metrics": {
+        "legacy": {
+          "1": {
+            "all": {
+              "rmse_k": 0.08871782199707967,
+              "absolute_error_p95_k": 0.32982332127083397,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.21277457314208148,
+              "absolute_error_p95_k": 0.48834586071955605,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.49608303880670374,
+              "absolute_error_p95_k": 1.1159325883187987,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.9819532788609932,
+              "absolute_error_p95_k": 1.9853638571744738,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.3256669311586344,
+              "absolute_error_p95_k": 2.9784459221943282,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 1.3683545518099418,
+              "absolute_error_p95_k": 2.8016915472975485,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.07602680562228326,
+              "absolute_error_p95_k": 0.1527032295855231,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11475295524744683,
+              "absolute_error_p95_k": 0.22523615440512115,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.26736406194928874,
+              "absolute_error_p95_k": 0.5161882781458929,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.4930945053027559,
+              "absolute_error_p95_k": 1.0697309445048582,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6441320284908811,
+              "absolute_error_p95_k": 1.433693574294188,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.8340305935698208,
+              "absolute_error_p95_k": 1.7675955802808005,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "hybrid_filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.08871782199707967,
+              "absolute_error_p95_k": 0.32982332127083397,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11116583423247688,
+              "absolute_error_p95_k": 0.21656595487474983,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.2673611602386328,
+              "absolute_error_p95_k": 0.5161708699003099,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.4930945052763474,
+              "absolute_error_p95_k": 1.0697309443921945,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6441320284908811,
+              "absolute_error_p95_k": 1.433693574294188,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.8340305935698208,
+              "absolute_error_p95_k": 1.7675955802808005,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        }
+      },
+      "forcing_metrics": {
+        "1": {
+          "weather_rmse_k": 0.09692591513589621,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.8763636363636365
+        },
+        "12": {
+          "weather_rmse_k": 1.1631312475033304,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.9563636363636365
+        },
+        "36": {
+          "weather_rmse_k": 1.8668492800151233,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.9563636363636365
+        },
+        "72": {
+          "weather_rmse_k": 2.475519431744014,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.0746268656716418
+        },
+        "144": {
+          "weather_rmse_k": 2.58497267342018,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.253731343283582
+        },
+        "216": {
+          "weather_rmse_k": 3.20403017223844,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 3.1343283582089554
+        }
+      },
+      "reference_trajectory_sha256": "8ef88f10954d7b19fe214a104cc8e3a854d59e3a2770c5391e9775a6b8b176e6"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "denver_7"
+      ],
+      "metrics": {
+        "legacy": {
+          "1": {
+            "all": {
+              "rmse_k": 0.08987858544640624,
+              "absolute_error_p95_k": 0.3333247805414885,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.24441807442423122,
+              "absolute_error_p95_k": 0.7373335000654365,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.5467736354125319,
+              "absolute_error_p95_k": 1.1872012395140357,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 1.042554202925234,
+              "absolute_error_p95_k": 2.0807736539791453,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.5924987627337788,
+              "absolute_error_p95_k": 3.120020674580576,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 1.4255226788170234,
+              "absolute_error_p95_k": 2.673386033276006,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.05143119969751236,
+              "absolute_error_p95_k": 0.09153015006290842,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11944893664212643,
+              "absolute_error_p95_k": 0.26581539020025935,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.2498628135560611,
+              "absolute_error_p95_k": 0.5192816774351965,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.4175199495132365,
+              "absolute_error_p95_k": 0.9028631569010714,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6987313756572677,
+              "absolute_error_p95_k": 1.4274980803106703,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.9275986480530191,
+              "absolute_error_p95_k": 1.974434152205413,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "hybrid_filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.08987858544640624,
+              "absolute_error_p95_k": 0.3333247805414885,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11634201033969614,
+              "absolute_error_p95_k": 0.25900874219595355,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.24985970886712658,
+              "absolute_error_p95_k": 0.5192730917033483,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.41751994947550725,
+              "absolute_error_p95_k": 0.9028631566955029,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6987313756572677,
+              "absolute_error_p95_k": 1.4274980803106703,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.9275986480530191,
+              "absolute_error_p95_k": 1.974434152205413,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        }
+      },
+      "forcing_metrics": {
+        "1": {
+          "weather_rmse_k": 0.15250060989198233,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.9563636363636363
+        },
+        "12": {
+          "weather_rmse_k": 1.8300029993529006,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.44
+        },
+        "36": {
+          "weather_rmse_k": 2.9851151212757485,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.44
+        },
+        "72": {
+          "weather_rmse_k": 4.588129156402012,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.7164179104477613
+        },
+        "144": {
+          "weather_rmse_k": 5.602039761179477,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.343283582089552
+        },
+        "216": {
+          "weather_rmse_k": 6.184200510660322,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 2.1791044776119404
+        }
+      },
+      "reference_trajectory_sha256": "352cd3bac3937c79745b8dc8077fdcec620cf5745e12173f9d89cf811a7f70d0"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "fairbanks_2"
+      ],
+      "metrics": {
+        "legacy": {
+          "1": {
+            "all": {
+              "rmse_k": 0.12763403996077052,
+              "absolute_error_p95_k": 0.3348331250034784,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.6510460209683743,
+              "absolute_error_p95_k": 1.1131234833830543,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 1.796919819790011,
+              "absolute_error_p95_k": 3.4899452998796483,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 2.9959271231395577,
+              "absolute_error_p95_k": 6.44708124312201,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 5.045425709218064,
+              "absolute_error_p95_k": 11.270112837785422,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 5.668065700901591,
+              "absolute_error_p95_k": 13.001490429699539,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.14739045573127377,
+              "absolute_error_p95_k": 0.26626556055789474,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.37448777247977233,
+              "absolute_error_p95_k": 0.6680220825458548,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.798198354676044,
+              "absolute_error_p95_k": 1.3318659503684382,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 1.1013642403365997,
+              "absolute_error_p95_k": 2.1405641023733337,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.9989531561471268,
+              "absolute_error_p95_k": 3.7673706673871745,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 2.9338770145660558,
+              "absolute_error_p95_k": 5.122731461159112,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "hybrid_filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.12763403996077052,
+              "absolute_error_p95_k": 0.3348331250034784,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.37095245274041877,
+              "absolute_error_p95_k": 0.6487142910376121,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.7981920837225771,
+              "absolute_error_p95_k": 1.33186720676789,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 1.101364240353804,
+              "absolute_error_p95_k": 2.140564102714849,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.9989531561471268,
+              "absolute_error_p95_k": 3.7673706673871745,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 2.9338770145660558,
+              "absolute_error_p95_k": 5.122731461159112,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        }
+      },
+      "forcing_metrics": {
+        "1": {
+          "weather_rmse_k": 0.17715598723371076,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 3.8327272727272725
+        },
+        "12": {
+          "weather_rmse_k": 2.1258847058021284,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 4.749090909090909
+        },
+        "36": {
+          "weather_rmse_k": 3.3929069026345657,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 4.749090909090909
+        },
+        "72": {
+          "weather_rmse_k": 4.3521807665413865,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 3.328358208955224
+        },
+        "144": {
+          "weather_rmse_k": 5.338150428031654,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 4.626865671641791
+        },
+        "216": {
+          "weather_rmse_k": 6.5557133953045605,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 5.08955223880597
+        }
+      },
+      "reference_trajectory_sha256": "3d0b7a2dc695e7aea0074d50dfecb9e45c4162e9260d93c6bc282aa3b4ca8711"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "phoenix_8"
+      ],
+      "metrics": {
+        "legacy": {
+          "1": {
+            "all": {
+              "rmse_k": 0.09453265676017264,
+              "absolute_error_p95_k": 0.34775170397583677,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.25358346658736647,
+              "absolute_error_p95_k": 0.6367604359474681,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.581412552560501,
+              "absolute_error_p95_k": 1.1857618388005502,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 1.0727854535312522,
+              "absolute_error_p95_k": 2.116253824163843,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.6651294510883168,
+              "absolute_error_p95_k": 3.4552300998690404,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 1.5332676235621903,
+              "absolute_error_p95_k": 3.1986847589528873,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.055311101478463416,
+              "absolute_error_p95_k": 0.09980294815066483,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.12632792032857557,
+              "absolute_error_p95_k": 0.25742785527170037,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.2560322188490847,
+              "absolute_error_p95_k": 0.5184685416035051,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.3755140266617949,
+              "absolute_error_p95_k": 0.7321734515767019,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6377477459818236,
+              "absolute_error_p95_k": 1.2665609329230145,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.848408654028528,
+              "absolute_error_p95_k": 1.7550917083430153,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        },
+        "hybrid_filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.09453265676017264,
+              "absolute_error_p95_k": 0.34775170397583677,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.12250756075979698,
+              "absolute_error_p95_k": 0.24841838632306681,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.25602855358803817,
+              "absolute_error_p95_k": 0.5184557048188878,
+              "samples": 275
+            },
+            "warm_only": null
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.3755140266175509,
+              "absolute_error_p95_k": 0.7321734516168306,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.6377477459818236,
+              "absolute_error_p95_k": 1.2665609329230145,
+              "samples": 67
+            },
+            "warm_only": null
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.848408654028528,
+              "absolute_error_p95_k": 1.7550917083430153,
+              "samples": 67
+            },
+            "warm_only": null
+          }
+        }
+      },
+      "forcing_metrics": {
+        "1": {
+          "weather_rmse_k": 0.12242640684208918,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.1527272727272728
+        },
+        "12": {
+          "weather_rmse_k": 1.469126254455166,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.4545454545454546
+        },
+        "36": {
+          "weather_rmse_k": 2.1610272939347785,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.4545454545454546
+        },
+        "72": {
+          "weather_rmse_k": 2.7261029127228364,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 0.6268656716417911
+        },
+        "144": {
+          "weather_rmse_k": 3.113235534025833,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.3134328358208955
+        },
+        "216": {
+          "weather_rmse_k": 3.773969584524203,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 1.7462686567164178
+        }
+      },
+      "reference_trajectory_sha256": "85cdcb5f8849077ab26769254bf71048cfb5df3e7ccac31a384241e3d6557bd0"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "singapore_4"
+      ],
+      "metrics": {
+        "legacy": {
+          "1": {
+            "all": {
+              "rmse_k": 0.0700092562634049,
+              "absolute_error_p95_k": 0.2001709717175003,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.0700092562634049,
+              "absolute_error_p95_k": 0.2001709717175003,
+              "samples": 275
+            }
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.164821628741075,
+              "absolute_error_p95_k": 0.37032786329176587,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.164821628741075,
+              "absolute_error_p95_k": 0.37032786329176587,
+              "samples": 275
+            }
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.4232574446887126,
+              "absolute_error_p95_k": 0.8925178263499446,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.4232574446887126,
+              "absolute_error_p95_k": 0.8925178263499446,
+              "samples": 275
+            }
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.8397409062385081,
+              "absolute_error_p95_k": 1.7623722134434836,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.8397409062385081,
+              "absolute_error_p95_k": 1.7623722134434836,
+              "samples": 67
+            }
+          },
+          "144": {
+            "all": {
+              "rmse_k": 1.2262518949710417,
+              "absolute_error_p95_k": 2.3758241676967486,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 1.2262518949710417,
+              "absolute_error_p95_k": 2.3758241676967486,
+              "samples": 67
+            }
+          },
+          "216": {
+            "all": {
+              "rmse_k": 1.675466382445553,
+              "absolute_error_p95_k": 3.626705984292641,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 1.675466382445553,
+              "absolute_error_p95_k": 3.626705984292641,
+              "samples": 67
+            }
+          }
+        },
+        "filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.09427695980795044,
+              "absolute_error_p95_k": 0.06446676518786484,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.09427695980795044,
+              "absolute_error_p95_k": 0.06446676518786484,
+              "samples": 275
+            }
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11653054088303737,
+              "absolute_error_p95_k": 0.2263280193594482,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.11653054088303737,
+              "absolute_error_p95_k": 0.2263280193594482,
+              "samples": 275
+            }
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.20057678194605097,
+              "absolute_error_p95_k": 0.41079691920371025,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.20057678194605097,
+              "absolute_error_p95_k": 0.41079691920371025,
+              "samples": 275
+            }
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.32308964771405163,
+              "absolute_error_p95_k": 0.7024097093442139,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.32308964771405163,
+              "absolute_error_p95_k": 0.7024097093442139,
+              "samples": 67
+            }
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.5027902027484613,
+              "absolute_error_p95_k": 1.126317363993405,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.5027902027484613,
+              "absolute_error_p95_k": 1.126317363993405,
+              "samples": 67
+            }
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.6344120604523109,
+              "absolute_error_p95_k": 1.338012120824021,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.6344120604523109,
+              "absolute_error_p95_k": 1.338012120824021,
+              "samples": 67
+            }
+          }
+        },
+        "hybrid_filtered": {
+          "1": {
+            "all": {
+              "rmse_k": 0.0700092562634049,
+              "absolute_error_p95_k": 0.2001709717175003,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.0700092562634049,
+              "absolute_error_p95_k": 0.2001709717175003,
+              "samples": 275
+            }
+          },
+          "12": {
+            "all": {
+              "rmse_k": 0.11127668196182046,
+              "absolute_error_p95_k": 0.21497821955193774,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.11127668196182046,
+              "absolute_error_p95_k": 0.21497821955193774,
+              "samples": 275
+            }
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.2005727459180997,
+              "absolute_error_p95_k": 0.41078901652683714,
+              "samples": 275
+            },
+            "warm_only": {
+              "rmse_k": 0.2005727459180997,
+              "absolute_error_p95_k": 0.41078901652683714,
+              "samples": 275
+            }
+          },
+          "72": {
+            "all": {
+              "rmse_k": 0.3230896476690597,
+              "absolute_error_p95_k": 0.702409709266725,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.3230896476690597,
+              "absolute_error_p95_k": 0.702409709266725,
+              "samples": 67
+            }
+          },
+          "144": {
+            "all": {
+              "rmse_k": 0.5027902027484613,
+              "absolute_error_p95_k": 1.126317363993405,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.5027902027484613,
+              "absolute_error_p95_k": 1.126317363993405,
+              "samples": 67
+            }
+          },
+          "216": {
+            "all": {
+              "rmse_k": 0.6344120604523109,
+              "absolute_error_p95_k": 1.338012120824021,
+              "samples": 67
+            },
+            "warm_only": {
+              "rmse_k": 0.6344120604523109,
+              "absolute_error_p95_k": 1.338012120824021,
+              "samples": 67
+            }
+          }
+        }
+      },
+      "forcing_metrics": {
+        "1": {
+          "weather_rmse_k": 0.10126476950497518,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 5.4363636363636365
+        },
+        "12": {
+          "weather_rmse_k": 1.2151913865024417,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 6.2
+        },
+        "36": {
+          "weather_rmse_k": 1.7519850184861574,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 6.2
+        },
+        "72": {
+          "weather_rmse_k": 2.13426094484719,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 4.641791044776119
+        },
+        "144": {
+          "weather_rmse_k": 2.515057767546209,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 5.955223880597015
+        },
+        "216": {
+          "weather_rmse_k": 2.45764060064299,
+          "comfort_flag_mismatch_fraction": 0.0,
+          "occupancy_raw_sensor_mae": 6.492537313432836
+        }
+      },
+      "reference_trajectory_sha256": "a1608757f6e68b5e329884e46c889cdaa24b7ccf1a705a2d922c954eb6553820"
+    }
+  ],
+  "warm_eligibility": "Past24h minimum outside temperature above comfort lower bound+1K",
+  "short_sampling_steps": 24,
+  "long_sampling_steps": 96
+}

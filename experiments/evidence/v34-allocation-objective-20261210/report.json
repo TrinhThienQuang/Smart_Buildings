@@ -1,0 +1,187 @@
+{
+  "scope": "Explain reference energy by causal phase and compare proxy cost units.\n\nThe uniform-room comfort slope is an analytical comparison, not observed\nper-room occupancy. Audit-only physical/label data never reaches a policy.\n",
+  "sources": {
+    "smart_buildings/learning/vacancy_aware_thermal_policy.py": "56f5065fb94a51bf1155248f58e87c022e4c29b72202f35a04c2e4e04a34ce4c",
+    "smart_buildings/learning/stored_cooling_policy.py": "2de6a38d980de1166ef577b37fc423fb3a7be62ddb69b16dc22f0bf52ae8eae6",
+    "smart_buildings/learning/ramped_thermal_policy.py": "d0293ef5981824bc0bfd7d6b5a974a47506501a856b9a85ae2055931bff232f8",
+    "smart_buildings/learning/night_band_thermal_policy.py": "4022218082bbfed73713447225a46cd504ee0e2f1c9416526aa1118e519f4360",
+    "smart_buildings/learning/economic_thermal_policy.py": "7ea7aaa8c81d9a1b9f7c5a3e2811326a5c37be641a094475e88b45ac78ac0e6f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "scripts/audit_allocation_objective.py": "02d188b82285a5840a41a19aca6ae2dc2b5f5843d16235872f0ad954ec607c95",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31"
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "n_rooms": 39,
+      "uniform_occupancy_assumption_small_deviation_comfort_slope": 0.003076923076923077,
+      "proxy_electricity_coefficient_scaled_by_that_slope": 5.128205128205128e-07,
+      "proxy_coil_coefficient_scaled_by_that_slope": 3.076923076923077e-07,
+      "actual_electricity_reward_coefficient_min_median_max": [
+        5.179989282740287e-07,
+        5.442686514413015e-07,
+        5.63245840376786e-07
+      ],
+      "actual_gas_reward_coefficient_min_median_max": [
+        2.680016232675958e-07,
+        2.754073555351019e-07,
+        2.856589548198913e-07
+      ],
+      "phases": [
+        {
+          "name": "comfort_positive_observed_count",
+          "steps": 2944,
+          "fraction_of_total_score": 0.7455165029487524,
+          "weighted_component_mean_over_full_episode": [
+            0.0006905162425860745,
+            0.0009142053466371691,
+            3.8494505471281075e-07,
+            0.00022892929332291576,
+            0.03157775669621486,
+            5.751423346666639e-05,
+            0.0
+          ]
+        },
+        {
+          "name": "comfort_zero_observed_count",
+          "steps": 332,
+          "fraction_of_total_score": 0.03176696310191424,
+          "weighted_component_mean_over_full_episode": [
+            0.0006908074141020836,
+            3.008184770775933e-05,
+            3.243511291295043e-07,
+            7.779174951201747e-06,
+            0.0006909282668467802,
+            6.2287737375017284e-06,
+            0.0
+          ]
+        },
+        {
+          "name": "outside_comfort_one_hour_soon_flag",
+          "steps": 264,
+          "fraction_of_total_score": 0.1818778272535564,
+          "weighted_component_mean_over_full_episode": [
+            2.0983335706922746e-05,
+            0.00031976100353326207,
+            1.1568447467090665e-06,
+            8.848325645035267e-05,
+            0.007729458428069232,
+            5.401990084864235e-06,
+            0.0
+          ]
+        },
+        {
+          "name": "outside_comfort_no_soon_flag",
+          "steps": 5100,
+          "fraction_of_total_score": 0.0408387066957769,
+          "weighted_component_mean_over_full_episode": [
+            0.0,
+            5.450087193335816e-05,
+            0.0,
+            2.016092887770145e-07,
+            0.001668984344422275,
+            0.00010283804848250777,
+            6.892892703657628e-06
+          ]
+        }
+      ],
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "audit_diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "n_rooms": 39,
+      "uniform_occupancy_assumption_small_deviation_comfort_slope": 0.003076923076923077,
+      "proxy_electricity_coefficient_scaled_by_that_slope": 5.128205128205128e-07,
+      "proxy_coil_coefficient_scaled_by_that_slope": 3.076923076923077e-07,
+      "actual_electricity_reward_coefficient_min_median_max": [
+        5.556096948736248e-07,
+        5.826704126670661e-07,
+        5.974306209175833e-07
+      ],
+      "actual_gas_reward_coefficient_min_median_max": null,
+      "phases": [
+        {
+          "name": "comfort_positive_observed_count",
+          "steps": 3254,
+          "fraction_of_total_score": 0.8034628267508337,
+          "weighted_component_mean_over_full_episode": [
+            5.024383490567839e-05,
+            0.0006105871223516307,
+            0.010915969618020698,
+            0.0,
+            0.0,
+            5.888781159012631e-06,
+            -5.888781159012117e-06
+          ]
+        },
+        {
+          "name": "comfort_zero_observed_count",
+          "steps": 22,
+          "fraction_of_total_score": 0.007648349878133027,
+          "weighted_component_mean_over_full_episode": [
+            9.95981357715748e-05,
+            8.995048958138543e-07,
+            9.704621741145627e-06,
+            0.0,
+            0.0,
+            6.942054024538486e-08,
+            -6.942054024538154e-08
+          ]
+        },
+        {
+          "name": "outside_comfort_one_hour_soon_flag",
+          "steps": 264,
+          "fraction_of_total_score": 0.10498612541661215,
+          "weighted_component_mean_over_full_episode": [
+            0.0,
+            0.00016041322680871302,
+            0.0013522932689407942,
+            0.0,
+            0.0,
+            8.006273990412889e-07,
+            -8.006273990412249e-07
+          ]
+        },
+        {
+          "name": "outside_comfort_no_soon_flag",
+          "steps": 5100,
+          "fraction_of_total_score": 0.08390269795442122,
+          "weighted_component_mean_over_full_episode": [
+            0.0,
+            6.798146108578221e-05,
+            0.0011409416771185265,
+            0.0,
+            0.0,
+            1.1134807753767006e-05,
+            -1.113480775376686e-05
+          ]
+        }
+      ],
+      "reference_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "audit_diagnostics_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "component_order": [
+    "comfort",
+    "fan",
+    "compressor",
+    "water_pump",
+    "coil_draw",
+    "tank_standing_loss",
+    "tank_storage_change"
+  ],
+  "phase_definition_limit": "Only one-hour comfort_soon flag is counted as soon. Earlier three-hour preparation belongs to no_soon; this is not a causal operating-phase attribution. Zero observed count does not prove zero contemporaneous reward occupancy because sensors/reward use different times.",
+  "proxy_limit": "Nominal linear slope assumes uniform unknown per-room occupancy. Actual comfort is occupancy weighted and nonlinear for deviations beyond5K. COP3 versus actual3.5 and altered large-deviation shape have already been tested or diagnosed; this audit is not a new policy.",
+  "no_simulator_reward_policy_or_notebook_changed": true,
+  "actual_reward_gain_proven": false,
+  "public_target_verified": false
+}

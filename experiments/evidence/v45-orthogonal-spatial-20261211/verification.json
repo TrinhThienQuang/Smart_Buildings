@@ -1,0 +1,31 @@
+{
+  "device_audit": {
+    "216": {
+      "device_rank": 78,
+      "device_ratio": 0.6376586132147134,
+      "device_vs_canonical_delta_max_w": 0.00033515846416776185
+    },
+    "468": {
+      "device_rank": 78,
+      "device_ratio": 0.6086698808637571,
+      "device_vs_canonical_delta_max_w": 0.0003712679631462379
+    },
+    "744": {
+      "device_rank": 78,
+      "device_ratio": 0.7364443316194683,
+      "device_vs_canonical_delta_max_w": 0.0003528988563630264
+    }
+  },
+  "independent_forecast": {
+    "own": {
+      "pulse_rmse": 0.10219718121485742,
+      "tail_rmse": 0.022725246815446853
+    },
+    "spatial": {
+      "pulse_rmse": 0.10191154174970418,
+      "tail_rmse": 0.022704401702280094
+    }
+  },
+  "input_hashes_checked": true,
+  "distinct_control_test_not_yet_performed": true
+}

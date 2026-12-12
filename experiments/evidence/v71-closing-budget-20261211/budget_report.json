@@ -1,0 +1,1271 @@
+{
+  "scope": "Diagnostic allocation of existing observed energy and carbon losses in terminal occupied windows. Gross energy share includes all plant energy and assumes zero replacement, zero comfort cost and zero rebound. No attainable improvement claim.",
+  "alignment": "For action t, observations[t] is available and reward[t] is the environment reward after step. Closing e is first observations[e] with comfort_mode_now false. Window covers actions e-n..e-1 inclusive. +/-1-call sensitivity included.",
+  "rows": [
+    {
+      "controller": "V22",
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "score": 0.04489411922375573,
+      "components": [
+        0.0014023069907569958,
+        0.012556309654871964,
+        0.030935502601266002
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1/trajectory.npz",
+      "sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "metadata_sha256": "77dc4abf6795ad4f81fb4cf176a9dd5fb6494cd1a9491a61a66cc35f31de2837",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.01737860198593874,
+          "gross_energy_score": 0.000780197029498932,
+          "first_closing_excluded_energy_share": 0.017376287151421685,
+          "one_call_earlier_energy_share": 0.017298208034396818,
+          "one_call_later_energy_share": 0.01465280308025,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.034883765077809374,
+          "gross_energy_score": 0.0015660759083766609,
+          "first_closing_excluded_energy_share": 0.03487914692892986,
+          "one_call_earlier_energy_share": 0.034846858147196215,
+          "one_call_later_energy_share": 0.032114803402714234,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.07054660800630129,
+          "gross_energy_score": 0.003167127830666451,
+          "first_closing_excluded_energy_share": 0.07053743759115302,
+          "one_call_earlier_energy_share": 0.0705888432872858,
+          "one_call_later_energy_share": 0.06769901259698553,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "score": 0.014408632463046498,
+      "components": [
+        0.0001498419700667202,
+        0.01160440685975859,
+        0.002654383632581341
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5/trajectory.npz",
+      "sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "metadata_sha256": "36a3d276ce5e0885c0d873bc9dffa444edbaf9ecc97554ea3aac97627cee3204",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.027986707258926026,
+          "gross_energy_score": 0.0004032501787447406,
+          "first_closing_excluded_energy_share": 0.0267513186178367,
+          "one_call_earlier_energy_share": 0.028258832407831298,
+          "one_call_later_energy_share": 0.023262650184467364,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.056515117954759955,
+          "gross_energy_score": 0.0008143055632158563,
+          "first_closing_excluded_energy_share": 0.05402400787684334,
+          "one_call_earlier_energy_share": 0.056838888270180445,
+          "one_call_later_energy_share": 0.05173858009341067,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.11485264138124433,
+          "gross_energy_score": 0.0016548694970724346,
+          "first_closing_excluded_energy_share": 0.10981401222826656,
+          "one_call_earlier_energy_share": 0.11531654921205407,
+          "one_call_later_energy_share": 0.10993731831234964,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "score": 0.004823880778188591,
+      "components": [
+        0.0001638267973563264,
+        0.0037519455737365483,
+        0.0009081084092244081
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_2-singapore_1/trajectory.npz",
+      "sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242",
+      "metadata_sha256": "77ca79e7cc830a17bbac97515b4fc80cd70ac0073a3ae4e70e324ce92b363a78",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.026180634455256258,
+          "gross_energy_score": 0.0001262922593094926,
+          "first_closing_excluded_energy_share": 0.02488226758838026,
+          "one_call_earlier_energy_share": 0.026492790507423335,
+          "one_call_later_energy_share": 0.021745422637755557,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.053117491373442856,
+          "gross_energy_score": 0.0002562324456219493,
+          "first_closing_excluded_energy_share": 0.05047882937254096,
+          "one_call_earlier_energy_share": 0.053521855382288326,
+          "one_call_later_energy_share": 0.048590427174058315,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.10924902468927374,
+          "gross_energy_score": 0.0005270042702344384,
+          "first_closing_excluded_energy_share": 0.10382411060128262,
+          "one_call_earlier_energy_share": 0.10992109086213596,
+          "one_call_later_energy_share": 0.1044605603766126,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "score": 0.005288840732615191,
+      "components": [
+        0.00019828532751287435,
+        0.0014925920746716457,
+        0.003597963339049144
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_4-denver_2/trajectory.npz",
+      "sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89",
+      "metadata_sha256": "bd16fdf92aa2759f7c1b855a231f10ac8c093d66d4277e85f0f836985cc2f7aa",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.007883956925077942,
+          "gross_energy_score": 4.1696992519535826e-05,
+          "first_closing_excluded_energy_share": 0.007746260017940141,
+          "one_call_earlier_energy_share": 0.0077819340781189955,
+          "one_call_later_energy_share": 0.006642784401613356,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.015388762481908088,
+          "gross_energy_score": 8.138871383885593e-05,
+          "first_closing_excluded_energy_share": 0.01514364791278427,
+          "one_call_earlier_energy_share": 0.01524949907816826,
+          "one_call_later_energy_share": 0.01419213026412302,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.030174704455099656,
+          "gross_energy_score": 0.00015958920601675614,
+          "first_closing_excluded_energy_share": 0.029772789971548884,
+          "one_call_earlier_energy_share": 0.030053508048896352,
+          "one_call_later_energy_share": 0.028961813353617787,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "score": 0.004269368091921633,
+      "components": [
+        0.00016298539807712428,
+        0.0033238428373512097,
+        0.0007825398599210008
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6/trajectory.npz",
+      "sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c",
+      "metadata_sha256": "c0e5681cf43f0852f9c41794c7c19e505a3560b75e75e9b3d30de1f9e84d3195",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.02912568913533419,
+          "gross_energy_score": 0.00012434828784962435,
+          "first_closing_excluded_energy_share": 0.027718022318374908,
+          "one_call_earlier_energy_share": 0.02951300916720858,
+          "one_call_later_energy_share": 0.024171188743946928,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.05939433740851078,
+          "gross_energy_score": 0.0002535762889727233,
+          "first_closing_excluded_energy_share": 0.056553658991278836,
+          "one_call_earlier_energy_share": 0.059922533720865756,
+          "one_call_later_energy_share": 0.05429406912490433,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.12207415078044392,
+          "gross_energy_score": 0.0005211794841904575,
+          "first_closing_excluded_energy_share": 0.11631637541608272,
+          "one_call_earlier_energy_share": 0.12279336959592428,
+          "one_call_later_energy_share": 0.11677709780940787,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_7",
+      "weather": "atlanta_8",
+      "score": 0.006557105898818244,
+      "components": [
+        0.00019688688179788489,
+        0.0018826933020399236,
+        0.004477525717538137
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_7-atlanta_8/trajectory.npz",
+      "sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+      "metadata_sha256": "a3fc9b7ca7cb4b0503ac18741e00309e6f52f7d1d1a4be36f3b9141b4f30a430",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.014890917347749529,
+          "gross_energy_score": 9.764132197974336e-05,
+          "first_closing_excluded_energy_share": 0.014175672899629232,
+          "one_call_earlier_energy_share": 0.014625108066657039,
+          "one_call_later_energy_share": 0.012538303265401876,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.02872495345133684,
+          "gross_energy_score": 0.0001883525617190403,
+          "first_closing_excluded_energy_share": 0.027389353273790835,
+          "one_call_earlier_energy_share": 0.028314895672398806,
+          "one_call_later_energy_share": 0.02652362358909315,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.0536488818791052,
+          "gross_energy_score": 0.0003517813998344839,
+          "first_closing_excluded_energy_share": 0.05119868849179806,
+          "one_call_earlier_energy_share": 0.05291261354616149,
+          "one_call_later_energy_share": 0.05176602154590559,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_7",
+      "weather": "denver_5",
+      "score": 0.004341530779193245,
+      "components": [
+        5.3461472961659795e-05,
+        0.003402028296134934,
+        0.0008860410110005265
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_7-denver_5/trajectory.npz",
+      "sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd",
+      "metadata_sha256": "ea58aad058802ef527c85fec605f64afa4c330abbab5def1217abb6837cf5f3d",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.02584115279338333,
+          "gross_energy_score": 0.00011219016022230922,
+          "first_closing_excluded_energy_share": 0.024668413608506128,
+          "one_call_earlier_energy_share": 0.0267377994474892,
+          "one_call_later_energy_share": 0.021257422497052862,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.056254585850346726,
+          "gross_energy_score": 0.0002442310159400491,
+          "first_closing_excluded_energy_share": 0.05346597527832114,
+          "one_call_earlier_energy_share": 0.05792585417933959,
+          "one_call_later_energy_share": 0.05091627120437733,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.13212194590453522,
+          "gross_energy_score": 0.0005736114947514446,
+          "first_closing_excluded_energy_share": 0.12513739570415985,
+          "one_call_earlier_energy_share": 0.1352522174214302,
+          "one_call_later_energy_share": 0.12525039834176158,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_7",
+      "weather": "fairbanks_7",
+      "score": 0.007907383596095012,
+      "components": [
+        0.00018288119152809183,
+        0.002064953744289192,
+        0.005659548660990334
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_7-fairbanks_7/trajectory.npz",
+      "sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90",
+      "metadata_sha256": "2c827b58907325696a8fa44b20b77485ee8326fe4b985a2a228f738347f2cb81",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.017036914125515962,
+          "gross_energy_score": 0.0001347174152841843,
+          "first_closing_excluded_energy_share": 0.016604386741561197,
+          "one_call_earlier_energy_share": 0.01683795901704863,
+          "one_call_later_energy_share": 0.014290643166547034,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.03328348040107125,
+          "gross_energy_score": 0.0002631852469443806,
+          "first_closing_excluded_energy_share": 0.03249568099953178,
+          "one_call_earlier_energy_share": 0.0329353898212416,
+          "one_call_later_energy_share": 0.030675560368987023,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.06280306852949331,
+          "gross_energy_score": 0.0004966079538745462,
+          "first_closing_excluded_energy_share": 0.06159979304597639,
+          "one_call_earlier_energy_share": 0.062148028993318186,
+          "one_call_later_energy_share": 0.060511510530619136,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_7",
+      "weather": "phoenix_3",
+      "score": 0.005691200978507941,
+      "components": [
+        0.00012298385971171733,
+        0.0044691020138213425,
+        0.0010991151088267173
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_7-phoenix_3/trajectory.npz",
+      "sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306",
+      "metadata_sha256": "9427cf020f90dc67022dea5cf5cd965bb942b75aae9e562b01d36484d58afb91",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.038275694722274066,
+          "gross_energy_score": 0.00021783467125647735,
+          "first_closing_excluded_energy_share": 0.03668870276425241,
+          "one_call_earlier_energy_share": 0.03888039269286467,
+          "one_call_later_energy_share": 0.031750112554295495,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.07873449258324434,
+          "gross_energy_score": 0.0004480938212320864,
+          "first_closing_excluded_energy_share": 0.07545124714290037,
+          "one_call_earlier_energy_share": 0.07965226139729861,
+          "one_call_later_energy_share": 0.0718934279808051,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.1651378728354085,
+          "gross_energy_score": 0.0009398328234695967,
+          "first_closing_excluded_energy_share": 0.15823569143198674,
+          "one_call_earlier_energy_share": 0.16653791351757186,
+          "one_call_later_energy_share": 0.15778462836891197,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_7",
+      "weather": "singapore_6",
+      "score": 0.005687106513046703,
+      "components": [
+        0.00015379589907600652,
+        0.004487992534521414,
+        0.0010453180790038813
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_7-singapore_6/trajectory.npz",
+      "sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+      "metadata_sha256": "86cc0599b74ceaf9384fdf80ea996ef523183511c6fc73ad87eeacbd7e3c1fba",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.027078097355295913,
+          "gross_energy_score": 0.0001539960238302161,
+          "first_closing_excluded_energy_share": 0.027078097355295917,
+          "one_call_earlier_energy_share": 0.027375521068680037,
+          "one_call_later_energy_share": 0.022496684848008795,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.05499924419650525,
+          "gross_energy_score": 0.0003127865598825911,
+          "first_closing_excluded_energy_share": 0.054999244196505245,
+          "one_call_earlier_energy_share": 0.055432714177855134,
+          "one_call_later_energy_share": 0.05028846263026954,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.11412710690815965,
+          "gross_energy_score": 0.0006490530130125722,
+          "first_closing_excluded_energy_share": 0.11412710690815964,
+          "one_call_earlier_energy_share": 0.11492136365738942,
+          "one_call_later_energy_share": 0.1090541282713935,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "score": 0.004700259871119501,
+      "components": [
+        0.00020840942938832538,
+        0.0014088997803321911,
+        0.003082950664505646
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_8-atlanta_1/trajectory.npz",
+      "sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407",
+      "metadata_sha256": "8457d1599c953e0fa5d968c668d9ba19225cb22f894b6e2a4232dc677195b59b",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.00644568142405367,
+          "gross_energy_score": 3.0296377739499865e-05,
+          "first_closing_excluded_energy_share": 0.006039555366070542,
+          "one_call_earlier_energy_share": 0.006398438147346657,
+          "one_call_later_energy_share": 0.005470540375908121,
+          "weighted_comfort_share": 1.2318175660064253e-05
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.012645247795407452,
+          "gross_energy_score": 5.943595077311599e-05,
+          "first_closing_excluded_energy_share": 0.011829843009888423,
+          "one_call_earlier_energy_share": 0.01256945753875723,
+          "one_call_later_energy_share": 0.011703206032432337,
+          "weighted_comfort_share": 1.2318175660064253e-05
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.024649301435532504,
+          "gross_energy_score": 0.00011585812238856174,
+          "first_closing_excluded_energy_share": 0.023003364555066002,
+          "one_call_earlier_energy_share": 0.024543613180987824,
+          "one_call_later_energy_share": 0.023741323310944425,
+          "weighted_comfort_share": 1.2318175660064253e-05
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "score": 0.00328826269367255,
+      "components": [
+        0.00011003665957503016,
+        0.0024824115148545326,
+        0.0006958145203673296
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_8-denver_6/trajectory.npz",
+      "sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966",
+      "metadata_sha256": "f387b10f7a45efd7553c9bc164228a26ed2eeace69f0faa35e817addbff9b654",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.0352320900652376,
+          "gross_energy_score": 0.00011585236738163209,
+          "first_closing_excluded_energy_share": 0.033092832332158297,
+          "one_call_earlier_energy_share": 0.03603316026243166,
+          "one_call_later_energy_share": 0.029216507920763773,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.07325265210293638,
+          "gross_energy_score": 0.00024087396312265981,
+          "first_closing_excluded_energy_share": 0.06878159072354506,
+          "one_call_earlier_energy_share": 0.07445035583761178,
+          "one_call_later_energy_share": 0.06684328725492546,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.15949997700817262,
+          "gross_energy_score": 0.0005244778240376035,
+          "first_closing_excluded_energy_share": 0.1496709413624722,
+          "one_call_earlier_energy_share": 0.16190339986266652,
+          "one_call_later_energy_share": 0.1518875694194479,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "score": 0.022816785620276885,
+      "components": [
+        0.0007146619329307036,
+        0.006062312260661472,
+        0.01603981143337377
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_8-fairbanks_8/trajectory.npz",
+      "sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+      "metadata_sha256": "c85f7095f5ad903caa16e81ab153e7eefa1a1728243c9b340503b2221a2dc652",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.01504814464051258,
+          "gross_energy_score": 0.00034335029024549406,
+          "first_closing_excluded_energy_share": 0.014680134287857078,
+          "one_call_earlier_energy_share": 0.01492090490484212,
+          "one_call_later_energy_share": 0.012591413605353714,
+          "weighted_comfort_share": 5.2942930163896194e-06
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.02982941460248979,
+          "gross_energy_score": 0.0006806113581633664,
+          "first_closing_excluded_energy_share": 0.029096688770921305,
+          "one_call_earlier_energy_share": 0.029673084410472502,
+          "one_call_later_energy_share": 0.027401528377621828,
+          "weighted_comfort_share": 5.2942930163896194e-06
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.058724711157786706,
+          "gross_energy_score": 0.0013399091450999013,
+          "first_closing_excluded_energy_share": 0.05726937943498138,
+          "one_call_earlier_energy_share": 0.058497835372648674,
+          "one_call_later_energy_share": 0.056366620367441195,
+          "weighted_comfort_share": 5.2942930163896194e-06
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "score": 0.009548394374107419,
+      "components": [
+        9.517818579834309e-05,
+        0.007691961863626636,
+        0.0017612543209321319
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_8-phoenix_4/trajectory.npz",
+      "sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+      "metadata_sha256": "38d8e6b120f474406ca34a282d6f70050836334a78dd28cdababfa88669a25da",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.030294301151632282,
+          "gross_energy_score": 0.00028926193468376156,
+          "first_closing_excluded_energy_share": 0.02881173122637975,
+          "one_call_earlier_energy_share": 0.030615858740676353,
+          "one_call_later_energy_share": 0.025170530502043344,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.061309911851058066,
+          "gross_energy_score": 0.0005854112173956646,
+          "first_closing_excluded_energy_share": 0.058314879683004125,
+          "one_call_earlier_energy_share": 0.06170450957080935,
+          "one_call_later_energy_share": 0.05610954401285556,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.12468220690848747,
+          "gross_energy_score": 0.0011905148829962988,
+          "first_closing_excluded_energy_share": 0.11858120924491548,
+          "one_call_earlier_energy_share": 0.12519070042346167,
+          "one_call_later_energy_share": 0.11936424110590267,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V22",
+      "building": "building_train_8",
+      "weather": "singapore_7",
+      "score": 0.005467615069000502,
+      "components": [
+        0.0001841801452001669,
+        0.004272089463125326,
+        0.0010113454600285102
+      ],
+      "closing_events": 21,
+      "source": "results/vacancy-thermal-20261208/full-building_train_8-singapore_7/trajectory.npz",
+      "sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80",
+      "metadata_sha256": "3f7a333d49b14001fa19aaf456296af18a39bb04fafb7a9475875c2d07c8dff8",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.0265654249764079,
+          "gross_energy_score": 0.00014524951791541015,
+          "first_closing_excluded_energy_share": 0.024978620975474382,
+          "one_call_earlier_energy_share": 0.026831003230544125,
+          "one_call_later_energy_share": 0.022087619176418383,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.053656157170458074,
+          "gross_energy_score": 0.0002933712134898559,
+          "first_closing_excluded_energy_share": 0.05043747342013774,
+          "one_call_earlier_energy_share": 0.053977809383580086,
+          "one_call_later_energy_share": 0.04912021098249452,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.10952187122590372,
+          "gross_energy_score": 0.0005988234334998837,
+          "first_closing_excluded_energy_share": 0.10293429326067861,
+          "one_call_earlier_energy_share": 0.1100491561478634,
+          "one_call_later_energy_share": 0.10478952737099001,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "score": 0.004184114703192553,
+      "components": [
+        0.00011502475354868282,
+        0.0032938520121920467,
+        0.00077523793600015
+      ],
+      "closing_events": 21,
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz",
+      "sha256": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005",
+      "metadata_sha256": "c0e5681cf43f0852f9c41794c7c19e505a3560b75e75e9b3d30de1f9e84d3195",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.029311444471500435,
+          "gross_energy_score": 0.000122642445785017,
+          "first_closing_excluded_energy_share": 0.02791738877514024,
+          "one_call_earlier_energy_share": 0.0296997884040143,
+          "one_call_later_energy_share": 0.024326113637641162,
+          "weighted_comfort_share": 8.564544391302369e-07
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.05976240556568252,
+          "gross_energy_score": 0.0002500527598255287,
+          "first_closing_excluded_energy_share": 0.056950286033669265,
+          "one_call_earlier_energy_share": 0.0602919503023329,
+          "one_call_later_energy_share": 0.05463218434352019,
+          "weighted_comfort_share": 1.8867742060450333e-06
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.12277226568359341,
+          "gross_energy_score": 0.0005136932419909856,
+          "first_closing_excluded_energy_share": 0.11708325614183963,
+          "one_call_earlier_energy_share": 0.1234861378161769,
+          "one_call_later_energy_share": 0.11745147458505602,
+          "weighted_comfort_share": 2.5937711875580565e-06
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "score": 0.00472149613367155,
+      "components": [
+        4.5488097089076974e-05,
+        0.0013464803561969855,
+        0.0033295276745479055
+      ],
+      "closing_events": 21,
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "metadata_sha256": "bd16fdf92aa2759f7c1b855a231f10ac8c093d66d4277e85f0f836985cc2f7aa",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.008777406583986918,
+          "gross_energy_score": 4.1442491249957434e-05,
+          "first_closing_excluded_energy_share": 0.008624636904919835,
+          "one_call_earlier_energy_share": 0.008665177046843065,
+          "one_call_later_energy_share": 0.007396189674965052,
+          "weighted_comfort_share": 1.1670280014596598e-06
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.017134592414717986,
+          "gross_energy_score": 8.090091183812884e-05,
+          "first_closing_excluded_energy_share": 0.016863892327045236,
+          "one_call_earlier_energy_share": 0.016980086828424844,
+          "one_call_later_energy_share": 0.01580227307922435,
+          "weighted_comfort_share": 9.088141703781296e-06
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.033602208938601566,
+          "gross_energy_score": 0.0001586526995864309,
+          "first_closing_excluded_energy_share": 0.03316418085943918,
+          "one_call_earlier_energy_share": 0.0334669226485193,
+          "one_call_later_energy_share": 0.03225288403067842,
+          "weighted_comfort_share": 3.607836860451369e-05
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "score": 0.042054280236423575,
+      "components": [
+        0.0009339962896373126,
+        0.011774929621170587,
+        0.029345354321798103
+      ],
+      "closing_events": 21,
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "metadata_sha256": "77dc4abf6795ad4f81fb4cf176a9dd5fb6494cd1a9491a61a66cc35f31de2837",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.018743619867676548,
+          "gross_energy_score": 0.0007882494425602661,
+          "first_closing_excluded_energy_share": 0.018741148717149006,
+          "one_call_earlier_energy_share": 0.018659981003961358,
+          "one_call_later_energy_share": 0.015632684230796876,
+          "weighted_comfort_share": 8.77733643888291e-07
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.037640870967273275,
+          "gross_energy_score": 0.0015829597360007704,
+          "first_closing_excluded_energy_share": 0.0376359409643051,
+          "one_call_earlier_energy_share": 0.03760700740911877,
+          "one_call_later_energy_share": 0.034480717007139554,
+          "weighted_comfort_share": 5.9683862096856365e-06
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.076199371414002,
+          "gross_energy_score": 0.0032045097192837635,
+          "first_closing_excluded_energy_share": 0.07618958173959352,
+          "one_call_earlier_energy_share": 0.07625802343133933,
+          "one_call_later_energy_share": 0.07294718972605611,
+          "weighted_comfort_share": 1.92137705003717e-05
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "score": 0.01425497381918393,
+      "components": [
+        7.844578918987426e-05,
+        0.011538279429964693,
+        0.002638248599938312
+      ],
+      "closing_events": 21,
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "metadata_sha256": "36a3d276ce5e0885c0d873bc9dffa444edbaf9ecc97554ea3aac97627cee3204",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.027973418353062808,
+          "gross_energy_score": 0.00039876034625598955,
+          "first_closing_excluded_energy_share": 0.026753757045675394,
+          "one_call_earlier_energy_share": 0.0282433829388842,
+          "one_call_later_energy_share": 0.023252479779794756,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.056474670095366324,
+          "gross_energy_score": 0.0008050449436564965,
+          "first_closing_excluded_energy_share": 0.054017753637002085,
+          "one_call_earlier_energy_share": 0.056793688277291435,
+          "one_call_later_energy_share": 0.051703722437512,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.1147073199924619,
+          "gross_energy_score": 0.001635149843361298,
+          "first_closing_excluded_energy_share": 0.10974894133199117,
+          "one_call_earlier_energy_share": 0.11516031391913091,
+          "one_call_later_energy_share": 0.10980357589283563,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "score": 0.00475623131417451,
+      "components": [
+        0.00012696998211045023,
+        0.003727422483530242,
+        0.00090183884209702
+      ],
+      "closing_events": 21,
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz",
+      "sha256": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a",
+      "metadata_sha256": "77ca79e7cc830a17bbac97515b4fc80cd70ac0073a3ae4e70e324ce92b363a78",
+      "windows": {
+        "30": {
+          "calls": 126,
+          "closing_events": 21,
+          "gross_energy_share": 0.026392054655730877,
+          "gross_energy_score": 0.00012552671679899236,
+          "first_closing_excluded_energy_share": 0.025094227893372487,
+          "one_call_earlier_energy_share": 0.02670499349423283,
+          "one_call_later_energy_share": 0.021921939384631065,
+          "weighted_comfort_share": 0.0
+        },
+        "60": {
+          "calls": 252,
+          "closing_events": 21,
+          "gross_energy_share": 0.05353851558159847,
+          "gross_energy_score": 0.0002546415643236186,
+          "first_closing_excluded_energy_share": 0.05090393136024087,
+          "one_call_earlier_energy_share": 0.05394387798767151,
+          "one_call_later_energy_share": 0.04897676979801486,
+          "weighted_comfort_share": 0.0
+        },
+        "120": {
+          "calls": 504,
+          "closing_events": 21,
+          "gross_energy_share": 0.11007547218794657,
+          "gross_energy_score": 0.0005235444077428569,
+          "first_closing_excluded_energy_share": 0.10467228913655108,
+          "one_call_earlier_energy_share": 0.11074543132553087,
+          "one_call_later_energy_share": 0.105254700338144,
+          "weighted_comfort_share": 0.0
+        }
+      }
+    }
+  ],
+  "panels": [
+    {
+      "controller": "V22",
+      "cases": 15,
+      "mean_score": 0.009979365778891044,
+      "windows": {
+        "30": {
+          "gross_energy_share": 0.020817454051389215,
+          "first_closing_excluded_energy_share": 0.020194092656202853
+        },
+        "60": {
+          "gross_energy_share": 0.042006222092052306,
+          "first_closing_excluded_energy_share": 0.04074039286493537
+        },
+        "120": {
+          "gross_energy_share": 0.0855781864631279,
+          "first_closing_excluded_energy_share": 0.08298209334515459
+        }
+      }
+    },
+    {
+      "controller": "V60",
+      "cases": 5,
+      "mean_score": 0.013994219241329223,
+      "windows": {
+        "30": {
+          "gross_energy_share": 0.021103305832015355,
+          "first_closing_excluded_energy_share": 0.020671454413746865
+        },
+        "60": {
+          "gross_energy_share": 0.04249754651352882,
+          "first_closing_excluded_energy_share": 0.041628535694996964
+        },
+        "120": {
+          "gross_energy_share": 0.0862577584055637,
+          "first_closing_excluded_energy_share": 0.08450469653960309
+        }
+      }
+    },
+    {
+      "controller": "V22_matched_five_train",
+      "cases": 5,
+      "mean_score": 0.014736968257905528,
+      "windows": {
+        "30": {
+          "gross_energy_share": 0.020028335843509097,
+          "first_closing_excluded_energy_share": 0.019608908257452377
+        },
+        "60": {
+          "gross_energy_share": 0.040328225833450734,
+          "first_closing_excluded_energy_share": 0.0394833616688251
+        },
+        "120": {
+          "gross_energy_share": 0.08183189625784688,
+          "first_closing_excluded_energy_share": 0.0801234265916876
+        }
+      }
+    }
+  ],
+  "measured_room_margin": [
+    {
+      "weather": "phoenix_5",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "observation_shape": [
+        8641,
+        352
+      ],
+      "discrete_shape": [
+        8640,
+        5
+      ],
+      "room_count": 39,
+      "group_count": 4,
+      "room_temperature_scale": [
+        295.0,
+        5.0
+      ],
+      "learned_last_hour_calls": 240,
+      "room_margin_quantiles": {
+        "0.05": 0.011016845703125,
+        "0.25": 0.011932373046875,
+        "0.5": 0.01275634765625,
+        "0.75": 0.01385498046875,
+        "0.95": 0.017793273925781228
+      },
+      "running_ahu_calls": 960,
+      "running_ahu_min_room_margin_quantiles": {
+        "0": 0.009613037109375,
+        "0.25": 0.011016845703125,
+        "0.5": 0.011383056640625,
+        "0.75": 0.01184844970703125,
+        "1": 0.013641357421875
+      },
+      "running_ahu_calls_all_rooms_at_least_margin": {
+        "0": 960,
+        "0.01": 954,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      }
+    },
+    {
+      "weather": "singapore_1",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz",
+      "sha256": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a",
+      "observation_shape": [
+        8641,
+        703
+      ],
+      "discrete_shape": [
+        8640,
+        10
+      ],
+      "room_count": 85,
+      "group_count": 9,
+      "room_temperature_scale": [
+        295.0,
+        5.0
+      ],
+      "learned_last_hour_calls": 240,
+      "room_margin_quantiles": {
+        "0.05": -0.40759582519493925,
+        "0.25": 0.01214599609375,
+        "0.5": 0.02001953125,
+        "0.75": 0.035064697265625,
+        "0.95": 0.24902801513671868
+      },
+      "running_ahu_calls": 2052,
+      "running_ahu_min_room_margin_quantiles": {
+        "0": 0.002777099609375,
+        "0.25": 0.010498046875,
+        "0.5": 0.01141357421875,
+        "0.75": 0.01383209228515625,
+        "1": 0.035064697265625
+      },
+      "running_ahu_calls_all_rooms_at_least_margin": {
+        "0": 2052,
+        "0.01": 1701,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      }
+    },
+    {
+      "weather": "fairbanks_1",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "observation_shape": [
+        8641,
+        352
+      ],
+      "discrete_shape": [
+        8640,
+        5
+      ],
+      "room_count": 39,
+      "group_count": 4,
+      "room_temperature_scale": [
+        295.0,
+        5.0
+      ],
+      "learned_last_hour_calls": 240,
+      "room_margin_quantiles": {
+        "0.05": -0.4099990844723201,
+        "0.25": 0.00994873046875,
+        "0.5": 0.01300048828125,
+        "0.75": 0.01865386962890625,
+        "0.95": 0.8023590087890622
+      },
+      "running_ahu_calls": 960,
+      "running_ahu_min_room_margin_quantiles": {
+        "0": -19.901336669921875,
+        "0.25": 0.0074462890625,
+        "0.5": 0.0096893310546875,
+        "0.75": 0.01226806640625,
+        "1": 0.017974853515625
+      },
+      "running_ahu_calls_all_rooms_at_least_margin": {
+        "0": 790,
+        "0.01": 409,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      }
+    },
+    {
+      "weather": "denver_2",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "observation_shape": [
+        8641,
+        472
+      ],
+      "discrete_shape": [
+        8640,
+        7
+      ],
+      "room_count": 54,
+      "group_count": 6,
+      "room_temperature_scale": [
+        295.0,
+        5.0
+      ],
+      "learned_last_hour_calls": 240,
+      "room_margin_quantiles": {
+        "0.05": 0.008880615234375,
+        "0.25": 0.02142333984375,
+        "0.5": 0.1662445068359375,
+        "0.75": 0.8508377075195312,
+        "0.95": 1.3499481201171875
+      },
+      "running_ahu_calls": 1434,
+      "running_ahu_min_room_margin_quantiles": {
+        "0": -0.05029296875,
+        "0.25": 0.008575439453125,
+        "0.5": 0.0124359130859375,
+        "0.75": 0.016143798828125,
+        "1": 0.04412841796875
+      },
+      "running_ahu_calls_all_rooms_at_least_margin": {
+        "0": 1337,
+        "0.01": 958,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      }
+    },
+    {
+      "weather": "atlanta_6",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz",
+      "sha256": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005",
+      "observation_shape": [
+        8641,
+        652
+      ],
+      "discrete_shape": [
+        8640,
+        9
+      ],
+      "room_count": 79,
+      "group_count": 8,
+      "room_temperature_scale": [
+        295.0,
+        5.0
+      ],
+      "learned_last_hour_calls": 240,
+      "room_margin_quantiles": {
+        "0.05": -0.23387908935526286,
+        "0.25": 0.0135498046875,
+        "0.5": 0.0206298828125,
+        "0.75": 0.03247833251953125,
+        "0.95": 0.27639923095703123
+      },
+      "running_ahu_calls": 1824,
+      "running_ahu_min_room_margin_quantiles": {
+        "0": -0.00750732421875,
+        "0.25": 0.010772705078125,
+        "0.5": 0.011627197265625,
+        "0.75": 0.0128173828125,
+        "1": 0.019927978515625
+      },
+      "running_ahu_calls_all_rooms_at_least_margin": {
+        "0": 1816,
+        "0.01": 1660,
+        "0.1": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "1.0": 0
+      }
+    }
+  ],
+  "source_interpretation": {
+    "temperature": "Public normalized room temperature decoded with policy _zone_mean/_zone_std. lo_idx/hi_idx measurements are already in kelvin. Margins are min(T-lower,upper-T). Observations are delayed one call.",
+    "energy_reward_columns": "reward[:,0] agent scalar (negative loss), reward[:,1] negative normalized productivity regret, reward[:,2] normalized energy cost, reward[:,3] normalized carbon. Weighted loss uses0.6/0.2/0.2 and reconstructed against raw scalar.",
+    "learned_phase": "Exclude first actual closing, use remaining actual closing windows for gross accounting. A deployed controller must instead predict the phase from its own previously seen mode transition and guard against schedule changes.",
+    "safe_guard": "All-room >=0.1K current margin is zero for every running group in all five cases. This is sufficient to reject a guard requiring0.1K starting room margin, not proof that every late-day optimization fails. No future drift oracle was used to claim attainability."
+  },
+  "code_review": {
+    "end_coast": "AdaptivePlantPolicy._effective_schedule_band modifies scheduled band on comfort_now and !comfort_soon. ThermalLoadPolicy.get_action uses measured _zone_sensor_band then scheduled band only on !comfort and soon, so end_coast does not affect occupied-end bands where real zone lo/hi indices exist.",
+    "prior_V42": "V42 late warm storage raised heat target by1K during last2h after learned close phase and weather eligibility. It tested charge, not relaxed end bands. It lost0.3337954% in matched private feedback and failed coverage/debt gates.",
+    "comfort_marginal": "Official normalized comfort penalty in linear branch is mean occupant-weighted deviation/5, multiplied by0.6. A0.5K sustained average departure yields0.06 loss on affected calls. Twenty occupied one-hour windows across8640calls average0.0016667 loss, larger than pooled V60 gross one-hour energy0.0005947. Actual occupancy and nonlinear crossing require official feedback."
+  },
+  "recommendation": "Do not launch blanket30-60min coast from this budget. Gross last-hour budget could cover the remaining improvement gap only at high extraction fraction, while all running groups sit at comfort edges. Any distinct coast policy needs demonstrated passive drift safety and full next-day thermal repayment. Evidence does not establish global impossibility.",
+  "optional_rls_replay": {
+    "status": "Optional diagnostic stopped after three complete exact-replay cases because measured-margin screening had already resolved the decision. Remaining2cases were not completed.",
+    "completed_cases": [
+      {
+        "weather": "phoenix_5",
+        "exact_action_replay_calls": 8640,
+        "late_running_ahu_calls": 960,
+        "safe_static30_calls": 0,
+        "safe_static60_calls": 0,
+        "safe_passive_to_close_calls": 0,
+        "safe_passive30_calls": 0,
+        "safe_passive60_calls": 0
+      },
+      {
+        "weather": "singapore_1",
+        "exact_action_replay_calls": 8640,
+        "late_running_ahu_calls": 2052,
+        "safe_static30_calls": 0,
+        "safe_static60_calls": 0,
+        "safe_passive_to_close_calls": 0,
+        "safe_passive30_calls": 0,
+        "safe_passive60_calls": 0
+      },
+      {
+        "weather": "fairbanks_1",
+        "exact_action_replay_calls": 8640,
+        "late_running_ahu_calls": 960,
+        "safe_static30_calls": 0,
+        "safe_static60_calls": 0,
+        "safe_passive_to_close_calls": 0,
+        "safe_passive30_calls": 0,
+        "safe_passive60_calls": 0
+      }
+    ],
+    "projection_guard_margin_k": 0.1,
+    "scope": "Unvalidated RLS extrapolation and3case diagnostic only. No counterfactual reward, outcome or global impossibility claim."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-11T04:08:38.376737+00:00",
+  "purpose": "Exploratory retrospective terminal-window energy budget, measured room margin and code-path audit. No predeclared acceptance threshold or candidate control run.",
+  "input_scope": "15 canonical V22 monthly tapes and five V63 monthly V60 tapes. Budget script records source bindings. Passive forecast is an unvalidated auxiliary diagnostic on three completed climate replays only.",
+  "decision": "Do not launch unguarded 30-60 minute early shutdown from this budget. Existing measured near-boundary temperatures and rapid passive drift make gross energy share an unreliable attainable saving.",
+  "limitation": "Observed budget is not a global upper bound. The inert end_coast configuration is a mechanism finding. No controller/source/protocol/reward changes or Public score.",
+  "files": {
+    "analyze.py": "531cd5d6368b2627fc9593f416e9723e259154b8b3de3ae2bc2086778eca0bf6",
+    "margins.py": "49ef67de490d96c26143f68e81ab8379da593dfe5827087f0d4be1d8d20f9dc7",
+    "finish.py": "52a923d0be434c0a9af492190e74ec894404c45fdc266f87edeb094f06ccf0e2",
+    "budget_report.json": "1c3e115d0cbe9fc37afd675e7d37ced46317e509801359af311a35197e115787",
+    "independent_audit.json": "9b6825665b4df875b30a4e03f69ab3b90dd59b1d193cb04e89ce09c7f93f0469",
+    "passive_drift.json": "dc320922b6de93786e6b1f058f9fb0c0d07989f26e690eebebe2f907c27d8dd4"
+  }
+}

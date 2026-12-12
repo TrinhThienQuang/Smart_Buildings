@@ -1,0 +1,11 @@
+{
+  "all_audit_reference_sources_verified": true,
+  "selected_ahu_steps": 562,
+  "all_purge_commands_have_zero_coil_and_zero_compressor_by_participant_equations": true,
+  "maximum_relative_thermal_rate_difference_after_float32_action_encoding": 0.0,
+  "all_report_selection_counts_exact": true,
+  "causality_and_occupied_ahu_oat_exclusions_unit_test_passed": true,
+  "gate_unchanged_and_failed": true,
+  "no_actual_control_or_gain": true,
+  "not_a_global_bound": true
+}

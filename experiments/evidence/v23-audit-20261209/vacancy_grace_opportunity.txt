@@ -1,0 +1,169 @@
+Recorded instantaneous losses at steps where grace=3 would differ from grace=12. This is a one-step opportunity estimate, not a bound on closed-loop future reward. No new rollout.
+[
+  {
+    "pair": [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    "score": 0.04489411922375573,
+    "steps_grace3_vs12": 18,
+    "on_steps": 18,
+    "instantaneous_loss_upper_bound": 0.0005044821848127025,
+    "relative_bound": 0.011237155189487615
+  },
+  {
+    "pair": [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    "score": 0.014408632463046498,
+    "steps_grace3_vs12": 0,
+    "on_steps": 0,
+    "instantaneous_loss_upper_bound": 0.0,
+    "relative_bound": 0.0
+  },
+  {
+    "pair": [
+      "building_train_2",
+      "singapore_1"
+    ],
+    "score": 0.004823880778188591,
+    "steps_grace3_vs12": 9,
+    "on_steps": 9,
+    "instantaneous_loss_upper_bound": 2.2776225685245462e-05,
+    "relative_bound": 0.004721556508657773
+  },
+  {
+    "pair": [
+      "building_train_4",
+      "denver_2"
+    ],
+    "score": 0.005288840732615191,
+    "steps_grace3_vs12": 0,
+    "on_steps": 0,
+    "instantaneous_loss_upper_bound": 0.0,
+    "relative_bound": 0.0
+  },
+  {
+    "pair": [
+      "building_train_5",
+      "atlanta_6"
+    ],
+    "score": 0.004269368091921633,
+    "steps_grace3_vs12": 9,
+    "on_steps": 9,
+    "instantaneous_loss_upper_bound": 1.3219712289153702e-05,
+    "relative_bound": 0.0030964095867413344
+  },
+  {
+    "pair": [
+      "building_train_7",
+      "atlanta_8"
+    ],
+    "score": 0.006557105898818244,
+    "steps_grace3_vs12": 21,
+    "on_steps": 21,
+    "instantaneous_loss_upper_bound": 0.00012409814010391494,
+    "relative_bound": 0.018925748953708455
+  },
+  {
+    "pair": [
+      "building_train_7",
+      "denver_5"
+    ],
+    "score": 0.004341530779193245,
+    "steps_grace3_vs12": 21,
+    "on_steps": 21,
+    "instantaneous_loss_upper_bound": 1.0920261579654093e-05,
+    "relative_bound": 0.0025153021215441724
+  },
+  {
+    "pair": [
+      "building_train_7",
+      "fairbanks_7"
+    ],
+    "score": 0.007907383596095012,
+    "steps_grace3_vs12": 21,
+    "on_steps": 21,
+    "instantaneous_loss_upper_bound": 0.00011361650626727,
+    "relative_bound": 0.014368407057345548
+  },
+  {
+    "pair": [
+      "building_train_7",
+      "phoenix_3"
+    ],
+    "score": 0.005691200978507941,
+    "steps_grace3_vs12": 12,
+    "on_steps": 12,
+    "instantaneous_loss_upper_bound": 1.2322215331584664e-05,
+    "relative_bound": 0.0021651344554722038
+  },
+  {
+    "pair": [
+      "building_train_7",
+      "singapore_6"
+    ],
+    "score": 0.005687106513046703,
+    "steps_grace3_vs12": 21,
+    "on_steps": 21,
+    "instantaneous_loss_upper_bound": 3.642245320844705e-05,
+    "relative_bound": 0.006404390901575497
+  },
+  {
+    "pair": [
+      "building_train_8",
+      "atlanta_1"
+    ],
+    "score": 0.004700259871119501,
+    "steps_grace3_vs12": 10,
+    "on_steps": 10,
+    "instantaneous_loss_upper_bound": 7.29963226519801e-05,
+    "relative_bound": 0.015530273783477835
+  },
+  {
+    "pair": [
+      "building_train_8",
+      "denver_6"
+    ],
+    "score": 0.00328826269367255,
+    "steps_grace3_vs12": 10,
+    "on_steps": 10,
+    "instantaneous_loss_upper_bound": 1.5081303259918328e-06,
+    "relative_bound": 0.00045864046351705944
+  },
+  {
+    "pair": [
+      "building_train_8",
+      "fairbanks_8"
+    ],
+    "score": 0.022816785620276885,
+    "steps_grace3_vs12": 10,
+    "on_steps": 10,
+    "instantaneous_loss_upper_bound": 0.00013288652213911217,
+    "relative_bound": 0.0058240684884648345
+  },
+  {
+    "pair": [
+      "building_train_8",
+      "phoenix_4"
+    ],
+    "score": 0.009548394374107419,
+    "steps_grace3_vs12": 10,
+    "on_steps": 10,
+    "instantaneous_loss_upper_bound": 3.207223252738239e-05,
+    "relative_bound": 0.003358913684415187
+  },
+  {
+    "pair": [
+      "building_train_8",
+      "singapore_7"
+    ],
+    "score": 0.005467615069000502,
+    "steps_grace3_vs12": 10,
+    "on_steps": 10,
+    "instantaneous_loss_upper_bound": 1.1276210985939811e-05,
+    "relative_bound": 0.002062363725982111
+  }
+]
+COMBINED_BOUND 0.007272319985244253

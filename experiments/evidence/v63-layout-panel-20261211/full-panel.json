@@ -1,0 +1,165 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "method": "official feedback",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "source_hash": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "score": 0.042054280236423575,
+      "components": [
+        0.0009339962896373126,
+        0.011774929621170587,
+        0.029345354321798103
+      ],
+      "references": {
+        "v22": [
+          0.04489411922375573,
+          0.0014023069907569958
+        ],
+        "aligned": [
+          0.04415077105003278,
+          0.0006545891456011709
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": true
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 8640,
+      "method": "official feedback",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "source_hash": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "score": 0.01425497381918393,
+      "components": [
+        7.844578918987426e-05,
+        0.011538279429964693,
+        0.002638248599938312
+      ],
+      "references": {
+        "v22": [
+          0.014408632463046498,
+          0.0001498419700667202
+        ],
+        "aligned": [
+          0.014333775793767456,
+          7.515850610520007e-05
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": true
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 8640,
+      "method": "official feedback",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz",
+      "source_hash": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a",
+      "score": 0.00475623131417451,
+      "components": [
+        0.00012696998211045023,
+        0.003727422483530242,
+        0.00090183884209702
+      ],
+      "references": {
+        "v22": [
+          0.004823880778188591,
+          0.0001638267973563264
+        ],
+        "aligned": [
+          0.004782619293225434,
+          0.00012173764875841344
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": true
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "steps": 8640,
+      "method": "official feedback",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "source_hash": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "score": 0.00472149613367155,
+      "components": [
+        4.5488097089076974e-05,
+        0.0013464803561969855,
+        0.0033295276745479055
+      ],
+      "references": {
+        "v22": [
+          0.005288840732615191,
+          0.00019828532751287435
+        ],
+        "aligned": [
+          0.005094359612538331,
+          7.392009038085234e-06
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": true
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "steps": 8640,
+      "method": "official feedback",
+      "source": "experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz",
+      "source_hash": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005",
+      "score": 0.004184114703192553,
+      "components": [
+        0.00011502475354868282,
+        0.0032938520121920467,
+        0.00077523793600015
+      ],
+      "references": {
+        "v22": [
+          0.004269368091921633,
+          0.00016298539807712428
+        ],
+        "aligned": [
+          0.004215319368287272,
+          0.00010877453395714949
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": true
+    }
+  ],
+  "mean_gain": 0.05040039467940516,
+  "mean_score": 0.013994219241329223,
+  "mean_v22": 0.014736968257905528,
+  "pair_gains": [
+    0.06325636935158885,
+    0.010664346131158076,
+    0.014023867322750072,
+    0.10727201434615796,
+    0.019968619920684216
+  ],
+  "comfort_delta_vs_v22": [
+    -0.00046831070111968325,
+    -7.139618087684595e-05,
+    -3.6856815245876165e-05,
+    -0.00015279723042379737,
+    -4.7960644528441464e-05
+  ],
+  "wins": 5,
+  "worst_loo_delta": -0.00021847652388734258,
+  "cold_share": 0.6092721167350367,
+  "passes": true
+}

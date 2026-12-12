@@ -1,0 +1,215 @@
+{
+  "declared_utc": "2026-12-10T16:39:42.835572+00:00",
+  "parent_protocol_sha256": "951d2bdbe5fce36c1e0de39533e4e6839b6322497ef41a39814a1e757302a12a",
+  "start_condition": "No stress episodes before unchanged no-pressure whole16day screen AND fulltrain5pass fixed5%gates.",
+  "steps": 4608,
+  "seed": 42,
+  "paired_reference": "Unchanged v22, fresh same-length baseline for every case (old2880step thermal baselines cannot be called4608step results).",
+  "candidate_options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 3,
+    "align_bands": true,
+    "calibrate_margins": true,
+    "margin_history": 144,
+    "margin_min_samples": 72,
+    "margin_recent_samples": 12,
+    "margin_settle_steps": 36,
+    "minimum_margin_k": 0.01,
+    "margin_padding_k": 0.01,
+    "heating_timing": "ramp_one_hour",
+    "pressure_frontier": false
+  },
+  "maximum_pair_relative_total_score_regression_vs_v22": 0.05,
+  "cases": [
+    {
+      "name": "fairbanks_1-light",
+      "family": "thermal_capacity",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-light/config.gin",
+      "config_sha256": "0647c0e67d01c0754e03c6fdead5a41f15761cc888fd760c94c6eef6930bf5f9",
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1"
+    },
+    {
+      "name": "fairbanks_1-heavy",
+      "family": "thermal_capacity",
+      "config": "experiments/synthetic/v23-20261209/fairbanks_1-heavy/config.gin",
+      "config_sha256": "3aa6f642608830fe320fa22c863bd0b1b6be658def891ade8ba9277541b90fa8",
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1"
+    },
+    {
+      "name": "phoenix_5-light",
+      "family": "thermal_capacity",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-light/config.gin",
+      "config_sha256": "896760978a93be891152baaa3cb5adafc8145555957d4d86ca489926ade144cc",
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 475.66935
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 450.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 500.0
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5"
+    },
+    {
+      "name": "phoenix_5-heavy",
+      "family": "thermal_capacity",
+      "config": "experiments/synthetic/v23-20261209/phoenix_5-heavy/config.gin",
+      "config_sha256": "74c946e2ff79933de9ce7671e31bff172e9ded3839e96c2ef868b87a5cf6a385",
+      "changes": {
+        "exterior_cv_heat_capacity": {
+          "old": 951.3387,
+          "new": 1427.00805
+        },
+        "interior_wall_cv_heat_capacity": {
+          "old": 900.0,
+          "new": 1350.0
+        },
+        "interior_mass_cv_heat_capacity": {
+          "old": 1000.0,
+          "new": 1500.0
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5"
+    },
+    {
+      "name": "fairbanks_1-one-person-seed1729",
+      "family": "sparse_arrival",
+      "config": "experiments/synthetic/v31-sparse-arrival-20261210/fairbanks_1-one-person-seed1729/config.gin",
+      "config_sha256": "7817430fb6d15d69db13b8c3eb001a6583d59b574cb64fc8da9ac65560791ebb",
+      "changes": {
+        "people_per_zone": {
+          "old": 2,
+          "new": 1
+        },
+        "occupancy_rng_seed": {
+          "old_default": 17321,
+          "new": 1729
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "assets": {
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.yaml": "6a3b7abb09cf6c1cfc31635d64c51fd9a9dd997d62b3efb77f5c2a51f1a9432e",
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/fairbanks.csv": "8d4d3ce00237a0fd4e74053b903941c04595f871bc1bb46cffe70a3377712f7b"
+      }
+    },
+    {
+      "name": "fairbanks_1-one-person-seed2026",
+      "family": "sparse_arrival",
+      "config": "experiments/synthetic/v31-sparse-arrival-20261210/fairbanks_1-one-person-seed2026/config.gin",
+      "config_sha256": "ac518377fe3495f0d79b70c9b1e6edaaaf7fca67fac5cc203064183e1303792a",
+      "changes": {
+        "people_per_zone": {
+          "old": 2,
+          "new": 1
+        },
+        "occupancy_rng_seed": {
+          "old_default": 17321,
+          "new": 2026
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/fairbanks_1",
+      "assets": {
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.yaml": "6a3b7abb09cf6c1cfc31635d64c51fd9a9dd997d62b3efb77f5c2a51f1a9432e",
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/fairbanks.csv": "8d4d3ce00237a0fd4e74053b903941c04595f871bc1bb46cffe70a3377712f7b"
+      }
+    },
+    {
+      "name": "phoenix_5-one-person-seed1729",
+      "family": "sparse_arrival",
+      "config": "experiments/synthetic/v31-sparse-arrival-20261210/phoenix_5-one-person-seed1729/config.gin",
+      "config_sha256": "11cf2d9061d961ae3aafb2eaf7845311c400464b8913a45129c7506c9d480ba3",
+      "changes": {
+        "people_per_zone": {
+          "old": 2,
+          "new": 1
+        },
+        "occupancy_rng_seed": {
+          "old_default": 17321,
+          "new": 1729
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "assets": {
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.yaml": "5cdc7acc65c9e20122b83ccdbff4ed97883de45c6bc7e07e5fc8188da18f5664",
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/phoenix.csv": "85385aa7f05be8a73e32fbac19e755e7b13761062afe718aa6c74e1260d284ac"
+      }
+    },
+    {
+      "name": "phoenix_5-one-person-seed2026",
+      "family": "sparse_arrival",
+      "config": "experiments/synthetic/v31-sparse-arrival-20261210/phoenix_5-one-person-seed2026/config.gin",
+      "config_sha256": "87671f953dba994e6e0ff3cd71d78892886ba3fee7dcd238d779f308c124e8da",
+      "changes": {
+        "people_per_zone": {
+          "old": 2,
+          "new": 1
+        },
+        "occupancy_rng_seed": {
+          "old_default": 17321,
+          "new": 2026
+        }
+      },
+      "prototype": "smart_buildings/training_scenarios/building_train_1/phoenix_5",
+      "assets": {
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/config.yaml": "5cdc7acc65c9e20122b83ccdbff4ed97883de45c6bc7e07e5fc8188da18f5664",
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+        "smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+        "smart_buildings/weather/csv/phoenix.csv": "85385aa7f05be8a73e32fbac19e755e7b13761062afe718aa6c74e1260d284ac"
+      }
+    }
+  ],
+  "source_manifests": {
+    "thermal_protocol_sha256": "28699b09eb659dc55b4009cbecec1cea756d85e2d37f105a83e22c1425e5dc22",
+    "sparse_manifest_sha256": "a10700665f1fe4352198ed2821a3f77f722ff0520dddbf7f5a15f0c73bd2be1c"
+  },
+  "rollouts_started": false,
+  "scope": "Known geometry/weather synthetic assumption tests, no independent hidden/Public claim."
+}

@@ -1,0 +1,7 @@
+{
+  "audits":["full-fairbanks_1","full-phoenix_5"],"seed":42,"active_steps":1152,"repayment_steps":576,
+  "hypothesis":"Under perfect information, selectively widening individual room bands can deliver a material whole-building saving after the energy of recovery is charged. This is an offline intervention on a V22 simulation; occupancy labels and future values are unavailable to a submitted controller.",
+  "intervention":"The experiment harness offsets the existing lower and upper bounds outward by 2 K only if the observed comfort flag is active, the building has occupants on the current reward interval, and the room has no occupants on the current and next 11 reward intervals. Stop after 4 days. Continue normal V22 feedback for 2 days on evolved state. Whole-horizon grading.",
+  "gate":{"minimum_pooled_reduction":0.05,"minimum_pair_reduction":0.0,"maximum_absolute_pair_comfort_increase":0.00002,"minimum_room_calls_each":500},
+  "decision":"Only a pass justifies learning a deployable sensor-only approximation for this rule. The diagnostic uses privileged information and cannot be submitted. Failure rejects the tested dose/duration, not every occupancy control."
+}

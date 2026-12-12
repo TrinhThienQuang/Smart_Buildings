@@ -1,0 +1,111 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032,
+      "seed": 42,
+      "score": 0.04910207164356334,
+      "baseline_v22": 0.051642029332220944,
+      "gain_vs_v22": 0.04918392482831524,
+      "components": [
+        0.0009581443778273607,
+        0.013714827203650548,
+        0.03442910003306015
+      ],
+      "component_deltas_vs_v22": [
+        -0.0002872378020108578,
+        -0.0007252079173501874,
+        -0.00152751199839547
+      ],
+      "raw_sha256": "8c7ef28b7468ad73d7ca522af06a12064d7578ee50cd444a75c1adfe4193d97b",
+      "controller_sha256": "8c62ed5496e3dcf47f0102311611226502c50f5012c600c3ca44fe69bd599e79",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "cb8894ef4a295101acd22ed6fcf9c3ff3c35b7ed10af3e11dfeb6c446b9b9560",
+      "baseline_v22_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 371.521352103,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "pooled_gain_calls": 4032,
+        "pooled_gain_room_calls": 157248,
+        "arrival_expired_calls": 0,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.04911050329638379,
+      "gain_vs24": 0.0001716873632828797,
+      "component_deltas_vs24": [
+        -2.0126186347894665e-06,
+        -1.840668511929322e-06,
+        -4.578443974695423e-06
+      ]
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016,
+      "seed": 42,
+      "score": 0.01218538292215228,
+      "baseline_v22": 0.012349300060397207,
+      "gain_vs_v22": 0.013273395046136338,
+      "components": [
+        4.2427835335565705e-05,
+        0.009877499403609408,
+        0.002265455694947695
+      ],
+      "component_deltas_vs_v22": [
+        -7.84271533965642e-05,
+        -6.884725594390462e-05,
+        -1.6642709208157178e-05
+      ],
+      "raw_sha256": "eff4c165a9f54bbc9ff3a669b50301e90446bbc5121fc41e4df698675b754c04",
+      "controller_sha256": "8c62ed5496e3dcf47f0102311611226502c50f5012c600c3ca44fe69bd599e79",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "69aee09b6f950369132cd22679aeb94eafa0d599766c951bb60011c5619b4e9f",
+      "baseline_v22_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 200.50705622399983,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "pooled_gain_calls": 2016,
+        "pooled_gain_room_calls": 78624,
+        "arrival_expired_calls": 0,
+        "reserve_zone_calls": 39
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.01219078251285412,
+      "gain_vs24": 0.0004429240449614902,
+      "component_deltas_vs24": [
+        -6.040773980231505e-06,
+        5.314000956126858e-07,
+        1.097854230519904e-07
+      ]
+    }
+  ],
+  "mean_relative_gain": 0.00030730570412218494,
+  "passes": false,
+  "decision": "Both actual training loss gains are far below1%screen. No fullmonth expansion of the unchanged area-pooled model, no notebook.",
+  "public_target_verified": false,
+  "submission_modified": false
+}

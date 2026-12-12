@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "profile": "full-fairbanks_1",
+      "baseline": 0.04489411922375573,
+      "rows": {
+        "heat": {
+          "instant": {
+            "room_calls": 74784,
+            "estimated_credit": 0.0003003504126288948
+          },
+          "persistent": {
+            "room_calls": 69545,
+            "estimated_credit": 0.00026240475727521285
+          },
+          "persist_occupied_room": {
+            "room_calls": 54487,
+            "estimated_credit": 0.00020071899843195158
+          },
+          "past_signal_calls": 71504,
+          "past_signal_success_fraction": 0.9726029313045425
+        },
+        "cool": {
+          "instant": {
+            "room_calls": 7,
+            "estimated_credit": 3.7442166133739586e-09
+          },
+          "persistent": {
+            "room_calls": 0,
+            "estimated_credit": 0.0
+          },
+          "persist_occupied_room": {
+            "room_calls": 0,
+            "estimated_credit": 0.0
+          },
+          "past_signal_calls": 0,
+          "past_signal_success_fraction": 0.0
+        }
+      },
+      "model_credit": 0.00026240475727521285,
+      "relative_credit": 0.005844969492938873,
+      "calls": 69545
+    },
+    {
+      "profile": "full-phoenix_5",
+      "baseline": 0.014408632463046498,
+      "rows": {
+        "heat": {
+          "instant": {
+            "room_calls": 0,
+            "estimated_credit": 0.0
+          },
+          "persistent": {
+            "room_calls": 0,
+            "estimated_credit": 0.0
+          },
+          "persist_occupied_room": {
+            "room_calls": 0,
+            "estimated_credit": 0.0
+          },
+          "past_signal_calls": 0,
+          "past_signal_success_fraction": 0.0
+        },
+        "cool": {
+          "instant": {
+            "room_calls": 77453,
+            "estimated_credit": 9.688368939063585e-05
+          },
+          "persistent": {
+            "room_calls": 66957,
+            "estimated_credit": 8.093903465301878e-05
+          },
+          "persist_occupied_room": {
+            "room_calls": 48375,
+            "estimated_credit": 5.578468644465195e-05
+          },
+          "past_signal_calls": 69913,
+          "past_signal_success_fraction": 0.9577188791784075
+        }
+      },
+      "model_credit": 8.093903465301878e-05,
+      "relative_credit": 0.005617398796214793,
+      "calls": 66957
+    }
+  ],
+  "pooled_fraction": 0.005789677243672362,
+  "pursue_servo": false
+}

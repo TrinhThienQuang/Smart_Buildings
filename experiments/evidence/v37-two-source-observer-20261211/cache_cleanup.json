@@ -1,0 +1,8 @@
+{
+  "scope": "Removed pip HTTP download cache only; wheel cache was empty. No installed package, source or experiment data removed. uv offline prune earlier found no unused entries.",
+  "pip_http_cache_before_bytes_approx": 35000000,
+  "packages_match_reference_after_cache_purge": true,
+  "free_bytes_after": 8570769408,
+  "simulation_guard_bytes": 8589934592,
+  "read_only_report_guard_bytes": 67108864
+}

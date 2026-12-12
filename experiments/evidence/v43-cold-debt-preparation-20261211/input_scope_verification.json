@@ -1,0 +1,8 @@
+{
+  "verifier_sha256": "c1cdd767408426dbffb86a5a5581f8166dc974772de6602f11211f019b323707",
+  "all4608disabled_actions_exact_v32reference": true,
+  "all4608enabled_actions_exact_under_both_unused_fills": true,
+  "unused_fields": 223,
+  "enabled_fixed_telemetry_early_zone_calls": 13080,
+  "scope": "Fixedpasttelemetry/parityonly, not actual feedbackreward or qualification of this newcontroller."
+}

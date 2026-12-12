@@ -1,0 +1,56 @@
+{
+  "recorded_utc": "2026-12-10T13:24:36.572021+00:00",
+  "reason": "User resumed optimization; interrupted outputs retained, no live workers exist",
+  "rows": [
+    {
+      "label": "alignment-fairbanks_1",
+      "previous_output": "results/v24-aligned-band-detached-20261210/full-building_train_1-fairbanks_1",
+      "source_hashes_match": true,
+      "previous_progress": {
+        "steps": 5760,
+        "score": 0.05116248346090136,
+        "elapsed_s": 666.7,
+        "pid": 1002017
+      }
+    },
+    {
+      "label": "alignment-phoenix_5",
+      "previous_output": "results/v24-aligned-band-detached-20261210/full-building_train_1-phoenix_5",
+      "source_hashes_match": true,
+      "previous_progress": {
+        "steps": 6048,
+        "score": 0.013188884154515494,
+        "elapsed_s": 686.1,
+        "pid": 1002018
+      }
+    },
+    {
+      "label": "alignment-denver_2",
+      "previous_output": "results/v24-aligned-band-detached-20261210/full-building_train_4-denver_2",
+      "source_hashes_match": true,
+      "previous_progress": {
+        "steps": 4320,
+        "score": 0.004839040527844595,
+        "elapsed_s": 674.2,
+        "pid": 1002019
+      }
+    },
+    {
+      "label": "alignment-singapore_1",
+      "previous_output": "results/v24-aligned-band-detached-20261210/full-building_train_2-singapore_1",
+      "source_hashes_match": true,
+      "previous_progress": {
+        "steps": 576,
+        "score": 0.0032343407239952488,
+        "elapsed_s": 92.3,
+        "pid": 1030056
+      }
+    },
+    {
+      "label": "alignment-atlanta_6",
+      "previous_output": "results/v24-aligned-band-detached-20261210/full-building_train_5-atlanta_6",
+      "source_hashes_match": false,
+      "previous_progress": null
+    }
+  ]
+}

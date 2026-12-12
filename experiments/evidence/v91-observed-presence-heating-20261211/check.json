@@ -1,0 +1,107 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 8640,
+      "guard_only_first12": true,
+      "active_calls": [
+        4322,
+        4323,
+        4324,
+        4325,
+        4326,
+        4327,
+        4328,
+        4329,
+        4330,
+        4331
+      ],
+      "upper_preserved": true,
+      "offset_and_margin_exact": true,
+      "reset_passes": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 8640,
+      "guard_only_first12": true,
+      "active_calls": [
+        578,
+        3170,
+        3171,
+        3172,
+        3173,
+        3174,
+        3175,
+        3176,
+        3177,
+        3178,
+        3179,
+        5186,
+        6338,
+        6339,
+        6340,
+        6626,
+        6627,
+        8354,
+        8355,
+        8356,
+        8357,
+        8358
+      ],
+      "upper_preserved": true,
+      "offset_and_margin_exact": true,
+      "reset_passes": true,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 8640,
+      "guard_only_first12": true,
+      "active_calls": [
+        578,
+        4898,
+        5474,
+        5475,
+        5476,
+        6338,
+        6339,
+        7490,
+        7491,
+        7492,
+        7493,
+        7494,
+        8354,
+        8355,
+        8356,
+        8357,
+        8358,
+        8359,
+        8360,
+        8361,
+        8362,
+        8363
+      ],
+      "upper_preserved": true,
+      "offset_and_margin_exact": true,
+      "reset_passes": true,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038"
+    }
+  ],
+  "policy_sha256": "a71e6ad67b866c08c6ebb4534d0d0df31f8d641a397498b3196a2913cd434bef",
+  "script_sha256": "3cc99fdac3ddcd603665e7e276be055870b22b4f5289c9fae093b7b0d7736274",
+  "scope": "Full disabled parity and enabled own-telemetry scope only. Enabled history replay is not physical feedback reward."
+}

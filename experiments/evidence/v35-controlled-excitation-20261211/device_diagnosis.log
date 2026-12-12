@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/sora/Downloads/Smart_Buildings/scripts/diagnose_excited_heat_forcing.py", line 84, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/sora/Downloads/Smart_Buildings/scripts/diagnose_excited_heat_forcing.py", line 65, in main
+    g=v.flow_rate_demand*constants.AIR_DENSITY*constants.AIR_HEAT_CAPACITY
+                         ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'smart_buildings.smart_control.utils.constants' has no attribute 'AIR_DENSITY'. Did you mean: 'WATER_DENSITY'?

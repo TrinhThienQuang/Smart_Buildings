@@ -1,0 +1,17 @@
+{"steps": 288, "score": 0.002190081392301282, "elapsed_s": 28.0, "pid": 475616}
+{"steps": 576, "score": 0.0048509743611980915, "elapsed_s": 51.5, "pid": 475616}
+{"steps": 864, "score": 0.0044059106685718115, "elapsed_s": 73.4, "pid": 475616}
+{"steps": 1152, "score": 0.0042371863164400265, "elapsed_s": 94.6, "pid": 475616}
+{"steps": 1440, "score": 0.003936021734463995, "elapsed_s": 113.5, "pid": 475616}
+{"steps": 1728, "score": 0.0036431641848872053, "elapsed_s": 132.9, "pid": 475616}
+{"steps": 2016, "score": 0.0031348283888392972, "elapsed_s": 151.5, "pid": 475616}
+{"steps": 2304, "score": 0.003132779286138051, "elapsed_s": 170.8, "pid": 475616}
+{"steps": 2592, "score": 0.004274992883682461, "elapsed_s": 189.5, "pid": 475616}
+{"steps": 2880, "score": 0.004270352661839954, "elapsed_s": 209.4, "pid": 475616}
+{"steps": 3168, "score": 0.004381352867797276, "elapsed_s": 228.2, "pid": 475616}
+{"steps": 3456, "score": 0.004891867279055801, "elapsed_s": 250.0, "pid": 475616}
+{"steps": 3744, "score": 0.005005348919204565, "elapsed_s": 273.2, "pid": 475616}
+{"steps": 4032, "score": 0.004653427766910797, "elapsed_s": 295.1, "pid": 475616}
+{"steps": 4320, "score": 0.004452167291996105, "elapsed_s": 315.8, "pid": 475616}
+{"steps": 4608, "score": 0.004528251403572072, "elapsed_s": 335.4, "pid": 475616}
+{"building": "building_train_4", "weather": "denver_2", "seed": 42, "steps": 4608, "baseline": false, "options": {"setback_k": 15, "pump_reset": true, "full_precondition": true, "water_temperature": 350, "comfort_margin": 0.1, "cooling_setback_k": 15, "demand_water": true, "recovery_hours": 3, "storage_k": 2.5, "vacancy_grace_steps": 12, "align_bands": true, "heating_timing": "ramp_one_hour"}, "policy_diagnostics": {"heating_timing_zone_calls": 5556, "heating_trigger_zone_calls": 0, "held_cooling_zone_calls": 0, "recovery_days": [0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 14, 15], "policy_cpu_s": 12.776492725999345, "minimum_room_temperature_k": 278.0564880371094}, "score": 0.004528251403572072, "comfort_loss": 4.748329007793946e-05, "energy_loss": 0.0012925121727688648, "carbon_loss": 0.003188255943064178, "elapsed_s": 335.57022641799995, "trajectory_sha256": "a7623828c52532e7861bd2f549005efc10075895e2cfc1911445156840b11f4b", "metadata_sha256": "5aadfc0e738d8a53fbedae47cc832c946a0da425a7682f7c57ec230b1d14ce3c"}

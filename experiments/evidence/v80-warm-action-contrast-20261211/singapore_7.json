@@ -1,0 +1,54 @@
+{
+  "pair": [
+    "building_train_8",
+    "singapore_7"
+  ],
+  "origins": [
+    300,
+    900
+  ],
+  "rows": [
+    {
+      "origin": 300,
+      "scale": 0.8,
+      "response_rms": 0.2156758305306013,
+      "metrics": {
+        "raw": 0.019927222917654044,
+        "full": 0.014808370526617877,
+        "ablation": 0.019927222917654044
+      }
+    },
+    {
+      "origin": 300,
+      "scale": 1.2,
+      "response_rms": 0.2128049854658579,
+      "metrics": {
+        "raw": 0.018467037540795147,
+        "full": 0.014721368377908798,
+        "ablation": 0.018467037540795147
+      }
+    },
+    {
+      "origin": 900,
+      "scale": 0.8,
+      "response_rms": 0.1017881836127611,
+      "metrics": {
+        "raw": 0.009388881940870205,
+        "full": 0.0040039384469221905,
+        "ablation": 0.009388881940870205
+      }
+    },
+    {
+      "origin": 900,
+      "scale": 1.2,
+      "response_rms": 0.1183803552684342,
+      "metrics": {
+        "raw": 0.009303589072708764,
+        "full": 0.009586489037532266,
+        "ablation": 0.009303589072708764
+      }
+    }
+  ],
+  "verified_baseline_branches": true,
+  "scope": "Local paired action contrast, no control or Kaggle score claim"
+}

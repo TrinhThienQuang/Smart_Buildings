@@ -1,0 +1,1359 @@
+{
+  "summary": {
+    "balanced": 3.766590478452329e-05,
+    "last": 3.5397055263709394e-05,
+    "one_step": 5.480043849452883e-06,
+    "variable": 2.9920809911006362e-05,
+    "water_only": 2.9023175490085127e-05,
+    "development_mean": 0.00698461109931098,
+    "closing_events": 210,
+    "closing_gross": 2.663131620132238e-05,
+    "closing_ex_standing": 2.6406352390289526e-05,
+    "last36_comfort_cases": 4
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.041734540411248924,
+      "source": "experiments/evidence/v108-combined-allocation-20261211/combined-0.npz",
+      "sha": "9bec06ac1b5286a36e5b156c8db97d5aaaa2da249971d2ac5fdfb6e35eecd563",
+      "n350": 8640,
+      "pump_steps": 3524,
+      "peak_pressure": 20.0,
+      "oat_min": 231.14999389648438,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 0.00013498036170420637,
+      "closing_ex_standing": 0.00013456872500474298,
+      "last36_comfort": 0.053413698077201845,
+      "idle_mae": 1.913923298323148e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.1595074270394375e-05,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": 2.1595074270394348e-05,
+        "end_temp": 318.731814834325,
+        "max_temp_delta": 31.268185165674993
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.1595074270394375e-05,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": 2.1595074270394348e-05,
+        "end_temp": 318.731814834325,
+        "max_temp_delta": 31.268185165674993
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.1595074270394375e-05,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": 2.1595074270394348e-05,
+        "end_temp": 318.731814834325,
+        "max_temp_delta": 31.268185165674993
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": -2.634274853856355e-20,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": -2.634274853856355e-20,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": 2.634274853856355e-20,
+        "net": -2.634274853856355e-20,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 2173,
+          "peak_pressure": 127.20790122020186,
+          "storage": 2.7577477446284775e-05,
+          "standing": 6.844685510086754e-05,
+          "pump_extra": 0.0034083940477591004,
+          "net": -0.0033123697152119477,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 1309,
+          "peak_pressure": 66.74888860736019,
+          "storage": 2.0671072691428512e-05,
+          "standing": 5.1521255983817826e-05,
+          "pump_extra": 0.001269774423876653,
+          "net": -0.0011975820952014069,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 800,
+          "peak_pressure": 41.02038422492915,
+          "storage": 1.3764667936572255e-05,
+          "standing": 3.4592239829942964e-05,
+          "pump_extra": 0.0005091228465810303,
+          "net": -0.0004607659388145151,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 537,
+          "peak_pressure": 27.738520532091034,
+          "storage": 6.892892703657628e-06,
+          "standing": 1.749642423071909e-05,
+          "pump_extra": 0.0001720159198965241,
+          "net": -0.00014762660296214737,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.019913022397117352,
+      "source": "experiments/evidence/v108-combined-allocation-20261211/combined-1.npz",
+      "sha": "60dcf68ae4da029c0e8e008a47844c433f12b1113ba6bf2068d714d17f5555e5",
+      "n350": 8640,
+      "pump_steps": 3544,
+      "peak_pressure": 20.0,
+      "oat_min": 249.25,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 5.907771597237485e-05,
+      "closing_ex_standing": 5.860365263794365e-05,
+      "last36_comfort": 0.153515625,
+      "idle_mae": 2.3580344730101274e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.3128285424972123e-05,
+        "standing": 1.6383424830068462e-06,
+        "pump_extra": 2.2896394414121373e-07,
+        "net": 2.4537663963837753e-05,
+        "end_temp": 322.96259868347795,
+        "max_temp_delta": 33.134754795086906
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.432240009501692e-05,
+        "standing": 0.0,
+        "pump_extra": -9.643914957667726e-19,
+        "net": 2.4322400095017885e-05,
+        "end_temp": 322.96259868347795,
+        "max_temp_delta": 27.03740131652205
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 2.3641967935409866e-05,
+        "standing": 1.0514989866570824e-06,
+        "pump_extra": 9.429070674604155e-08,
+        "net": 2.459917621532091e-05,
+        "end_temp": 322.96259868347795,
+        "max_temp_delta": 27.03740131652205
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": -9.643914957667726e-19,
+        "net": 9.643914957667726e-19,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": -6.804321596070548e-07,
+        "standing": 1.0514989866570824e-06,
+        "pump_extra": 9.429070674604155e-08,
+        "net": 2.7677612030398787e-07,
+        "end_temp": 350.0,
+        "max_temp_delta": 21.376977989741476
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": -9.643914957667726e-19,
+        "net": 9.643914957667726e-19,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 781,
+          "peak_pressure": 138.18160714844308,
+          "storage": 3.5259639795119996e-05,
+          "standing": 8.859542944452359e-05,
+          "pump_extra": 0.0013521821280101515,
+          "net": -0.001228327058770508,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 466,
+          "peak_pressure": 69.78834221879445,
+          "storage": 2.6429409942491263e-05,
+          "standing": 6.668164489036517e-05,
+          "pump_extra": 0.00046977598314614416,
+          "net": -0.00037666492831328776,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 265,
+          "peak_pressure": 41.981009215791815,
+          "storage": 1.759918008986254e-05,
+          "standing": 4.476336399095746e-05,
+          "pump_extra": 0.00018137255825119368,
+          "net": -0.00011901001417037367,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 155,
+          "peak_pressure": 28.002878780383647,
+          "storage": 8.812213784363879e-06,
+          "standing": 2.2644091049205836e-05,
+          "pump_extra": 5.990085190724027e-05,
+          "net": -2.844454707367056e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.00573528637248307,
+      "source": "experiments/evidence/v108-combined-allocation-20261211/combined-2.npz",
+      "sha": "c2c5846c5af6cff5d7f5bb5a84ce751e40782c26fe69f16f2a05738da3cc240e",
+      "n350": 8640,
+      "pump_steps": 3161,
+      "peak_pressure": 20.0,
+      "oat_min": 269.8500061035156,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 1.739206643698573e-05,
+      "closing_ex_standing": 1.7121034263610206e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 1.3541494118264673e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": -6.241015741618339e-06,
+        "standing": 3.0758661191654175e-05,
+        "pump_extra": 2.190965289956605e-06,
+        "net": 2.232668016007923e-05,
+        "end_temp": 334.64391677191844,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 1.0596634002079763e-05,
+        "standing": 0.0,
+        "pump_extra": -1.0375811167007053e-16,
+        "net": 1.059663400218352e-05,
+        "end_temp": 334.64391677191844,
+        "max_temp_delta": 15.356083228081559
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": -3.710755310282146e-06,
+        "standing": 2.1356607495935647e-05,
+        "pump_extra": 9.228559198325121e-07,
+        "net": 1.6722996265820987e-05,
+        "end_temp": 334.64391677191844,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": -1.0375811167007053e-16,
+        "net": 1.0375811167007053e-16,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": -1.430738931236191e-05,
+        "standing": 2.1356607495935647e-05,
+        "pump_extra": 9.228559198325121e-07,
+        "net": 6.126362263741224e-06,
+        "end_temp": 350.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 20.000000000000004,
+        "storage": -3.3060136575153104e-06,
+        "standing": 6.796971386921153e-06,
+        "pump_extra": 2.5488321315743476e-07,
+        "net": 3.2360745162484044e-06,
+        "end_temp": 350.0,
+        "max_temp_delta": 40.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 337,
+          "peak_pressure": 142.89673789335203,
+          "storage": 2.6945651610296937e-05,
+          "standing": 6.738221336938095e-05,
+          "pump_extra": 0.00027296970912139596,
+          "net": -0.00017864184414171811,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 98,
+          "peak_pressure": 71.04268519568514,
+          "storage": 2.019877536368241e-05,
+          "standing": 5.071259985483724e-05,
+          "pump_extra": 7.862561618638904e-05,
+          "net": -7.71424096786939e-06,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 32,
+          "peak_pressure": 42.36863998617798,
+          "storage": 1.3451899117067885e-05,
+          "standing": 3.403928414873954e-05,
+          "pump_extra": 2.7612956718144556e-05,
+          "net": 1.987822654766286e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 7,
+          "peak_pressure": 28.10803600862613,
+          "storage": 6.733364195415891e-06,
+          "standing": 1.7229749751800938e-05,
+          "pump_extra": 8.633196340518468e-06,
+          "net": 1.5329917606698367e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004019697719021914,
+      "source": "experiments/evidence/v111-measured-panel-20261211/atlanta_1.npz",
+      "sha": "5cc4cb66f9b15f5a8e7c0ae438d95840db18d865106beeba035d52b0a8b01b3b",
+      "n350": 8640,
+      "pump_steps": 2537,
+      "peak_pressure": 16.78973376750946,
+      "oat_min": 271.45001220703125,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 5.037190804715567e-06,
+      "closing_ex_standing": 4.68351100454469e-06,
+      "last36_comfort": 0.03444335907697677,
+      "idle_mae": 1.7938358294054535e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": -1.3963959432204795e-05,
+        "standing": 4.245865349575467e-05,
+        "pump_extra": 7.455125415535345e-07,
+        "net": 2.7749181521996325e-05,
+        "end_temp": 343.079035091891,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": 6.281510540167148e-06,
+        "standing": 0.0,
+        "pump_extra": -2.931987433918532e-16,
+        "net": 6.281510540460348e-06,
+        "end_temp": 343.079035091891,
+        "max_temp_delta": 6.920964908108999
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": -1.513140775537601e-05,
+        "standing": 3.710046882491754e-05,
+        "pump_extra": 2.4020596835229047e-07,
+        "net": 2.172885510118923e-05,
+        "end_temp": 343.079035091891,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": -2.931987433918532e-16,
+        "net": 2.931987433918532e-16,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": -2.1412918295543157e-05,
+        "standing": 3.710046882491754e-05,
+        "pump_extra": 2.4020596835229047e-07,
+        "net": 1.5447344561022085e-05,
+        "end_temp": 350.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 16.789733767509457,
+        "storage": -6.443073689235456e-07,
+        "standing": 3.948735106429028e-06,
+        "pump_extra": 9.392101562658641e-12,
+        "net": 3.3044183454039217e-06,
+        "end_temp": 350.0,
+        "max_temp_delta": 21.37569667541152
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 105,
+          "peak_pressure": 128.02147585598576,
+          "storage": 3.677665382034741e-05,
+          "standing": 9.027038031393592e-05,
+          "pump_extra": 0.00012884563390699728,
+          "net": -1.7985997727139739e-06,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 37,
+          "peak_pressure": 61.7100871630916,
+          "storage": 2.7568114147205737e-05,
+          "standing": 6.794593627693032e-05,
+          "pump_extra": 3.7941744874605384e-05,
+          "net": 5.757230554953067e-05,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 11,
+          "peak_pressure": 36.1958004343375,
+          "storage": 1.8359574474064054e-05,
+          "standing": 4.561625940953534e-05,
+          "pump_extra": 1.3445940841490381e-05,
+          "net": 5.052989304210901e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 2,
+          "peak_pressure": 23.764645760951357,
+          "storage": 9.190523604876835e-06,
+          "standing": 2.3089169217285748e-05,
+          "pump_extra": 4.222595104363642e-06,
+          "net": 2.8057097717798936e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.00426572068834469,
+      "source": "experiments/evidence/v111-measured-panel-20261211/denver_5.npz",
+      "sha": "462171470a853754375449eb8cfaee496d22aa4ce4f20c1554361f20b5db4d27",
+      "n350": 8464,
+      "pump_steps": 204,
+      "peak_pressure": 0.16301453113555908,
+      "oat_min": 285.95001220703125,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 1.6593861155006044e-05,
+      "closing_ex_standing": 1.6383903521756855e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 1.6226909720536717e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 1.8961012721279162,
+        "storage": 2.5958181044001952e-05,
+        "standing": 6.235093736259355e-05,
+        "pump_extra": 2.7276129104308544e-08,
+        "net": 8.828184227749122e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.16301453113555908,
+        "storage": 1.123316103895796e-08,
+        "standing": -6.525009789379703e-15,
+        "pump_extra": -2.4440953854046535e-17,
+        "net": 1.1233154538389126e-08,
+        "end_temp": 349.9828500769238,
+        "max_temp_delta": 0.017149923076203777
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.7718281654519211,
+        "storage": 2.5986699517248405e-05,
+        "standing": 5.31664712904391e-05,
+        "pump_extra": 7.986825435405757e-09,
+        "net": 7.914518398225211e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.16301453113555908,
+        "storage": -2.1997997460173163e-14,
+        "standing": -6.525009789379703e-15,
+        "pump_extra": -2.4440953854046535e-17,
+        "net": -2.8498566295715e-14,
+        "end_temp": 350.0,
+        "max_temp_delta": 1.5068614857227658e-05
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.7718281654519211,
+        "storage": 2.5986699517248405e-05,
+        "standing": 5.31664712904391e-05,
+        "pump_extra": 7.986825435405757e-09,
+        "net": 7.914518398225211e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 1.9343230691793802,
+        "storage": 2.598841969083907e-05,
+        "standing": 6.240737510231661e-05,
+        "pump_extra": 2.8627916215040052e-08,
+        "net": 8.836716687694065e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 1.9343230691793802,
+          "storage": 2.598841969083907e-05,
+          "standing": 6.240737510231661e-05,
+          "pump_extra": 2.8627916215040052e-08,
+          "net": 8.836716687694065e-05,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.7451498964416535,
+          "storage": 1.9540058151956153e-05,
+          "standing": 4.783737052325384e-05,
+          "pump_extra": 7.79402792387953e-09,
+          "net": 6.736963464728612e-05,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.3916554622820678,
+          "storage": 1.3066449705718144e-05,
+          "standing": 3.2362240165879025e-05,
+          "pump_extra": 3.0673038947345652e-09,
+          "net": 4.5425622567702435e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.24092120206345435,
+          "storage": 6.52217845162952e-06,
+          "standing": 1.625244848054419e-05,
+          "pump_extra": 9.45620606844155e-10,
+          "net": 2.2773681311566866e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.003194806373340321,
+      "source": "experiments/evidence/v111-measured-panel-20261211/denver_6.npz",
+      "sha": "4967f3fdf9e1e84f1a4823d605843a8c0bc2fda8402be0a01c7d11460451be14",
+      "n350": 8640,
+      "pump_steps": 197,
+      "peak_pressure": 0.08656620979309082,
+      "oat_min": 283.75,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 1.7537842159745872e-05,
+      "closing_ex_standing": 1.7249366084996817e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 1.488188431900362e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.9094242911899548,
+        "storage": 3.4466028622221785e-05,
+        "standing": 7.627848200074299e-05,
+        "pump_extra": 2.0561600276418794e-08,
+        "net": 0.00011072394902268835,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.08656620979309083,
+        "storage": 1.596275373654129e-08,
+        "standing": 0.0,
+        "pump_extra": -5.607616424533102e-17,
+        "net": 1.5962753792617456e-08,
+        "end_temp": 349.98183070462403,
+        "max_temp_delta": 0.01816929537596934
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.9094242911899548,
+        "storage": 3.4466028622221785e-05,
+        "standing": 7.627848200074299e-05,
+        "pump_extra": 2.0561600276418794e-08,
+        "net": 0.00011072394902268835,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.08656620979309083,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": -5.607616424533102e-17,
+        "net": 5.607616424533102e-17,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.9094242911899548,
+        "storage": 3.4466028622221785e-05,
+        "standing": 7.627848200074299e-05,
+        "pump_extra": 2.0561600276418794e-08,
+        "net": 0.00011072394902268835,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.9094242911899548,
+        "storage": 3.4466028622221785e-05,
+        "standing": 7.627848200074299e-05,
+        "pump_extra": 2.0561600276418794e-08,
+        "net": 0.00011072394902268835,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.9094242911899548,
+          "storage": 3.4466028622221785e-05,
+          "standing": 7.627848200074299e-05,
+          "pump_extra": 2.0561600276418794e-08,
+          "net": 0.00011072394902268835,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.3735484721396927,
+          "storage": 2.5875183618491765e-05,
+          "standing": 6.171724464846263e-05,
+          "pump_extra": 4.928338551888604e-09,
+          "net": 8.758749992840248e-05,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.2022293000330851,
+          "storage": 1.730400245651743e-05,
+          "standing": 4.325865982374333e-05,
+          "pump_extra": 1.5878782827930187e-09,
+          "net": 6.0561074401977965e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.12653172791606146,
+          "storage": 8.715304376413551e-06,
+          "standing": 2.2169231678930696e-05,
+          "pump_extra": 4.734637692558137e-10,
+          "net": 3.0884062591574994e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007072205374842505,
+      "source": "experiments/evidence/v111-measured-panel-20261211/fairbanks_7.npz",
+      "sha": "06b26efd386470f08a188329f2e54c8d509d842f39ea862a4c504b4d1a4a6a98",
+      "n350": 8640,
+      "pump_steps": 3401,
+      "peak_pressure": 14.222166538238525,
+      "oat_min": 270.3500061035156,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 2.3604835871285307e-05,
+      "closing_ex_standing": 2.3325669040322368e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 1.3566365068284264e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": -2.427720932539943e-06,
+        "standing": 2.6428293187683456e-05,
+        "pump_extra": 3.2437750945030243e-06,
+        "net": 2.075679716064045e-05,
+        "end_temp": 329.52199944039717,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": 1.3561908889766449e-05,
+        "standing": 0.0,
+        "pump_extra": 9.770415375670208e-24,
+        "net": 1.3561908889766449e-05,
+        "end_temp": 329.52199944039717,
+        "max_temp_delta": 20.478000559602833
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": 2.437254894130143e-08,
+        "standing": 2.0387235599542117e-05,
+        "pump_extra": 1.644149837160689e-06,
+        "net": 1.876745831132271e-05,
+        "end_temp": 329.52199944039717,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": 9.770415375670208e-24,
+        "net": -9.770415375670208e-24,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": -1.3537536340825145e-05,
+        "standing": 2.0387235599542117e-05,
+        "pump_extra": 1.644149837160689e-06,
+        "net": 5.2055494215562575e-06,
+        "end_temp": 350.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 14.222166538238527,
+        "storage": -2.1867822276662016e-06,
+        "standing": 4.5771235591219585e-06,
+        "pump_extra": 7.312893038635215e-08,
+        "net": 2.3172124010694004e-06,
+        "end_temp": 350.0,
+        "max_temp_delta": 40.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 383,
+          "peak_pressure": 104.0737062704515,
+          "storage": 2.631675150734606e-05,
+          "standing": 6.535285063835963e-05,
+          "pump_extra": 0.0002859656873225789,
+          "net": -0.00019429608517687326,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 91,
+          "peak_pressure": 50.60774958882925,
+          "storage": 1.9727577268789627e-05,
+          "standing": 4.918560137174258e-05,
+          "pump_extra": 8.257152406770928e-05,
+          "net": -1.3658345427177078e-05,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 12,
+          "peak_pressure": 30.155911257168324,
+          "storage": 1.3138403030233194e-05,
+          "standing": 3.301473824918423e-05,
+          "pump_extra": 2.8997119152457988e-05,
+          "net": 1.715602212695943e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 19.99520934671707,
+          "storage": 6.575662187357798e-06,
+          "standing": 1.6714153822434888e-05,
+          "pump_extra": 9.062361471163119e-06,
+          "net": 1.4227454538629565e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.005567927996187589,
+      "source": "experiments/evidence/v111-measured-panel-20261211/phoenix_3.npz",
+      "sha": "d3eb4a05aa5a178a8deda6e461a580df7942d46c633ddab628fe8bfa14827684",
+      "n350": 8640,
+      "pump_steps": 0,
+      "peak_pressure": 0.0,
+      "oat_min": 288.1499938964844,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 3.399810433620587e-05,
+      "closing_ex_standing": 3.38166736099612e-05,
+      "last36_comfort": 0.014835205301642417,
+      "idle_mae": 1.0253506718931554e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 2.609110589570328e-05,
+        "standing": 5.619183249257374e-05,
+        "pump_extra": 0.0,
+        "net": 8.228293838827702e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 1.0793708547011029e-08,
+        "standing": 0.0,
+        "pump_extra": 0.0,
+        "net": 1.0793708547011029e-08,
+        "end_temp": 349.9834906119087,
+        "max_temp_delta": 0.016509388091321853
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 2.609110589570328e-05,
+        "standing": 5.619183249257374e-05,
+        "pump_extra": 0.0,
+        "net": 8.228293838827702e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 0.0,
+        "standing": 0.0,
+        "pump_extra": 0.0,
+        "net": 0.0,
+        "end_temp": 350.0,
+        "max_temp_delta": 0.0
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 2.609110589570328e-05,
+        "standing": 5.619183249257374e-05,
+        "pump_extra": 0.0,
+        "net": 8.228293838827702e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": 2.609110589570328e-05,
+        "standing": 5.619183249257374e-05,
+        "pump_extra": 0.0,
+        "net": 8.228293838827702e-05,
+        "end_temp": 310.0,
+        "max_temp_delta": 40.0
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": 2.609110589570328e-05,
+          "standing": 5.619183249257374e-05,
+          "pump_extra": 0.0,
+          "net": 8.228293838827702e-05,
+          "end_temp": 310.0,
+          "max_temp_delta": 40.0
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": 1.9643404558320246e-05,
+          "standing": 4.589720874790268e-05,
+          "pump_extra": 0.0,
+          "net": 6.554061330622295e-05,
+          "end_temp": 320.0,
+          "max_temp_delta": 30.0
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": 1.3121901701932498e-05,
+          "standing": 3.230301758201469e-05,
+          "pump_extra": 0.0,
+          "net": 4.5424919283947194e-05,
+          "end_temp": 330.0,
+          "max_temp_delta": 20.0
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": 6.620760837797581e-06,
+          "standing": 1.661304460381425e-05,
+          "pump_extra": 0.0,
+          "net": 2.323380544161183e-05,
+          "end_temp": 340.0,
+          "max_temp_delta": 10.0
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009307905773773833,
+      "source": "experiments/evidence/v111-measured-panel-20261211/phoenix_4.npz",
+      "sha": "1427fe9dfd781fa4ca4d0d6a2bf57e1c9fefd8b9d491fb05b83e924ded66a4aa",
+      "n350": 0,
+      "pump_steps": 0,
+      "peak_pressure": 0.0,
+      "oat_min": 296.45001220703125,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 4.575929423380229e-05,
+      "closing_ex_standing": 4.5715650618397284e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 6.723627225859093e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -2.9475151009487705e-12,
+        "standing": -1.0366309756887298e-14,
+        "pump_extra": 0.0,
+        "net": -2.9578814107060483e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5478276850444672e-05
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -2.9475151009487705e-12,
+          "standing": -1.0366309756887298e-14,
+          "pump_extra": 0.0,
+          "net": -2.9578814107060483e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5478276850444672e-05
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -2.9475151009487705e-12,
+          "standing": -1.0366309756887298e-14,
+          "pump_extra": 0.0,
+          "net": -2.9578814107060483e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5478276850444672e-05
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -2.9475151009487705e-12,
+          "standing": -1.0366309756887298e-14,
+          "pump_extra": 0.0,
+          "net": -2.9578814107060483e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5478276850444672e-05
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -2.9475151009487705e-12,
+          "standing": -1.0366309756887298e-14,
+          "pump_extra": 0.0,
+          "net": -2.9578814107060483e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5478276850444672e-05
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.0055030497365822495,
+      "source": "experiments/evidence/v111-measured-panel-20261211/singapore_6-retry1.npz",
+      "sha": "478ae78a8b0d392cb93bd474c39bc0fac368b48fdec065824286054c6d026037",
+      "n350": 0,
+      "pump_steps": 0,
+      "peak_pressure": 0.0,
+      "oat_min": 296.1499938964844,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 2.4361945839633272e-05,
+      "closing_ex_standing": 2.4301230460852374e-05,
+      "last36_comfort": 0.0,
+      "idle_mae": 3.4871075010133885e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -5.447409271399233e-13,
+        "standing": 3.08561681705681e-14,
+        "pump_extra": 0.0,
+        "net": -5.138847589694445e-13,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.5321180285354785e-05
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -5.447409271399233e-13,
+          "standing": 3.08561681705681e-14,
+          "pump_extra": 0.0,
+          "net": -5.138847589694445e-13,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5321180285354785e-05
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -5.447409271399233e-13,
+          "standing": 3.08561681705681e-14,
+          "pump_extra": 0.0,
+          "net": -5.138847589694445e-13,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5321180285354785e-05
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -5.447409271399233e-13,
+          "standing": 3.08561681705681e-14,
+          "pump_extra": 0.0,
+          "net": -5.138847589694445e-13,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5321180285354785e-05
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -5.447409271399233e-13,
+          "standing": 3.08561681705681e-14,
+          "pump_extra": 0.0,
+          "net": -5.138847589694445e-13,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.5321180285354785e-05
+        }
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005266488561416286,
+      "source": "experiments/evidence/v111-measured-panel-20261211/singapore_7.npz",
+      "sha": "234a5913c91cbf4063b458471fa3739cc5c2f819d74eda2d7bfbacf3bfb4318f",
+      "n350": 0,
+      "pump_steps": 0,
+      "peak_pressure": 0.0,
+      "oat_min": 297.1499938964844,
+      "closing_count": 21,
+      "closing_comfort": 0.0,
+      "closing_people_plus2": 0.0,
+      "closing_gross": 2.295030520346902e-05,
+      "closing_ex_standing": 2.286283266050983e-05,
+      "last36_comfort": 0.025305175781249998,
+      "idle_mae": 4.271943100666681e-08,
+      "balanced": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "final_step": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "last": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "fit": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "variable": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "water_only": {
+        "pressure_violations": 0,
+        "peak_pressure": 0.001,
+        "storage": -1.307033346391721e-12,
+        "standing": 1.2902212561218757e-13,
+        "pump_extra": 0.0,
+        "net": -1.1780112207794772e-12,
+        "end_temp": 310.0,
+        "max_temp_delta": 1.539941519013155e-05
+      },
+      "static": {
+        "310": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -1.307033346391721e-12,
+          "standing": 1.2902212561218757e-13,
+          "pump_extra": 0.0,
+          "net": -1.1780112207794772e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.539941519013155e-05
+        },
+        "320": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -1.307033346391721e-12,
+          "standing": 1.2902212561218757e-13,
+          "pump_extra": 0.0,
+          "net": -1.1780112207794772e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.539941519013155e-05
+        },
+        "330": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -1.307033346391721e-12,
+          "standing": 1.2902212561218757e-13,
+          "pump_extra": 0.0,
+          "net": -1.1780112207794772e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.539941519013155e-05
+        },
+        "340": {
+          "pressure_violations": 0,
+          "peak_pressure": 0.001,
+          "storage": -1.307033346391721e-12,
+          "standing": 1.2902212561218757e-13,
+          "pump_extra": 0.0,
+          "net": -1.1780112207794772e-12,
+          "end_temp": 310.0,
+          "max_temp_delta": 1.539941519013155e-05
+        }
+      }
+    }
+  ],
+  "scope": "Retrospective V108 only. Fixed air, heat and trajectory assumptions. No new policy score. Pressure violations invalidate the corresponding fixed-load estimate."
+}

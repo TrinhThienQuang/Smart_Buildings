@@ -1,0 +1,19 @@
+{
+  "steps": 2016,
+  "days": 7,
+  "seed": 42,
+  "pairs": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ]
+  ],
+  "candidate": "Parent phase-calibrated candidate plus 0.25K warm opening reserve for last two preparation calls, only until 3 samples exist for both opening phases.",
+  "reason": "Notebook23 applies learned opening corrections only after prior openings. Test its unknown-history bootstrap directly, without a parameter sweep.",
+  "decision": "Compare actual official reward against notebook23 on both completed four-day episodes. Retain full endogenous state and later costs; no summing component experiments into a monthly or Kaggle claim.",
+  "revision": "Extend before any completed scores, so the first3 openings are followed by several unprotected openings and a complete weekend. Include feedback effects on learned opening samples and subsequent recovery rather than judging only initial comfort savings."
+}

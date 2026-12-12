@@ -1,0 +1,35 @@
+{
+  "scope": "Derivation from own simulator public utility defaults and train HVAC scaling; equal occupancy per room approximation;not a new controller",
+  "current_electric_denominator": 6000,
+  "current_heat_denominator": 10000,
+  "rows": [
+    {
+      "building": "building_train_1",
+      "electric_denominator_range": 5462.84207774132,
+      "electric_denominator_max": 5940.018229719852,
+      "heat_denominator_min": 10771.316722288944,
+      "heat_denominator_max": 11480.986717199146
+    },
+    {
+      "building": "building_train_2",
+      "electric_denominator_range": 5639.581086138832,
+      "electric_denominator_max": 6132.19529009314,
+      "heat_denominator_min": 11119.800498598292,
+      "heat_denominator_max": 11852.430405108531
+    },
+    {
+      "building": "building_train_4",
+      "electric_denominator_range": 5918.078917553096,
+      "electric_denominator_max": 6435.019748863173,
+      "heat_denominator_min": 11668.926449146356,
+      "heat_denominator_max": 12437.735610299076
+    },
+    {
+      "building": "building_train_5",
+      "electric_denominator_range": 5393.692178023075,
+      "electric_denominator_max": 5864.8281255461825,
+      "heat_denominator_min": 10634.970940994148,
+      "heat_denominator_max": 11335.657771411816
+    }
+  ]
+}

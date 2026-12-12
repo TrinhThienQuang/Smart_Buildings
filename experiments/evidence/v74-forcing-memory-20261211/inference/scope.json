@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-12-11T04:37:08.222613+00:00",
+  "outcome": "Frozen causal variable-source lag experiment fails absolute forecast criteria. First12 graph RMSE falls42.07%vsV73, but held V35 origins remain1.630/1.745K and graph is worse than own-source lag on both families.",
+  "validation": "Model replay and future-truth replacement are bitwise invariant. Current and previous predicted coil/air powers carry forward. Source and label arrays verified. Explicit oracle baseline/telemetry branch is diagnostic only.",
+  "limitation": "Conditional prescribed action plans on reused known geometry. No deployable forecast, control, score gain or notebook qualification follows.",
+  "artifact_hashes": {
+    "report.json": "147877e9f79c96164a4252807ac719bfa116170d6c0387ef661283096dbc44b7",
+    "verify.log": "1cdbdc86241a9702d68fbbc10eb811133c0ecc76fa72b2a5accbe1fd5fa8e94a",
+    "protocol.json": "0c58f93e28ea9d2d8158673de2d7a560b55f13494cea8403e2f2ba058c2d65a6",
+    "models.npz": "8f5b0bd90137bc4a9fa2646815b8a8a537121c7e95c18de5ad80a405f9b499da",
+    "worker.log": "cb529ed8f3f2daa27f230ac9b2e744cb227bf3b3ae76217a63a9987580ef91b5",
+    "verification.json": "1cdbdc86241a9702d68fbbc10eb811133c0ecc76fa72b2a5accbe1fd5fa8e94a",
+    "terminal-hashes.json": "23262b36482fce59c85ff37aebfe3a2b38cdb423a66eb5dfc38da2e102de09d4",
+    "v35-2292.npz": "6eb70a3283d1d64e4acabf2dc23f2208ac705143174e3804d8a49593f7891bf4",
+    "run.py": "75fe56dfee781c1453244bd14042d2b5714f622d6f1efa05c004ad8c48bbbc39",
+    "verify.py": "5d4b878359d25365f21d3c8e396127d5b286c90e7e0cc66563b0274aeac681f1",
+    "v35-4308.npz": "5b94c08d0e8b70ed478e01cdd728760d156519c090a965d895d94653ef312a0a",
+    "v45-744.npz": "76f9586a74031cafc4646be1311758606fee5b440827b5f81b95161829bdb991"
+  }
+}

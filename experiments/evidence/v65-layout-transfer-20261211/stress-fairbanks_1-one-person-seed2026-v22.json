@@ -1,0 +1,19 @@
+{
+  "label": "stress-fairbanks_1-one-person-seed2026-v22",
+  "case": "fairbanks_1-one-person-seed2026",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 4608,
+  "sha256": "dbfc7e48b59f9fdedb1b4e55ac766f11c855134ac342e05e52e64a80377b9ac3",
+  "config_sha256": "ac518377fe3495f0d79b70c9b1e6edaaaf7fca67fac5cc203064183e1303792a",
+  "score": 0.049737222968701644,
+  "components": [
+    0.0012222728306634661,
+    0.013991934837058455,
+    0.034523015240802125
+  ],
+  "control": "v22",
+  "replayed_commands": 4608
+}

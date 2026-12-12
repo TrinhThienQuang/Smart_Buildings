@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-16",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_1",
+    "profile_index": 16,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_1-denver_7/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_1-denver_7/trajectory.npz"
+  },
+  "rows": 46527,
+  "rooms": 39,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "b7e640b6dac35148b32a2c26afade5407e8e54557a0b38e6e941399c1c608f5f",
+  "elapsed_s": 4.76999000700016,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "352cd3bac3937c79745b8dc8077fdcec620cf5745e12173f9d89cf811a7f70d0"
+}

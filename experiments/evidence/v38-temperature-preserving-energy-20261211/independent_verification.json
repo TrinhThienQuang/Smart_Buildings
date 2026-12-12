@@ -1,0 +1,133 @@
+{
+  "verifier_sha256": "06c776e87556c8bf1899ce3b7f62b8c11ec58818225e5357e892d61219be6e32",
+  "all_sources_reference_and_candidate_hashes_verified": true,
+  "true_source_matrices_independently_rebuilt": true,
+  "all_commands_valid_and_topology_SAT_recirc_water_target_preserved": true,
+  "all20pairs_verified_with_actual_device_methods_no_thermal_step": true,
+  "rows": [
+    {
+      "step": 2280,
+      "baseline_device_energy": 0.023815799537719153,
+      "candidate_device_energy": 0.0238132344897961,
+      "device_temperature_error_k": 2.207494276262878e-07
+    },
+    {
+      "step": 2286,
+      "baseline_device_energy": 0.02365814893525696,
+      "candidate_device_energy": 0.02365562715432755,
+      "device_temperature_error_k": 7.199595302154194e-07
+    },
+    {
+      "step": 2292,
+      "baseline_device_energy": 0.533011144714059,
+      "candidate_device_energy": 0.5326013611013516,
+      "device_temperature_error_k": 4.2308090542064747e-07
+    },
+    {
+      "step": 2298,
+      "baseline_device_energy": 0.4659057007878963,
+      "candidate_device_energy": 0.46590018126145333,
+      "device_temperature_error_k": 9.882928679871839e-07
+    },
+    {
+      "step": 2304,
+      "baseline_device_energy": 0.44190876221732006,
+      "candidate_device_energy": 0.44190304502131644,
+      "device_temperature_error_k": 1.2758061416207056e-06
+    },
+    {
+      "step": 2310,
+      "baseline_device_energy": 0.40738812442589617,
+      "candidate_device_energy": 0.4073833203868725,
+      "device_temperature_error_k": 8.445044272775704e-07
+    },
+    {
+      "step": 2316,
+      "baseline_device_energy": 0.3769764458652124,
+      "candidate_device_energy": 0.3769734332825297,
+      "device_temperature_error_k": 6.530236760227126e-07
+    },
+    {
+      "step": 2322,
+      "baseline_device_energy": 0.34663259077112313,
+      "candidate_device_energy": 0.34663147286880636,
+      "device_temperature_error_k": 7.280138447640638e-07
+    },
+    {
+      "step": 2328,
+      "baseline_device_energy": 0.31257467590545523,
+      "candidate_device_energy": 0.31257015431819624,
+      "device_temperature_error_k": 3.512030275487632e-07
+    },
+    {
+      "step": 2334,
+      "baseline_device_energy": 0.28387949520487643,
+      "candidate_device_energy": 0.2838288774656845,
+      "device_temperature_error_k": 7.858336061872251e-07
+    },
+    {
+      "step": 2568,
+      "baseline_device_energy": 0.00019181089780316308,
+      "candidate_device_energy": 0.00019181089780316308,
+      "device_temperature_error_k": 0.0
+    },
+    {
+      "step": 2574,
+      "baseline_device_energy": 0.00019029356405088753,
+      "candidate_device_energy": 0.00019029356405088753,
+      "device_temperature_error_k": 0.0
+    },
+    {
+      "step": 2580,
+      "baseline_device_energy": 0.44710314849727173,
+      "candidate_device_energy": 0.44636122542652273,
+      "device_temperature_error_k": 9.061449759428797e-07
+    },
+    {
+      "step": 2586,
+      "baseline_device_energy": 0.245343421378181,
+      "candidate_device_energy": 0.24520979515541777,
+      "device_temperature_error_k": 8.701115348230815e-07
+    },
+    {
+      "step": 2592,
+      "baseline_device_energy": 0.2215145072879896,
+      "candidate_device_energy": 0.22135502954075695,
+      "device_temperature_error_k": 6.418829912036017e-07
+    },
+    {
+      "step": 2598,
+      "baseline_device_energy": 0.17892963392804706,
+      "candidate_device_energy": 0.1787869399961556,
+      "device_temperature_error_k": 5.170277859178896e-07
+    },
+    {
+      "step": 2604,
+      "baseline_device_energy": 0.16413512755350834,
+      "candidate_device_energy": 0.1639886953064407,
+      "device_temperature_error_k": 9.841133419286052e-07
+    },
+    {
+      "step": 2610,
+      "baseline_device_energy": 0.15122582663795173,
+      "candidate_device_energy": 0.15108166481008292,
+      "device_temperature_error_k": 5.281443122839846e-07
+    },
+    {
+      "step": 2616,
+      "baseline_device_energy": 0.13948645397615855,
+      "candidate_device_energy": 0.13934617106413874,
+      "device_temperature_error_k": 4.424792905410868e-07
+    },
+    {
+      "step": 2622,
+      "baseline_device_energy": 0.13022535831582793,
+      "candidate_device_energy": 0.1300886742737243,
+      "device_temperature_error_k": 6.693699674542586e-07
+    }
+  ],
+  "device_based_sampled_headroom_fraction": 0.00043575111503957277,
+  "fixed5percent_gate_failed": true,
+  "no_actual_reward_or_terminal_fabric_equality_proven": true,
+  "public_target_verified": false
+}

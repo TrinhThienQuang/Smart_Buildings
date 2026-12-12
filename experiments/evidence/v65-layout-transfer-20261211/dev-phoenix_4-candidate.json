@@ -1,0 +1,27 @@
+{
+  "label": "dev-phoenix_4-candidate",
+  "case": "phoenix_4",
+  "pair": [
+    "building_train_8",
+    "phoenix_4"
+  ],
+  "steps": 8640,
+  "sha256": "303ae9419c23966e01474cf8b7b2306f360137ef40a215bcf7cc6daa34032583",
+  "config_sha256": "a786272e319742f47971be222fb96bc1d5d08571ba70188da0296a8690a8dd6f",
+  "score": 0.009417736857772838,
+  "components": [
+    2.772583459983164e-05,
+    0.0076409062698052435,
+    0.0017491047529479065
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.009548394374107419,
+  "baseline_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+  "gain": 0.013683715943791253,
+  "component_deltas": [
+    -6.745235119851145e-05,
+    -5.10555938213926e-05,
+    -1.2149567984225335e-05
+  ]
+}

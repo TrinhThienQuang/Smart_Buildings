@@ -1,0 +1,402 @@
+{
+  "scope": "Causal identification and prediction on actual recorded commands. Future sensors used only after prediction to measure error. Not a closed-loop score or Public result.",
+  "parameter_order": [
+    "delta_inertia",
+    "delta_hvac",
+    "persistent_hvac",
+    "outside_exchange",
+    "drift"
+  ],
+  "sources": {
+    "smart_buildings/learning/exchange_thermal_observer.py": "20874f82e0c6e3c16f50f3fe57a7480529af01d9d8de20e8338acf4afe121d61",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "scripts/evaluate_exchange_observer.py": "08824d76614aa31f9d9989235034f0b98856960319648ee6cf9fcac83619580f"
+  },
+  "rows": [
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+      "steps": 8639,
+      "metrics": {
+        "legacy_now": {
+          "rmse_k": 0.03569615746251165,
+          "rmse_after_first_week_k": 0.03392492737322685,
+          "abs_error_quantiles_k": [
+            0.007430281754920998,
+            0.03937026849223457,
+            0.09395465816874086,
+            0.41617716128452714
+          ]
+        },
+        "legacy_end": {
+          "rmse_k": 0.07032432115237018,
+          "rmse_after_first_week_k": 0.06940239067527337,
+          "abs_error_quantiles_k": [
+            0.019130320562339875,
+            0.09982909623016667,
+            0.33480615723204593,
+            0.6507200232026467
+          ]
+        },
+        "exchange_now": {
+          "rmse_k": 0.6668402160668292,
+          "rmse_after_first_week_k": 0.761304019125495,
+          "abs_error_quantiles_k": [
+            0.002972380648714079,
+            0.2994825888289938,
+            4.064077826125059,
+            4.776977474743052
+          ]
+        },
+        "exchange_end": {
+          "rmse_k": 1.4321711287796444,
+          "rmse_after_first_week_k": 1.6352827381660882,
+          "abs_error_quantiles_k": [
+            0.007666630848177647,
+            0.6945037415596857,
+            8.698116152211629,
+            10.063586650728674
+          ]
+        },
+        "causal_mix_now": {
+          "rmse_k": 0.03002712727561626,
+          "rmse_after_first_week_k": 0.027364337617843747,
+          "abs_error_quantiles_k": [
+            0.0028246437868801877,
+            0.013758612998117314,
+            0.05658653047391906,
+            0.3945926350456742
+          ]
+        },
+        "causal_mix_end": {
+          "rmse_k": 0.053510657143266804,
+          "rmse_after_first_week_k": 0.05082911264571708,
+          "abs_error_quantiles_k": [
+            0.0071732779009039405,
+            0.03566390543818443,
+            0.2786141243464826,
+            0.6215991977751455
+          ]
+        }
+      },
+      "end_rmse_reduction_after_first_week": -22.562340176686526,
+      "causal_mix_rmse_reduction_after_first_week": 0.2676172657575838,
+      "causal_mix_new_model_fraction": 0.783616930971949,
+      "final_exchange_parameter_medians": [
+        0.5277952309466869,
+        0.29934181192441184,
+        0.00767886474021172,
+        0.0006214667812692449,
+        0.007492124461608098
+      ],
+      "cpu_s": 12.640326123000001
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+      "steps": 8639,
+      "metrics": {
+        "legacy_now": {
+          "rmse_k": 0.026792292004598962,
+          "rmse_after_first_week_k": 0.026508678804798094,
+          "abs_error_quantiles_k": [
+            0.0037199075001694837,
+            0.017808033204573803,
+            0.03461994913951683,
+            0.45530256705633404
+          ]
+        },
+        "legacy_end": {
+          "rmse_k": 0.05091083919550208,
+          "rmse_after_first_week_k": 0.050726370381294676,
+          "abs_error_quantiles_k": [
+            0.009649733301841934,
+            0.04372570219743466,
+            0.11005486745261359,
+            0.7464558975029434
+          ]
+        },
+        "exchange_now": {
+          "rmse_k": 0.027054587767923337,
+          "rmse_after_first_week_k": 0.0265055649289274,
+          "abs_error_quantiles_k": [
+            0.0014416858845152092,
+            0.01167661673235898,
+            0.03530458013960914,
+            0.4555994616443486
+          ]
+        },
+        "exchange_end": {
+          "rmse_k": 0.050834595289779766,
+          "rmse_after_first_week_k": 0.049718745971121144,
+          "abs_error_quantiles_k": [
+            0.0037007540246918325,
+            0.030352123018872135,
+            0.2130635769491603,
+            0.7435282729588526
+          ]
+        },
+        "causal_mix_now": {
+          "rmse_k": 0.027034532758517152,
+          "rmse_after_first_week_k": 0.02671578297986654,
+          "abs_error_quantiles_k": [
+            0.0016969122642649381,
+            0.012349212942240229,
+            0.03361205387114975,
+            0.45482394363396816
+          ]
+        },
+        "causal_mix_end": {
+          "rmse_k": 0.05088154984889745,
+          "rmse_after_first_week_k": 0.05043399962263047,
+          "abs_error_quantiles_k": [
+            0.004370084557535847,
+            0.031248344062078104,
+            0.18151761469720776,
+            0.7423569062308619
+          ]
+        }
+      },
+      "end_rmse_reduction_after_first_week": 0.019863916984391494,
+      "causal_mix_rmse_reduction_after_first_week": 0.005763683789448137,
+      "causal_mix_new_model_fraction": 0.4088495522689295,
+      "final_exchange_parameter_medians": [
+        0.5943181118851635,
+        0.36601515543020713,
+        0.004624499503231761,
+        0.00029601804369467505,
+        0.003106257781714972
+      ],
+      "cpu_s": 12.386053643999999
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_2-singapore_1",
+      "steps": 8639,
+      "metrics": {
+        "legacy_now": {
+          "rmse_k": 0.027778159407735564,
+          "rmse_after_first_week_k": 0.02733404902330372,
+          "abs_error_quantiles_k": [
+            0.0034294410875190806,
+            0.018551008040634538,
+            0.04430002751268261,
+            0.42449254586411655
+          ]
+        },
+        "legacy_end": {
+          "rmse_k": 0.052249749447974586,
+          "rmse_after_first_week_k": 0.05204335492243738,
+          "abs_error_quantiles_k": [
+            0.00873413296937997,
+            0.04747367195784587,
+            0.16858088517942363,
+            0.6976489307820504
+          ]
+        },
+        "exchange_now": {
+          "rmse_k": 0.0276720470889073,
+          "rmse_after_first_week_k": 0.027104879085468905,
+          "abs_error_quantiles_k": [
+            0.0016190419646022747,
+            0.013455449156543845,
+            0.03692982121899602,
+            0.42033006604812306
+          ]
+        },
+        "exchange_end": {
+          "rmse_k": 0.05085528507539217,
+          "rmse_after_first_week_k": 0.049945785490449736,
+          "abs_error_quantiles_k": [
+            0.004110265480164799,
+            0.03512110953514586,
+            0.23817433198238466,
+            0.6740359526551778
+          ]
+        },
+        "causal_mix_now": {
+          "rmse_k": 0.028002779781137646,
+          "rmse_after_first_week_k": 0.02760420266722882,
+          "abs_error_quantiles_k": [
+            0.0018785166720931556,
+            0.012799715098935847,
+            0.040931373424511995,
+            0.42467214073970067
+          ]
+        },
+        "causal_mix_end": {
+          "rmse_k": 0.052059549388018427,
+          "rmse_after_first_week_k": 0.051740224324393985,
+          "abs_error_quantiles_k": [
+            0.004732869821623353,
+            0.03356539069819174,
+            0.2567352805653864,
+            0.6932852460187177
+          ]
+        }
+      },
+      "end_rmse_reduction_after_first_week": 0.0403042700670192,
+      "causal_mix_rmse_reduction_after_first_week": 0.005824578344250986,
+      "causal_mix_new_model_fraction": 0.463412840538461,
+      "final_exchange_parameter_medians": [
+        0.5875041459842077,
+        0.5565745157013298,
+        0.013634473333901408,
+        0.0011633491571310754,
+        0.0036584143972535873
+      ],
+      "cpu_s": 22.251142124000005
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_4-denver_2",
+      "steps": 8639,
+      "metrics": {
+        "legacy_now": {
+          "rmse_k": 0.03476040826460503,
+          "rmse_after_first_week_k": 0.028967213317177713,
+          "abs_error_quantiles_k": [
+            0.004882651017140915,
+            0.02280596453985595,
+            0.06076701977577848,
+            0.3959349005258983
+          ]
+        },
+        "legacy_end": {
+          "rmse_k": 0.06362037010215979,
+          "rmse_after_first_week_k": 0.056268096950706004,
+          "abs_error_quantiles_k": [
+            0.012557252087844972,
+            0.05784486233410746,
+            0.3330064473725247,
+            0.6225970224185138
+          ]
+        },
+        "exchange_now": {
+          "rmse_k": 0.03975556185281381,
+          "rmse_after_first_week_k": 0.03709892713344679,
+          "abs_error_quantiles_k": [
+            0.003404066813402551,
+            0.02100776073102395,
+            0.19177592142491587,
+            0.39216550108207304
+          ]
+        },
+        "exchange_end": {
+          "rmse_k": 0.08076525888713945,
+          "rmse_after_first_week_k": 0.08120493073946339,
+          "abs_error_quantiles_k": [
+            0.0086677845667964,
+            0.05462779801621309,
+            0.45532678239901925,
+            0.7789926116707084
+          ]
+        },
+        "causal_mix_now": {
+          "rmse_k": 0.032825165267383556,
+          "rmse_after_first_week_k": 0.02662219170075062,
+          "abs_error_quantiles_k": [
+            0.0027709570445324516,
+            0.01093129154216399,
+            0.040681711763491855,
+            0.3923583886682949
+          ]
+        },
+        "causal_mix_end": {
+          "rmse_k": 0.05758513926890426,
+          "rmse_after_first_week_k": 0.04909153276803212,
+          "abs_error_quantiles_k": [
+            0.007045791589717965,
+            0.028112347436547225,
+            0.2877819998549061,
+            0.6165749715195602
+          ]
+        }
+      },
+      "end_rmse_reduction_after_first_week": -0.4431789084781639,
+      "causal_mix_rmse_reduction_after_first_week": 0.12754232987408398,
+      "causal_mix_new_model_fraction": 0.542438896820191,
+      "final_exchange_parameter_medians": [
+        0.5405484007547754,
+        0.3147847579987686,
+        0.011062978332753794,
+        0.000982531146170548,
+        0.014733045395069717
+      ],
+      "cpu_s": 15.645191092000005
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6",
+      "steps": 8639,
+      "metrics": {
+        "legacy_now": {
+          "rmse_k": 0.02657198914890724,
+          "rmse_after_first_week_k": 0.02550371453832942,
+          "abs_error_quantiles_k": [
+            0.0019814898680579063,
+            0.010899438637295589,
+            0.037324064021754394,
+            0.405947906493508
+          ]
+        },
+        "legacy_end": {
+          "rmse_k": 0.04713656543008306,
+          "rmse_after_first_week_k": 0.04606350630478135,
+          "abs_error_quantiles_k": [
+            0.004968063941760192,
+            0.02886192009862043,
+            0.17599138812461532,
+            0.6256515367267936
+          ]
+        },
+        "exchange_now": {
+          "rmse_k": 0.026751879255971025,
+          "rmse_after_first_week_k": 0.02554496868747034,
+          "abs_error_quantiles_k": [
+            0.0009418876807103516,
+            0.007972742574224867,
+            0.037615692109738766,
+            0.4071336968949095
+          ]
+        },
+        "exchange_end": {
+          "rmse_k": 0.047512441173650104,
+          "rmse_after_first_week_k": 0.0458238903537297,
+          "abs_error_quantiles_k": [
+            0.0023459417647586633,
+            0.02293128854648785,
+            0.21682931994995153,
+            0.6249590851612701
+          ]
+        },
+        "causal_mix_now": {
+          "rmse_k": 0.02669580636295471,
+          "rmse_after_first_week_k": 0.025621000561080177,
+          "abs_error_quantiles_k": [
+            0.0014619354099068005,
+            0.00862746460938979,
+            0.03716431369564357,
+            0.407721291686047
+          ]
+        },
+        "causal_mix_end": {
+          "rmse_k": 0.047347046992179835,
+          "rmse_after_first_week_k": 0.04621881424360017,
+          "abs_error_quantiles_k": [
+            0.003643194139613115,
+            0.02354456401042171,
+            0.20902705966209112,
+            0.6270798718702684
+          ]
+        }
+      },
+      "end_rmse_reduction_after_first_week": 0.005201860871515529,
+      "causal_mix_rmse_reduction_after_first_week": -0.0033716047968910257,
+      "causal_mix_new_model_fraction": 0.265802271418545,
+      "final_exchange_parameter_medians": [
+        0.40217922239623366,
+        0.42216506611121457,
+        0.004801605253834244,
+        0.0009434260451127742,
+        0.0026435426767758194
+      ],
+      "cpu_s": 21.042025617999997
+    }
+  ]
+}

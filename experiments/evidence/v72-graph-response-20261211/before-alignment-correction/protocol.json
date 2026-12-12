@@ -1,0 +1,10 @@
+{
+  "scope": "Fixed paired action-response model, fit V45 origins216/468 only, zero initial difference. Future actuator tapes treated as prescribed plans, so conditional response qualification only. No future temperatures, weather, heat or latent states in features. This is reused known-geometry evidence, no building transfer or score claim.",
+  "train": [216,468],
+  "test_v45": [744],
+  "test_v35": [564,852,1140,2292,4308],
+  "features": "Recursively predicted own prior difference and its previous increment, public normalized wall adjacency difference, plus separate physical coil/air power contrasts using only initial participant observations and prescribed actuator plans. Freeze baseline temperatures, OAT and tank temperature at issue for evaluating physical contrasts. Never consume matured future sensors to generate covariates.",
+  "model": "Increment = -k*prior + m*(prior-older) + c*(adjacency@prior-prior) + bc*coil_delta_kw + ba*air_delta_kw. One coefficient vector per room, fit pooled train with RMS-scaled ridge0.001*n toward zero. Bounds k[0,.5],m[0,.95],c[0,.25],bc/ba[0,3]. Own model same bounds/features excluding graph. Legacy V45 own/dense unrestricted ARX command models as published for comparison.",
+  "rolling": "At each fit/test branch origin initial response state zero. Report full recursive error, first6/12/36call error, and rolling6/12/36call errors initialized from causally matured observed response state with two-call latency and warmup prediction bridging. Same frozen fit coefficients for all results.",
+  "decision": "Prospective useful model requires stable spectral radius<=1.001, >=10% pooled recursive12call RMSE reduction vs own-source model, no worsening on either test family, and actual forced response RMS>=.05K each family. Additional transfer and actual control still required. No refit, parameter changes or horizon choice from held results."
+}

@@ -1,0 +1,53 @@
+{
+  "scope": "Recorded-observation action replay plus official PolicyAgent with transport stub; not RPC/container evaluation",
+  "python": "3.13.15",
+  "numpy": "2.1.3",
+  "contract_sha256": "55ae297a780633c64d39a182144b27546c00126307ea5eb37910609adfcd95cc",
+  "source_sha256": "eaff4f73aeff22cd46007e49a7acaf7cccbc260690489c342e5b4d73e5a6ba72",
+  "notebook_sha256": null,
+  "rows": [
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+      "steps": 8640,
+      "continuous_changed_steps": 0,
+      "discrete_changed_steps": 0,
+      "max_continuous_delta": 0.0,
+      "all_actions_exact": true,
+      "policy_agent_contract": true,
+      "state_persists_and_resets": true,
+      "replay_and_contract_cpu_s": 158.421062912,
+      "replay_and_contract_wall_s": 177.8237426960004,
+      "trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "metadata_sha256": "77dc4abf6795ad4f81fb4cf176a9dd5fb6494cd1a9491a61a66cc35f31de2837"
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_1-phoenix_5",
+      "steps": 8640,
+      "continuous_changed_steps": 0,
+      "discrete_changed_steps": 0,
+      "max_continuous_delta": 0.0,
+      "all_actions_exact": true,
+      "policy_agent_contract": true,
+      "state_persists_and_resets": true,
+      "replay_and_contract_cpu_s": 142.761972455,
+      "replay_and_contract_wall_s": 164.62025990999973,
+      "trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "metadata_sha256": "36a3d276ce5e0885c0d873bc9dffa444edbaf9ecc97554ea3aac97627cee3204"
+    },
+    {
+      "profile": "results/vacancy-thermal-20261208/full-building_train_5-atlanta_6",
+      "steps": 8640,
+      "continuous_changed_steps": 0,
+      "discrete_changed_steps": 0,
+      "max_continuous_delta": 0.0,
+      "all_actions_exact": true,
+      "policy_agent_contract": true,
+      "state_persists_and_resets": true,
+      "replay_and_contract_cpu_s": 272.302198836,
+      "replay_and_contract_wall_s": 307.94845130700196,
+      "trajectory_sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c",
+      "metadata_sha256": "c0e5681cf43f0852f9c41794c7c19e505a3560b75e75e9b3d30de1f9e84d3195"
+    }
+  ],
+  "all_actions_exact": true
+}

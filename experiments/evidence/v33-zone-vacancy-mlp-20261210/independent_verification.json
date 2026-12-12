@@ -1,0 +1,20 @@
+{
+  "checkpoint_sources_audit_reference_and_all_metrics_verified": true,
+  "models": {
+    "unguarded_diagnostic_only": {
+      "threshold_exact": true,
+      "all_test_metrics_exact": true,
+      "maximum_calibration_precision_at_least100_allowed_rows": 0.8589951377633711
+    },
+    "arrival_guarded": {
+      "threshold_exact": true,
+      "all_test_metrics_exact": true,
+      "maximum_calibration_precision_at_least100_allowed_rows": 0.9111111111111111
+    }
+  },
+  "training_did_not_converge_within_fixed300_iterations": true,
+  "no_valid_calibration_threshold_in_either_variant": true,
+  "does_not_prove_impossibility_for_all_models": true,
+  "passes_predictability_gate": false,
+  "no_control_rollouts_or_deployment": true
+}

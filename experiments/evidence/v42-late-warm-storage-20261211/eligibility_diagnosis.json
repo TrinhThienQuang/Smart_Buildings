@@ -1,0 +1,18 @@
+{
+  "scope": "Post-protocol read-only diagnosis on fixed historical participant telemetry. No parameter retuning or counterfactual score claim.",
+  "prior_known_close_late_window_calls": 216,
+  "warm_quartile_calls": 48,
+  "cold_calls": 216,
+  "swing_at_least2K_calls": 216,
+  "all_weather_conditions_calls": 48,
+  "current_oat_minus_trailing_warm_quartile_min_median_max_k": [
+    -18.20001983642578,
+    -2.2624969482421875,
+    6.07708740234375
+  ],
+  "reference_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd",
+  "warm_late_window_calls": 48,
+  "warm_late_window_current_count_positive": 48,
+  "warm_late_window_empty_for_at_least12calls": 0,
+  "qualification_after_base_vacancy_gate_calls": 48
+}

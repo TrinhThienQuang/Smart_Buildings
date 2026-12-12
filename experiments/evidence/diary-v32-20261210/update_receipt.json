@@ -1,0 +1,19 @@
+{
+  "document_url": "https://docs.google.com/document/d/1SCMpxPBIKTViorR_-ry1XxWO6ssqhk10e0wdSNTqZ9w/edit?tab=t.53s2vfun2i8i",
+  "date": "2026-12-10",
+  "milestones_added": [
+    50,
+    51,
+    52
+  ],
+  "remote_save_status": "Đã lưu vào Drive observed in browser",
+  "verification": {
+    "old_content_exact_prefix_preserved": true,
+    "new_native_headings_each_once": true,
+    "comparison_table_exported": true,
+    "cold_only_qualification_explicit": true,
+    "runtime_action_parity_scope_explicit": true
+  },
+  "before_sha256": "0229eb2644cd748444258f7d8b9cd894d5cddff62c20c53bffbb85e67e9531ec",
+  "after_sha256": "37d91df9d94ba7bde20ac0009e8205f4a7560e2bb2ca728732eebc666f96c564"
+}

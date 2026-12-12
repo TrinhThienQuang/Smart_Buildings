@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-00",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_1",
+    "profile_index": 0,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1/trajectory.npz"
+  },
+  "rows": 46527,
+  "rooms": 39,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "1a49170489e90bf851ae5fdbbd2810063e3eef29476f397a479e9d3f32b151b4",
+  "elapsed_s": 5.273017474999506,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+}

@@ -1,0 +1,21 @@
+{
+  "building": "building_train_1",
+  "weather": "phoenix_5",
+  "seed": 42,
+  "steps": 8640,
+  "baseline": false,
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 320,
+    "comfort_margin": 0.1
+  },
+  "score": 0.014704589954190968,
+  "comfort_loss": 0.00038940178771958416,
+  "energy_loss": 0.011636267131445645,
+  "carbon_loss": 0.0026789210508004536,
+  "elapsed_s": 981.8675165939999,
+  "trajectory_sha256": "edf8eae69c88c398489a0cd41ecfe853318e2233e76d727a88c54bff7d304f86",
+  "metadata_sha256": "1fb9ca42193c7d6b2932247ae02be018f7234d63edbda33aadcb900daad03a20"
+}
