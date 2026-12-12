@@ -1,4 +1,16 @@
-# Notebook của nhánh MLP và điều khiển nhiệt
+# Các notebook của nhóm
+
+| Hướng phát triển | Bản nộp cuối trong kho mã | Quá trình thực hiện |
+| --- | --- | --- |
+| MLP và điều khiển nhiệt của Quang | [25_submit_thermal_control.ipynb](25_submit_thermal_control.ipynb) | Các notebook 02–25 ở thư mục này, hướng dẫn bên dưới |
+| Ridge của Phong | [13_submission_ridge_v71_unified.ipynb](ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) | [Các thế hệ Ridge và hướng dẫn](ridge/README.md) |
+| Boosting | [30_submission_thermal_boosting_v6.ipynb](30_submission_thermal_boosting_v6.ipynb) | [Baseline](07_train_boosting.ipynb), [Adaptive V2](13_train_adaptive_boosting.ipynb), [Adaptive V3](18_train_adaptive_boosting_v3.ipynb), [Thermal V4](21_train_thermal_boosting_v4.ipynb), [V5](24_ablate_thermal_boosting_v5.ipynb), [V5.1](26_ablate_thermal_boosting_v51.ipynb), V6 [thu thập](27_collect_thermal_vacancy_rollouts.ipynb), [huấn luyện](28_train_thermal_boosting_v6.ipynb), [đánh giá](29_validate_thermal_boosting_v6.ipynb) |
+
+Mỗi hướng có cách đánh số riêng. Hai notebook cùng số nhưng khác tên thuộc
+các thí nghiệm khác nhau. Các bản 03 và 04 ở thư mục gốc được giữ để đọc lại
+quá trình ban đầu; bản Ridge được cập nhật nằm trong thư mục `ridge/`.
+
+## MLP và điều khiển nhiệt
 
 Bản cuối của Quang là [25_submit_thermal_control.ipynb](25_submit_thermal_control.ipynb).
 Notebook có sẵn bộ điều khiển và mô hình cây. Trên Kaggle, gắn dữ liệu

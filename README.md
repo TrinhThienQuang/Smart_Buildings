@@ -6,7 +6,9 @@ Bản cuối của Quang là [notebook 25](notebooks/25_submit_thermal_control.i
 Bản 24 có Public Score 0,00958. Bản 25 chưa có điểm Kaggle được xác nhận,
 ước lượng khoảng 0,00949 từ các phép so sánh local.
 
-- [Các notebook và hướng dẫn chạy](notebooks/README.md).
+- [Các notebook và hướng dẫn chạy của nhóm](notebooks/README.md).
+- [Quá trình phát triển Ridge](notebooks/ridge/README.md), từ baseline đến V7.1 Unified.
+- [Boosting V6 — bản nộp](notebooks/30_submission_thermal_boosting_v6.ipynb), cùng các notebook thu thập, huấn luyện và đánh giá 27–29.
 - [Quá trình thử nghiệm](experiments/README.md) và [nhật ký kết quả](experiments/results_log.md).
 - [Kiểm thử](tests/) và [mã điều khiển, huấn luyện](smart_buildings/learning/).
 
