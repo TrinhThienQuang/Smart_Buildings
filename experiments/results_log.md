@@ -213,8 +213,8 @@ Google Docs theo dõi: [Nhật ký thực hiện, thử nghiệm và kế hoạc
 
 | Hạng | Model | Feature | `s` / `d` | `grace` / `margin` | Val $R^2$ | **10-Holdout CV** | Δ vs `v22` | Thắng | Comfort / Energy / Carbon | SHA-256 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **#1** | **`v6op_4way_v2lin_s100_d075_tuned`** | **`zone-v2-linear` (23)** | `1.0 / 0.75K` | `6 / 0.05` | **`0.4045`** | **`0.0075403`** | **`-0.793%`** | **8/10** | `0.000395` / **`0.018902`** / **`0.017615`** | `ac904116...` *(V1)* |
-| **#2** | **`v6op_4way_v2lin_s125_d100`** | **`zone-v2-linear` (23)** | `1.25 / 1.0K` | `12 / 0.10` | **`0.4045`** | **`0.0075582`** | **`-0.557%`** | **10/10** | **`0.000333`** / `0.019032` / `0.017761` | `42fa1cfd...` *(V2)* |
+| **#1** | **`v6op_4way_v2lin_s100_d075_tuned`** | **`zone-v2-linear` (23)** | `1.0 / 0.75K` | `6 / 0.05` | **`0.4045`** | **`0.0075403`** | **`-0.793%`** | **8/10** | `0.000395` / **`0.018902`** / **`0.017615`** | `ac904116...` (**`0.01018` LB**) |
+| **#2** | **`v6op_4way_v2lin_s125_d100`** | **`zone-v2-linear` (23)** | `1.25 / 1.0K` | `12 / 0.10` | **`0.4045`** | **`0.0075582`** | **`-0.557%`** | **10/10** | **`0.000333`** / `0.019032` / `0.017761` | `42fa1cfd...` (**`0.01023` LB**) |
 | #3 | `v6op_4way_v1_s125_d100` | `zone-v1` (18) | `1.25 / 1.0K` | `12 / 0.10` | `0.3911` | `0.0075597` | `-0.538%` | **10/10** | `0.000334` / `0.019033` / `0.017764` | `efc5b140...` |
 | #4 | `v6op_4way_v2lin_s100_d075` | `zone-v2-linear` (23) | `1.0 / 0.75K` | `12 / 0.10` | `0.4045` | `0.0075665` | `-0.448%` | **10/10** | `0.000333` / `0.019048` / `0.017784` | `ac904116...` |
 | #5 | `v6op_4way_tanh_s100_d075` | `zone-v1-tanh` (20) | `1.0 / 0.75K` | `12 / 0.10` | `0.3949` | `0.0075670` | `-0.442%` | **10/10** | `0.000333` / `0.019049` / `0.017786` | `a4d99999...` |
@@ -222,5 +222,30 @@ Google Docs theo dõi: [Nhật ký thực hiện, thử nghiệm và kế hoạc
 | #7 | `v22_vacancy_teacher` *(mốc)* | — | `0.0` | `12 / 0.10` | `0.0000` | `0.0076006` | `0.000%` | — | `0.000337` / `0.019112` / `0.017879` | `v22` (`0.01028` LB) |
 
 - **Phát hiện chính:** Huấn luyện khớp phân phối trên 20 Vacancy Rollouts **gấp đôi** mức cải thiện thuần ML (`-0.557%` vs `-0.277%` Zero-Shot), lật ngược `b8/fairbanks_8` từ thua (`0.022923`) sang thắng (`0.022733` / `0.022624` tuned), toàn bộ **5/5 bản thuần ML thắng `10/10`**, và `zone-v2-linear` (23 đặc trưng) lần đầu vượt cả `zone-v1` lẫn `zone-v1-tanh` nhờ `zone_temp_delta_k` + `supply_minus_zone_k` kết hợp chặn Lipschitz `±d`.
+
+## Đóng băng cuối nhánh Ridge (`feat/ridge`, 10–12/12/2026) — Gen-4.5: Ridge V7.1 Unified On-Policy (`0.00959` Public LB / `0.0070087` CV10, thắng `10/10`)
+
+- **Bước 1 — Sàng lọc Gen-4A & Gen-4B trên `train5` (`buildings 1, 2, 4, 5`, 0% leak Holdout):**
+  - `results/ridge-v7-econ-ablation-train5/` (45 eps): **Exact Reward-Aligned Cost** đạt `0.014462` (`-1.13%` vs V6 `0.014628`, `fairbanks_1 -1.82%`), **Dynamic Boiler** thắng sạch `3/5` (`0` thua). Loại bỏ dứt khoát các mảnh gây hại: cắt áp suất 2D mùa đông (`+1.29%`), xung sưởi mùa đông (`+4.15%`), cắt vacancy bất đối xứng + EOD coasting (`0/5` thắng).
+  - `results/ridge-v7-mpc-eval-train5/` (20 eps): **6h TOU/Carbon Economic 1D-DP MPC** thắng cả 3 kịch bản nóng (`phoenix_5 -0.89%`, `singapore_1 -1.23%`, `atlanta_6 -2.26%`) nhưng tiền sưởi MPC gây hại mạnh trên `denver_2` (`+10.6% → +20.6%`) → chuyển sang **Cooling-Only 6h MPC** (`preheat=0`, ngưỡng đỉnh OAT 24h `≥ 24°C`).
+- **Bước 2 — Hợp nhất sạch V7.1 (`train5` + Zero-Shot `holdout10`, `0/86.400` fallback):**
+  - Nguồn bằng chứng local: `results/ridge-v71-unified-eval-train5/` (40 eps) và `results/ridge-v71-unified-eval-holdout10/` (40 eps).
+  - Trên `train5`: `v6_baseline_ref` (`0.014628`) → `+ Econ/Pump + Dynamic Boiler` (`0.014460`, `-1.15%`) → `+ AlignedBand` (`0.014220`, `-2.79%`, `5/5`) → `+ Deep Heating Setback 30K + Adaptive Optimum-Start Ramp 8.5 K/h` (`0.013891`, `-5.04%`, `5/5`, `denver_2 -10.82%`).
+  - Nâng ngưỡng ấm Cooling-Only MPC lên `297.15 K` (`24°C`) loại hoàn toàn `528` replan nhầm trên `denver_2`, giúp **Zero-Shot `holdout10`** đạt **`0.0070113`** (`-7.02%` vs V6, thắng **10/10** kịch bản).
+- **Bước 3 — On-Policy V7.1 (`20` rollout mới `buildings 1, 2, 4, 5`) + Kiểm chứng `holdout10` & Chốt Public LB (`results/ridge-v71-onpolicy-train-holdout10/`):**
+  - Huấn luyện **On-Policy 4-Way Residual-Load Ridge** (`8.493.850` dòng fit / `2.217.910` dòng val, `zone-v2-linear`, `α=50000`, `SHA b30faad3...`): **Val $R^2 = 0.3562$**, **Val MAE `-19.85%`** (`0.01790 K → 0.01435 K`).
+  - Huấn luyện đối chứng **Multi-Horizon Ridge** (`h = 2, 6, 12, 24`, `SHA 1231db75...`): Val $R^2$ offline rất cao (`0.683 / 0.536 / 0.535 / 0.466`), nhưng trong vòng kín DP kém nhẹ (`0.0070157` vs `0.0070087`) do đếm trùng trôi nhiệt vòng kín (closed-loop drift double-counting) → tắt `USE_MULTI_HORIZON = False`.
+
+| Hạng | Cấu hình (`Holdout10`, 0 fallback) | Model ML (`SHA`) | **10-Holdout CV** | Δ vs `v71_no_ridge` | Δ vs V6 (`0.007540`) | Thắng | Comfort / Energy / Carbon | **Public LB** |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **#1** | **`v71op_1step_s100_coolmpc`** *(FINAL)* | On-Policy 1-Step (`b30faad3`) | **`0.0070087`** | **`-0.48%` (10/10)** | **`-7.05%` (10/10)** | **10/10** | **`0.0000807`** / `0.018249` / `0.016553` | **`0.00959`** |
+| #2 | `v71_full_coolmpc_bal_s115` *(Zero-Shot)* | V6 Ridge (`ac904116`) | `0.0070113` | `-0.44%` (10/10) | `-7.02%` (10/10) | **10/10** | `0.0000840` / **`0.018246`** / `0.016558` | *(không nộp)* |
+| #3 | `v71op_1step_s125_coolmpc_mh` | On-Policy + MH (`s=1.25`) | `0.0070156` | `-0.38%` (9/10) | `-6.96%` (10/10) | 9/10 | `0.0000992` / `0.018247` / **`0.016533`** | *(ablation)* |
+| #4 | `v71op_1step_s100_coolmpc_mh` | On-Policy + MH (`s=1.00`) | `0.0070157` | `-0.38%` (9/10) | `-6.96%` (10/10) | 9/10 | `0.0000881` / `0.018260` / `0.016554` | *(ablation)* |
+| #5 | `v71_no_ridge_ref` *(không Ridge)* | Thuần vật lý V7.1 + Cool-MPC | `0.0070425` | `0.00%` | `-6.60%` (10/10) | — | `0.0000901` / `0.018301` / `0.016641` | *(đối chứng)* |
+| Mốc | `v6_baseline_ref` *(V6 Gen-3.5)* | V6 On-Policy (`ac904116`) | `0.0075403` | — | `0.00%` | — | `0.0003948` / `0.018902` / `0.017615` | `0.01018` |
+
+- **Chốt đóng băng nhánh Ridge (12/12/2026):** `Ridge V7.1 Unified Submit - V7.1 On-Policy, scale 100, Cool MPC` chính thức đạt **`0.00959` Public LB** (`-5.80%` vs V6 `0.01018`, **`-87.06%`** vs `pid_water` `0.07414`; `-88.13%` CV10; `102/102` unit test PASS). Chính thức dừng tối ưu nhánh Ridge tại đây để chốt Báo cáo PDF chuẩn NeurIPS (14/12) và Vấn đáp (17/12).
+
 
 
