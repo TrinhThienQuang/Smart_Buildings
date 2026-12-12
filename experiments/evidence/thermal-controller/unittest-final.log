@@ -1,0 +1,158 @@
+..RUN building_train_8 fairbanks_8 frozen_optimized 2
+RUN building_train_8 fairbanks_8 no_lookahead 2
+RUN building_train_8 fairbanks_8 no_damping 2
+RUN building_train_8 fairbanks_8 coupled_heat_pressure 2
+RUN building_train_8 phoenix_4 frozen_optimized 2
+RUN building_train_8 phoenix_4 no_lookahead 2
+RUN building_train_8 phoenix_4 no_damping 2
+RUN building_train_8 phoenix_4 coupled_heat_pressure 2
+{
+  "status": "smoke_only",
+  "scenario_count": 2,
+  "steps_per_episode": 2,
+  "mean_score": {
+    "frozen_optimized": 0.02,
+    "no_lookahead": 0.02,
+    "no_damping": 0.02,
+    "coupled_heat_pressure": 0.02
+  },
+  "mean_delta_variant_minus_frozen": {
+    "no_lookahead": 0.0,
+    "no_damping": 0.0,
+    "coupled_heat_pressure": 0.0
+  },
+  "climate_means": {
+    "fairbanks": {
+      "frozen_optimized": 0.02,
+      "no_lookahead": 0.02,
+      "no_damping": 0.02,
+      "coupled_heat_pressure": 0.02
+    },
+    "phoenix": {
+      "frozen_optimized": 0.02,
+      "no_lookahead": 0.02,
+      "no_damping": 0.02,
+      "coupled_heat_pressure": 0.02
+    }
+  },
+  "metric": "mean(abs(total_reward / actual_steps)); lower is better",
+  "note": "Frozen confirmation only; no tuning or automatic submission. Unused pairs are not new buildings or hidden test data. Ablations remove one mechanism from the same optimized config, without re-optimization; effects interact and must not be summed. Reward components are normalized, not kWh/kgCO2."
+}
+RESUME building_train_8 fairbanks_8 frozen_optimized
+RESUME building_train_8 fairbanks_8 no_lookahead
+RESUME building_train_8 fairbanks_8 no_damping
+RESUME building_train_8 fairbanks_8 coupled_heat_pressure
+RESUME building_train_8 phoenix_4 frozen_optimized
+RESUME building_train_8 phoenix_4 no_lookahead
+RESUME building_train_8 phoenix_4 no_damping
+RESUME building_train_8 phoenix_4 coupled_heat_pressure
+{
+  "status": "smoke_only",
+  "scenario_count": 2,
+  "steps_per_episode": 2,
+  "mean_score": {
+    "frozen_optimized": 0.02,
+    "no_lookahead": 0.02,
+    "no_damping": 0.02,
+    "coupled_heat_pressure": 0.02
+  },
+  "mean_delta_variant_minus_frozen": {
+    "no_lookahead": 0.0,
+    "no_damping": 0.0,
+    "coupled_heat_pressure": 0.0
+  },
+  "climate_means": {
+    "fairbanks": {
+      "frozen_optimized": 0.02,
+      "no_lookahead": 0.02,
+      "no_damping": 0.02,
+      "coupled_heat_pressure": 0.02
+    },
+    "phoenix": {
+      "frozen_optimized": 0.02,
+      "no_lookahead": 0.02,
+      "no_damping": 0.02,
+      "coupled_heat_pressure": 0.02
+    }
+  },
+  "metric": "mean(abs(total_reward / actual_steps)); lower is better",
+  "note": "Frozen confirmation only; no tuning or automatic submission. Unused pairs are not new buildings or hidden test data. Ablations remove one mechanism from the same optimized config, without re-optimization; effects interact and must not be summed. Reward components are normalized, not kWh/kgCO2."
+}
+...epoch 1/2 loss=0.504042 val_mae=0.503298
+epoch 2/2 loss=0.481114 val_mae=0.499622
+...................epoch 1/2 loss=0.055242 val_mae=0.066579
+epoch 2/2 loss=0.053019 val_mae=0.066045
+.{
+  "method": "frozen adaptive Plant + MLP Zone",
+  "model_sha256": "79bf43232834d1a04bc9f5ec7cb9dc2131ddac75b04a1824e1ce68464817f0eb",
+  "config_sha256": "8c29a2a955201699c8ee300c628e2ad31e51103cbc8b0744fec39b3476ffe613",
+  "policy_sha256": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+  "training_run": 378024315,
+  "validation_run": 378030003
+}
+.............champion building_train_1 fairbanks_1 score=0.02000000 1/2
+lead1 building_train_1 fairbanks_1 score=0.01700000 2/2
+....Reused 10 verified notebook18 champion/pressure episodes
+SEARCH trial_01 building_train_1 phoenix_5 score=0.01600000 new_episodes=1
+SEARCH trial_01 building_train_1 fairbanks_1 score=0.01600000 new_episodes=2
+SEARCH trial_02 building_train_1 fairbanks_1 score=0.02300000 new_episodes=3
+SEARCH trial_02 building_train_1 phoenix_5 score=0.02300000 new_episodes=4
+SEARCH trial_02 building_train_5 atlanta_6 score=0.02300000 new_episodes=5
+SEARCH trial_01 building_train_4 denver_2 score=0.01600000 new_episodes=6
+SEARCH trial_01 building_train_2 singapore_1 score=0.01600000 new_episodes=7
+SEARCH trial_01 building_train_5 atlanta_6 score=0.01600000 new_episodes=8
+SEARCH trial_02 building_train_2 singapore_1 score=0.02300000 new_episodes=9
+SEARCH trial_02 building_train_4 denver_2 score=0.02300000 new_episodes=10
+Reused 10 verified notebook18 champion/pressure episodes
+..Notebook18 verified but environment/seed/horizon differs: recomputing baselines; no mixed cache
+SEARCH pressure_reset building_train_1 phoenix_5 score=0.01960000 new_episodes=1
+SEARCH trial_01 building_train_1 phoenix_5 score=0.01600000 new_episodes=2
+SEARCH trial_02 building_train_1 phoenix_5 score=0.02300000 new_episodes=3
+SEARCH champion building_train_1 fairbanks_1 score=0.02000000 new_episodes=4
+SEARCH champion building_train_1 phoenix_5 score=0.02000000 new_episodes=5
+SEARCH trial_02 building_train_1 fairbanks_1 score=0.02300000 new_episodes=6
+SEARCH pressure_reset building_train_1 fairbanks_1 score=0.01960000 new_episodes=7
+SEARCH trial_01 building_train_1 fairbanks_1 score=0.01600000 new_episodes=8
+SEARCH champion building_train_2 singapore_1 score=0.02000000 new_episodes=9
+SEARCH trial_01 building_train_2 singapore_1 score=0.01600000 new_episodes=10
+SEARCH pressure_reset building_train_5 atlanta_6 score=0.01960000 new_episodes=11
+SEARCH trial_02 building_train_5 atlanta_6 score=0.02300000 new_episodes=12
+SEARCH pressure_reset building_train_2 singapore_1 score=0.01960000 new_episodes=13
+SEARCH champion building_train_5 atlanta_6 score=0.02000000 new_episodes=14
+SEARCH trial_01 building_train_4 denver_2 score=0.01600000 new_episodes=15
+SEARCH trial_01 building_train_5 atlanta_6 score=0.01600000 new_episodes=16
+SEARCH pressure_reset building_train_4 denver_2 score=0.01960000 new_episodes=17
+SEARCH trial_02 building_train_4 denver_2 score=0.02300000 new_episodes=18
+SEARCH trial_02 building_train_2 singapore_1 score=0.02300000 new_episodes=19
+SEARCH champion building_train_4 denver_2 score=0.02000000 new_episodes=20
+Notebook18 verified but environment/seed/horizon differs: recomputing baselines; no mixed cache
+SEARCH trial_02 building_train_1 phoenix_5 score=0.02300000 new_episodes=1
+SEARCH champion building_train_1 fairbanks_1 score=0.02000000 new_episodes=2
+SEARCH champion building_train_1 phoenix_5 score=0.02000000 new_episodes=3
+SEARCH trial_01 building_train_1 fairbanks_1 score=0.01600000 new_episodes=4
+SEARCH trial_01 building_train_1 phoenix_5 score=0.01600000 new_episodes=5
+SEARCH trial_02 building_train_1 fairbanks_1 score=0.02300000 new_episodes=6
+SEARCH pressure_reset building_train_1 fairbanks_1 score=0.01960000 new_episodes=7
+SEARCH pressure_reset building_train_1 phoenix_5 score=0.01960000 new_episodes=8
+SEARCH trial_01 building_train_4 denver_2 score=0.01600000 new_episodes=9
+SEARCH trial_02 building_train_2 singapore_1 score=0.02300000 new_episodes=10
+SEARCH trial_02 building_train_5 atlanta_6 score=0.02300000 new_episodes=11
+SEARCH champion building_train_4 denver_2 score=0.02000000 new_episodes=12
+SEARCH pressure_reset building_train_2 singapore_1 score=0.01960000 new_episodes=13
+SEARCH trial_01 building_train_2 singapore_1 score=0.01600000 new_episodes=14
+SEARCH trial_02 building_train_4 denver_2 score=0.02300000 new_episodes=15
+SEARCH pressure_reset building_train_4 denver_2 score=0.01960000 new_episodes=16
+SEARCH champion building_train_5 atlanta_6 score=0.02000000 new_episodes=17
+SEARCH pressure_reset building_train_5 atlanta_6 score=0.01960000 new_episodes=18
+SEARCH trial_01 building_train_5 atlanta_6 score=0.01600000 new_episodes=19
+SEARCH champion building_train_2 singapore_1 score=0.02000000 new_episodes=20
+.Notebook18 verified but environment/seed/horizon differs: recomputing baselines; no mixed cache
+SEARCH trial_01 building_train_1 fairbanks_1 score=0.01600000 new_episodes=1
+SEARCH champion building_train_1 fairbanks_1 score=0.02000000 new_episodes=2
+SEARCH pressure_reset building_train_1 fairbanks_1 score=0.01960000 new_episodes=3
+SEARCH trial_02 building_train_1 fairbanks_1 score=0.02300000 new_episodes=4
+.....................
+----------------------------------------------------------------------
+Ran 66 tests in 9.721s
+
+OK

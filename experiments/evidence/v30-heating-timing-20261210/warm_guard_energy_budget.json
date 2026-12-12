@@ -1,0 +1,24 @@
+{
+  "scope": "Completed aligned reference trajectory heat-duty accounting with public equipment equations, using matured room sensors for offline diagnosis. Gross removable current-trajectory duty budget only, not a global bound or closed-loop gain; fan, later rebound and latent-state effects not removed.",
+  "hypothesis": "Only retime zones initially within one comfort-band-width of the lower bound; examine how much existing preparation heat belongs to those zones before creating another low-headroom controller.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "one_hour_preparation_coil_fraction": 0.1731937050690638,
+      "initially_warm_zone_fraction": 0.15873015873015872,
+      "initially_warm_preparation_coil_fraction_of_total": 0.004225543473360948
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "one_hour_preparation_coil_fraction": 0.3283996454785497,
+      "initially_warm_zone_fraction": 0.6296296296296297,
+      "initially_warm_preparation_coil_fraction_of_total": 0.06046014479099849
+    }
+  ]
+}

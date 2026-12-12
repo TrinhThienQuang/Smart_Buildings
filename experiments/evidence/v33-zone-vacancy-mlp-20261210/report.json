@@ -1,0 +1,144 @@
+{
+  "scope": "Bounded offline nonlinear vacancy test; privileged labels never enter features.\n\nReuses previously examined weather/geometry and chronological splits. This is\nexploratory evidence, not an untouched holdout, deployment or reward experiment.\n",
+  "optimization": {
+    "converged": false,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "iterations": 300,
+    "function_evaluations": 324,
+    "loss": 0.4142887300765261,
+    "gradient_infinity_norm": 0.0015237354242317975
+  },
+  "models": {
+    "unguarded_diagnostic_only": {
+      "threshold": 1.000000001,
+      "calibration": {
+        "precision_empty": 0.0,
+        "recall_empty": 0.0,
+        "false_empty_rate_among_occupied": 0.0,
+        "classified_empty": 0,
+        "true_empty": 0,
+        "occupied_misclassified": 0,
+        "eligible_empty": 16844,
+        "eligible_occupied": 37561,
+        "days": [],
+        "worst_day_precision": 0.0
+      },
+      "test_rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "fairbanks_1"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11732,
+          "eligible_occupied": 24538,
+          "days": [],
+          "worst_day_precision": 0.0,
+          "arrival_blocked_rows": 0
+        },
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11789,
+          "eligible_occupied": 24481,
+          "days": [],
+          "worst_day_precision": 0.0,
+          "arrival_blocked_rows": 0
+        }
+      ],
+      "passes_predictability_gate": false
+    },
+    "arrival_guarded": {
+      "threshold": 1.000000001,
+      "calibration": {
+        "precision_empty": 0.0,
+        "recall_empty": 0.0,
+        "false_empty_rate_among_occupied": 0.0,
+        "classified_empty": 0,
+        "true_empty": 0,
+        "occupied_misclassified": 0,
+        "eligible_empty": 16844,
+        "eligible_occupied": 37561,
+        "days": [],
+        "worst_day_precision": 0.0
+      },
+      "test_rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "fairbanks_1"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11732,
+          "eligible_occupied": 24538,
+          "days": [],
+          "worst_day_precision": 0.0,
+          "arrival_blocked_rows": 15912
+        },
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11789,
+          "eligible_occupied": 24481,
+          "days": [],
+          "worst_day_precision": 0.0,
+          "arrival_blocked_rows": 15717
+        }
+      ],
+      "passes_predictability_gate": false
+    }
+  },
+  "train_records": 114777,
+  "calibration_records": 54405,
+  "inputs": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "audit_diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "reference_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "audit_diagnostics_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "research_checkpoint_sha256": "dc127f67f26c8a208fb49c9a1b876cc7b694cd367594931717f73c22fdbf1507",
+  "passes_predictability_gate": false,
+  "previously_examined_validation": true,
+  "known_geometry_only": true,
+  "actual_reward_improvement_proven": false,
+  "submission_exported": false,
+  "public_target_verified": false
+}

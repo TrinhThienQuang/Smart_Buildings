@@ -1,0 +1,46 @@
+{
+  "building": "building_train_1",
+  "weather": "phoenix_5",
+  "steps": 8640,
+  "serialized_actions_matched": 8640,
+  "score": 0.01425497381918393,
+  "uniform_room_slope": 0.003076923076923077,
+  "stat": {
+    "all": {
+      "room_calls": 336960,
+      "positive_coil_calls": 0,
+      "below_proxy_marginal_calls": 0,
+      "below_exact_nominal_marginal_calls": 0,
+      "positive_skip_utility_calls": 0,
+      "coil_kwh": 0.0,
+      "below_proxy_coil_kwh": 0.0,
+      "below_exact_nominal_coil_kwh": 0.0,
+      "positive_skip_coil_kwh": 0.0,
+      "proxy_skip_utility_sum": 0.0,
+      "nominal_skip_utility_sum": 0.0,
+      "positive_skip_comfort_increase_sum": 0.0,
+      "proxy_skip_nominal_score_credit": 0.0,
+      "proxy_skip_nominal_fraction_of_score": 0.0,
+      "nominal_skip_score_credit": 0.0,
+      "nominal_skip_fraction_of_score": 0.0
+    },
+    "occupied_comfort": {
+      "room_calls": 126906,
+      "positive_coil_calls": 0,
+      "below_proxy_marginal_calls": 0,
+      "below_exact_nominal_marginal_calls": 0,
+      "positive_skip_utility_calls": 0,
+      "coil_kwh": 0.0,
+      "below_proxy_coil_kwh": 0.0,
+      "below_exact_nominal_coil_kwh": 0.0,
+      "positive_skip_coil_kwh": 0.0,
+      "proxy_skip_utility_sum": 0.0,
+      "nominal_skip_utility_sum": 0.0,
+      "positive_skip_comfort_increase_sum": 0.0,
+      "proxy_skip_nominal_score_credit": 0.0,
+      "proxy_skip_nominal_fraction_of_score": 0.0,
+      "nominal_skip_score_credit": 0.0,
+      "nominal_skip_fraction_of_score": 0.0
+    }
+  }
+}

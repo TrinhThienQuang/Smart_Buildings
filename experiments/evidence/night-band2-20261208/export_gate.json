@@ -1,0 +1,9 @@
+{
+  "declared_before_development": true,
+  "train_gate_mean_reduction": 0.2,
+  "submission_gate_development_mean_reduction": 0.25,
+  "minimum_development_wins": 8,
+  "maximum_pair_regression": 0.1,
+  "required_steps_per_episode": 8640,
+  "scope": "Local gate only; target Public below0.01 remains unverified until user submission."
+}

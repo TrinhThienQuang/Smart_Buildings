@@ -1,0 +1,41 @@
+{
+  "pair": [
+    "building_train_4",
+    "denver_2"
+  ],
+  "steps": 8640,
+  "method": "exact V63 full command replay reuse",
+  "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+  "source_hash": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+  "score": 0.00472149613367155,
+  "components": [
+    4.5488097089076974e-05,
+    0.0013464803561969855,
+    0.0033295276745479055
+  ],
+  "references": {
+    "v22": [
+      0.005288840732615191,
+      0.00019828532751287435
+    ],
+    "aligned": [
+      0.005094359612538331,
+      7.392009038085234e-06
+    ]
+  },
+  "first_nonmatching_v63_step": null,
+  "exact_replayed_commands": 8640,
+  "config_sha256": "9e0ad79fd478cdeba7e551f386c38756d974802e3e91fa8a1092c5a8c6f17c88",
+  "train_manifest_sha256": "6694bf182badf956dfa5badf00bc39c77e97cfef2ac64bbd4546be6f24cb4e98",
+  "canonical_metadata_sha256": "bd16fdf92aa2759f7c1b855a231f10ac8c093d66d4277e85f0f836985cc2f7aa",
+  "prescreen_bindings": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-panel.json": "0d44a91cee97d60d6ef341c781c76fd9c5844c6535fe091208df06ce443f1e6c",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.json": "b063876ca85030004dfb8c475c65e9302710f587c80ada612e9dbf5980544221",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.json": "12fb3023fde3d80bc5849ce84b65985dbae125174882c076b6e0e33969fbff1d",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.npz": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.npz": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1"
+  },
+  "official_full_episode": true,
+  "previous_v63_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+  "previous_v63_sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97"
+}

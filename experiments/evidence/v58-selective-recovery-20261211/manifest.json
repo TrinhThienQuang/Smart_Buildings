@@ -1,0 +1,10 @@
+{
+  "experiments/evidence/v58-selective-recovery-20261211/protocol.json": "e8886dff0542629456e6486f1b86f7908b91843edf9d7a367a35f3238a52b0b2",
+  "experiments/evidence/v58-selective-recovery-20261211/model.json": "c30fedfefb41f03d9811a0c285c26ca61306808c1551fc12503f44d64b9af136",
+  "experiments/evidence/v58-selective-recovery-20261211/model_receipt.json": "0294a57734fa7ef2fe1d5227b10251d5d21014ec658acefa5ba363b70efee94a",
+  "scripts/screen_selective_recovery.py": "fc78f9b4c0ec3dc30512f4589b5c59708d09c29eae30a88eb76ad7e794f71352",
+  "scripts/freeze_recovery_risk.py": "8fbdba0f7fe4281ee5954dbb96361de45a664ad75ffe6d1a6e6c20388feb70c7",
+  "smart_buildings/learning/selective_recovery_policy.py": "610e521efec7a132bc9568f9f06b82c76e28e7b390ab6fbf7070ade2d0f73304",
+  "smart_buildings/learning/timed_vacant_floor_policy.py": "62a0bbe09ccc0d58c51c02dc7d4aec69e4c14e3f5c251e4e25245239a4c6b8d2",
+  "experiments/evidence/v56-attended-repayment-20261211/manifest.json": "5fcb9bfe98f1a3426807d12c26a0af37d72cba4d9e4c12117527ae9d3b38bb81"
+}

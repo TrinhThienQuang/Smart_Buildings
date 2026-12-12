@@ -1,0 +1,60 @@
+{
+  "recorded_utc": "2026-12-10T17:02:58.630711+00:00",
+  "local_date": "2026-12-11",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v33_terminal": {
+    "scope": "Offline exploratory reused known-geometry validation; not closed-loop control",
+    "optimizer_converged": false,
+    "fixed_iterations": 300,
+    "fit_records": 114777,
+    "calibration_records": 54405,
+    "neither_model_has_valid_calibration_threshold": true,
+    "classifications": 0,
+    "passes_predictability_gate": false,
+    "checkpoint_sources_audits_metrics_independently_verified": true,
+    "tests_passed": 4,
+    "deployed_or_control_rollouts_started": false
+  },
+  "v34_terminal": {
+    "objective_comparison_done": true,
+    "phase_energy_diagnosis_done": true,
+    "free_air_purge_ahu_steps": 562,
+    "purge_phoenix_optimistic_budget_fraction": 0.014988983280387716,
+    "purge_passes_frozen2percent_screen": false,
+    "all562hypothetical_commands_physically_verified": true,
+    "free_air_causality_and_guard_test_passed": true,
+    "floor_ventilation_exploratory_cold_budget_fraction": 0.017784781369293526,
+    "new_policy_or_rollout_created": false,
+    "actual_reward_improvement_proven": false
+  },
+  "live_workers": [],
+  "free_disk_bytes": 8732205056,
+  "diary_through_milestone": 57,
+  "diary_receipt": "experiments/evidence/diary-v34-20261211/update_receipt.json",
+  "research_log": "experiments/2026-12-11-v34-research.md",
+  "frozen_sources_preserved": true,
+  "user_constraints": "Keep official simulator/reward/notebook22 and terminal failed gates intact. No Kaggle browser/upload/submission, user does manual Public actions. Log every trial in Nhật ký Quang. No outside solution code.",
+  "next_steps": [
+    "Do not rerun failed V32 with a reduced gate, extend failed V33 training or start a purge/pulse candidate from failed/weak V34 budgets. No currently qualified new notebook exists.",
+    "Inspect existing mass-model/latent observer failures and scripts/oracle_branch_runtime.py, scripts/run_oracle_recovery_headroom.py, scripts/probe_exact_allocation_headroom.py before any new design. Existing one-step oracle probes and earlier-heating alternatives have limited headroom; do not repeat them unchanged.",
+    "New material hypothesis: feedback-collected baseline commands may provide insufficient independent excitation for long-horizon thermal identification. Design a matched controlled-excitation data experiment, isolated simulator branches only, with distinct fit/heldout origins fixed before results, exact baseline replay/RNG/source bindings and causal sensor-only model inputs. Future forcing/internal states may be diagnostic labels only, never deployable policy inputs. This experiment has NOT yet been designed or executed.",
+    "First test identification/forecast utility on distinct withheld origins and useful long-horizon recovery windows; do not qualify an MPC candidate from one-step RMSE or training error. Actual full reward and final10%development qualification remain required before any export.",
+    "Maximum3simworkers, guard8GiB disk, inspect actual process command lines and terminal artifacts before any restart. Update Nhật ký Quang after every new trial, preserving previous57milestones by saved-content readback."
+  ],
+  "superseded_by": "experiments/evidence/v36-continuation-20261211/state.json"
+}

@@ -1,0 +1,88 @@
+{
+  "metrics": {
+    "0": {
+      "telemetry": {
+        "rmse": 0.10900335355562682,
+        "rooms": 3180,
+        "severe": 406,
+        "selected": 213,
+        "hits": 206,
+        "recall": 0.5073891625615764,
+        "precision": 0.9671361502347418,
+        "deficit_mass_covered": 0.2577624090746157
+      },
+      "layout": {
+        "rmse": 0.06572510382859668,
+        "rooms": 3180,
+        "severe": 406,
+        "selected": 258,
+        "hits": 233,
+        "recall": 0.5738916256157636,
+        "precision": 0.9031007751937985,
+        "deficit_mass_covered": 0.3045088153515075
+      },
+      "relative_gain": 0.39703594720087476,
+      "recall_gain": 0.06650246305418717
+    },
+    "7": {
+      "telemetry": {
+        "rmse": 0.038962125640685165,
+        "rooms": 1620,
+        "severe": 128,
+        "selected": 84,
+        "hits": 81,
+        "recall": 0.6328125,
+        "precision": 0.9642857142857143,
+        "deficit_mass_covered": 0.21746706115296036
+      },
+      "layout": {
+        "rmse": 0.030820144669066133,
+        "rooms": 1620,
+        "severe": 128,
+        "selected": 129,
+        "hits": 114,
+        "recall": 0.890625,
+        "precision": 0.8837209302325582,
+        "deficit_mass_covered": 0.313704842346791
+      },
+      "relative_gain": 0.20897168308283942,
+      "recall_gain": 0.2578125
+    },
+    "8": {
+      "telemetry": {
+        "rmse": 0.15047929479958283,
+        "rooms": 1560,
+        "severe": 278,
+        "selected": 129,
+        "hits": 125,
+        "recall": 0.44964028776978415,
+        "precision": 0.9689922480620154,
+        "deficit_mass_covered": 0.2862314400245244
+      },
+      "layout": {
+        "rmse": 0.08842685719617951,
+        "rooms": 1560,
+        "severe": 278,
+        "selected": 129,
+        "hits": 119,
+        "recall": 0.42805755395683454,
+        "precision": 0.9224806201550387,
+        "deficit_mass_covered": 0.29801173837741274
+      },
+      "relative_gain": 0.41236528710510234,
+      "recall_gain": -0.021582733812949617
+    }
+  },
+  "matched_map_rooms": {
+    "1": 39,
+    "2": 85,
+    "4": 54,
+    "5": 79,
+    "7": 36,
+    "8": 30
+  },
+  "passes": true,
+  "raw_sha256": "01103267039b54d2fa4a3a0c7f30a3b2e2277f608cc86b8c2007e52357e648e2",
+  "source_sha256": "597595437479f51aad8f8c7972db4e614f72e8b941155718a56adc540bf3ae6f",
+  "protocol_sha256": "cf850a944b16beee7ca3eb16126443ddaf9b408cdd8db21b11a29e2a721370f7"
+}

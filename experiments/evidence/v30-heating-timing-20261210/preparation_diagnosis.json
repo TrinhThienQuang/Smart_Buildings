@@ -1,0 +1,536 @@
+{
+  "scope": "Observed completed aligned train telemetry only; no candidate gain is proven. Sensor target uses two-call maturity.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "rows": [
+        {
+          "open": 288,
+          "room_fraction_at_heat_comfort_first30m": 0.7649572649572649,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.8565500229597093,
+          "last30m_energy_carbon_loss_sum": 0.5962560892105103,
+          "min_temperature_30m_before_k": 294.08282470703125
+        },
+        {
+          "open": 576,
+          "room_fraction_at_heat_comfort_first30m": 0.9102564102564102,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 1.284573793411255,
+          "last30m_energy_carbon_loss_sum": 0.9444471329450608,
+          "min_temperature_30m_before_k": 294.13861083984375
+        },
+        {
+          "open": 864,
+          "room_fraction_at_heat_comfort_first30m": 0.6965811965811965,
+          "room_fraction_at_heat_comfort_last30m": 0.9658119658119658,
+          "first30m_energy_carbon_loss_sum": 1.6905230760574341,
+          "last30m_energy_carbon_loss_sum": 1.353033143281937,
+          "min_temperature_30m_before_k": 293.8170166015625
+        },
+        {
+          "open": 1152,
+          "room_fraction_at_heat_comfort_first30m": 0.6623931623931624,
+          "room_fraction_at_heat_comfort_last30m": 0.8803418803418803,
+          "first30m_energy_carbon_loss_sum": 1.877301001548767,
+          "last30m_energy_carbon_loss_sum": 1.5206755816936495,
+          "min_temperature_30m_before_k": 293.0163879394531
+        },
+        {
+          "open": 1440,
+          "room_fraction_at_heat_comfort_first30m": 0.6495726495726496,
+          "room_fraction_at_heat_comfort_last30m": 0.8717948717948718,
+          "first30m_energy_carbon_loss_sum": 2.0007644414901735,
+          "last30m_energy_carbon_loss_sum": 1.641041362285614,
+          "min_temperature_30m_before_k": 292.4938049316406
+        },
+        {
+          "open": 2304,
+          "room_fraction_at_heat_comfort_first30m": 0.02564102564102564,
+          "room_fraction_at_heat_comfort_last30m": 0.20512820512820512,
+          "first30m_energy_carbon_loss_sum": 2.9275658607482913,
+          "last30m_energy_carbon_loss_sum": 2.7529319763183597,
+          "min_temperature_30m_before_k": 285.0380859375
+        },
+        {
+          "open": 2592,
+          "room_fraction_at_heat_comfort_first30m": 0.6239316239316239,
+          "room_fraction_at_heat_comfort_last30m": 0.9230769230769231,
+          "first30m_energy_carbon_loss_sum": 1.7894365012645723,
+          "last30m_energy_carbon_loss_sum": 1.4173390567302704,
+          "min_temperature_30m_before_k": 293.0743408203125
+        },
+        {
+          "open": 2880,
+          "room_fraction_at_heat_comfort_first30m": 0.6025641025641025,
+          "room_fraction_at_heat_comfort_last30m": 0.8760683760683761,
+          "first30m_energy_carbon_loss_sum": 1.8992726445198063,
+          "last30m_energy_carbon_loss_sum": 1.5379397630691531,
+          "min_temperature_30m_before_k": 292.9080505371094
+        },
+        {
+          "open": 3168,
+          "room_fraction_at_heat_comfort_first30m": 0.5512820512820513,
+          "room_fraction_at_heat_comfort_last30m": 0.8589743589743589,
+          "first30m_energy_carbon_loss_sum": 2.138069558143616,
+          "last30m_energy_carbon_loss_sum": 1.787354373931885,
+          "min_temperature_30m_before_k": 291.899169921875
+        },
+        {
+          "open": 3456,
+          "room_fraction_at_heat_comfort_first30m": 0.782051282051282,
+          "room_fraction_at_heat_comfort_last30m": 0.9957264957264957,
+          "first30m_energy_carbon_loss_sum": 1.594414281845093,
+          "last30m_energy_carbon_loss_sum": 1.2379123985767366,
+          "min_temperature_30m_before_k": 293.9840393066406
+        },
+        {
+          "open": 4320,
+          "room_fraction_at_heat_comfort_first30m": 0.029914529914529916,
+          "room_fraction_at_heat_comfort_last30m": 0.27350427350427353,
+          "first30m_energy_carbon_loss_sum": 2.9606965541839596,
+          "last30m_energy_carbon_loss_sum": 2.783291792869568,
+          "min_temperature_30m_before_k": 286.04473876953125
+        },
+        {
+          "open": 4608,
+          "room_fraction_at_heat_comfort_first30m": 0.11965811965811966,
+          "room_fraction_at_heat_comfort_last30m": 0.3418803418803419,
+          "first30m_energy_carbon_loss_sum": 2.9251520514488223,
+          "last30m_energy_carbon_loss_sum": 2.682056963443756,
+          "min_temperature_30m_before_k": 286.7763977050781
+        },
+        {
+          "open": 4896,
+          "room_fraction_at_heat_comfort_first30m": 0.6538461538461539,
+          "room_fraction_at_heat_comfort_last30m": 0.9230769230769231,
+          "first30m_energy_carbon_loss_sum": 1.7495619893074037,
+          "last30m_energy_carbon_loss_sum": 1.3703247189521788,
+          "min_temperature_30m_before_k": 293.2073669433594
+        },
+        {
+          "open": 5184,
+          "room_fraction_at_heat_comfort_first30m": 0.8076923076923077,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 1.270022124052048,
+          "last30m_energy_carbon_loss_sum": 0.9421029299497605,
+          "min_temperature_30m_before_k": 294.1143798828125
+        },
+        {
+          "open": 5472,
+          "room_fraction_at_heat_comfort_first30m": 0.8162393162393162,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 1.2801057398319247,
+          "last30m_energy_carbon_loss_sum": 0.9540374875068665,
+          "min_temperature_30m_before_k": 294.14312744140625
+        },
+        {
+          "open": 6336,
+          "room_fraction_at_heat_comfort_first30m": 0.09401709401709402,
+          "room_fraction_at_heat_comfort_last30m": 0.3974358974358974,
+          "first30m_energy_carbon_loss_sum": 2.838929629325867,
+          "last30m_energy_carbon_loss_sum": 2.5985082268714907,
+          "min_temperature_30m_before_k": 286.9500427246094
+        },
+        {
+          "open": 6624,
+          "room_fraction_at_heat_comfort_first30m": 0.7521367521367521,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 1.3088648974895478,
+          "last30m_energy_carbon_loss_sum": 0.9546556472778321,
+          "min_temperature_30m_before_k": 294.1297607421875
+        },
+        {
+          "open": 6912,
+          "room_fraction_at_heat_comfort_first30m": 0.905982905982906,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.9024407356977464,
+          "last30m_energy_carbon_loss_sum": 0.6331896126270294,
+          "min_temperature_30m_before_k": 294.13360595703125
+        },
+        {
+          "open": 7200,
+          "room_fraction_at_heat_comfort_first30m": 0.9615384615384616,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.6052754491567612,
+          "last30m_energy_carbon_loss_sum": 0.43344801813364037,
+          "min_temperature_30m_before_k": 294.1117858886719
+        },
+        {
+          "open": 7488,
+          "room_fraction_at_heat_comfort_first30m": 0.8504273504273504,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.9472914040088654,
+          "last30m_energy_carbon_loss_sum": 0.6872326314449311,
+          "min_temperature_30m_before_k": 294.1249084472656
+        },
+        {
+          "open": 8352,
+          "room_fraction_at_heat_comfort_first30m": 0.5811965811965812,
+          "room_fraction_at_heat_comfort_last30m": 0.9017094017094017,
+          "first30m_energy_carbon_loss_sum": 2.31375344991684,
+          "last30m_energy_carbon_loss_sum": 1.8444518804550172,
+          "min_temperature_30m_before_k": 291.79180908203125
+        }
+      ],
+      "prep_energy_fraction": 0.18697817592199292
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "rows": [
+        {
+          "open": 288,
+          "room_fraction_at_heat_comfort_first30m": 0.7993827160493827,
+          "room_fraction_at_heat_comfort_last30m": 0.9814814814814815,
+          "first30m_energy_carbon_loss_sum": 0.6722456246614456,
+          "last30m_energy_carbon_loss_sum": 0.43669446855783467,
+          "min_temperature_30m_before_k": 290.92193603515625
+        },
+        {
+          "open": 576,
+          "room_fraction_at_heat_comfort_first30m": 0.9660493827160493,
+          "room_fraction_at_heat_comfort_last30m": 0.9969135802469136,
+          "first30m_energy_carbon_loss_sum": 0.23869197368621828,
+          "last30m_energy_carbon_loss_sum": 0.17042820975184442,
+          "min_temperature_30m_before_k": 293.76287841796875
+        },
+        {
+          "open": 864,
+          "room_fraction_at_heat_comfort_first30m": 0.9691358024691358,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2486660271883011,
+          "last30m_energy_carbon_loss_sum": 0.17872047871351243,
+          "min_temperature_30m_before_k": 294.0420837402344
+        },
+        {
+          "open": 1152,
+          "room_fraction_at_heat_comfort_first30m": 0.9783950617283951,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.18029351532459262,
+          "last30m_energy_carbon_loss_sum": 0.1315031059086323,
+          "min_temperature_30m_before_k": 294.0835876464844
+        },
+        {
+          "open": 1440,
+          "room_fraction_at_heat_comfort_first30m": 0.9907407407407407,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.14451859518885612,
+          "last30m_energy_carbon_loss_sum": 0.10831785313785076,
+          "min_temperature_30m_before_k": 294.0863952636719
+        },
+        {
+          "open": 2304,
+          "room_fraction_at_heat_comfort_first30m": 0.8487654320987654,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.997460550069809,
+          "last30m_energy_carbon_loss_sum": 0.6727714508771897,
+          "min_temperature_30m_before_k": 294.1075439453125
+        },
+        {
+          "open": 2592,
+          "room_fraction_at_heat_comfort_first30m": 0.9876543209876543,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.3468908958137036,
+          "last30m_energy_carbon_loss_sum": 0.23382780104875567,
+          "min_temperature_30m_before_k": 294.09478759765625
+        },
+        {
+          "open": 2880,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.17290275692939758,
+          "last30m_energy_carbon_loss_sum": 0.12961596623063087,
+          "min_temperature_30m_before_k": 294.08184814453125
+        },
+        {
+          "open": 3168,
+          "room_fraction_at_heat_comfort_first30m": 0.9753086419753086,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.4224618777632714,
+          "last30m_energy_carbon_loss_sum": 0.29845863580703735,
+          "min_temperature_30m_before_k": 294.1009216308594
+        },
+        {
+          "open": 3456,
+          "room_fraction_at_heat_comfort_first30m": 0.9814814814814815,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.4856065228581429,
+          "last30m_energy_carbon_loss_sum": 0.3369380056858063,
+          "min_temperature_30m_before_k": 294.0992126464844
+        },
+        {
+          "open": 4320,
+          "room_fraction_at_heat_comfort_first30m": 0.9814814814814815,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.5428826808929443,
+          "last30m_energy_carbon_loss_sum": 0.3615744039416313,
+          "min_temperature_30m_before_k": 294.088623046875
+        },
+        {
+          "open": 4608,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.1354211948812008,
+          "last30m_energy_carbon_loss_sum": 0.10066846199333668,
+          "min_temperature_30m_before_k": 294.08868408203125
+        },
+        {
+          "open": 4896,
+          "room_fraction_at_heat_comfort_first30m": 0.9969135802469136,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2422931827604771,
+          "last30m_energy_carbon_loss_sum": 0.1739791110157967,
+          "min_temperature_30m_before_k": 294.0838317871094
+        },
+        {
+          "open": 5184,
+          "room_fraction_at_heat_comfort_first30m": 0.9814814814814815,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.35906177535653117,
+          "last30m_energy_carbon_loss_sum": 0.2521696135401726,
+          "min_temperature_30m_before_k": 294.1009826660156
+        },
+        {
+          "open": 5472,
+          "room_fraction_at_heat_comfort_first30m": 0.9876543209876543,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.34688555598258974,
+          "last30m_energy_carbon_loss_sum": 0.24155687242746354,
+          "min_temperature_30m_before_k": 294.10186767578125
+        },
+        {
+          "open": 6336,
+          "room_fraction_at_heat_comfort_first30m": 0.9351851851851852,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.833502644300461,
+          "last30m_energy_carbon_loss_sum": 0.5148087859153747,
+          "min_temperature_30m_before_k": 294.1115417480469
+        },
+        {
+          "open": 6624,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.22194875627756117,
+          "last30m_energy_carbon_loss_sum": 0.16140700951218606,
+          "min_temperature_30m_before_k": 294.0890197753906
+        },
+        {
+          "open": 6912,
+          "room_fraction_at_heat_comfort_first30m": 0.9969135802469136,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.1951776206493378,
+          "last30m_energy_carbon_loss_sum": 0.14368976801633834,
+          "min_temperature_30m_before_k": 294.0809326171875
+        },
+        {
+          "open": 7200,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.1362544309347868,
+          "last30m_energy_carbon_loss_sum": 0.10541892386972904,
+          "min_temperature_30m_before_k": 294.0816345214844
+        },
+        {
+          "open": 7488,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.1297698486596346,
+          "last30m_energy_carbon_loss_sum": 0.09880622439086437,
+          "min_temperature_30m_before_k": 294.08526611328125
+        },
+        {
+          "open": 8352,
+          "room_fraction_at_heat_comfort_first30m": 0.7345679012345679,
+          "room_fraction_at_heat_comfort_last30m": 0.9567901234567902,
+          "first30m_energy_carbon_loss_sum": 1.3625294208526613,
+          "last30m_energy_carbon_loss_sum": 0.9670131385326386,
+          "min_temperature_30m_before_k": 292.597412109375
+        }
+      ],
+      "prep_energy_fraction": 0.3398539687096947
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "rows": [
+        {
+          "open": 288,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.048452586680650715,
+          "last30m_energy_carbon_loss_sum": 0.19283504355698827,
+          "min_temperature_30m_before_k": 296.2561950683594
+        },
+        {
+          "open": 576,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2009887542575598,
+          "last30m_energy_carbon_loss_sum": 0.24485045298933986,
+          "min_temperature_30m_before_k": 295.15478515625
+        },
+        {
+          "open": 864,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2233537517488003,
+          "last30m_energy_carbon_loss_sum": 0.27406463325023656,
+          "min_temperature_30m_before_k": 294.9975280761719
+        },
+        {
+          "open": 1152,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.20882575288414956,
+          "last30m_energy_carbon_loss_sum": 0.25749072805047035,
+          "min_temperature_30m_before_k": 295.0028076171875
+        },
+        {
+          "open": 1440,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2172159973531962,
+          "last30m_energy_carbon_loss_sum": 0.2697446748614311,
+          "min_temperature_30m_before_k": 295.00726318359375
+        },
+        {
+          "open": 2304,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.40294416397809985,
+          "last30m_energy_carbon_loss_sum": 0.5546022325754166,
+          "min_temperature_30m_before_k": 295.9142761230469
+        },
+        {
+          "open": 2592,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2210108503699303,
+          "last30m_energy_carbon_loss_sum": 0.27289256975054743,
+          "min_temperature_30m_before_k": 295.0579528808594
+        },
+        {
+          "open": 2880,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2356485262513161,
+          "last30m_energy_carbon_loss_sum": 0.2850762762129307,
+          "min_temperature_30m_before_k": 295.0201110839844
+        },
+        {
+          "open": 3168,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2491083011031151,
+          "last30m_energy_carbon_loss_sum": 0.3080197341740132,
+          "min_temperature_30m_before_k": 295.01666259765625
+        },
+        {
+          "open": 3456,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.25295372381806375,
+          "last30m_energy_carbon_loss_sum": 0.311644159257412,
+          "min_temperature_30m_before_k": 295.0149230957031
+        },
+        {
+          "open": 4320,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.38675507158041,
+          "last30m_energy_carbon_loss_sum": 0.5387788817286492,
+          "min_temperature_30m_before_k": 296.0206298828125
+        },
+        {
+          "open": 4608,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.18302086181938648,
+          "last30m_energy_carbon_loss_sum": 0.21904029175639156,
+          "min_temperature_30m_before_k": 295.0692443847656
+        },
+        {
+          "open": 4896,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.18300682567059995,
+          "last30m_energy_carbon_loss_sum": 0.2252642586827278,
+          "min_temperature_30m_before_k": 295.0070495605469
+        },
+        {
+          "open": 5184,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.20186838433146478,
+          "last30m_energy_carbon_loss_sum": 0.24349310845136646,
+          "min_temperature_30m_before_k": 295.0091857910156
+        },
+        {
+          "open": 5472,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.21848507784307003,
+          "last30m_energy_carbon_loss_sum": 0.26319539025425914,
+          "min_temperature_30m_before_k": 295.0116271972656
+        },
+        {
+          "open": 6336,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.4314985990524292,
+          "last30m_energy_carbon_loss_sum": 0.5889811113476754,
+          "min_temperature_30m_before_k": 296.3888244628906
+        },
+        {
+          "open": 6624,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.25032479912042616,
+          "last30m_energy_carbon_loss_sum": 0.31037016957998276,
+          "min_temperature_30m_before_k": 295.07684326171875
+        },
+        {
+          "open": 6912,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.25983656719326975,
+          "last30m_energy_carbon_loss_sum": 0.3225165352225304,
+          "min_temperature_30m_before_k": 295.0238952636719
+        },
+        {
+          "open": 7200,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.25799556598067286,
+          "last30m_energy_carbon_loss_sum": 0.3223167754709721,
+          "min_temperature_30m_before_k": 295.0132141113281
+        },
+        {
+          "open": 7488,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.2579289823770523,
+          "last30m_energy_carbon_loss_sum": 0.31309222802519804,
+          "min_temperature_30m_before_k": 295.0142822265625
+        },
+        {
+          "open": 8352,
+          "room_fraction_at_heat_comfort_first30m": 1.0,
+          "room_fraction_at_heat_comfort_last30m": 1.0,
+          "first30m_energy_carbon_loss_sum": 0.5184455126523971,
+          "last30m_energy_carbon_loss_sum": 0.7350062131881714,
+          "min_temperature_30m_before_k": 296.0921325683594
+        }
+      ],
+      "prep_energy_fraction": 0.10611951608252038
+    }
+  ]
+}

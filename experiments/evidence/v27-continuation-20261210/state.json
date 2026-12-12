@@ -1,0 +1,63 @@
+{
+  "recorded_utc": "2026-12-10T14:02:11.800258+00:00",
+  "previous_goal_turn_classification": "progress",
+  "goal_status": "active",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "completed": {
+    "aligned_train5_mean_reduction": 0.015036962179544533,
+    "aligned_train5_gate_pass": true,
+    "aligned_synthetic4_gate_pass": true,
+    "filtered_mass_conditional_train_gate_pass": true,
+    "filtered_mass_synthetic_gate_pass": true,
+    "filtered_old_blend_causal_gate_pass": false,
+    "adaptive_weather_gate_pass": false,
+    "rapid_blend_causal_train_gate_pass": true,
+    "rapid_blend_additional_weather_gate_pass": false
+  },
+  "development_status": "experiments/evidence/v27-aligned-development-20261210/status.json",
+  "development_assessment_controller": {
+    "pid": 127567,
+    "previous_controller_pid": 100164,
+    "preserved_live_worker_pids": [
+      122922,
+      122923,
+      122924
+    ],
+    "reason": "Reload corrected float32 verifier; adopted existing queue without restarting simulations"
+  },
+  "verified_live_workers": [
+    {
+      "label": "building_train_7-atlanta_8",
+      "pid": 122922,
+      "live": true
+    },
+    {
+      "label": "building_train_7-denver_5",
+      "pid": 122923,
+      "live": true
+    },
+    {
+      "label": "building_train_7-fairbanks_7",
+      "pid": 122924,
+      "live": true
+    }
+  ],
+  "research_log": "experiments/2026-12-10-v27-research.md",
+  "precision_recheck_worker": {
+    "pid": 123751
+  },
+  "precision_recheck_receipt": "experiments/evidence/v27-verifier-precision-20261210/recheck_receipt.json",
+  "next_steps": [
+    "Poll current development worker PIDs and controller; never restart live simulations just because observation expires.",
+    "Inspect precision recheck receipt and use the new ULP-verified conditional model reports; original verifier source/reports preserved.",
+    "All10development episodes must complete and verify before component adjudication. This1.5%train gain does not meet final10%combined target or guarantee Public.",
+    "ShortHorizonRecoveryPolicy is an unlaunched prototype: additional cold-model tail gate failed (P95 0.649K/1.332K). Do not launch a reward screen or export it on a failed model gate.",
+    "Potential research: validate rolling causal multi-step uncertainty from matured errors; minimum eligible coverage and future eligible-sample tail accuracy must be declared. Not implemented or proven.",
+    "No Kaggle upload/submission and no external solution code. Keep v22 notebook unchanged."
+  ],
+  "precision_recheck_confirmed": true,
+  "superseded_by": "experiments/evidence/v28-continuation-20261210/state.json"
+}

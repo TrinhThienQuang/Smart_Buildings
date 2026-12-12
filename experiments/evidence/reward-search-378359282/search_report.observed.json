@@ -1,0 +1,53 @@
+{
+  "status": "complete_full_episodes",
+  "steps": 8640,
+  "scenario_count": 5,
+  "comparisons": {
+    "champion": {
+      "mean_score": 0.0304400968928411,
+      "relative_improvement": 0.0,
+      "wins": 0,
+      "worst_relative_regression": 0.0,
+      "worst_leave_one_out_delta": 0.0,
+      "passes_gate": false
+    },
+    "pressure_reset": {
+      "mean_score": 0.029934130437070477,
+      "relative_improvement": 0.016621709764978343,
+      "wins": 4,
+      "worst_relative_regression": 0.0,
+      "worst_leave_one_out_delta": -0.0004062659811687034,
+      "passes_gate": false
+    },
+    "trial_03": {
+      "mean_score": 0.030220214125707218,
+      "relative_improvement": 0.007223458187664122,
+      "wins": 3,
+      "worst_relative_regression": 0.03250075606472941,
+      "worst_leave_one_out_delta": 0.00011148247063801206,
+      "passes_gate": false
+    },
+    "trial_05": {
+      "mean_score": 0.034087056194636804,
+      "relative_improvement": -0.11980774288052265,
+      "wins": 2,
+      "worst_relative_regression": 0.4357351624577459,
+      "worst_leave_one_out_delta": 0.004645844144246931,
+      "passes_gate": false
+    }
+  },
+  "target_score": 0.01,
+  "metric": "mean(abs(total_reward / 8640)); lower is better",
+  "note": "Train selection only; validation10 and Kaggle Public remain separate",
+  "schema": "full-reward-search-v1",
+  "selected": null,
+  "new_episodes": 22,
+  "cache_hits": 18,
+  "evidence_reused": true,
+  "search_trials": 8,
+  "promoted": [
+    "pressure_reset",
+    "trial_03",
+    "trial_05"
+  ]
+}

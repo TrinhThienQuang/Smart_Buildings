@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "profile": "building_train_1-phoenix_5",
+      "python_and_all_packages_match_current": true
+    },
+    {
+      "profile": "building_train_2-singapore_1",
+      "python_and_all_packages_match_current": true
+    },
+    {
+      "profile": "building_train_5-atlanta_6",
+      "python_and_all_packages_match_current": true
+    }
+  ]
+}

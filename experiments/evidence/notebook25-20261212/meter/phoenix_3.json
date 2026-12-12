@@ -1,0 +1,14 @@
+{
+  "weather": "phoenix_3",
+  "steps": 8640,
+  "base_sha": "8e497dca715921308a5e05414b30afa65fb6f2b56c53b335672bcb7b31c70def",
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "changed": 1020,
+  "only_recirculation_changed": true,
+  "min_gap_K": 0.0750122219324112,
+  "excluded_last_step_changes": 4,
+  "before": 0.005460174195373139,
+  "meter_delta": 2.3640394399457612e-05,
+  "estimated_score": 0.005436533800973681,
+  "kind": "Recalculated fan and compressor power on recorded balanced thermal history, not an independent rollout."
+}

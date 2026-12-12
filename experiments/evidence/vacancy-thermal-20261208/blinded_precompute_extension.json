@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-08T08:29:20.920468+00:00",
+  "manifest_sha256": "7c4c0d64dfeed39e84c403ab72f6b5945370ff0427382e3c62420db73f760881",
+  "pairs": [
+    [
+      "building_train_7",
+      "phoenix_3"
+    ],
+    [
+      "building_train_7",
+      "singapore_6"
+    ],
+    [
+      "building_train_8",
+      "denver_6"
+    ],
+    [
+      "building_train_8",
+      "fairbanks_8"
+    ],
+    [
+      "building_train_8",
+      "phoenix_4"
+    ],
+    [
+      "building_train_8",
+      "singapore_7"
+    ]
+  ],
+  "purpose": "Continue frozen, score-blinded precomputation after four development and two train jobs completed. Only Singapore train remains; do not inspect development scores until full train gate passes.",
+  "train_and_export_gates_unchanged": true,
+  "on_train_failure": "Exclude development scores from candidate selection; no parameter tuning from these runs"
+}

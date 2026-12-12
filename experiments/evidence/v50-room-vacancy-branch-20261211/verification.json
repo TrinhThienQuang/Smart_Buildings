@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "name": "full-fairbanks_1",
+      "base": 0.04626980487416774,
+      "candidate": 0.04615134508801728,
+      "delta_comfort": 2.5304649221248434e-05,
+      "masked_room_calls": 3073,
+      "feedback_replay_equal": true,
+      "rms_end_sensor_difference_k": 0.008478893898427486
+    },
+    {
+      "name": "full-phoenix_5",
+      "base": 0.014407516737130074,
+      "candidate": 0.014145174191475639,
+      "delta_comfort": 2.0785508063959747e-05,
+      "masked_room_calls": 4682,
+      "feedback_replay_equal": true,
+      "rms_end_sensor_difference_k": 0.0031542524229735136
+    }
+  ],
+  "pooled_gain": 0.006275859278106255,
+  "passed": false,
+  "verifier_sha256": "52abf92cb6cd2c3ee8696096af2be417beb395a2927285046d5cca2e3a3ac06a"
+}

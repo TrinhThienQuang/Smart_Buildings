@@ -1,0 +1,65 @@
+{
+  "cold": {
+    "pair": [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    "steps": 4032,
+    "seed": 42,
+    "score": 0.04877060079991766,
+    "baseline_v22": 0.051642029332220944,
+    "gain_vs_v22": 0.05560255027607364,
+    "components": [
+      0.0009634427377654255,
+      0.013603150205473492,
+      0.03420400788266032
+    ],
+    "component_deltas_vs_v22": [
+      -0.0002819394420727931,
+      -0.0008368849155272446,
+      -0.0017526041487953004
+    ],
+    "raw_sha256": "9413dea64aded9dbd013447d744b850698889261654e4135249877b0f4e9860b",
+    "controller_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+    "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+    "inputs_sha256": "921445acf4a9b651d12f048c24006508301e07307053305aa9a5639ea7802886",
+    "baseline_v22_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+    "identical_initial_and_exogenous": true,
+    "elapsed_seconds": 216.38233789700098,
+    "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+    "packages": {
+      "numpy": "2.0.2",
+      "numba": "0.60.0",
+      "scipy": "1.16.3",
+      "pandas": "2.3.3",
+      "gymnasium": "1.2.0"
+    },
+    "counters": {
+      "arrival_expired_calls": 0,
+      "reserve_zone_calls": 0
+    },
+    "submission_modified": false,
+    "public_score": false
+  },
+  "baseline24_cold": 0.04911050329638379,
+  "gain_vs24_cold": 0.006921177215692742,
+  "hot_replay": {
+    "exact": true,
+    "exact_commands": 2016,
+    "first_mismatch": null,
+    "baseline24": 0.01219078251285412,
+    "raw_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+    "controller_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+    "meaning": "Exact full action induction on its own saved observations permits deterministic original physical result reuse only when exact=True.",
+    "public_score": false
+  },
+  "passes_original_one_percent_screen": false,
+  "decision": "Original1%screen narrowly missed. Preserve the measured0.692%gain; evaluate a separately frozen combined hypothesis with the positive cooling-curve component, without claiming this standalone passed or guarantees Kaggle.",
+  "cold_component_deltas_vs24": [
+    3.2857413032752816e-06,
+    -0.00011351766668898575,
+    -0.00022967059437452308
+  ],
+  "public_target_verified": false,
+  "submission_modified": false
+}

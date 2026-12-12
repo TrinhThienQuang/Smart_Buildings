@@ -1,0 +1,19 @@
+{
+  "status": "rejected_on_mathematical_train_bound",
+  "proof": "train_optimistic_bound.json",
+  "supervisor_terminated": [
+    103075
+  ],
+  "incomplete_episodes_terminated": [
+    141085
+  ],
+  "full_months_preserved": [
+    "fairbanks_1",
+    "phoenix_5",
+    "singapore_1",
+    "denver_2"
+  ],
+  "remaining_episodes": "Only Atlanta6 ended incomplete after mathematical rejection. Singapore and Denver completed before cancellation; all four full outputs retained.",
+  "resumed_predictive_pid": 116520,
+  "water350_pid_already_running": 120050
+}

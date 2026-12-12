@@ -1,0 +1,60 @@
+{
+  "scope": "Current-trajectory gross energy budget from observed zero count steps3..11. Not a score saving or full closed-loop bound; restoration/rebound not removed. No new controller or rollout yet.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "eligible_zero_count_steps": 18,
+      "current_energy_carbon_loss_sum": 4.307426118850708,
+      "gross_removable_fraction_of_total_score": 0.011291868246577878,
+      "comfort_on_these_steps_sum": 0.0,
+      "reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "eligible_zero_count_steps": 0,
+      "current_energy_carbon_loss_sum": 0.0,
+      "gross_removable_fraction_of_total_score": 0.0,
+      "comfort_on_these_steps_sum": 0.0,
+      "reference_trajectory_sha256": "627ac7ca7aed4f53de7a7656a099409144ce371ee188694b2021db56acae70d2"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "eligible_zero_count_steps": 9,
+      "current_energy_carbon_loss_sum": 0.19792791120707992,
+      "gross_removable_fraction_of_total_score": 0.0047899114798505005,
+      "comfort_on_these_steps_sum": 0.0,
+      "reference_trajectory_sha256": "3f28a3025861ea3cca755e307338d502594f1fabed76f6880206b05f1b75ffb3"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "eligible_zero_count_steps": 0,
+      "current_energy_carbon_loss_sum": 0.0,
+      "gross_removable_fraction_of_total_score": 0.0,
+      "comfort_on_these_steps_sum": 0.0,
+      "reference_trajectory_sha256": "eb3b3ca8a88c46affe9822eb18a9491e2886991e21811c49993cda3f1d8bc41c"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "eligible_zero_count_steps": 9,
+      "current_energy_carbon_loss_sum": 0.11657461225986482,
+      "gross_removable_fraction_of_total_score": 0.003200808953178678,
+      "comfort_on_these_steps_sum": 0.0,
+      "reference_trajectory_sha256": "16a7f1744b5e9feb3d8065133463cdeb67918cc731172b3a7a42b7f568cc619f"
+    }
+  ]
+}

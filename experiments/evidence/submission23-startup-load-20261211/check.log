@@ -1,0 +1,4 @@
+{'pair': ['building_train_1', 'fairbanks_1'], 'disabled_exact_v78_commands': 1152, 'enabled_valid_commands': 1152, 'reset_exact_commands': 24, 'adapter_exact_commands': 24, 'activation_counts': {'opening': 78, 'heating': 0}}
+{'pair': ['building_train_2', 'singapore_1'], 'disabled_exact_v78_commands': 1152, 'enabled_valid_commands': 1152, 'reset_exact_commands': 24, 'adapter_exact_commands': 24, 'activation_counts': {'opening': 170, 'heating': 0}}
+{'pair': ['building_train_7', 'atlanta_8'], 'disabled_exact_v78_commands': 1152, 'enabled_valid_commands': 1152, 'reset_exact_commands': 24, 'adapter_exact_commands': 24, 'activation_counts': {'opening': 72, 'heating': 36}}
+Notebook candidate checks passed

@@ -1,0 +1,165 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4608,
+      "method": "official V60 before shutoff",
+      "source": "experiments/evidence/v60-layout-load-recovery-20261211/fairbanks_1.npz",
+      "source_hash": "6aba081e6f2e097d03c44283e18dbf1b2e76a3bee66f095b5767b2b5bb1e7dcf",
+      "score": 0.04609676284316164,
+      "components": [
+        0.0008690362211572044,
+        0.012943976414949375,
+        0.03228375021195562
+      ],
+      "references": {
+        "v22": [
+          0.04939168370582239,
+          0.0011080918775595212
+        ],
+        "aligned": [
+          0.04874234596146544,
+          0.00043921767909296247
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": false
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 4608,
+      "method": "exact V32 trajectory replay",
+      "source": "results/v32-joint-without-pressure-20261210/screen-building_train_1-phoenix_5/trajectory.npz",
+      "source_hash": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe",
+      "score": 0.013438809166662699,
+      "components": [
+        7.907233444199117e-05,
+        0.010872908424713994,
+        0.0024868284145895814
+      ],
+      "references": {
+        "v22": [
+          0.013588107396761492,
+          0.00014857643673735763
+        ],
+        "aligned": [
+          0.013515738289937771,
+          7.571770816004649e-05
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": false
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 4608,
+      "method": "exact V32 trajectory replay",
+      "source": "results/v32-joint-without-pressure-20261210/screen-building_train_2-singapore_1/trajectory.npz",
+      "source_hash": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a",
+      "score": 0.004377966240017233,
+      "components": [
+        0.00012059931640856317,
+        0.0034269646024666952,
+        0.0008304023167978712
+      ],
+      "references": {
+        "v22": [
+          0.004452936076019241,
+          0.00014509349926588772
+        ],
+        "aligned": [
+          0.004424255255906296,
+          0.00011509219976050625
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": false
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "steps": 4608,
+      "method": "exact V32 trajectory replay",
+      "source": "results/v32-joint-without-pressure-20261210/screen-building_train_4-denver_2/trajectory.npz",
+      "source_hash": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd",
+      "score": 0.0044983673592800715,
+      "components": [
+        5.056687984762812e-05,
+        0.0012817231417835096,
+        0.0031660773308544777
+      ],
+      "references": {
+        "v22": [
+          0.005057641223113289,
+          0.00020770896686978326
+        ],
+        "aligned": [
+          0.004858641815448866,
+          1.0418842212326732e-05
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": false
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "steps": 4608,
+      "method": "exact V32 trajectory replay",
+      "source": "results/v32-joint-without-pressure-20261210/screen-building_train_5-atlanta_6/trajectory.npz",
+      "source_hash": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886",
+      "score": 0.004119977887073547,
+      "components": [
+        9.411161504991511e-05,
+        0.003273240799123123,
+        0.0007526254735359494
+      ],
+      "references": {
+        "v22": [
+          0.00418732730491299,
+          0.00011155819439435296
+        ],
+        "aligned": [
+          0.004166914451535004,
+          8.836751428743146e-05
+        ]
+      },
+      "first_nonmatching_v32_step": null,
+      "full_prefix_verified": false
+    }
+  ],
+  "mean_gain": 0.05406803337304478,
+  "mean_score": 0.014506376699239038,
+  "mean_v22": 0.01533553914132588,
+  "pair_gains": [
+    0.06671003325752878,
+    0.010987419052514658,
+    0.016836045863256044,
+    0.11057997971017608,
+    0.016084106384619656
+  ],
+  "comfort_delta_vs_v22": [
+    -0.00023905565640231679,
+    -6.950410229536646e-05,
+    -2.449418285732455e-05,
+    -0.00015714208702215514,
+    -1.7446579344437843e-05
+  ],
+  "wins": 5,
+  "worst_loo_delta": -0.00021272283694336535,
+  "cold_share": 0.6441466876469019,
+  "passes": true
+}

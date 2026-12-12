@@ -1,0 +1,34 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "disabled_exact_commands": 8640,
+  "opening_only_exact_v94_commands": 8640,
+  "enabled_valid_steps": 2016,
+  "eligible_room_calls": 29952,
+  "evaluated_room_calls": 22386,
+  "coverage": 0.7473958333333334,
+  "raw_sse": 86.08324863230023,
+  "corrected_sse": 23.802274216492968,
+  "raw_rmse": 0.06201133404107109,
+  "corrected_rmse": 0.03260776086785195,
+  "rmse_reduction": 0.47416449956946083,
+  "gap_metrics": {
+    "1": {
+      "room_calls": 18174,
+      "raw_rmse": 0.05892475159908476,
+      "corrected_rmse": 0.02385323005927397
+    },
+    "2": {
+      "room_calls": 4212,
+      "raw_rmse": 0.07386498605884637,
+      "corrected_rmse": 0.05653347379718826
+    }
+  },
+  "maturity_exact_2calls": true,
+  "scope_only_preparation": true,
+  "script_sha256": "b94e12fd1b2c9e97be3aadbf4c1293eef941bff0ae30b4d76dea3790ae9213fd",
+  "policy_sha256": "7f0f30c652e5988f2a88a3f06fdc1e27690937e86d7215b0ca9a7feeb0367743",
+  "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+}

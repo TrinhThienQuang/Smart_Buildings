@@ -1,0 +1,19 @@
+{
+  "own_rhs": {
+    "matrix_residual": 8.881784197001252e-16,
+    "equation_residual": 8.881784197001252e-16,
+    "scaled_residual": 1.3057280126094378e-16,
+    "matrix_condition": 1.7015186977694325
+  },
+  "neighbor_rhs": {
+    "matrix_residual": 8.881784197001252e-16,
+    "equation_residual": 1.3322676295501878e-15,
+    "scaled_residual": 1.9609159796585585e-16,
+    "matrix_condition": 1.6925012775748163
+  },
+  "zero_difference_exact": true,
+  "permutation_covariance": true,
+  "zero_neighbor_matches_own_exact": true,
+  "no_held_branch_labels_loaded": true,
+  "source_sha256": "a19e65df9e6bc4460a069019d537a8392ffe52cbd91cd2af89bca5f578733210"
+}

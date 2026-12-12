@@ -1,0 +1,11 @@
+{
+  "steps": 8640,
+  "seed": 42,
+  "initial_case": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "candidate": "Phase-calibrated parent + learned startup guard expiration. Preserve 12calls until 3earlier first-positive phases; then max(last5first-positive phases)+2, bounded3..12. Expire only current zero count, no dates or holiday inputs.",
+  "reason": "Completed frozen notebook23monthly trace has seven eligible zero-count calls with0.7588%gross observed energy share, substantially greater than phase calibration gains. This is only a read-only opportunity budget.",
+  "decision": "Full-month official feedback vs exact notebook23 baseline, including later thermal and identification effects. Stop if not useful; do not infer Kaggle score from local reward."
+}

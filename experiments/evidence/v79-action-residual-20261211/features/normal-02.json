@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-02",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_2",
+    "profile_index": 2,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_2-singapore_1/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_2-singapore_1/trajectory.npz"
+  },
+  "rows": 101405,
+  "rooms": 85,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "a173b224e0c3d9d838966a1176a3057e9e38b0719c9f0441b7f69a79ff42d266",
+  "elapsed_s": 8.058504225999059,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242"
+}

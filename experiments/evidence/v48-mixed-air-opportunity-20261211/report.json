@@ -1,0 +1,85 @@
+{
+  "audits": [
+    {
+      "weather": "fairbanks_1",
+      "fan_and_cooling_max_error_w": [
+        0.004310223463107832,
+        0.04050545670452266
+      ],
+      "minimum_gas_w": 473.5008239746094
+    },
+    {
+      "weather": "phoenix_5",
+      "fan_and_cooling_max_error_w": [
+        0.0037121725326869637,
+        0.058178643230348825
+      ],
+      "minimum_gas_w": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.046639045101875984,
+      "upper_score_delta": 0.00010046957888536983,
+      "upper_fraction": 0.002154194595234725,
+      "changed_ahu_calls": 0,
+      "tail_credit": 0.00010046957888536983,
+      "trajectory_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.013438809166662699,
+      "upper_score_delta": 2.1198142374431725e-05,
+      "upper_fraction": 0.001577382498072627,
+      "changed_ahu_calls": 67,
+      "tail_credit": 8.769544850414e-06,
+      "trajectory_sha256": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "score": 0.004377966240017233,
+      "upper_score_delta": 3.371665750639428e-05,
+      "upper_fraction": 0.007701443012100879,
+      "changed_ahu_calls": 529,
+      "tail_credit": 7.851319807943785e-06,
+      "trajectory_sha256": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "score": 0.0044983673592800715,
+      "upper_score_delta": 4.49300043558372e-06,
+      "upper_fraction": 0.0009988069174285466,
+      "changed_ahu_calls": 578,
+      "tail_credit": 4.0579669681998595e-06,
+      "trajectory_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "score": 0.004119977887073547,
+      "upper_score_delta": 2.589360620846272e-05,
+      "upper_fraction": 0.006284889608195241,
+      "changed_ahu_calls": 772,
+      "tail_credit": 8.331085458242647e-06,
+      "trajectory_sha256": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886"
+    }
+  ],
+  "pooled_fraction": 0.002542225196703818,
+  "reconstruction_passed": true,
+  "opportunity_gate": false
+}

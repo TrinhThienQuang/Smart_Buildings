@@ -1,0 +1,618 @@
+{
+  "timestamp_utc": "2026-12-11T04:58:49.005712+00:00",
+  "integrity_passes": true,
+  "prescreen_passes": true,
+  "pooled_gain_vs_v60": 0.027132503457104384,
+  "each_pair_improves": true,
+  "source_binding_count": 175,
+  "source_manifest_sha256": "cd336fb6fd3bb723a6126c6ff65e46c5cddb7912a5b1ecf41ee0b600268801e7",
+  "panel_sha256": "0d44a91cee97d60d6ef341c781c76fd9c5844c6535fe091208df06ce443f1e6c",
+  "script_sha256": "f1d876e8af4f3b543a2b0c07db3731f512dbc7717b41d852a3eda08efa7212c0",
+  "scope": "Independent read-only paired official raw feedback audit. Full policy replay was completed by source-bound runner and inspected, not repeated here. Actual interventions improve total official reward on these two reused diagnostic cases. Broader train/stress/development and Kaggle claims require separate evidence.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "steps": 8640,
+      "score": 0.004290959339703106,
+      "components": [
+        4.803340048821782e-05,
+        0.0033736076618126596,
+        0.0008693182795940192
+      ],
+      "comparisons": {
+        "v22": {
+          "score": 0.004341530779193245,
+          "gain": 0.011648296893920995,
+          "component_deltas": [
+            -5.428072473441978e-06,
+            -2.8420634322274315e-05,
+            -1.6722731406507347e-05
+          ]
+        },
+        "v60": {
+          "score": 0.004385080758408077,
+          "gain": 0.021464010331964767,
+          "component_deltas": [
+            -9.435847662553245e-05,
+            2.0884550765414706e-07,
+            2.8214089306186074e-08
+          ]
+        }
+      },
+      "raw_sha256": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+      "v60_raw_sha256": "f48dcf018e2f4fcdf4087df4789584eb8fa2574a79bc01afeb66d92c69c4d981",
+      "v22_raw_sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd",
+      "receipt_sha256": "b063876ca85030004dfb8c475c65e9302710f587c80ada612e9dbf5980544221",
+      "metadata_sha256": "ea58aad058802ef527c85fec605f64afa4c330abbab5def1217abb6837cf5f3d",
+      "exogenous_fields": 55,
+      "all_exogenous_rows_exact": true,
+      "initial_observation_exact": true,
+      "reward_rounding": {
+        "v78": {
+          "max_error": 1.6763806350017507e-09,
+          "max_bound": 4.156027190173467e-09
+        },
+        "v60": {
+          "max_error": 4.573666959051259e-09,
+          "max_bound": 1.639491611219844e-08
+        },
+        "v22": {
+          "max_error": 2.2351741776893697e-09,
+          "max_bound": 4.214234791150209e-09
+        }
+      },
+      "guard_calls": [
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        866,
+        5186,
+        6338,
+        6339,
+        6340,
+        6626,
+        6627,
+        8354,
+        8355,
+        8356,
+        8357,
+        8358
+      ],
+      "guard_zone_calls": 792,
+      "activation_counter_independently_rebuilt": true,
+      "prior_bad_arrival_window": {
+        "calls": 8,
+        "old_v60_minus_v22_component_contribution": [
+          9.419511837930056e-05,
+          -4.4531915832353494e-06,
+          -9.6473492737493e-07
+        ],
+        "v78_minus_v60_component_contribution": [
+          -9.419511837930056e-05,
+          4.70384005540028e-06,
+          1.0118459768246223e-06
+        ],
+        "v78_minus_v22_component_contribution": [
+          0.0,
+          2.5064847216493e-07,
+          4.711104944969218e-08
+        ],
+        "rows": [
+          {
+            "step": 866,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 2.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.04350769221782684,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.04350769221782684,
+              0.0017011157149681823,
+              0.00036592804826796055
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.15322451955742306,
+            "mean_hot_deficit_v78": 0.1502897482779291,
+            "maximum_hot_deficit_v60": 0.4190369248390198,
+            "maximum_hot_deficit_v78": 0.4400635063648224,
+            "prior_worst_room": "VAV_3",
+            "prior_worst_room_temp_v60": 297.419036924839,
+            "prior_worst_room_temp_v78": 297.40963742136955,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 5186,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 1.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.0008020019391551614,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.0008020019391551614,
+              0.0017675930444966072,
+              0.00038022804656066004
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.0,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 0.0,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_1",
+            "prior_worst_room_temp_v60": 296.57995611429214,
+            "prior_worst_room_temp_v78": 296.57995611429214,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6339,
+            "session_step": 4,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.07069152742624282,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.07069152742624282,
+              0.005555666063446552,
+              0.0011950828367844224
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.526608771748013,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 1.1005859375,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 298.1005859375,
+            "prior_worst_room_temp_v78": 296.8577575683594,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6340,
+            "session_step": 5,
+            "current_count": 0.0,
+            "next_sensor_count": 2.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.08799682259559631,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.08799682259559631,
+              0.005385610779921991,
+              0.0011585021100472658
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.7180277523067262,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 1.54156494140625,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 298.54156494140625,
+            "prior_worst_room_temp_v78": 296.8423156440258,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6626,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.06924926787614823,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.06924926787614823,
+              0.004665266444499139,
+              0.0010035483806859703
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.15180205470985836,
+            "mean_hot_deficit_v78": 0.15135193202230665,
+            "maximum_hot_deficit_v60": 0.4221496284008026,
+            "maximum_hot_deficit_v78": 0.4225464463233948,
+            "prior_worst_room": "VAV_33",
+            "prior_worst_room_temp_v60": 297.4221496284008,
+            "prior_worst_room_temp_v78": 297.4225464463234,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6627,
+            "session_step": 4,
+            "current_count": 0.0,
+            "next_sensor_count": 3.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.0955859363079071,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.0955859363079071,
+              0.0035481737169902774,
+              0.0007632498745806515
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.2711418958173858,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 0.7935180068016052,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 297.7935180068016,
+            "prior_worst_room_temp_v78": 296.8097534775734,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 8357,
+            "session_step": 6,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.2152465760707855,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.2152465760707855,
+              0.009350907703628763,
+              0.002011479617794976
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 1.331364077826341,
+            "mean_hot_deficit_v78": 0.03163401037454605,
+            "maximum_hot_deficit_v60": 2.2233887314796448,
+            "maximum_hot_deficit_v78": 0.17568963766098022,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 299.22338873147964,
+            "prior_worst_room_temp_v78": 296.91586300730705,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 8358,
+            "session_step": 7,
+            "current_count": 0.0,
+            "next_sensor_count": 3.0,
+            "two_calls_later_count": 4.0,
+            "v60_weighted_comfort": 0.23076599836349487,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.23076599836349487,
+              0.008666844610706903,
+              0.001864330325042829
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 1.4633823061982791,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 2.4450989365577698,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 299.44509893655777,
+            "prior_worst_room_temp_v78": 296.90365597605705,
+            "prior_worst_room_upper": 297.0
+          }
+        ]
+      },
+      "cold_diagnostic": {
+        "scope": "All participant sensor rows. Threshold0.05K suppresses floating-point noise. This is not an official comfort gate or per-room occupancy cost.",
+        "new_cold_crossing_room_samples_over_005K": 2,
+        "additional_cold_deficit_room_samples_over_005K": 1,
+        "occupied_additional_cold_room_samples_over_005K": 1,
+        "maximum_additional_cold_deficit": 0.1013183742761612,
+        "total_cold_deficit_sum_v60": 1.2300422191619873,
+        "total_cold_deficit_sum_v78": 1.2475590258836746
+      }
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "steps": 8640,
+      "score": 0.005599971217701068,
+      "components": [
+        0.00010236473742539135,
+        0.004459326600458073,
+        0.0010382798813654535
+      ],
+      "comparisons": {
+        "v22": {
+          "score": 0.005687106513046703,
+          "gain": 0.01532155150351755,
+          "component_deltas": [
+            -5.1431161650615165e-05,
+            -2.8665934063341197e-05,
+            -7.0381976384277685e-06
+          ]
+        },
+        "v60": {
+          "score": 0.0057817000134357715,
+          "gain": 0.03143172342259093,
+          "component_deltas": [
+            -0.00019125383386799674,
+            7.923629751168705e-06,
+            1.6014143828350664e-06
+          ]
+        }
+      },
+      "raw_sha256": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1",
+      "v60_raw_sha256": "308aba9a8fb055373bc86419008215b2785c155ee5d7c24c2e3a8f26cc5ff54b",
+      "v22_raw_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+      "receipt_sha256": "12fb3023fde3d80bc5849ce84b65985dbae125174882c076b6e0e33969fbff1d",
+      "metadata_sha256": "86cc0599b74ceaf9384fdf80ea996ef523183511c6fc73ad87eeacbd7e3c1fba",
+      "exogenous_fields": 55,
+      "all_exogenous_rows_exact": true,
+      "initial_observation_exact": true,
+      "reward_rounding": {
+        "v78": {
+          "max_error": 2.421438695388023e-09,
+          "max_bound": 5.029142124464007e-09
+        },
+        "v60": {
+          "max_error": 2.9173315874153616e-08,
+          "max_bound": 3.2783465389983275e-08
+        },
+        "v22": {
+          "max_error": 6.705522553884791e-09,
+          "max_bound": 1.2037344768291066e-08
+        }
+      },
+      "guard_calls": [
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        866,
+        5186,
+        6338,
+        6339,
+        6340,
+        6626,
+        6627,
+        8354,
+        8355,
+        8356,
+        8357,
+        8358
+      ],
+      "guard_zone_calls": 792,
+      "activation_counter_independently_rebuilt": true,
+      "prior_bad_arrival_window": {
+        "calls": 8,
+        "old_v60_minus_v22_component_contribution": [
+          0.00018704756853063975,
+          -1.2026383599824705e-05,
+          -2.6118619185850826e-06
+        ],
+        "v78_minus_v60_component_contribution": [
+          -0.00018717083976500565,
+          1.2189694376392829e-05,
+          2.647247994092241e-06
+        ],
+        "v78_minus_v22_component_contribution": [
+          -1.2327123436585277e-07,
+          1.633107765681214e-07,
+          3.538607550715958e-08
+        ],
+        "rows": [
+          {
+            "step": 866,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 2.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.1185150146484375,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.1185150146484375,
+              0.01270730048418045,
+              0.0027554580941796304
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.24085913681321675,
+            "mean_hot_deficit_v78": 0.24005550891160965,
+            "maximum_hot_deficit_v60": 0.4086609482765198,
+            "maximum_hot_deficit_v78": 0.4080200493335724,
+            "prior_worst_room": "VAV_9",
+            "prior_worst_room_temp_v60": 297.4086609482765,
+            "prior_worst_room_temp_v78": 297.4080200493336,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 5186,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 1.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.12214843332767486,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.12214843332767486,
+              0.012243314863735578,
+              0.0026548470079433176
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.30664316399229896,
+            "mean_hot_deficit_v78": 0.3066151870621575,
+            "maximum_hot_deficit_v60": 0.5806578993797302,
+            "maximum_hot_deficit_v78": 0.5805968046188354,
+            "prior_worst_room": "VAV_16",
+            "prior_worst_room_temp_v60": 297.58065789937973,
+            "prior_worst_room_temp_v78": 297.58059680461884,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6339,
+            "session_step": 4,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.30234010219573976,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.30234010219573976,
+              0.018754805243588635,
+              0.004066802132001612
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 1.6982150541411505,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 1.82965087890625,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_27",
+            "prior_worst_room_temp_v60": 298.82965087890625,
+            "prior_worst_room_temp_v78": 296.7781066894531,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6340,
+            "session_step": 5,
+            "current_count": 0.0,
+            "next_sensor_count": 2.0,
+            "two_calls_later_count": 2.0,
+            "v60_weighted_comfort": 0.3571233987808227,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.3571233987808227,
+              0.019549638946409688,
+              0.004239154182141647
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 2.44724188082748,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 2.6190795302391052,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_27",
+            "prior_worst_room_temp_v60": 299.6190795302391,
+            "prior_worst_room_temp_v78": 296.86215206980705,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6626,
+            "session_step": 3,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.07965087890625,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.07965087890625,
+              0.01199702777521452,
+              0.0026014419898274356
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.2898050944010417,
+            "mean_hot_deficit_v78": 0.32689157211118275,
+            "maximum_hot_deficit_v60": 0.4556580185890198,
+            "maximum_hot_deficit_v78": 0.5256651639938354,
+            "prior_worst_room": "VAV_16",
+            "prior_worst_room_temp_v60": 297.455658018589,
+            "prior_worst_room_temp_v78": 297.52566516399384,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 6627,
+            "session_step": 4,
+            "current_count": 0.0,
+            "next_sensor_count": 3.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.1137597620487213,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.1137597620487213,
+              0.00793693626037566,
+              0.0017210495076142253
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 0.777456504603227,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 1.0184632539749146,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_27",
+            "prior_worst_room_temp_v60": 298.0184632539749,
+            "prior_worst_room_temp_v78": 296.8132019042969,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 8357,
+            "session_step": 6,
+            "current_count": 0.0,
+            "next_sensor_count": 0.0,
+            "two_calls_later_count": 3.0,
+            "v60_weighted_comfort": 0.25077391862869264,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.25077391862869264,
+              0.010911556288556314,
+              0.0023832277991459707
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 1.8324949228101306,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 2.4196471571922302,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 299.41964715719223,
+            "prior_worst_room_temp_v78": 296.8608093261719,
+            "prior_worst_room_upper": 297.0
+          },
+          {
+            "step": 8358,
+            "session_step": 7,
+            "current_count": 0.0,
+            "next_sensor_count": 3.0,
+            "two_calls_later_count": 4.0,
+            "v60_weighted_comfort": 0.2728445470333099,
+            "v78_weighted_comfort": -0.0,
+            "component_delta_vs_v60": [
+              -0.2728445470333099,
+              0.011218379549973179,
+              0.002450241956103128
+            ],
+            "v60_ahus_running": 0,
+            "v78_ahus_running": 4,
+            "mean_hot_deficit_v60": 1.9953681247101889,
+            "mean_hot_deficit_v78": 0.0,
+            "maximum_hot_deficit_v60": 2.6649780869483948,
+            "maximum_hot_deficit_v78": 0.0,
+            "prior_worst_room": "VAV_25",
+            "prior_worst_room_temp_v60": 299.6649780869484,
+            "prior_worst_room_temp_v78": 296.88500970602036,
+            "prior_worst_room_upper": 297.0
+          }
+        ]
+      },
+      "cold_diagnostic": {
+        "scope": "All participant sensor rows. Threshold0.05K suppresses floating-point noise. This is not an official comfort gate or per-room occupancy cost.",
+        "new_cold_crossing_room_samples_over_005K": 0,
+        "additional_cold_deficit_room_samples_over_005K": 0,
+        "occupied_additional_cold_room_samples_over_005K": 0,
+        "maximum_additional_cold_deficit": 0.0,
+        "total_cold_deficit_sum_v60": 5.364418029785156e-07,
+        "total_cold_deficit_sum_v78": 5.364418029785156e-07
+      }
+    }
+  ]
+}

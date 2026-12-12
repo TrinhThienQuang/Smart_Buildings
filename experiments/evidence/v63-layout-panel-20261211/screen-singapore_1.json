@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_2",
+    "singapore_1"
+  ],
+  "steps": 4608,
+  "method": "exact V32 trajectory replay",
+  "source": "results/v32-joint-without-pressure-20261210/screen-building_train_2-singapore_1/trajectory.npz",
+  "source_hash": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a",
+  "score": 0.004377966240017233,
+  "components": [
+    0.00012059931640856317,
+    0.0034269646024666952,
+    0.0008304023167978712
+  ],
+  "references": {
+    "v22": [
+      0.004452936076019241,
+      0.00014509349926588772
+    ],
+    "aligned": [
+      0.004424255255906296,
+      0.00011509219976050625
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": false
+}

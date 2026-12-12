@@ -1,0 +1,11 @@
+{
+  "all_episodes_complete": true,
+  "passing_modes": [],
+  "screen_reports": {
+    "late-half-hour": "experiments/evidence/v30-heating-late-half-hour-20261210/screen_assessment.json",
+    "ramp-one-hour": "experiments/evidence/v30-heating-ramp-one-hour-20261210/screen_assessment.json"
+  },
+  "started_full_train": false,
+  "submission_exported": false,
+  "public_target_verified": false
+}

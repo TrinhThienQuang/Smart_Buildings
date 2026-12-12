@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "case": "fairbanks_1-light",
+      "baseline_score": 0.05014313173637169,
+      "candidate_score": 0.04938339731691788,
+      "relative_reduction": 0.015151315706568247,
+      "comfort_delta": -0.0007618431206232874,
+      "trajectory_sha256": "8c60c89f32f392cac5667b0a506e240bb4ef989e2c43eea2a48285519ba66805",
+      "identical_synthetic_config_sha256": "0647c0e67d01c0754e03c6fdead5a41f15761cc888fd760c94c6eef6930bf5f9",
+      "building_labels": [
+        "synthetic_light",
+        "building_train_1"
+      ]
+    },
+    {
+      "case": "fairbanks_1-heavy",
+      "baseline_score": 0.05186368483997891,
+      "candidate_score": 0.051132216702479936,
+      "relative_reduction": 0.014103666944527027,
+      "comfort_delta": -0.0007262053340264174,
+      "trajectory_sha256": "ab832e6e94189352ac5e6e9f375d138a6e9733d3530229987d817f761206ef47",
+      "identical_synthetic_config_sha256": "3aa6f642608830fe320fa22c863bd0b1b6be658def891ade8ba9277541b90fa8",
+      "building_labels": [
+        "synthetic_heavy",
+        "building_train_1"
+      ]
+    },
+    {
+      "case": "phoenix_5-light",
+      "baseline_score": 0.013224847472297876,
+      "candidate_score": 0.0131491676391104,
+      "relative_reduction": 0.005722548660466842,
+      "comfort_delta": -7.401313790978748e-05,
+      "trajectory_sha256": "65c14036b7a2fa7a45eb2dff677ad0ae04b4770423e9eeb963c130b240f6d404",
+      "identical_synthetic_config_sha256": "896760978a93be891152baaa3cb5adafc8145555957d4d86ca489926ade144cc",
+      "building_labels": [
+        "synthetic_light",
+        "building_train_1"
+      ]
+    },
+    {
+      "case": "phoenix_5-heavy",
+      "baseline_score": 0.01320496513524429,
+      "candidate_score": 0.01315549802093301,
+      "relative_reduction": 0.0037460995772908845,
+      "comfort_delta": -5.130550531674771e-05,
+      "trajectory_sha256": "e474acba3d4173032ddb654b79e1bd70e66748b14749ca48e16c1147bd64da31",
+      "identical_synthetic_config_sha256": "74c946e2ff79933de9ce7671e31bff172e9ded3839e96c2ef868b87a5cf6a385",
+      "building_labels": [
+        "synthetic_heavy",
+        "building_train_1"
+      ]
+    }
+  ],
+  "passes_gate": true,
+  "scope": "Fixed known geometry/weather, fabric heat-capacity0.5x and1.5x. Diagnostic robustness only; no independent hidden test and no change to failed earlier gates.",
+  "public_target_verified": false,
+  "submission_exported": false
+}

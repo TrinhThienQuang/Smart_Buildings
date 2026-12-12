@@ -1,0 +1,18 @@
+{
+  "declared_utc": "2026-12-09T09:00:54.717368+00:00",
+  "scope": "New planning-model hypothesis, not a claim that the failed standalone bounded model passed. Conditional response under prescribed future forcing only. No future room temperatures enter forecasting, initial state or selection.",
+  "initial_air_state": "Causal legacy estimate for both models; latent fabric state remains estimated only from prior observations",
+  "blend_weight": "1-exp(-max(horizon_steps-2,0)/12)",
+  "gate_before_planning": {
+    "three_hour_mean_rmse_reduction": 0.25,
+    "one_hour_mean_rmse_reduction": 0.15,
+    "maximum_pair_rmse_regression_each_horizon": 0.1,
+    "first_step_matches_legacy": true
+  },
+  "profiles": "Original five train profiles",
+  "still_requires_causal_weather_and_occupancy_forecasts_and_closed_loop_score_validation": true,
+  "sources": {
+    "scripts/evaluate_hybrid_horizon.py": "6090ba3e1c15e54809a5d0f2580564a39d17379d3be322b0faefdcaaf3948855",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c"
+  }
+}

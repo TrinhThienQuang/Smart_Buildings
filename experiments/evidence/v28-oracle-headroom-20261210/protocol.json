@@ -1,0 +1,38 @@
+{
+  "declared_utc": "2026-12-10T14:40:39.017081+00:00",
+  "scope": "Non-deployable oracle headroom within a fixed3profile bank,5first eligible workdays after7day warmup. Root stays verified aligned baseline. Planning always disabled. No empirical gate is bypassed and no model issues actions. Not a physical global bound or full-month/candidate score.",
+  "clone_receipt": "experiments/evidence/v28-oracle-clone-fixed-20261210/receipt.json",
+  "reference_profile": "results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1",
+  "result_root": "results/v28-oracle-headroom-20261210",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true
+  },
+  "seed": 42,
+  "warmup_steps": 2016,
+  "maximum_root_steps": 5760,
+  "origins": 5,
+  "profiles": [
+    "baseline",
+    "heating1_5",
+    "heating2"
+  ],
+  "branch_steps": 288,
+  "selection_use": "Only decide whether this restricted recovery-profile strategy has enough actual energy/total-reward headroom to justify further planning research. Do not aggregate local branches into a full-month score. Check end fabric/room temperatures for shifted terminal heat.",
+  "sources": {
+    "scripts/run_oracle_recovery_headroom.py": "2cc48f3fd371016100f12c4b514f1dafe41c8d476ad9e8a45dee3acfedbb22e7",
+    "scripts/oracle_branch_runtime.py": "e17c11f02e016b26cd87ef69cc90a59dd717bfe43b884aa52f27d8d2b5823d3a",
+    "smart_buildings/learning/short_horizon_recovery_policy.py": "6c06dbfbc9efe86745d06a2306c4885a7e65a959d12619fa6bdc2ceba925aee6"
+  },
+  "restart_reason": "Initial attempt failed before any root step: native NumPy metadata needed canonical JSON comparison. No scored branch existed; protocol parameters and simulator unchanged.",
+  "restarted_utc": "2026-12-10T14:41:28.583106+00:00"
+}

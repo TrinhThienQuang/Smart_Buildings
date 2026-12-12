@@ -1,0 +1,225 @@
+{
+  "active_workers": 0,
+  "jobs": [
+    {
+      "label": "building_train_7-atlanta_8",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_7",
+        "--weather",
+        "atlanta_8",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_7-atlanta_8"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_7-atlanta_8",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_7-atlanta_8",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_7-atlanta_8.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 122922,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_7-denver_5",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_7",
+        "--weather",
+        "denver_5",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_7-denver_5"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_7-denver_5",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_7-denver_5",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_7-denver_5.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 122923,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_7-fairbanks_7",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_7",
+        "--weather",
+        "fairbanks_7",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_7-fairbanks_7"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_7-fairbanks_7",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_7-fairbanks_7",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_7-fairbanks_7.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 122924,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_7-phoenix_3",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_7",
+        "--weather",
+        "phoenix_3",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_7-phoenix_3"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_7-phoenix_3",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_7-phoenix_3",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_7-phoenix_3.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 138745,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_7-singapore_6",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_7",
+        "--weather",
+        "singapore_6",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_7-singapore_6"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_7-singapore_6",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_7-singapore_6",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_7-singapore_6.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 138746,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_8-atlanta_1",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_8",
+        "--weather",
+        "atlanta_1",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_8-atlanta_1"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_8-atlanta_1",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_8-atlanta_1",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_8-atlanta_1.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 138747,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_8-denver_6",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_8",
+        "--weather",
+        "denver_6",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_8-denver_6"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_8-denver_6",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_8-denver_6",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_8-denver_6.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 152665,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_8-fairbanks_8",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_8",
+        "--weather",
+        "fairbanks_8",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_8-fairbanks_8"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_8-fairbanks_8",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_8-fairbanks_8",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_8-fairbanks_8.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 154433,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_8-phoenix_4",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_8",
+        "--weather",
+        "phoenix_4",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_8-phoenix_4"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_8-phoenix_4",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_8-phoenix_4",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_8-phoenix_4.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 154434,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_8-singapore_7",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_aligned_band.py",
+        "--building",
+        "building_train_8",
+        "--weather",
+        "singapore_7",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true}",
+        "--output",
+        "results/v27-aligned-development-20261210/full-building_train_8-singapore_7"
+      ],
+      "output": "results/v27-aligned-development-20261210/full-building_train_8-singapore_7",
+      "reference": "results/vacancy-thermal-20261208/full-building_train_8-singapore_7",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v27-aligned-development-20261210/logs/building_train_8-singapore_7.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 169911,
+      "exit_code": 0
+    }
+  ]
+}

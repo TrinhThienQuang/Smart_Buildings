@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-19",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_5",
+    "profile_index": 19,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_5-singapore_4/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_5-singapore_4/trajectory.npz"
+  },
+  "rows": 94247,
+  "rooms": 79,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "24f420a09e96f984d125ee23dbe401afb0ce84380c8c3cbe3a7ede6328baa8b9",
+  "elapsed_s": 7.434767921999082,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "a1608757f6e68b5e329884e46c889cdaa24b7ccf1a705a2d922c954eb6553820"
+}

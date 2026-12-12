@@ -1,0 +1,18 @@
+{
+  "declared_utc": "2026-12-11T05:04:08.404309+00:00",
+  "scope": "Prospective conditional counterfactual response on two warm held geometries, all reused datasets. V79 model frozen. No controller or reward gain claim.",
+  "pairs": [
+    [
+      "building_train_7",
+      "phoenix_3"
+    ],
+    [
+      "building_train_8",
+      "singapore_7"
+    ]
+  ],
+  "origins": "First current comfortable positive-count observation at or after calls300 and900. Selection only participant exogenous schedule/count.",
+  "interventions": "All-room damper opening times0.8,1,1.2 clipped.1..1, same other commands. Two physical branch steps flush first-action delayed temperature. Second command identical baseline and unseen by predictor. RNG isolated, baseline branch must exactly reproduce both next observations and rewards.",
+  "decision": "Require >=10% pooled contrast RMSE reduction vs raw, improvement in each geometry, and positive actual contrast RMS>=.01K each geometry. Otherwise no action-ranking qualification. Report both ablation and full even if failed, no held-driven tuning.",
+  "prerequisite": "Verified frozen V79 model passes original predictive study. Branch clones only in offline environment, no private fields read by feature engine."
+}

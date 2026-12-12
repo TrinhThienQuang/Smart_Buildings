@@ -1,0 +1,220 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.019913022397117352,
+      "baseline_v22": 0.022816785620276885,
+      "gain_vs_v22": 0.12726434264163,
+      "components": [
+        0.00013656159579678866,
+        0.005283452232243791,
+        0.014493008587984758
+      ],
+      "receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-1.json",
+      "raw_sha256": "60dcf68ae4da029c0e8e008a47844c433f12b1113ba6bf2068d714d17f5555e5"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.00573528637248307,
+      "baseline_v22": 0.006557105898818244,
+      "gain_vs_v22": 0.1253326603255389,
+      "components": [
+        4.4119345291867434e-05,
+        0.001643882262457097,
+        0.004047284762141823
+      ],
+      "receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-2.json",
+      "raw_sha256": "c2c5846c5af6cff5d7f5bb5a84ce751e40782c26fe69f16f2a05738da3cc240e"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.00426572068834469,
+      "baseline_v22": 0.004341530779193245,
+      "gain_vs_v22": 0.01746160391442453,
+      "components": [
+        1.8152786278794584e-05,
+        0.003378229240532973,
+        0.0008693386629238377
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/denver_5.json",
+      "raw_sha256": "462171470a853754375449eb8cfaee496d22aa4ce4f20c1554361f20b5db4d27"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.0055030497365822495,
+      "baseline_v22": 0.005687106513046703,
+      "gain_vs_v22": 0.03236387010551178,
+      "components": [
+        3.616692698958306e-05,
+        0.004433317991377315,
+        0.0010335648120900513
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/singapore_6-retry1.json",
+      "raw_sha256": "478ae78a8b0d392cb93bd474c39bc0fac368b48fdec065824286054c6d026037"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.005567927996187589,
+      "baseline_v22": 0.005691200978507941,
+      "gain_vs_v22": 0.02166027571085183,
+      "components": [
+        4.480642481626755e-05,
+        0.004432106233480732,
+        0.0010910153406958098
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/phoenix_3.json",
+      "raw_sha256": "d3eb4a05aa5a178a8deda6e461a580df7942d46c633ddab628fe8bfa14827684"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005266488561416286,
+      "baseline_v22": 0.005467615069000502,
+      "gain_vs_v22": 0.03678505254046405,
+      "components": [
+        4.104694572059604e-05,
+        0.004224599191704594,
+        0.0010008424221208164
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/singapore_7.json",
+      "raw_sha256": "234a5913c91cbf4063b458471fa3739cc5c2f819d74eda2d7bfbacf3bfb4318f"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004019697719021914,
+      "baseline_v22": 0.004700259871119501,
+      "gain_vs_v22": 0.14479245206829205,
+      "components": [
+        3.774443515169621e-05,
+        0.0012244808952736668,
+        0.0027574723835675323
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/atlanta_1.json",
+      "raw_sha256": "5cc4cb66f9b15f5a8e7c0ae438d95840db18d865106beeba035d52b0a8b01b3b"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.003194806373340321,
+      "baseline_v22": 0.00328826269367255,
+      "gain_vs_v22": 0.028421184387750653,
+      "components": [
+        3.23930484385087e-05,
+        0.0024747109420980417,
+        0.0006877023849759738
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/denver_6.json",
+      "raw_sha256": "4967f3fdf9e1e84f1a4823d605843a8c0bc2fda8402be0a01c7d11460451be14"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007072205374842505,
+      "baseline_v22": 0.007907383596095012,
+      "gain_vs_v22": 0.1056200462647281,
+      "components": [
+        4.050913433349339e-05,
+        0.0018246112101840278,
+        0.005207085033911157
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/fairbanks_7.json",
+      "raw_sha256": "06b26efd386470f08a188329f2e54c8d509d842f39ea862a4c504b4d1a4a6a98"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009307905773773833,
+      "baseline_v22": 0.009548394374107419,
+      "gain_vs_v22": 0.025186286920209633,
+      "components": [
+        1.594673944189711e-05,
+        0.0075578241171863035,
+        0.001734134914803294
+      ],
+      "receipt": "experiments/evidence/v111-measured-panel-20261211/phoenix_4.json",
+      "raw_sha256": "1427fe9dfd781fa4ca4d0d6a2bf57e1c9fefd8b9d491fb05b83e924ded66a4aa"
+    }
+  ],
+  "pending": [],
+  "actual_months": 10,
+  "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "complete": true,
+  "uses_proxy_scores": false,
+  "public_score": false,
+  "notebook_exported": false,
+  "anchors": {
+    "public21": 0.01269,
+    "public22": 0.01028,
+    "local21_development10": 0.00962810762440434,
+    "local22_development10": 0.0076005645393838,
+    "historical_log_elasticity": 0.8906804774256551
+  },
+  "local_mean": 0.00698461109931098,
+  "baseline_v22_mean": 0.0076005645393838,
+  "pooled_gain_vs_v22": 0.08104048546409126,
+  "direct_projection": 0.009446903809429141,
+  "historical_adjusted_projection": 0.009534587653326211,
+  "per_weather": {
+    "atlanta": {
+      "cases": 2,
+      "gain_vs_v22": 0.13345765866867365
+    },
+    "denver": {
+      "cases": 2,
+      "gain_vs_v22": 0.02218492699478103
+    },
+    "fairbanks": {
+      "cases": 2,
+      "gain_vs_v22": 0.12169381759620301
+    },
+    "phoenix": {
+      "cases": 2,
+      "gain_vs_v22": 0.023869504027973387
+    },
+    "singapore": {
+      "cases": 2,
+      "gain_vs_v22": 0.034530963522083624
+    }
+  },
+  "per_building": {
+    "building_train_7": {
+      "cases": 5,
+      "gain_vs_v22": 0.06758930041642286
+    },
+    "building_train_8": {
+      "cases": 5,
+      "gain_vs_v22": 0.08990131704492965
+    }
+  },
+  "projection_scope": "A rough forecast anchored to the actual0.01028 Kaggle22 score and one historical local/public elasticity. Ten actual monthly scenario scores remove proxy rows but do not establish a calibrated Kaggle probability or confidence interval.",
+  "point_estimates_below_target": false,
+  "point_estimates_with_1p5percent_margin": false,
+  "target_evidence_complete": false,
+  "remaining_review": "Assess transfer, material per-case/comfort regressions and one separate stochastic trial before any source/notebook handoff. No automatic qualification from a point forecast."
+}

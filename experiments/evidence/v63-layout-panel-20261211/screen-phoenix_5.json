@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 4608,
+  "method": "exact V32 trajectory replay",
+  "source": "results/v32-joint-without-pressure-20261210/screen-building_train_1-phoenix_5/trajectory.npz",
+  "source_hash": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe",
+  "score": 0.013438809166662699,
+  "components": [
+    7.907233444199117e-05,
+    0.010872908424713994,
+    0.0024868284145895814
+  ],
+  "references": {
+    "v22": [
+      0.013588107396761492,
+      0.00014857643673735763
+    ],
+    "aligned": [
+      0.013515738289937771,
+      7.571770816004649e-05
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": false
+}

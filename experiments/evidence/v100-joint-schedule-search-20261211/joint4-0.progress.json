@@ -1,0 +1,9 @@
+{
+  "label": "joint4",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 4032,
+  "elapsed_seconds": 406.1495601869992
+}

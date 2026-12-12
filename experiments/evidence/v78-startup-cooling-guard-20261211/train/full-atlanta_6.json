@@ -1,0 +1,41 @@
+{
+  "pair": [
+    "building_train_5",
+    "atlanta_6"
+  ],
+  "steps": 8640,
+  "method": "official full feedback",
+  "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-atlanta_6.npz",
+  "source_hash": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898",
+  "score": 0.004188077704863036,
+  "components": [
+    0.0001155476163795753,
+    0.003296694403551128,
+    0.0007758356850203014
+  ],
+  "references": {
+    "v22": [
+      0.004269368091921633,
+      0.00016298539807712428
+    ],
+    "aligned": [
+      0.004215319368287272,
+      0.00010877453395714949
+    ]
+  },
+  "first_nonmatching_v63_step": 4322,
+  "exact_replayed_commands": 8640,
+  "config_sha256": "c6c3b6ecda0765c8fa13ef9478ed6ec542e0ea724b321d7f21d973fbfcfa1eac",
+  "train_manifest_sha256": "6694bf182badf956dfa5badf00bc39c77e97cfef2ac64bbd4546be6f24cb4e98",
+  "canonical_metadata_sha256": "c0e5681cf43f0852f9c41794c7c19e505a3560b75e75e9b3d30de1f9e84d3195",
+  "prescreen_bindings": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-panel.json": "0d44a91cee97d60d6ef341c781c76fd9c5844c6535fe091208df06ce443f1e6c",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.json": "b063876ca85030004dfb8c475c65e9302710f587c80ada612e9dbf5980544221",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.json": "12fb3023fde3d80bc5849ce84b65985dbae125174882c076b6e0e33969fbff1d",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.npz": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.npz": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1"
+  },
+  "official_full_episode": true,
+  "previous_v63_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz",
+  "previous_v63_sha256": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005"
+}

@@ -1,0 +1,7 @@
+{
+  "building": "building_train_2",
+  "weather": "atlanta_3",
+  "source_sha256": "8ef88f10954d7b19fe214a104cc8e3a854d59e3a2770c5391e9775a6b8b176e6",
+  "features_sha256": "e7a223ff1fcf741609ba3e6b8a5ad5413ac4adbea158becac64ff6f11c6f7589",
+  "rows": 101405
+}

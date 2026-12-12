@@ -1,0 +1,29 @@
+{
+  "hypothesis": "Coordinate the rooms served by an already-needed fan, so different rooms do not repeatedly restart it at staggered times. Use spare flow capacity at no higher header pressure.",
+  "depths": {
+    "half": 0.5,
+    "one": 1.0
+  },
+  "eligibility": "Scheduled occupied, past first36calls, not vacant/preparing, baseline active with zero reheat. New predicted upper targets remain at least0.2K above the original lower bound. Reject any new reheat or predicted lower-bound violation beyond0.02K; reject pressure increase over1Pa.",
+  "baseline": "Exact frozen notebook24; all observers learn the actual selected commands through the original history path.",
+  "distinction": "V26 increased cooling only on requesting rooms. This changes the entire AHU group and constrains its pressure, with actual runtime and total weighted loss measured.",
+  "cases": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "selection": "Full7day loss must improve by >=1%, comfort-component increase<=0.0002, and observed AHU runtime must decrease. Otherwise reject unchanged synchronization variant.",
+  "next": "A pass needs different-layout tropical feedback and fullmonth weather/seed validation. No score is inferred from lower runtime alone, no notebook is generated here.",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "wrapper_sha256": "a72f9ec2eecd09eb49bcf3aace464ae5e734c1ebcfd310940cc027bb18ebd2d3",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "sources": {
+    "experiments/evidence/v102-synchronized-cooling-20261211/controller-half.py": "91b260ba1750537bbb7e068f6a1e5d94e0301cbfdbbacaacc4ac5fca541843a2",
+    "experiments/evidence/v102-synchronized-cooling-20261211/controller-one.py": "0dfed4d7fcfbc2fa148afcc92d140519c1839c32fee499143ea144c4830c1ea1"
+  },
+  "submission_modified": false,
+  "public_score": false
+}

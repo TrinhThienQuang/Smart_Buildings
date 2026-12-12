@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "1": {
+      "mean_rmse_reduction": 0.0,
+      "worst_pair_regression": 0.0
+    },
+    "12": {
+      "mean_rmse_reduction": 0.4335301065104469,
+      "worst_pair_regression": 0.0
+    },
+    "36": {
+      "mean_rmse_reduction": 0.5788089627628523,
+      "worst_pair_regression": 0.0
+    }
+  },
+  "passes_planning_model_gate": true,
+  "scope": "Conditional response under prescribed future forcing. Not a controller reward result. The later causal-exogenous audit is separately required."
+}

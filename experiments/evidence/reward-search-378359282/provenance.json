@@ -1,0 +1,16 @@
+{
+  "notebook_url": "https://www.kaggle.com/code/soraking2k6/exp-quang-reward-search/output?scriptVersionId=378359282",
+  "version": 1,
+  "runtime_seconds": 6535,
+  "runtime_source": "user screenshot",
+  "evidence_method": "Values transcribed from expanded Kaggle search_report.json JSON preview using browser UI",
+  "raw_output_download_completed": false,
+  "episode_receipts_independently_verified": false,
+  "local_observed_report_sha256": "aa2cbc2edd31488fe88f358672d2d64c788f961a1ca754c026cfb14022d20f91",
+  "validation10_executed": false,
+  "submission_bundle_exported": false,
+  "metric_scope": "train5, not validation10 or Kaggle Public",
+  "note": "22 newly simulated full episodes plus10 reused unique baseline episodes;18 cache_hits counts accesses, not18 distinct imported episodes",
+  "diary_updated": true,
+  "diary_milestone": 18
+}

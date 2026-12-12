@@ -1,0 +1,30 @@
+{
+  "hypothesis": "During preparation, room heating targets can differ. Using the group maximum target in every room heating-flow denominator can oversize airflow in low-target rooms. Calculate the gap from each room own target instead.",
+  "equation": "flow_heat_i=max(request_i,0)/(1206*max(0.5,min(Twater,308.15)-lower_i)); retain original per-room water/flow/discharge caps and fan-pressure/damper rules.",
+  "unchanged": "All notebook24 options, thermal identification, schedules, setpoint bands, cooling request formula, cost coefficients and recovery model. Correct the same formula in legacy/fast/frontier implementations; frontier stays disabled.",
+  "motivation": "This is an allocation mechanism test, not another target/temperature-grid refinement. Earlier temperature-preserving optimization on20V30states is not a global bound on variable-target notebook24 preparation.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016
+    }
+  ],
+  "selection": "Cold14day weighted loss gain vs notebook24>=1%, comfort increase<=0.0003. Hot7day must not regress by>0.5%; reuse only if all actual saved-history actions are exactly equal, otherwise perform a new physical rollout.",
+  "next": "A pass requires fullmonth direct feedback on other layouts/weather/seeds, enough margin in the Kaggle projection, runtime/review and a new self-contained notebook. No immediate export.",
+  "controller_sha256": "8d33be2c32b231542514dfd6873d07604ce5c8ff998dd0566eba8ac074ff0872",
+  "wrapper_sha256": "f78fd8f1509f453cccf60501c778c37b3cf7bbaaa05bde3be83cbdc222e23b8f",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "source_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "submission_modified": false,
+  "public_score": false
+}

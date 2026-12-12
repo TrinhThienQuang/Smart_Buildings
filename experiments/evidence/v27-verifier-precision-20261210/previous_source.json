@@ -1,0 +1,5 @@
+{
+  "path": "scripts/assess_predictive_trials.py",
+  "sha256": "8a94c0419a64c572db9261de053aff24a0c147aa80890371441d0321628873f9",
+  "snapshot": "experiments/evidence/v27-verifier-precision-20261210/assess_predictive_trials_8a94c0419a64c572db9261de053aff24a0c147aa80890371441d0321628873f9.py"
+}

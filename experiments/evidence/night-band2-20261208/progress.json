@@ -1,0 +1,22 @@
+{
+  "stage": "train",
+  "completed": 0,
+  "total": 5,
+  "running": [
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "pid": 202906
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "pid": 202204
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "pid": 202307
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "Post-evaluation descriptive error attribution from completed V65 own feedback and V22 comparator. Candidate unchanged. No causal repair benefit claimed.",
+  "artifact_hashes": {
+    "report.json": "60f1cb91c08022459f89a01d1c6f8c0e121f030962ce309acb08b4a36e0c1b42",
+    "extend.py": "5a8af2482d484f42522ea0586401d37cd17c895843df4fc2cd9fa1a4d72ad707",
+    "replayed_state.npz": "cdf70b1f1d7f4fa31c529355f33afa625fd4b2eafe29917b387d737317b58d41",
+    "replay.py": "f4c3ee0fab63a911c49657527bb97a8aa4bc0f5c9f6f0f84ec1a67832c63819e",
+    "states.json": "a5c4dbd2cab24d4fc20c0205c991d92cf171361d163e1b2ce160b46654a6bd92"
+  }
+}

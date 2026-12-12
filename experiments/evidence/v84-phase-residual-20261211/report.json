@@ -1,0 +1,698 @@
+{
+  "scope": "No held profiles or labels opened. Training-only phase partition of frozen model performance. Model used these labels for training, so errors are descriptive/in-sample. Phase energy/loss partition is observational and not attainable saving.",
+  "rows": [
+    {
+      "case": "normal-00",
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "source_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "parts": {
+        "opening_first36": {
+          "rows": 4095,
+          "raw_rmse": 0.09108537115219402,
+          "corrected_rmse": 0.032881501232211584,
+          "correction_quantiles": [
+            -0.016890499412524778,
+            0.06132720973531116,
+            0.177286068076033
+          ],
+          "official_loss_share": 0.3235154936203332,
+          "official_comfort_share": 0.02910432349984426,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 12597,
+          "raw_rmse": 0.022257284605938732,
+          "corrected_rmse": 0.014768360736120993,
+          "correction_quantiles": [
+            -0.009390472046260683,
+            0.01204222973012014,
+            0.06212419173431406
+          ],
+          "official_loss_share": 0.45361490319851266,
+          "official_comfort_share": 0.0016641530583352566,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 1638,
+          "raw_rmse": 0.13689821766262217,
+          "corrected_rmse": 0.06976793624770374,
+          "correction_quantiles": [
+            -0.08722644005923726,
+            0.12291729210283112,
+            0.2549558066616658
+          ],
+          "official_loss_share": 0.18187782728903834,
+          "official_comfort_share": 0.00046739609070329456,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 26871,
+          "raw_rmse": 0.06590443180508804,
+          "corrected_rmse": 0.018637331276107078,
+          "correction_quantiles": [
+            -0.06773011614565605,
+            -0.02197492609010507,
+            0.013667349035936126
+          ],
+          "official_loss_share": 0.04083870667114114,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 1716,
+          "raw_rmse": 0.05380084793023724,
+          "corrected_rmse": 0.03052651500322871,
+          "correction_quantiles": [
+            -0.042443560405767855,
+            -0.007499324598323524,
+            0.07042158056859994
+          ],
+          "official_loss_share": 0.03176696301518621,
+          "official_comfort_share": 0.01538748117208488,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-01",
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "source_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "parts": {
+        "opening_first36": {
+          "rows": 4095,
+          "raw_rmse": 0.03553045199790169,
+          "corrected_rmse": 0.018885936252447784,
+          "correction_quantiles": [
+            -0.07283040324551786,
+            -0.005807870655446166,
+            0.015739524758391885
+          ],
+          "official_loss_share": 0.2074673369214678,
+          "official_comfort_share": 0.010399458133935792,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 13923,
+          "raw_rmse": 0.010502276717465963,
+          "corrected_rmse": 0.006596143275559303,
+          "correction_quantiles": [
+            -0.01862272751184377,
+            -0.0031213478692109775,
+            0.005079235027010759
+          ],
+          "official_loss_share": 0.6036438400721369,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 1638,
+          "raw_rmse": 0.04632800629856329,
+          "corrected_rmse": 0.014466770671789328,
+          "correction_quantiles": [
+            -0.09297022840491857,
+            -0.043810335347915605,
+            -0.03280263620718524
+          ],
+          "official_loss_share": 0.10498612493825653,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 26871,
+          "raw_rmse": 0.06688980070337243,
+          "corrected_rmse": 0.01252495675474591,
+          "correction_quantiles": [
+            -0.025891066762123927,
+            0.00999129266956469,
+            0.02263405471335604
+          ],
+          "official_loss_share": 0.08390269806813874,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-02",
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "source_sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242",
+      "parts": {
+        "opening_first36": {
+          "rows": 8925,
+          "raw_rmse": 0.04925395412909684,
+          "corrected_rmse": 0.027947431777967328,
+          "correction_quantiles": [
+            -0.0435316353031598,
+            -0.0013422208625670658,
+            0.017884606012053987
+          ],
+          "official_loss_share": 0.2263135126979634,
+          "official_comfort_share": 0.033961618225947274,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 28900,
+          "raw_rmse": 0.010195998856916211,
+          "corrected_rmse": 0.008271237339921031,
+          "correction_quantiles": [
+            -0.013267106985011292,
+            -0.003315907895346809,
+            0.007294283986261023
+          ],
+          "official_loss_share": 0.6221069830320166,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 3570,
+          "raw_rmse": 0.053824028548473866,
+          "corrected_rmse": 0.013353200037869231,
+          "correction_quantiles": [
+            -0.0666974489477619,
+            -0.03976803239055446,
+            -0.024228314495309284
+          ],
+          "official_loss_share": 0.07325573536409787,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 58565,
+          "raw_rmse": 0.06024155539422405,
+          "corrected_rmse": 0.010912274094703668,
+          "correction_quantiles": [
+            -0.01825420672813342,
+            0.00847927412987181,
+            0.016267844263249773
+          ],
+          "official_loss_share": 0.07832376890592217,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 1870,
+          "raw_rmse": 0.07888911076591527,
+          "corrected_rmse": 0.027132030124913668,
+          "correction_quantiles": [
+            -0.04372698367113548,
+            0.026698923398097665,
+            0.02993636375432688
+          ],
+          "official_loss_share": 0.02379124882038738,
+          "official_comfort_share": 0.017607956522966345,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-03",
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "source_sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89",
+      "parts": {
+        "opening_first36": {
+          "rows": 5670,
+          "raw_rmse": 0.04703087036585598,
+          "corrected_rmse": 0.024052551504027853,
+          "correction_quantiles": [
+            -0.0008220065536180474,
+            0.017894582458068277,
+            0.08618183544017947
+          ],
+          "official_loss_share": 0.3988092693235489,
+          "official_comfort_share": 0.037491264633871396,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 19278,
+          "raw_rmse": 0.019171252824317513,
+          "corrected_rmse": 0.009155998533802764,
+          "correction_quantiles": [
+            -0.008341523179641852,
+            0.008036679398533511,
+            0.02382477103806572
+          ],
+          "official_loss_share": 0.26257641290885436,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 2268,
+          "raw_rmse": 0.08466270652373252,
+          "corrected_rmse": 0.05460931245700884,
+          "correction_quantiles": [
+            -0.0176759480660816,
+            0.0216835273601981,
+            0.1743341282662827
+          ],
+          "official_loss_share": 0.3278555437154506,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 37206,
+          "raw_rmse": 0.05602689005891297,
+          "corrected_rmse": 0.01840315741178262,
+          "correction_quantiles": [
+            -0.0471996822604755,
+            -0.010693840997494385,
+            0.007671254893315856
+          ],
+          "official_loss_share": 0.01075877405214613,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-04",
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "source_sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c",
+      "parts": {
+        "opening_first36": {
+          "rows": 8295,
+          "raw_rmse": 0.025621594264337574,
+          "corrected_rmse": 0.019041060528394087,
+          "correction_quantiles": [
+            -0.024471543867347213,
+            0.00032287995752061616,
+            0.018876778481754293
+          ],
+          "official_loss_share": 0.21844774562124786,
+          "official_comfort_share": 0.038174598275542766,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 26860,
+          "raw_rmse": 0.010980031857129141,
+          "corrected_rmse": 0.009119065539445751,
+          "correction_quantiles": [
+            -0.010773308837342354,
+            -0.0034459917393414147,
+            0.009227713612495695
+          ],
+          "official_loss_share": 0.6744099627467471,
+          "official_comfort_share": 9.336926471539673e-07,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 3318,
+          "raw_rmse": 0.025784240761339124,
+          "corrected_rmse": 0.005917237319828724,
+          "correction_quantiles": [
+            -0.05061439650509649,
+            -0.020577634280487565,
+            -0.004153371882450463
+          ],
+          "official_loss_share": 0.05676502960043485,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 54431,
+          "raw_rmse": 0.0527717605624702,
+          "corrected_rmse": 0.007940996032730793,
+          "correction_quantiles": [
+            -0.015971090884439633,
+            0.0017099321428312964,
+            0.012406430582150503
+          ],
+          "official_loss_share": 0.05037322954131697,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 1738,
+          "raw_rmse": 0.038060516494927935,
+          "corrected_rmse": 0.015436952024357997,
+          "correction_quantiles": [
+            -0.02490546629037369,
+            0.016267844263249773,
+            0.0257437284327083
+          ],
+          "official_loss_share": 0.022935004035006604,
+          "official_comfort_share": 0.019430923073395705,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-15",
+      "building": "building_train_2",
+      "weather": "atlanta_3",
+      "source_sha256": "8ef88f10954d7b19fe214a104cc8e3a854d59e3a2770c5391e9775a6b8b176e6",
+      "parts": {
+        "opening_first36": {
+          "rows": 8925,
+          "raw_rmse": 0.037742882300344865,
+          "corrected_rmse": 0.030375021398974914,
+          "correction_quantiles": [
+            -0.025582545322214583,
+            0.006031069358782701,
+            0.023565442463653812
+          ],
+          "official_loss_share": 0.1962568059076763,
+          "official_comfort_share": 0.05388862542948323,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 30345,
+          "raw_rmse": 0.01520754015476868,
+          "corrected_rmse": 0.010808982647471177,
+          "correction_quantiles": [
+            -0.009312468054085449,
+            -0.0031213478692109775,
+            0.02114931678886586
+          ],
+          "official_loss_share": 0.7553551476435202,
+          "official_comfort_share": 6.371770539708776e-05,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 3570,
+          "raw_rmse": 0.02736334449382095,
+          "corrected_rmse": 0.010539869687825495,
+          "correction_quantiles": [
+            -0.05086371659583681,
+            -0.014933466969235303,
+            0.0035728947885738313
+          ],
+          "official_loss_share": 0.0289503167630412,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 58565,
+          "raw_rmse": 0.0440160051693417,
+          "corrected_rmse": 0.011773024903558214,
+          "correction_quantiles": [
+            -0.021858655065690864,
+            -0.0017290025858791528,
+            0.012895884604161198
+          ],
+          "official_loss_share": 0.019437729685762267,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-16",
+      "building": "building_train_1",
+      "weather": "denver_7",
+      "source_sha256": "352cd3bac3937c79745b8dc8077fdcec620cf5745e12173f9d89cf811a7f70d0",
+      "parts": {
+        "opening_first36": {
+          "rows": 4095,
+          "raw_rmse": 0.022686757810752727,
+          "corrected_rmse": 0.01669558680575828,
+          "correction_quantiles": [
+            -0.0026344937601299532,
+            0.011082714789915623,
+            0.030318130657535462
+          ],
+          "official_loss_share": 0.3047347788191675,
+          "official_comfort_share": 0.03659434418043625,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 13260,
+          "raw_rmse": 0.013107409385037941,
+          "corrected_rmse": 0.007910600623368513,
+          "correction_quantiles": [
+            -0.0053306042866435735,
+            0.007178375862223884,
+            0.01888575949936351
+          ],
+          "official_loss_share": 0.39668996696885794,
+          "official_comfort_share": 0.00012562944376680064,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 1638,
+          "raw_rmse": 0.03622781612592149,
+          "corrected_rmse": 0.02948054682365408,
+          "correction_quantiles": [
+            -0.018141078070833754,
+            -0.0030250837828300152,
+            0.06232398540846909
+          ],
+          "official_loss_share": 0.257658977474993,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 26871,
+          "raw_rmse": 0.049012101268742975,
+          "corrected_rmse": 0.018003583046034104,
+          "correction_quantiles": [
+            -0.02276460897544282,
+            -0.007146286419162328,
+            0.007613983131393186
+          ],
+          "official_loss_share": 0.04011780615463756,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 858,
+          "raw_rmse": 0.010391452715077461,
+          "corrected_rmse": 0.005135217242324869,
+          "correction_quantiles": [
+            -0.005224022058245906,
+            0.00936338083543649,
+            0.014936797248157354
+          ],
+          "official_loss_share": 0.03805607077935948,
+          "official_comfort_share": 0.03304332340087649,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-17",
+      "building": "building_train_2",
+      "weather": "fairbanks_2",
+      "source_sha256": "3d0b7a2dc695e7aea0074d50dfecb9e45c4162e9260d93c6bc282aa3b4ca8711",
+      "parts": {
+        "opening_first36": {
+          "rows": 8925,
+          "raw_rmse": 0.10063990584549785,
+          "corrected_rmse": 0.0422219514412321,
+          "correction_quantiles": [
+            -0.004003222946436952,
+            0.025895140768205628,
+            0.16034082888962406
+          ],
+          "official_loss_share": 0.36219164973592893,
+          "official_comfort_share": 0.04915745983403275,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 28900,
+          "raw_rmse": 0.01758293236181152,
+          "corrected_rmse": 0.010338730691548228,
+          "correction_quantiles": [
+            -0.015460927056094252,
+            -0.0004598991112342259,
+            0.024884225318162638
+          ],
+          "official_loss_share": 0.2800334948465871,
+          "official_comfort_share": 0.0005227335694916954,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 3570,
+          "raw_rmse": 0.24414049100797452,
+          "corrected_rmse": 0.10660315121751601,
+          "correction_quantiles": [
+            -0.03687410911721054,
+            0.07723587622664979,
+            0.3520738521289997
+          ],
+          "official_loss_share": 0.33426805064444004,
+          "official_comfort_share": 0.0029239844795414995,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 58565,
+          "raw_rmse": 0.06341436740957812,
+          "corrected_rmse": 0.023535160382334396,
+          "correction_quantiles": [
+            -0.06427831105769423,
+            -0.013427807501993665,
+            0.00916715786014906
+          ],
+          "official_loss_share": 0.02342498836769126,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 1870,
+          "raw_rmse": 0.08421800225684847,
+          "corrected_rmse": 0.03441151751005259,
+          "correction_quantiles": [
+            -0.06101122424313526,
+            -0.006487838517764507,
+            0.14696033908721695
+          ],
+          "official_loss_share": 0.05471520791419362,
+          "official_comfort_share": 0.0338928392920937,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-18",
+      "building": "building_train_4",
+      "weather": "phoenix_8",
+      "source_sha256": "85cdcb5f8849077ab26769254bf71048cfb5df3e7ccac31a384241e3d6557bd0",
+      "parts": {
+        "opening_first36": {
+          "rows": 5670,
+          "raw_rmse": 0.02579763273345671,
+          "corrected_rmse": 0.022507909946933555,
+          "correction_quantiles": [
+            -0.011761774244053953,
+            0.0063329056965651855,
+            0.02672198563438208
+          ],
+          "official_loss_share": 0.23812508494876983,
+          "official_comfort_share": 0.042229387982189386,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 18360,
+          "raw_rmse": 0.015980479803536535,
+          "corrected_rmse": 0.008578906454513022,
+          "correction_quantiles": [
+            -0.007784291972546313,
+            0.003893854101845477,
+            0.02124042264686865
+          ],
+          "official_loss_share": 0.5500157348639623,
+          "official_comfort_share": 4.9705927756286515e-05,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 2268,
+          "raw_rmse": 0.038376106074358346,
+          "corrected_rmse": 0.03058350021504421,
+          "correction_quantiles": [
+            -0.02312435494082909,
+            -0.010802017801986434,
+            0.05715878607520402
+          ],
+          "official_loss_share": 0.1715856648758866,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 37206,
+          "raw_rmse": 0.050607821357118936,
+          "corrected_rmse": 0.02654600582306528,
+          "correction_quantiles": [
+            -0.025653676722100678,
+            -0.006008912179863932,
+            0.012169133392536488
+          ],
+          "official_loss_share": 0.03968077563919901,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 1188,
+          "raw_rmse": 0.025868957142659195,
+          "corrected_rmse": 0.01692805315319273,
+          "correction_quantiles": [
+            0.005856811185642465,
+            0.018669705966604746,
+            0.023232984723856973
+          ],
+          "official_loss_share": 0.03573284764735858,
+          "official_comfort_share": 0.031074572432341227,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    },
+    {
+      "case": "normal-19",
+      "building": "building_train_5",
+      "weather": "singapore_4",
+      "source_sha256": "a1608757f6e68b5e329884e46c889cdaa24b7ccf1a705a2d922c954eb6553820",
+      "parts": {
+        "opening_first36": {
+          "rows": 8295,
+          "raw_rmse": 0.03972637744443276,
+          "corrected_rmse": 0.031140020093842875,
+          "correction_quantiles": [
+            -0.04798057019086223,
+            -0.005518055595123569,
+            0.020390327817501545
+          ],
+          "official_loss_share": 0.2694997572741699,
+          "official_comfort_share": 0.04821009800706135,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "occupied_steady": {
+          "rows": 25517,
+          "raw_rmse": 0.012478220603503813,
+          "corrected_rmse": 0.009273480442499519,
+          "correction_quantiles": [
+            -0.017938011295362054,
+            -0.0034606132739106055,
+            0.003079622064265438
+          ],
+          "official_loss_share": 0.5926120041834245,
+          "official_comfort_share": 6.013284259819098e-07,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "preparation": {
+          "rows": 3318,
+          "raw_rmse": 0.02924677903340336,
+          "corrected_rmse": 0.006358814183818579,
+          "correction_quantiles": [
+            -0.049828732972739244,
+            -0.028836155607000154,
+            -0.004824312728573522
+          ],
+          "official_loss_share": 0.07138418883246567,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "other_vacant": {
+          "rows": 54431,
+          "raw_rmse": 0.0567210593449292,
+          "corrected_rmse": 0.006732254048740186,
+          "correction_quantiles": [
+            -0.011113113780865122,
+            0.006414408645854701,
+            0.013487995448859853
+          ],
+          "official_loss_share": 0.0664900016435649,
+          "official_comfort_share": 0.0,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        },
+        "mode_zero_count": {
+          "rows": 3476,
+          "raw_rmse": 0.04660721103530699,
+          "corrected_rmse": 0.039219597359391754,
+          "correction_quantiles": [
+            -0.01828287845163403,
+            0.01711614175998124,
+            0.0263154355133889
+          ],
+          "official_loss_share": 0.0418696556205046,
+          "official_comfort_share": 0.03253063840918182,
+          "note": "Fit-profile data only, fitted-model errors are in-sample; exploratory mechanism diagnosis, no predictive qualification."
+        }
+      }
+    }
+  ],
+  "model_sha256": "75afdc4bef4610cb4c3055a2852b33474087530551037fef24cc4c4e6b49673f",
+  "script_sha256": "6d1b3cc957a5bdfacd6dd2ed7329755adb5d8daad1fd515024d708b67ff9394d"
+}

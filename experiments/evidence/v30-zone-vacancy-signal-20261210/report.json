@@ -1,0 +1,108 @@
+{
+  "scope": "Test whether causal thermal residuals identify empty individual rooms.\n\nActual per-zone people are privileged OFFLINE labels only. Features have no\nzone ID, scenario ID, future weather, future command, or true current internal\nstate. Prediction errors become available two calls after they were issued.\nNo control actions, simulator rollouts, notebook or deployed weights are made.\n",
+  "models": {
+    "clock_global_only": {
+      "calibrated_empty_probability_threshold": 1.000000001,
+      "test_rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "fairbanks_1"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11732,
+          "eligible_occupied": 24538,
+          "days": [],
+          "worst_day_precision": 0.0
+        },
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11789,
+          "eligible_occupied": 24481,
+          "days": [],
+          "worst_day_precision": 0.0
+        }
+      ],
+      "passes_predictability_gate": false,
+      "train_records": 114777,
+      "calibration_records": 54405
+    },
+    "causal_thermal_residuals": {
+      "calibrated_empty_probability_threshold": 1.000000001,
+      "test_rows": [
+        {
+          "pair": [
+            "building_train_1",
+            "fairbanks_1"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11732,
+          "eligible_occupied": 24538,
+          "days": [],
+          "worst_day_precision": 0.0
+        },
+        {
+          "pair": [
+            "building_train_1",
+            "phoenix_5"
+          ],
+          "precision_empty": 0.0,
+          "recall_empty": 0.0,
+          "false_empty_rate_among_occupied": 0.0,
+          "classified_empty": 0,
+          "true_empty": 0,
+          "occupied_misclassified": 0,
+          "eligible_empty": 11789,
+          "eligible_occupied": 24481,
+          "days": [],
+          "worst_day_precision": 0.0
+        }
+      ],
+      "passes_predictability_gate": false,
+      "train_records": 114777,
+      "calibration_records": 54405
+    }
+  },
+  "inputs": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "audit_diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "reference_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "audit_diagnostics_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "passes_predictability_gate": false,
+  "known_geometry_only": true,
+  "actual_reward_improvement_proven": false,
+  "submission_exported": false,
+  "public_target_verified": false
+}

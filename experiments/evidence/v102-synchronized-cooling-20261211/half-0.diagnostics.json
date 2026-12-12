@@ -1,0 +1,7 @@
+{
+  "eligible": 2400,
+  "selected": 1800,
+  "pressure_rejects": 600,
+  "thermal_rejects": 0,
+  "wrapper_sha256": "a72f9ec2eecd09eb49bcf3aace464ae5e734c1ebcfd310940cc027bb18ebd2d3"
+}

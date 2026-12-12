@@ -1,0 +1,11 @@
+{
+  "raw_sources_metadata_exogenous_reward_verified": true,
+  "only_option_changed": "pressure_frontier True\u2192False",
+  "score": 0.046639045101875984,
+  "comfort_loss": 0.0008449784698973912,
+  "aligned_reference_score": 0.04874234596146544,
+  "relative_reduction_vs_aligned": 0.043151408043680894,
+  "comfort_delta_vs_aligned": 0.00040576079080442874,
+  "whole_panel_qualification": false,
+  "trajectory_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf"
+}

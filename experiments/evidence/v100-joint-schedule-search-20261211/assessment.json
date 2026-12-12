@@ -1,0 +1,261 @@
+{
+  "rows": [
+    {
+      "label": "joint1",
+      "passes": false,
+      "cold": {
+        "label": "joint1",
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "steps": 4032,
+        "seed": 42,
+        "score": 0.049797848713412335,
+        "baseline24": 0.04911050329638379,
+        "gain": -0.013995894378853846,
+        "components": [
+          0.00042232546810497344,
+          0.01405870205854294,
+          0.035316821240880855
+        ],
+        "component_deltas": [
+          -0.0005378315283571767,
+          0.00034203418638046327,
+          0.0008831427638460066
+        ],
+        "raw_sha256": "6c7f3bef9864ddd1768261a3b111d045d40879dee9c11b8c0e033c0d91f46bfa",
+        "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+        "controller_sha256": "220c18964869f18bac3207187c699bd4cf9b99fd4a9b3d484d916ada0a82b112",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+        "elapsed_seconds": 403.3701589499997,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "14-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "decision": "Cold constraint fails; no warm run can satisfy the frozen two-case rule."
+    },
+    {
+      "label": "joint2",
+      "passes": false,
+      "cold": {
+        "label": "joint2",
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "steps": 4032,
+        "seed": 42,
+        "score": 0.04962036277562393,
+        "baseline24": 0.04911050329638379,
+        "gain": -0.010381882591654845,
+        "components": [
+          0.001421604778919721,
+          0.013740061562820633,
+          0.034458696488515655
+        ],
+        "component_deltas": [
+          0.00046144778245757077,
+          2.3393690658155e-05,
+          2.5018011480809623e-05
+        ],
+        "raw_sha256": "dd75c79eab8bf50164469c7642ec2e2b640be0f88b3c995060f638ff3e26de27",
+        "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+        "controller_sha256": "d8ebed558d3f07406da681cad488942288e5cd567111b43e14c8db79fe0546ed",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+        "elapsed_seconds": 401.5293777650004,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "14-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "decision": "Cold constraint fails; no warm run can satisfy the frozen two-case rule."
+    },
+    {
+      "label": "joint3",
+      "mean_relative_gain": 0.00220650128825034,
+      "passes": false,
+      "cold": {
+        "label": "joint3",
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "steps": 4032,
+        "seed": 42,
+        "score": 0.04900259570908496,
+        "baseline24": 0.04911050329638379,
+        "gain": 0.0021972405097867576,
+        "components": [
+          0.0008654870678908213,
+          0.013710359771626136,
+          0.03442674890749683
+        ],
+        "component_deltas": [
+          -9.46699285713289e-05,
+          -6.308100536342454e-06,
+          -6.9295695380222625e-06
+        ],
+        "raw_sha256": "0f3cbe97e6d35e9f188e075ce3c5b41dc47accc086b82c9e654ded57414805c4",
+        "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+        "controller_sha256": "ae52347af64afec4edc68a8e2cad9578e2d78337120eff65bb21eb31de94edae",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+        "elapsed_seconds": 406.200965645,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "14-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "hot": {
+        "label": "joint3",
+        "pair": [
+          "building_train_1",
+          "phoenix_5"
+        ],
+        "steps": 2016,
+        "seed": 42,
+        "score": 0.012163770639398578,
+        "baseline24": 0.01219078251285412,
+        "gain": 0.002215762066713922,
+        "components": [
+          8.365658379263507e-05,
+          0.009818876226107399,
+          0.0022612378471725
+        ],
+        "component_deltas": [
+          3.518797447683785e-05,
+          -5.80917774063966e-05,
+          -4.108062352142783e-06
+        ],
+        "raw_sha256": "19f5afb9751f1bdbbf604c66042e8bf4d08110095b274acb5b977015bfce5af8",
+        "baseline_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+        "controller_sha256": "ae52347af64afec4edc68a8e2cad9578e2d78337120eff65bb21eb31de94edae",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "dfaa4ef2a34123e9462dc29714b69f3f167e078383158ed9e6aa44070895eb28",
+        "elapsed_seconds": 129.11928089200046,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "7-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "decision": "Reject unchanged joint setting."
+    },
+    {
+      "label": "joint4",
+      "mean_relative_gain": -0.0024948964872835155,
+      "passes": false,
+      "cold": {
+        "label": "joint4",
+        "pair": [
+          "building_train_1",
+          "fairbanks_1"
+        ],
+        "steps": 4032,
+        "seed": 42,
+        "score": 0.049391707809483765,
+        "baseline24": 0.04911050329638379,
+        "gain": -0.005725954617139539,
+        "components": [
+          0.0011959566366673276,
+          0.013736817338764333,
+          0.03445893395829256
+        ],
+        "component_deltas": [
+          0.00023579964020517736,
+          2.014946660185424e-05,
+          2.5255481257713264e-05
+        ],
+        "raw_sha256": "28dd4973987cc477f894688313b8f87bd7d7bc7528a71c4128b28184c17391d3",
+        "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+        "controller_sha256": "63652eb9cacf2e80b9e3423230a63d68a4c9bacfe6881fc27cf573bbe36ed7dd",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+        "elapsed_seconds": 406.27424033600073,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "14-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "hot": {
+        "label": "joint4",
+        "pair": [
+          "building_train_1",
+          "phoenix_5"
+        ],
+        "steps": 2016,
+        "seed": 42,
+        "score": 0.012181808126375213,
+        "baseline24": 0.01219078251285412,
+        "gain": 0.0007361616425725082,
+        "components": [
+          4.5383132064942474e-05,
+          0.009866959179404177,
+          0.0022694657946611563
+        ],
+        "component_deltas": [
+          -3.0854772508547365e-06,
+          -1.0008824109618287e-05,
+          4.119885136513734e-06
+        ],
+        "raw_sha256": "924d9b7181bc040204e68a2864ff2fb997ae0718803ad00639088f1b3d2534e4",
+        "baseline_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+        "controller_sha256": "63652eb9cacf2e80b9e3423230a63d68a4c9bacfe6881fc27cf573bbe36ed7dd",
+        "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+        "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+        "scenario_sha256": "dfaa4ef2a34123e9462dc29714b69f3f167e078383158ed9e6aa44070895eb28",
+        "elapsed_seconds": 128.48504495899942,
+        "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+        "packages": {
+          "numpy": "2.0.2",
+          "numba": "0.60.0",
+          "pandas": "2.3.3"
+        },
+        "identical_initial_and_exogenous": true,
+        "scope": "7-day training physical parameter screen; not a Kaggle score or submission qualification.",
+        "joint_search_wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff"
+      },
+      "decision": "Reject unchanged joint setting."
+    }
+  ],
+  "incomplete_cold": [],
+  "needs_hot": [],
+  "selected_for_validation": null,
+  "protocol_sha256": "75b604b305d9ca7c03d57e41237033ec66ebe6e165be4cfcfb0815037ef43cad",
+  "submission_modified": false,
+  "public_target_verified": false,
+  "scope": "Exploratory training selection only. Relative gains across different horizons are a search criterion, not a Kaggle projection."
+}

@@ -10,3 +10,8 @@ report
 images
 *.mp4
 .DS_Store
+
+.venv-final24
+.venv-kaggle-check
+artifacts
+experiments/evidence

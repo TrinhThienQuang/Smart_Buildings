@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 8640,
+  "method": "official feedback",
+  "source": "experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+  "source_hash": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+  "score": 0.01425497381918393,
+  "components": [
+    7.844578918987426e-05,
+    0.011538279429964693,
+    0.002638248599938312
+  ],
+  "references": {
+    "v22": [
+      0.014408632463046498,
+      0.0001498419700667202
+    ],
+    "aligned": [
+      0.014333775793767456,
+      7.515850610520007e-05
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": true
+}

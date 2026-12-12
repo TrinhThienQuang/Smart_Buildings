@@ -1,0 +1,38 @@
+{
+  "scope": "Official PolicyAgent.choose_action with RemoteAgent transport stub; not an RPC/container end-to-end test",
+  "contract_source": "Kaggle competition Data / kaggle_evaluation/smart_buildings_inference_server.py",
+  "contract_sha256": "55ae297a780633c64d39a182144b27546c00126307ea5eb37910609adfcd95cc",
+  "standalone_sha256": "2979e2860d99db9cb721a2ee0f6f8649bbc80e98aaf609bb9bb7b036dd72289b",
+  "checks": [
+    {
+      "profile": "load-v2-full-phoenix5",
+      "action_shape": {
+        "continuous_action": [
+          92
+        ],
+        "discrete_action": [
+          5
+        ]
+      },
+      "turns": 6,
+      "exact_parity": true,
+      "state_persisted": true,
+      "scenario_reset": true
+    },
+    {
+      "profile": "load-v2-full-singapore1",
+      "action_shape": {
+        "continuous_action": [
+          199
+        ],
+        "discrete_action": [
+          10
+        ]
+      },
+      "turns": 6,
+      "exact_parity": true,
+      "state_persisted": true,
+      "scenario_reset": true
+    }
+  ]
+}

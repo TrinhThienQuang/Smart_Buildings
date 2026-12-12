@@ -1,0 +1,75 @@
+{
+  "scope": "Partial episodes are preserved and excluded. Processes are authoritatively missing; this is not restart after an observation timeout.",
+  "runs": [
+    {
+      "output": "results/v24-aligned-band-20261210/full-building_train_1-fairbanks_1",
+      "last_progress": {
+        "steps": 6912,
+        "score": 0.049216133270464174,
+        "elapsed_s": 875.4,
+        "pid": 898909
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "output": "results/v24-aligned-band-20261210/full-building_train_5-atlanta_6",
+      "last_progress": {
+        "steps": 1440,
+        "score": 0.005192101030274898,
+        "elapsed_s": 276.9,
+        "pid": 927354
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "output": "results/v24-aligned-band-20261210/full-building_train_1-phoenix_5",
+      "last_progress": {
+        "steps": 6912,
+        "score": 0.013833856809212732,
+        "elapsed_s": 891.8,
+        "pid": 898908
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "output": "results/v24-aligned-band-20261210/full-building_train_4-denver_2",
+      "last_progress": {
+        "steps": 4896,
+        "score": 0.00478685850276378,
+        "elapsed_s": 859.6,
+        "pid": 898910
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "output": "results/v24-aligned-band-20261210/full-building_train_2-singapore_1",
+      "last_progress": {
+        "steps": 3744,
+        "score": 0.0050808157257207255,
+        "elapsed_s": 884.9,
+        "pid": 898911
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "output": "results/v25-predictive-storage-20261210/screen-phoenix5",
+      "last_progress": {
+        "steps": 2016,
+        "score": 0.012321655449687526,
+        "elapsed_s": 286.9,
+        "pid": 927353,
+        "planning_calls": 0,
+        "nonbaseline_plans": 0,
+        "planner_cpu_s": 0.0,
+        "policy_cpu_s": 9.582047014000114
+      },
+      "process_missing": true,
+      "sources_unchanged": true
+    }
+  ]
+}

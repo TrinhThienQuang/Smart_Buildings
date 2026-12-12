@@ -1,0 +1,37 @@
+{
+  "label": "half",
+  "pair": [
+    "building_train_1",
+    "phoenix_5"
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "score": 0.01260215574981726,
+  "baseline24": 0.01219078251285412,
+  "gain": -0.03374461290974429,
+  "components": [
+    4.5617369505364315e-05,
+    0.010210736556207791,
+    0.0023458018242741847
+  ],
+  "component_deltas": [
+    -2.851239810432895e-06,
+    0.00033376855269399573,
+    8.045591474954185e-05
+  ],
+  "raw_sha256": "a26c995be34bd7eeabfae9aa13afffd5b9f7f23d63870fb815eb302f5f394f62",
+  "baseline_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+  "controller_sha256": "91b260ba1750537bbb7e068f6a1e5d94e0301cbfdbbacaacc4ac5fca541843a2",
+  "protocol_sha256": "ea2d791c5b3ea8aab1ed822c91184e713159bdf1a09cacd27d16bc2f3e25b46e",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "scenario_sha256": "dfaa4ef2a34123e9462dc29714b69f3f167e078383158ed9e6aa44070895eb28",
+  "elapsed_seconds": 130.26749375999862,
+  "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3"
+  },
+  "identical_initial_and_exogenous": true,
+  "scope": "Seven-day training-climate physical screen; not a Kaggle score or submission qualification."
+}

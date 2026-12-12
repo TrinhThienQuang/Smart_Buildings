@@ -1,0 +1,17 @@
+{'steps': 288, 'storage_zone_calls': 0}
+{'steps': 576, 'storage_zone_calls': 0}
+{'steps': 864, 'storage_zone_calls': 0}
+{'steps': 1152, 'storage_zone_calls': 0}
+{'steps': 1440, 'storage_zone_calls': 0}
+{'steps': 1728, 'storage_zone_calls': 0}
+{'steps': 2016, 'storage_zone_calls': 0}
+{'steps': 2304, 'storage_zone_calls': 0}
+{'steps': 2592, 'storage_zone_calls': 0}
+{'steps': 2880, 'storage_zone_calls': 0}
+{'steps': 3168, 'storage_zone_calls': 0}
+{'steps': 3456, 'storage_zone_calls': 936}
+{'steps': 3744, 'storage_zone_calls': 1872}
+{'steps': 4032, 'storage_zone_calls': 1872}
+{'steps': 4320, 'storage_zone_calls': 1872}
+{'steps': 4608, 'storage_zone_calls': 1872}
+{'passes_shadow_prescreen': False, 'relative_total_reduction': -0.003337953763340673, 'comfort_increase': -6.159146626790509e-07}

@@ -1,0 +1,10 @@
+{
+  "pid": 127567,
+  "previous_controller_pid": 100164,
+  "preserved_live_worker_pids": [
+    122922,
+    122923,
+    122924
+  ],
+  "reason": "Reload corrected float32 verifier; adopted existing queue without restarting simulations"
+}

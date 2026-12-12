@@ -1,0 +1,30 @@
+{
+  "verified_raw_sources_and_reward": true,
+  "baseline_score": 0.012349300060397207,
+  "candidate_score": 0.012857534421195778,
+  "relative_reduction_vs_v22": -0.0411549122875734,
+  "comfort_delta": -0.00012026058221592738,
+  "passes_gate": false,
+  "trajectory_sha256": "a9ce2f68c800f39f70bc2cdcc8b22228b7d9e534e3563ed02757007d0b0ee93b",
+  "operation_diagnostics": [
+    {
+      "label": "v22",
+      "ahu_running_fraction": 0.4595734126984127,
+      "active_pressure_mean_pa": 202.22333716143163,
+      "time_mean_total_flow_m3_s": 3.6789454528472074,
+      "comfort_loss": 0.0001208549887321299,
+      "energy_loss": 0.009946346659553311,
+      "carbon_loss": 0.002282098404155852
+    },
+    {
+      "label": "pulse",
+      "ahu_running_fraction": 0.4616815476190476,
+      "active_pressure_mean_pa": 201.99787373380124,
+      "time_mean_total_flow_m3_s": 3.9342362021821984,
+      "comfort_loss": 5.944065162025038e-07,
+      "energy_loss": 0.010456282031049745,
+      "carbon_loss": 0.0024006580017388816
+    }
+  ],
+  "finding": "Pulse does not reduce AHU running time (45.957% ->46.168%). Mean active pressure stays near202Pa, while time-mean total airflow increases6.94%. Actual energy/carbon loss increases despite lower comfort loss. Reject unchanged candidate; no further rollout or export."
+}

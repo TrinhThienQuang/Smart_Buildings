@@ -1,0 +1,12 @@
+verified root step 0
+verified root step 100
+verified root step 200
+216 {'rank': 78, 'ratio': 0.9999999999888665} {'rank': 78, 'ratio': 0.6376584460870239}
+verified root step 300
+verified root step 400
+468 {'rank': 78, 'ratio': 0.9999999999888669} {'rank': 78, 'ratio': 0.6086699027022178}
+verified root step 500
+verified root step 600
+verified root step 700
+744 {'rank': 78, 'ratio': 0.9999999999888669} {'rank': 78, 'ratio': 0.7364442940106928}
+{'own': {'rmse_k': 0.09197118269966155, 'p95_k': 0.1881845928541531, 'worst_room_p95_k': 0.26956476013133107}, 'spatial': {'rmse_k': 0.0917162354481095, 'p95_k': 0.18711828222719434, 'worst_room_p95_k': 0.2851974323309366}, 'relative_gain': 0.0027720340661987475, 'coverage': 1.0, 'passes': False}

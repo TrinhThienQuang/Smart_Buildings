@@ -1,0 +1,30 @@
+{
+  "hypothesis": "Late cooling can save envelope heat ingress, but without sufficient stored-cold buffer it can leave rooms above the occupied target. Derive curvature from the existing buffer instead of applying power0.5 everywhere.",
+  "mechanism": "Keep the ordinary cooling ramp linear. For an existing stored-cooling target, choose power in[0.5,1] so the last five-minute preparation target does not exceed the ordinary occupied upper target when the original linear ramp permits it. No new storage depth, duration, margin or climate-specific coefficient.",
+  "parent_sha256": "4e102d8ba5aac86f9be986237e9ae43b04fa206f6e670b49f18293e493856127",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "controller_sha256": "c2081b9a6e3bc93db36a87dc49c7925ff4f98fc8214c24153c9eda42cd8d3393",
+  "wrapper_sha256": "215c7eba143bb64c0c2ab1b1918762c825163291b58eff71efd8a1f02e26c65c",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016
+    }
+  ],
+  "seed": 42,
+  "decision": "Measure actual7day loss on hot and tropical training climates. Retain only if useful compared with original24 and V108 without a material comfort regression. Any final panel must be measured on the selected exact source, or reused after complete own-history action equality.",
+  "handoff": "No notebook from these two cases. Full-month panel and adequate Kaggle projection margin still required.",
+  "submission_modified": false,
+  "public_score": false
+}

@@ -1,0 +1,326 @@
+{
+  "scope": "Retrospective input correlation and final parameter diagnosis, not a fit, policy or causal explanation proof. Inputs reconstructed from original commands and already-matured temperatures. No threshold/parameters changed.",
+  "rows": [
+    {
+      "room_index": 0,
+      "mature_recovery_samples": 299,
+      "delta_coil_air_correlation": -0.9966173236160224,
+      "delta_net_std_kw": 5.540942325931721,
+      "delta_contrast_std_kw": 7.120222831429601,
+      "final_learned_coil_air_gain_ratio": 0.9739752995583069
+    },
+    {
+      "room_index": 1,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9856854713598531,
+      "delta_net_std_kw": 6.343378702895456,
+      "delta_contrast_std_kw": 9.070711113686784,
+      "final_learned_coil_air_gain_ratio": 0.9753634390819873
+    },
+    {
+      "room_index": 2,
+      "mature_recovery_samples": 227,
+      "delta_coil_air_correlation": -0.98633194116393,
+      "delta_net_std_kw": 6.133478720899424,
+      "delta_contrast_std_kw": 8.826649803421587,
+      "final_learned_coil_air_gain_ratio": 0.9576843127565755
+    },
+    {
+      "room_index": 3,
+      "mature_recovery_samples": 239,
+      "delta_coil_air_correlation": -0.9839326612498159,
+      "delta_net_std_kw": 6.306114327737082,
+      "delta_contrast_std_kw": 8.469780240369207,
+      "final_learned_coil_air_gain_ratio": 0.9795499908472035
+    },
+    {
+      "room_index": 4,
+      "mature_recovery_samples": 275,
+      "delta_coil_air_correlation": -0.9942893149223834,
+      "delta_net_std_kw": 5.493274887785615,
+      "delta_contrast_std_kw": 7.948449755913218,
+      "final_learned_coil_air_gain_ratio": 0.9590463890817773
+    },
+    {
+      "room_index": 5,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9944483191925003,
+      "delta_net_std_kw": 5.103058521121115,
+      "delta_contrast_std_kw": 8.180742126069267,
+      "final_learned_coil_air_gain_ratio": 0.9493363250961959
+    },
+    {
+      "room_index": 6,
+      "mature_recovery_samples": 169,
+      "delta_coil_air_correlation": -0.982693118952091,
+      "delta_net_std_kw": 4.950554563318914,
+      "delta_contrast_std_kw": 6.887135306479857,
+      "final_learned_coil_air_gain_ratio": 0.9591535488733843
+    },
+    {
+      "room_index": 7,
+      "mature_recovery_samples": 203,
+      "delta_coil_air_correlation": -0.9813896306249463,
+      "delta_net_std_kw": 5.7031721386210945,
+      "delta_contrast_std_kw": 8.778697469886756,
+      "final_learned_coil_air_gain_ratio": 0.9780832798647388
+    },
+    {
+      "room_index": 8,
+      "mature_recovery_samples": 109,
+      "delta_coil_air_correlation": -0.9894630808237724,
+      "delta_net_std_kw": 5.331888187347171,
+      "delta_contrast_std_kw": 7.2513772099735565,
+      "final_learned_coil_air_gain_ratio": 1.6286407800888083
+    },
+    {
+      "room_index": 9,
+      "mature_recovery_samples": 239,
+      "delta_coil_air_correlation": -0.9876930294241645,
+      "delta_net_std_kw": 5.6023492847961815,
+      "delta_contrast_std_kw": 8.475835064663071,
+      "final_learned_coil_air_gain_ratio": 0.9769605532369775
+    },
+    {
+      "room_index": 10,
+      "mature_recovery_samples": 279,
+      "delta_coil_air_correlation": -0.995444828311654,
+      "delta_net_std_kw": 5.4040062570621386,
+      "delta_contrast_std_kw": 7.969609384943664,
+      "final_learned_coil_air_gain_ratio": 0.9594683217484818
+    },
+    {
+      "room_index": 11,
+      "mature_recovery_samples": 286,
+      "delta_coil_air_correlation": -0.9962807199145681,
+      "delta_net_std_kw": 5.845068377468892,
+      "delta_contrast_std_kw": 7.317222694394607,
+      "final_learned_coil_air_gain_ratio": 0.9748957252605194
+    },
+    {
+      "room_index": 12,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9874711918726343,
+      "delta_net_std_kw": 6.147398547888587,
+      "delta_contrast_std_kw": 9.316056404310226,
+      "final_learned_coil_air_gain_ratio": 0.9446219704755661
+    },
+    {
+      "room_index": 13,
+      "mature_recovery_samples": 299,
+      "delta_coil_air_correlation": -0.9960480449853787,
+      "delta_net_std_kw": 5.471261899590814,
+      "delta_contrast_std_kw": 7.475836037755746,
+      "final_learned_coil_air_gain_ratio": 0.9712066521392954
+    },
+    {
+      "room_index": 14,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.984231457834642,
+      "delta_net_std_kw": 6.319306937251505,
+      "delta_contrast_std_kw": 9.23158599843168,
+      "final_learned_coil_air_gain_ratio": 0.9720125243296328
+    },
+    {
+      "room_index": 15,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9856725038112395,
+      "delta_net_std_kw": 5.747083064979593,
+      "delta_contrast_std_kw": 9.059011808066545,
+      "final_learned_coil_air_gain_ratio": 0.9844259522384422
+    },
+    {
+      "room_index": 16,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9852351222304995,
+      "delta_net_std_kw": 6.248374153860758,
+      "delta_contrast_std_kw": 9.265702410145028,
+      "final_learned_coil_air_gain_ratio": 0.9652442782506819
+    },
+    {
+      "room_index": 17,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9951315840926678,
+      "delta_net_std_kw": 5.637132019093447,
+      "delta_contrast_std_kw": 8.422353756723739,
+      "final_learned_coil_air_gain_ratio": 0.9479565065241237
+    },
+    {
+      "room_index": 18,
+      "mature_recovery_samples": 196,
+      "delta_coil_air_correlation": -0.9867283803169946,
+      "delta_net_std_kw": 4.3957035624371965,
+      "delta_contrast_std_kw": 6.524462514285989,
+      "final_learned_coil_air_gain_ratio": 2.0543947352799377
+    },
+    {
+      "room_index": 19,
+      "mature_recovery_samples": 280,
+      "delta_coil_air_correlation": -0.9961237533273366,
+      "delta_net_std_kw": 4.98634823128797,
+      "delta_contrast_std_kw": 8.128929482661832,
+      "final_learned_coil_air_gain_ratio": 0.9384795930416818
+    },
+    {
+      "room_index": 20,
+      "mature_recovery_samples": 207,
+      "delta_coil_air_correlation": -0.9819050460668194,
+      "delta_net_std_kw": 5.361122030621415,
+      "delta_contrast_std_kw": 8.443687808637499,
+      "final_learned_coil_air_gain_ratio": 1.1234183662005197
+    },
+    {
+      "room_index": 21,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.980867788712702,
+      "delta_net_std_kw": 6.089383579473647,
+      "delta_contrast_std_kw": 9.1459060412723,
+      "final_learned_coil_air_gain_ratio": 0.985061017814285
+    },
+    {
+      "room_index": 22,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9851576180949339,
+      "delta_net_std_kw": 6.248000436585699,
+      "delta_contrast_std_kw": 9.254881232060454,
+      "final_learned_coil_air_gain_ratio": 0.9764245476022638
+    },
+    {
+      "room_index": 23,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9936236792633586,
+      "delta_net_std_kw": 6.0733514498433046,
+      "delta_contrast_std_kw": 8.064919880998874,
+      "final_learned_coil_air_gain_ratio": 0.955784720821503
+    },
+    {
+      "room_index": 24,
+      "mature_recovery_samples": 299,
+      "delta_coil_air_correlation": -0.9965903734758748,
+      "delta_net_std_kw": 5.230010899222941,
+      "delta_contrast_std_kw": 7.557887822135275,
+      "final_learned_coil_air_gain_ratio": 0.9491845396067043
+    },
+    {
+      "room_index": 25,
+      "mature_recovery_samples": 191,
+      "delta_coil_air_correlation": -0.9879455062905516,
+      "delta_net_std_kw": 4.363525512630748,
+      "delta_contrast_std_kw": 6.301850622872816,
+      "final_learned_coil_air_gain_ratio": 2.313136475320298
+    },
+    {
+      "room_index": 26,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9967498544983431,
+      "delta_net_std_kw": 4.91575322531564,
+      "delta_contrast_std_kw": 8.24111248938009,
+      "final_learned_coil_air_gain_ratio": 0.9504566650961374
+    },
+    {
+      "room_index": 27,
+      "mature_recovery_samples": 299,
+      "delta_coil_air_correlation": -0.995106790613658,
+      "delta_net_std_kw": 5.516968248424987,
+      "delta_contrast_std_kw": 7.443715319059626,
+      "final_learned_coil_air_gain_ratio": 0.9886606786152724
+    },
+    {
+      "room_index": 28,
+      "mature_recovery_samples": 239,
+      "delta_coil_air_correlation": -0.9907291882499224,
+      "delta_net_std_kw": 4.64448275897392,
+      "delta_contrast_std_kw": 7.800790656265423,
+      "final_learned_coil_air_gain_ratio": 0.9697564034281922
+    },
+    {
+      "room_index": 29,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9878756333101095,
+      "delta_net_std_kw": 4.90455978182502,
+      "delta_contrast_std_kw": 7.8775243830775175,
+      "final_learned_coil_air_gain_ratio": 1.051441927600286
+    },
+    {
+      "room_index": 30,
+      "mature_recovery_samples": 227,
+      "delta_coil_air_correlation": -0.9899899554696778,
+      "delta_net_std_kw": 5.650948583266494,
+      "delta_contrast_std_kw": 8.562276133378449,
+      "final_learned_coil_air_gain_ratio": 0.9171965097913676
+    },
+    {
+      "room_index": 31,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9870651990378534,
+      "delta_net_std_kw": 5.253789764571406,
+      "delta_contrast_std_kw": 8.35781080862752,
+      "final_learned_coil_air_gain_ratio": 1.0043518617503857
+    },
+    {
+      "room_index": 32,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9957522232634982,
+      "delta_net_std_kw": 5.2517261733050375,
+      "delta_contrast_std_kw": 8.278602224248141,
+      "final_learned_coil_air_gain_ratio": 0.9552375030194703
+    },
+    {
+      "room_index": 33,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9842340992947205,
+      "delta_net_std_kw": 6.402969057064117,
+      "delta_contrast_std_kw": 9.071590028698262,
+      "final_learned_coil_air_gain_ratio": 0.9763222112914491
+    },
+    {
+      "room_index": 34,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9882679085311916,
+      "delta_net_std_kw": 6.637258792535423,
+      "delta_contrast_std_kw": 7.462588082879498,
+      "final_learned_coil_air_gain_ratio": 1.0296633982471064
+    },
+    {
+      "room_index": 35,
+      "mature_recovery_samples": 100,
+      "delta_coil_air_correlation": -0.9928807308051794,
+      "delta_net_std_kw": 5.463889943752561,
+      "delta_contrast_std_kw": 7.539714628256669,
+      "final_learned_coil_air_gain_ratio": 1.2837131531233898
+    },
+    {
+      "room_index": 36,
+      "mature_recovery_samples": 156,
+      "delta_coil_air_correlation": -0.9920294253493682,
+      "delta_net_std_kw": 4.25131948087143,
+      "delta_contrast_std_kw": 6.289123679281294,
+      "final_learned_coil_air_gain_ratio": 1.4457032384988493
+    },
+    {
+      "room_index": 37,
+      "mature_recovery_samples": 251,
+      "delta_coil_air_correlation": -0.9871592928701375,
+      "delta_net_std_kw": 6.560090958364001,
+      "delta_contrast_std_kw": 7.523271907518556,
+      "final_learned_coil_air_gain_ratio": 1.012996052128002
+    },
+    {
+      "room_index": 38,
+      "mature_recovery_samples": 215,
+      "delta_coil_air_correlation": -0.9791904860461709,
+      "delta_net_std_kw": 7.1313014123413865,
+      "delta_contrast_std_kw": 8.270204507617668,
+      "final_learned_coil_air_gain_ratio": 1.0475209494550302
+    }
+  ],
+  "correlation_min_median_max": [
+    -0.9967498544983431,
+    -0.9879455062905516,
+    -0.9791904860461709
+  ],
+  "rooms_absolute_correlation_at_least0_98": 38,
+  "room_count": 39,
+  "reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd",
+  "no_model_refit_or_control": true
+}

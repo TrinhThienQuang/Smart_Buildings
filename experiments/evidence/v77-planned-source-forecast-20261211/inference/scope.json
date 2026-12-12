@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-12-11T04:46:05.078585+00:00",
+  "outcome": "Primary causal planned-response model passes both family bounds at6calls. At12calls V45passes, V35RMSE.38693K/p95.85911K fails frozen .3/.6 bounds. Conditional known plans and reused known geometry, no actual control or reward qualification.",
+  "verification": "Independent full prediction and metrics replay, exactfit coefficients, causal future truth poisoning, prefix checks and coupled implicit power equation residual verified. Matrix maxcondition1.527.",
+  "artifact_hashes": {
+    "report.json": "6242c4fda48a15a097b2314c56aaf68f1443f1288867e0a2ad3749098af110e1",
+    "preflight.json": "474e01a247f7057b90c65f1e24e7ade127db5d6b672e4fee1e825f4907b5fef0",
+    "verify.log": "6a108ee4024ba2a6fbc20169eed18b30fe335d10c8fde03048b57dff910c1a7c",
+    "protocol.json": "1d447e3b15efc99a8e66560e619f85411febf056c55992fb6ae61c3d81843988",
+    "manifest.json": "4a94d87b9324ba840eab5e3b6709faba1e16678fba6b1bd817bf909be950d545",
+    "models.npz": "eef7c171e00c578bea948391e90463b56696af99acbf1fb45f90ca16f3253449",
+    "worker.log": "8e4572cb03e437992607c1bfbbe07c070b59b65a86c878fe4bfc18c897401ceb",
+    "verification.json": "6a108ee4024ba2a6fbc20169eed18b30fe335d10c8fde03048b57dff910c1a7c",
+    "terminal-hashes.json": "669754224f136c3f803ee8d4dc9745f15b96b8f3ff54af0260bff895043ec2d4",
+    "v35-2292.npz": "b3b9df731a57abb2b985d4c28097d8a6291a473c247457f6952d2fe54aec9614",
+    "run.py": "f3af427b21202e9681d1634337f3ee28eccfb27b93556401ed39d81e483aa16a",
+    "verify.py": "b8be4e50c0ccf9138b0913caa7333df537ca065f2ccae0e8222bbf71c1b003bc",
+    "v35-4308.npz": "a6af652181900fb3b390175923a59a78a92fc0d5d64180f3206bb11ba54c7f91",
+    "preflight.py": "0771330b9104e066b3d5616989b84592110b15d129dda92744f1198215b3bde3",
+    "v45-744.npz": "470287a1f561060b9b4dceb7c28af139adc903efbfc5562b9c18b2ced7522f4d",
+    "response_model.py": "a19e65df9e6bc4460a069019d537a8392ffe52cbd91cd2af89bca5f578733210"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "calibration": [
+    {
+      "weather": "fairbanks_1",
+      "calibration_rows": 24024,
+      "selected": 73,
+      "fraction": 0.0030386280386280385,
+      "precision": 0.7397260273972602,
+      "max_probability": 0.9303374959798297
+    },
+    {
+      "weather": "phoenix_5",
+      "calibration_rows": 30030,
+      "selected": 489,
+      "fraction": 0.016283716283716283,
+      "precision": 0.7832310838445807,
+      "max_probability": 0.9610668332265334
+    }
+  ],
+  "qualified": false,
+  "criterion": "Fixed p>=.9, >=95%precision and >=2%coverage in both climates. Only one fixed classifier, no parameter or threshold sweep.",
+  "scope": "Supervised offline classifier on existing causal participant features; actual occupancy is a label only. No control or score inferred.",
+  "decision": "Stop: insufficient calibrated vacancy evidence; no feedback rollout or notebook."
+}

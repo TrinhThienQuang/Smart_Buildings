@@ -1,0 +1,41 @@
+{
+  "stage": "V78 frozen full-month train",
+  "steps": 8640,
+  "seed": 42,
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_2",
+      "singapore_1"
+    ],
+    [
+      "building_train_4",
+      "denver_2"
+    ],
+    [
+      "building_train_5",
+      "atlanta_6"
+    ]
+  ],
+  "gate": {
+    "minimum_mean_score_reduction": 0.05,
+    "minimum_pair_wins": 4,
+    "maximum_pair_relative_regression": 0.05,
+    "maximum_pair_relative_regression_vs_aligned": 0.05,
+    "worst_leave_one_out_mean_delta_max": 0.0
+  },
+  "declared_utc": "2026-12-11T04:56:32.138934+00:00",
+  "prerequisite": "Verify the two frozen V78 prescreen receipts, raw score reconstruction and their exact gate before any train execution. No V63 screen-panel prerequisite.",
+  "reuse": "Fresh V78 guard full8640 command replay on each bound V63 raw tape. Reuse only if every serialized command equals. Otherwise simulate fullmonth from reset using unchanged qualification.simulate.",
+  "simulation": "The helper module policy factory validates actual participant metadata against canonical metadata and delegates to frozen V78 harness.build. The original helper source is unchanged.",
+  "verification": "Official reward capture, exact ownhistory command replay, perstep reward reconstruction, full exogenous input equality, canonical physical/source/config/asset bindings, and all V32 fulltrain gates.",
+  "outputs": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train",
+  "notebook_or_kaggle_action": false
+}

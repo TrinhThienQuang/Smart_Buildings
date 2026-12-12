@@ -1,0 +1,20 @@
+{
+  "scope": "Paired10day synthetic experiments on known geometry, capacity multipliers0.5 and1.5. Diagnostic development data, not independent hidden buildings.",
+  "rows": [
+    {
+      "capacity": "light",
+      "baseline_score": 0.013224847472297876,
+      "candidate_score": 0.013709333671451733,
+      "relative_reduction": -0.036634539654896825,
+      "trajectory_sha256": "1bc4f97551067b2f75f772e02b381102c6e6bebb6f93f8bfc2d622afa0d87e02"
+    },
+    {
+      "capacity": "heavy",
+      "baseline_score": 0.01320496513524429,
+      "candidate_score": 0.013524676576424907,
+      "relative_reduction": -0.024211456668469467,
+      "trajectory_sha256": "b90f2264db3cb594e097906b64699c9f3ccfeab259c80bac58b35d10dfc6cd5b"
+    }
+  ],
+  "finding": "Both tested capacity variants regress; the tested fixed charging strategy is not selected."
+}

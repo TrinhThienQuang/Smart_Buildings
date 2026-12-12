@@ -1,0 +1,611 @@
+{
+  "timestamp_utc": "2026-12-11T04:52:34.700822+00:00",
+  "scope": "Independent bounded read-only snapshot of completed V65 development episodes. No policy replay repeated. Frozen candidate and physical sources and stress full panel independently verified first. Reused development, no hidden/Public claim.",
+  "passed": true,
+  "complete": true,
+  "verified_cases": 10,
+  "pending": [],
+  "errors": [],
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640,
+      "score": 0.0060164017428068865,
+      "baseline": 0.006557105898818244,
+      "gain": 0.08246079358102276,
+      "components": [
+        0.0002747834316750305,
+        0.0016647995284835848,
+        0.004076818797688315
+      ],
+      "component_deltas": [
+        7.78965498771456e-05,
+        -0.0002178937735563388,
+        -0.000400706919849822
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 55,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          334
+        ],
+        "actions": [
+          8640,
+          86
+        ],
+        "discrete": [
+          8640,
+          5
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.2983294822864764e-08,
+        "max_allowed_bound": 4.769099376339948e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 1.7881393421514957e-08,
+        "max_allowed_bound": 3.27869213692633e-08
+      },
+      "raw_sha256": "8696051e7fa26d3b9114b2fea0582ce6ce76f691c1c00fd870d930583a854292",
+      "receipt_sha256": "bc0f2381791591fa2fda12fe328df9197ac971721b2723f6e7da7d7476a3873f",
+      "baseline_metadata_sha256": "a3fc9b7ca7cb4b0503ac18741e00309e6f52f7d1d1a4be36f3b9141b4f30a430",
+      "baseline_trajectory_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "steps": 8640,
+      "score": 0.004385080758408077,
+      "baseline": 0.004341530779193245,
+      "gain": -0.010031019340815295,
+      "components": [
+        0.00014239187711375027,
+        0.0033733988163050055,
+        0.000869290065504713
+      ],
+      "component_deltas": [
+        8.893040415209047e-05,
+        -2.8629479829928462e-05,
+        -1.6750945495813533e-05
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 55,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          334
+        ],
+        "actions": [
+          8640,
+          86
+        ],
+        "discrete": [
+          8640,
+          5
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.573666959051259e-09,
+        "max_allowed_bound": 1.639491611219844e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.2351741776893697e-09,
+        "max_allowed_bound": 4.214234791150209e-09
+      },
+      "raw_sha256": "f48dcf018e2f4fcdf4087df4789584eb8fa2574a79bc01afeb66d92c69c4d981",
+      "receipt_sha256": "c9d0df502ed7ed7023fdf87f84b8faafd51ecec8c6c37f92b6bdb98f81cac884",
+      "baseline_metadata_sha256": "ea58aad058802ef527c85fec605f64afa4c330abbab5def1217abb6837cf5f3d",
+      "baseline_trajectory_sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "steps": 8640,
+      "score": 0.007245549907885881,
+      "baseline": 0.007907383596095012,
+      "gain": 0.08369818918813698,
+      "components": [
+        0.00017314147781847722,
+        0.0018425274728111549,
+        0.005229880949044417
+      ],
+      "component_deltas": [
+        -9.739713709614611e-06,
+        -0.00022242627147803706,
+        -0.00042966771194591705
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 55,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          334
+        ],
+        "actions": [
+          8640,
+          86
+        ],
+        "discrete": [
+          8640,
+          5
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.960464483090178e-09,
+        "max_allowed_bound": 2.3846224493227916e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.384185787684956e-08,
+        "max_allowed_bound": 3.2782555822459155e-08
+      },
+      "raw_sha256": "330a237fb06a24a52ae1522179f7fb887c621061d9be2d6d8ce36f65c35ba029",
+      "receipt_sha256": "cea97dca763c9bbb7741413ccce57ef3292f84f187e10b209a292f2b47aef12c",
+      "baseline_metadata_sha256": "2c827b58907325696a8fa44b20b77485ee8326fe4b985a2a228f738347f2cb81",
+      "baseline_trajectory_sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "steps": 8640,
+      "score": 0.005689578237383507,
+      "baseline": 0.005691200978507941,
+      "gain": 0.00028513157953169443,
+      "components": [
+        0.00016081627495837203,
+        0.0044372263099969,
+        0.0010915356554882978
+      ],
+      "component_deltas": [
+        3.78324152466547e-05,
+        -3.187570382444209e-05,
+        -7.579453338419501e-06
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 55,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          334
+        ],
+        "actions": [
+          8640,
+          86
+        ],
+        "discrete": [
+          8640,
+          5
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.461333774103849e-09,
+        "max_allowed_bound": 2.3845496788456756e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.451430876684093e-09,
+        "max_allowed_bound": 8.199276958042845e-09
+      },
+      "raw_sha256": "0f98cf7d6459343e9859230f85efeb20b7704f4672bab0d9bf2ba5732b7fb60a",
+      "receipt_sha256": "009395d3d5c31feda8bc7c332fda257b775570641fcce24293a3a48160a4f1fb",
+      "baseline_metadata_sha256": "9427cf020f90dc67022dea5cf5cd965bb942b75aae9e562b01d36484d58afb91",
+      "baseline_trajectory_sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "steps": 8640,
+      "score": 0.0057817000134357715,
+      "baseline": 0.005687106513046703,
+      "gain": -0.016632974988610272,
+      "components": [
+        0.0002936185712933881,
+        0.004451402970706904,
+        0.0010366784669826185
+      ],
+      "component_deltas": [
+        0.00013982267221738156,
+        -3.65895638145099e-05,
+        -8.639612021262835e-06
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 55,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          334
+        ],
+        "actions": [
+          8640,
+          86
+        ],
+        "discrete": [
+          8640,
+          5
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.9173315874153616e-08,
+        "max_allowed_bound": 3.2783465389983275e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 6.705522553884791e-09,
+        "max_allowed_bound": 1.2037344768291066e-08
+      },
+      "raw_sha256": "308aba9a8fb055373bc86419008215b2785c155ee5d7c24c2e3a8f26cc5ff54b",
+      "receipt_sha256": "7320f2308f7a51fed8ee600abce68ea1d3ebc12ede903a39ba66af4677fa1a38",
+      "baseline_metadata_sha256": "86cc0599b74ceaf9384fdf80ea996ef523183511c6fc73ad87eeacbd7e3c1fba",
+      "baseline_trajectory_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "steps": 8640,
+      "score": 0.004016886770455972,
+      "baseline": 0.004700259871119501,
+      "gain": 0.145390493164533,
+      "components": [
+        3.5906081124221285e-05,
+        0.0012257965408934979,
+        0.0027551841479638555
+      ],
+      "component_deltas": [
+        -0.0001725033482641041,
+        -0.00018310323943869326,
+        -0.0003277665165417904
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 54,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          283
+        ],
+        "actions": [
+          8640,
+          71
+        ],
+        "discrete": [
+          8640,
+          4
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 8.940696710757479e-09,
+        "max_allowed_bound": 1.6391277932070353e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 1.7881393421514957e-08,
+        "max_allowed_bound": 3.278255622983857e-08
+      },
+      "raw_sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae",
+      "receipt_sha256": "a61da66075f517130e87afac3137deadf8a5bc8529061814eeb2c064d3f228b4",
+      "baseline_metadata_sha256": "8457d1599c953e0fa5d968c668d9ba19225cb22f894b6e2a4232dc677195b59b",
+      "baseline_trajectory_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "steps": 8640,
+      "score": 0.003217722973482961,
+      "baseline": 0.00328826269367255,
+      "gain": 0.021451972290816412,
+      "components": [
+        8.008926247801264e-05,
+        0.0024533355731376073,
+        0.0006842981391498513
+      ],
+      "component_deltas": [
+        -2.9947397097017516e-05,
+        -2.9075941716925294e-05,
+        -1.151638121747831e-05
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 54,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          283
+        ],
+        "actions": [
+          8640,
+          71
+        ],
+        "discrete": [
+          8640,
+          4
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.4680048213432393e-09,
+        "max_allowed_bound": 4.214234833106782e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 5.564652405531945e-09,
+        "max_allowed_bound": 1.1979137093907583e-08
+      },
+      "raw_sha256": "5f8e94c6d4d65d2553b09af05d7f553822adbe6e32658594c07ee822eac70487",
+      "receipt_sha256": "7f7d729280458eee90444bd5c6a36151745da0c1ef75ef2965a0cca6318cb9b5",
+      "baseline_metadata_sha256": "f387b10f7a45efd7553c9bc164228a26ed2eeace69f0faa35e817addbff9b654",
+      "baseline_trajectory_sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640,
+      "score": 0.020086001728107778,
+      "baseline": 0.022816785620276885,
+      "gain": 0.11968311126797393,
+      "components": [
+        0.00012884677765990263,
+        0.005349320502646488,
+        0.014607834441794022
+      ],
+      "component_deltas": [
+        -0.0005858151552708009,
+        -0.0007129917580149837,
+        -0.0014319769915797469
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 54,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          283
+        ],
+        "actions": [
+          8640,
+          71
+        ],
+        "discrete": [
+          8640,
+          4
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.384185787684956e-08,
+        "max_allowed_bound": 3.725290463759494e-08
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 2.6589259516374142e-08,
+        "max_allowed_bound": 5.215406623984808e-08
+      },
+      "raw_sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+      "receipt_sha256": "e2f3572eeda8f2d5e690acc7926c5a85ae88e9fc2d1a4a3b0ae5d1c8b0953e56",
+      "baseline_metadata_sha256": "c85f7095f5ad903caa16e81ab153e7eefa1a1728243c9b340503b2221a2dc652",
+      "baseline_trajectory_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "steps": 8640,
+      "score": 0.009417736857772838,
+      "baseline": 0.009548394374107419,
+      "gain": 0.013683715943791253,
+      "components": [
+        2.772583459983164e-05,
+        0.0076409062698052435,
+        0.0017491047529479065
+      ],
+      "component_deltas": [
+        -6.745235119851145e-05,
+        -5.10555938213926e-05,
+        -1.2149567984225335e-05
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 54,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          283
+        ],
+        "actions": [
+          8640,
+          71
+        ],
+        "discrete": [
+          8640,
+          4
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.470348355378739e-09,
+        "max_allowed_bound": 7.450580940764677e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 7.264316079225175e-09,
+        "max_allowed_bound": 1.2340024633051673e-08
+      },
+      "raw_sha256": "303ae9419c23966e01474cf8b7b2306f360137ef40a215bcf7cc6daa34032583",
+      "receipt_sha256": "b0be9a8344697a0c42fe52dc38adcc96bd358172e0abec3ba63c31b56dbaeee6",
+      "baseline_metadata_sha256": "38d8e6b120f474406ca34a282d6f70050836334a78dd28cdababfa88669a25da",
+      "baseline_trajectory_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "steps": 8640,
+      "score": 0.0053706582196133045,
+      "baseline": 0.005467615069000502,
+      "gain": 0.01773293257912567,
+      "components": [
+        0.00012782896002252168,
+        0.00423956452605578,
+        0.0010032647320608872
+      ],
+      "component_deltas": [
+        -5.635118517764522e-05,
+        -3.252493706954601e-05,
+        -8.080727967622967e-06
+      ],
+      "all_exogenous_equal": true,
+      "exogenous_fields": 54,
+      "all_initial_observations_equal": true,
+      "shapes": {
+        "observations": [
+          8641,
+          283
+        ],
+        "actions": [
+          8640,
+          71
+        ],
+        "discrete": [
+          8640,
+          4
+        ],
+        "reward": [
+          8640,
+          4
+        ]
+      },
+      "dtypes": {
+        "observations": "float32",
+        "actions": "float32",
+        "discrete": "int32",
+        "reward": "float64"
+      },
+      "reward_reconstruction": {
+        "max_absolute_reconstruction_error": 3.4924596548080444e-09,
+        "max_allowed_bound": 8.196548488725479e-09
+      },
+      "baseline_reward_reconstruction": {
+        "max_absolute_reconstruction_error": 4.190951585769653e-09,
+        "max_allowed_bound": 1.2340024602024423e-08
+      },
+      "raw_sha256": "8dc8b143053de022e698ab310184f842e22457edb4f480233928b5c276d40e1f",
+      "receipt_sha256": "fb25eccc3bbe00502ee4509a44b4ced88f27f7006ec1f0d22e9d2c5bd848e998",
+      "baseline_metadata_sha256": "3f7a333d49b14001fa19aaf456296af18a39bb04fafb7a9475875c2d07c8dff8",
+      "baseline_trajectory_sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80"
+    }
+  ],
+  "script_sha256": "811744175e441c5fb0b447b1b3e5b91d9b2a89b46eaf7bf726f8d009263155fb",
+  "aggregate": {
+    "gain": 0.06286806933518141,
+    "wins": 8,
+    "worst_relative_regression": 0.016632974988610272,
+    "worst_loo_delta": -0.00022750492136843544,
+    "passes": false,
+    "matches_runner_panel": true,
+    "panel_sha256": "599699e5779446000c22dc26c191b70606b2dab277e14e1ae7bf7aedcd4d4933"
+  }
+}

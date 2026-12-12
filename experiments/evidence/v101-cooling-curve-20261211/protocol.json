@@ -1,0 +1,29 @@
+{
+  "hypothesis": "The linear air-temperature ramp can distribute compressor/fan work poorly relative to slower wall heat storage. Change its curvature without adding below-target cold storage or changing duration.",
+  "powers": {
+    "late": 0.5,
+    "early": 2.0
+  },
+  "formula": "target=final+(initial-final)*(remaining/duration)**power, with the existing stored-cooling final target preserved.",
+  "interpretation": "Power2 frontloads preparation; power0.5 backloads it. No thermal lookahead, new sensor, private state, or per-building lookup.",
+  "unchanged": "All notebook24 parameters, heating ramp, vacancies, model fitting and occupied bands.",
+  "cases": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "selection": "A candidate needs >=0.5% total-loss gain and comfort component delta<=0.0002 on the full seven-day hot training case to justify further physical evaluation.",
+  "next": "Only a passing candidate receives tropical different-layout evaluation and full-duration checks, followed by a genuine candidate Kaggle projection with margin. No notebook export from this screen.",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "wrapper_sha256": "7e08d369b9d94097b43b87d15a92023d900814318712dd70e1ffbe3ae4830434",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "sources": {
+    "experiments/evidence/v101-cooling-curve-20261211/controller-late.py": "67a4e69811a35eede31650d94bdd7df3a1e485827f50f0e2d849f7ffc9b8467d",
+    "experiments/evidence/v101-cooling-curve-20261211/controller-early.py": "442242cc065547c02c1801b0289f371ed19fa57ecebfd251a6d091c21ebe9c1d"
+  },
+  "submission_modified": false,
+  "public_score": false
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "Causal opportunity counts on known completed train observations; not a candidate or energy benefit.",
+  "criteria": "Within3h before known scheduled opening; past24h maxOAT>comfortUpper+3K and currentOAT<comfortLower-0.3K. No future weather used in the eligibility rule.",
+  "initial_error": "An exploratory slice before288 yielded empty history; corrected to require full288past samples before any reduction. No policy or simulation changed.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "oat_minmax_k": [
+        231.14999389648438,
+        274.25
+      ],
+      "eligible_steps": 0,
+      "eligible_room_k_quantiles": null
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "oat_minmax_k": [
+        298.1499938964844,
+        319.25
+      ],
+      "eligible_steps": 0,
+      "eligible_room_k_quantiles": null
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "oat_minmax_k": [
+        296.6499938964844,
+        306.1499938964844
+      ],
+      "eligible_steps": 0,
+      "eligible_room_k_quantiles": null
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "oat_minmax_k": [
+        262.54998779296875,
+        293.1499938964844
+      ],
+      "eligible_steps": 0,
+      "eligible_room_k_quantiles": null
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "oat_minmax_k": [
+        286.45001220703125,
+        307.04998779296875
+      ],
+      "eligible_steps": 72,
+      "eligible_room_k_quantiles": [
+        294.2781982421875,
+        296.46665954589844,
+        297.01963806152344,
+        297.29589080810547,
+        298.52154541015625
+      ]
+    }
+  ]
+}

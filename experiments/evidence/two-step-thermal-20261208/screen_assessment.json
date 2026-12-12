@@ -1,0 +1,15 @@
+{
+  "same_steps": 2016,
+  "baseline_score": 0.04106489824394769,
+  "candidate_score": 0.04104950172464553,
+  "relative_reduction": 0.00037493138813338156,
+  "comfort_delta": 0.0,
+  "controller_diagnostics": {
+    "two_step_attempts": 860,
+    "two_step_selected": 28
+  },
+  "passes_screen": false,
+  "candidate_trajectory_sha256": "ebeccb72e7a8b891d682328c87e497214b43f9af4c76a6fdbda6814299d4aef6",
+  "decision": "reject; no export",
+  "scope": "Own7day train screen only; not a Public score"
+}

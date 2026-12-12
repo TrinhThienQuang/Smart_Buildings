@@ -1,0 +1,224 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "seed": 42,
+      "score": 0.041734540411248924,
+      "baseline_v22": 0.04489411922375573,
+      "gain_vs_v22": 0.0703784564022567,
+      "components": [
+        0.0009251030586649851,
+        0.011669167684648428,
+        0.02914026970574654
+      ],
+      "component_deltas_vs_v22": [
+        -0.00047720393209201077,
+        -0.0008871419702235373,
+        -0.0017952328955194608
+      ],
+      "raw_sha256": "9bec06ac1b5286a36e5b156c8db97d5aaaa2da249971d2ac5fdfb6e35eecd563",
+      "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "94f10fcae7e5ec885883eeb9ae438d2ff2e573a1e9f337fe0879f52191b072af",
+      "baseline_v22_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 664.9947124140017,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 7,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.042018796586509984,
+      "gain_vs24": 0.006764976590317606,
+      "component_deltas_vs24": [
+        2.5428974485750857e-06,
+        -9.596358800788713e-05,
+        -0.00019083547195704044
+      ],
+      "baseline24_raw_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640,
+      "seed": 42,
+      "score": 0.019913022397117352,
+      "baseline_v22": 0.022816785620276885,
+      "gain_vs_v22": 0.12726434264163,
+      "components": [
+        0.00013656159579678866,
+        0.005283452232243791,
+        0.014493008587984758
+      ],
+      "component_deltas_vs_v22": [
+        -0.000578100337133915,
+        -0.0007788600284176807,
+        -0.0015468028453890115
+      ],
+      "raw_sha256": "60dcf68ae4da029c0e8e008a47844c433f12b1113ba6bf2068d714d17f5555e5",
+      "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "d2addcd97c0a0fa162bdcdd135abfea4f4b984489afddebc3db336da3451b2ab",
+      "baseline_v22_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 497.8964746900001,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 7,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.020076682514012713,
+      "gain_vs24": 0.008151751006727936,
+      "component_deltas_vs24": [
+        1.2176432029144093e-06,
+        -5.533069607972091e-05,
+        -0.00010954706574179963
+      ],
+      "baseline24_raw_sha256": "78e7ada22e6759629026e6fc95b90829007f7d601d254f74c0a019e52d13e1bc"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640,
+      "seed": 42,
+      "score": 0.00573528637248307,
+      "baseline_v22": 0.006557105898818244,
+      "gain_vs_v22": 0.1253326603255389,
+      "components": [
+        4.4119345291867434e-05,
+        0.001643882262457097,
+        0.004047284762141823
+      ],
+      "component_deltas_vs_v22": [
+        -0.00015276753650601742,
+        -0.0002388110395828265,
+        -0.00043024095539631466
+      ],
+      "raw_sha256": "c2c5846c5af6cff5d7f5bb5a84ce751e40782c26fe69f16f2a05738da3cc240e",
+      "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "c9467c39202e8db2cea561c918958a1afece24a2e0d89d9e87ef09d436a9c209",
+      "baseline_v22_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 531.1474283280004,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 7,
+        "reserve_zone_calls": 0
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.005773772675998198,
+      "gain_vs24": 0.006665711602245383,
+      "component_deltas_vs24": [
+        1.407141327989492e-06,
+        -1.4371300308589977e-05,
+        -2.552213483862989e-05
+      ],
+      "baseline24_raw_sha256": "1b396c9c4a357c4d5c7403c38bbf12bc5624815fb3d0cc4c123b50733143b39f"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016,
+      "seed": 42,
+      "score": 0.004337568390087293,
+      "baseline_v22": 0.004474967573558041,
+      "gain_vs_v22": 0.030703950634775712,
+      "components": [
+        7.551927215396452e-05,
+        0.0034272884378590373,
+        0.0008347606836087792
+      ],
+      "component_deltas_vs_v22": [
+        -0.00010892594514649275,
+        -2.2926127135251136e-05,
+        -5.54711109760405e-06
+      ],
+      "raw_sha256": "6966b1bd3f95182294913ec0d0bb43afb68f94db44ae93bd310344c944bc9c64",
+      "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+      "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+      "inputs_sha256": "52d055f474db4d6235850f4e69ba195fd2bac085ba652b57a608dc87fba9e0f9",
+      "baseline_v22_sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242",
+      "identical_initial_and_exogenous": true,
+      "elapsed_seconds": 392.3091030980013,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "numba": "0.60.0",
+        "scipy": "1.16.3",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      },
+      "counters": {
+        "arrival_expired_calls": 0,
+        "reserve_zone_calls": 210
+      },
+      "submission_modified": false,
+      "public_score": false,
+      "baseline24": 0.004332296193795281,
+      "gain_vs24": -0.0012169519479214852,
+      "component_deltas_vs24": [
+        1.0486709635381703e-05,
+        -4.534517857892467e-06,
+        -6.79988659699378e-07
+      ],
+      "baseline24_raw_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71"
+    }
+  ],
+  "pending_cases": [],
+  "measured_months": 3,
+  "measured_month_gain_vs24": 0.007166759363624209,
+  "hot_component_replay": {
+    "exact": true,
+    "exact_commands": 2016,
+    "first_mismatch": null,
+    "reused_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v101-cooling-curve-20261211/late-0.npz",
+    "raw_sha256": "4ec3ecc7019280c334026b76a4008c7c8e186b85ccf9fd779124d745c3b48ac4",
+    "score": 0.012150044883402723,
+    "baseline24": 0.01219078251285412,
+    "gain_vs24": 0.0033416746963077504,
+    "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+    "meaning": "Reuse the prior actual hot score only if every command matches its own recorded physical history from reset. Otherwise a new physical run is required."
+  },
+  "protocol_sha256": "97a9c7f351df97594cc47eb7a510a8f88a78b82b9914b916d388bad0472f6e23",
+  "scope": "Monthly cases pooled only with other monthly cases. Tropical/hot weekly cases are separate. This is direct local reward evidence, not a Kaggle score.",
+  "target_evidence_complete": false,
+  "notebook_exported": false,
+  "useful_for_more_validation": true
+}

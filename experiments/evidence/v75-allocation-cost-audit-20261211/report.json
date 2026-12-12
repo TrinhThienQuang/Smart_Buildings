@@ -1,0 +1,966 @@
+{
+  "scope": "Corrected price timing uses exact scenario origin plus five-minute calls and officialUS workday calendar. Read-only original-cost roomcoil omission opportunity. Causal observer and own actions replayed exactly. Nominal uniform room occupancy only; no changed dynamics/rebound/savedpump term or causal reward estimate. Normalization configuration is not participant metadata, source audit only.",
+  "normalization": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "N": 39,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.75,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003076923076923077,
+      "start": "2023-01-01 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0100979101343561,
+        1.083724281524089,
+        1.1672171352099998
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8262002372617888,
+        0.8805045323420562,
+        0.9283916031646465
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0100979101343561,
+        1.0210912954234765,
+        1.0983293887347325
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8710052756196863,
+        0.9212414338709098,
+        0.9283916031646465
+      ]
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "N": 39,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.75,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003076923076923077,
+      "start": "2023-07-16 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0100979101343561,
+        1.083724281524089,
+        1.1672171352099998
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8262002372617888,
+        0.8805045323420562,
+        0.9283916031646465
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.083367205565262,
+        1.0943605908543823,
+        1.1646723660381941
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8278553716824755,
+        0.8735866075743857,
+        0.8807367768681225
+      ]
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "N": 85,
+      "AHUs": 9,
+      "rooms_per_AHU": 9.444444444444445,
+      "max_electricity_w": 720000.0,
+      "max_gas_w": 1845000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.0014117647058823528,
+      "start": "2023-02-05 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9686609686609687,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        2.3022174589956835e-07,
+        2.4700268524765557e-07,
+        2.6603239548945874e-07
+      ],
+      "annual_gas_coefficient": [
+        1.1298464783067196e-07,
+        1.2041087621771707e-07,
+        1.2695953547550722e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9784424200731655,
+        1.0497614123025363,
+        1.1306376808301997
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8003079221339265,
+        0.8529103732088295,
+        0.8992967096181763
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.9983236051217569,
+        1.0089724683647794,
+        1.0820768124879472
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8318922267467735,
+        0.8794397676398908,
+        0.8863658575540518
+      ]
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "N": 54,
+      "AHUs": 6,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 480000.0,
+      "max_gas_w": 1230000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.0022222222222222222,
+      "start": "2023-02-26 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        3.453326188493525e-07,
+        3.705040278714834e-07,
+        3.9904859323418803e-07
+      ],
+      "annual_gas_coefficient": [
+        1.6947697174600794e-07,
+        1.8061631432657563e-07,
+        1.9043930321326084e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932518,
+        1.000360875253005,
+        1.0774312017323078
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570357,
+        0.8127734144695904,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.9513436707630859,
+        0.9614914110299662,
+        1.0311555507238084
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.7927443572528078,
+        0.8380543668097782,
+        0.8446545230809199
+      ]
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "N": 79,
+      "AHUs": 8,
+      "rooms_per_AHU": 9.875,
+      "max_electricity_w": 640000.0,
+      "max_gas_w": 1640000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.0015189873417721519,
+      "start": "2023-08-20 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0128205128205128,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        2.589994641370144e-07,
+        2.7787802090361254e-07,
+        2.99286444925641e-07
+      ],
+      "annual_gas_coefficient": [
+        1.2710772880950597e-07,
+        1.3546223574493173e-07,
+        1.4282947740994563e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0230478833412069,
+        1.0976181825692695,
+        1.182181457456282
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8367925479959143,
+        0.8917930519874673,
+        0.9402940596154754
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0976160900160863,
+        1.1087504161422466,
+        1.1799254763122269
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8382598528050559,
+        0.8845525748668315,
+        0.8917944129976676
+      ]
+    },
+    {
+      "building": "building_train_7",
+      "weather": "atlanta_8",
+      "N": 36,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003333333333333333,
+      "start": "2023-11-12 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932519,
+        1.0003608752530053,
+        1.0774312017323076
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570358,
+        0.8127734144695905,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.9628168752494703,
+        0.9729646155163505,
+        1.0415797399085664
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.7859643968074367,
+        0.8305921199893658,
+        0.8371922762605074
+      ]
+    },
+    {
+      "building": "building_train_7",
+      "weather": "denver_5",
+      "N": 36,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003333333333333333,
+      "start": "2023-07-02 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932519,
+        1.0003608752530053,
+        1.0774312017323076
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570358,
+        0.8127734144695905,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0000312666756266,
+        1.0101790069425067,
+        1.0750821840352562
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.764174189245362,
+        0.8063876377609714,
+        0.8129877940321131
+      ]
+    },
+    {
+      "building": "building_train_7",
+      "weather": "fairbanks_7",
+      "N": 36,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003333333333333333,
+      "start": "2023-09-10 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932519,
+        1.0003608752530053,
+        1.0774312017323076
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570358,
+        0.8127734144695905,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.99288740359938,
+        1.0030351438662604,
+        1.0686872778813632
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.7683334778007397,
+        0.8110340527699123,
+        0.817634209041054
+      ]
+    },
+    {
+      "building": "building_train_7",
+      "weather": "phoenix_3",
+      "N": 36,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003333333333333333,
+      "start": "2023-04-23 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932519,
+        1.0003608752530053,
+        1.0774312017323076
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570358,
+        0.8127734144695905,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.9842880188274844,
+        0.9944357590943644,
+        1.0609666034146084
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.7733550546896859,
+        0.8166271485565111,
+        0.8232273048276527
+      ]
+    },
+    {
+      "building": "building_train_7",
+      "weather": "singapore_6",
+      "N": 36,
+      "AHUs": 4,
+      "rooms_per_AHU": 9.0,
+      "max_electricity_w": 320000.0,
+      "max_gas_w": 820000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.003333333333333333,
+      "start": "2023-09-03 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 0.9230769230769231,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        5.179989282740288e-07,
+        5.557560418072251e-07,
+        5.98572889851282e-07
+      ],
+      "annual_gas_coefficient": [
+        2.5421545761901194e-07,
+        2.7092447148986347e-07,
+        2.8565895481989125e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        0.9323980708932519,
+        1.0003608752530053,
+        1.0774312017323076
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.7626463728570358,
+        0.8127734144695905,
+        0.8569768644596738
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        0.99288740359938,
+        1.0030351438662604,
+        1.0686872778813632
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.7683334778007397,
+        0.8110340527699123,
+        0.817634209041054
+      ]
+    },
+    {
+      "building": "building_train_8",
+      "weather": "atlanta_1",
+      "N": 30,
+      "AHUs": 3,
+      "rooms_per_AHU": 10.0,
+      "max_electricity_w": 240000.0,
+      "max_gas_w": 615000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.004,
+      "start": "2023-01-22 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0256410256410255,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        6.90665237698705e-07,
+        7.410080557429668e-07,
+        7.980971864683761e-07
+      ],
+      "annual_gas_coefficient": [
+        3.389539434920159e-07,
+        3.6123262865315125e-07,
+        3.8087860642652167e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.11151208361445,
+        1.197145779702564
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8473848587300398,
+        0.9030815716328782,
+        0.9521965160663042
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.0472731235112578,
+        1.1264916807535719
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8933387442253192,
+        0.9448630090983691,
+        0.9521965160663042
+      ]
+    },
+    {
+      "building": "building_train_8",
+      "weather": "denver_6",
+      "N": 30,
+      "AHUs": 3,
+      "rooms_per_AHU": 10.0,
+      "max_electricity_w": 240000.0,
+      "max_gas_w": 615000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.004,
+      "start": "2023-08-13 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0256410256410255,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        6.90665237698705e-07,
+        7.410080557429668e-07,
+        7.980971864683761e-07
+      ],
+      "annual_gas_coefficient": [
+        3.389539434920159e-07,
+        3.6123262865315125e-07,
+        3.8087860642652167e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.11151208361445,
+        1.197145779702564
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8473848587300398,
+        0.9030815716328782,
+        0.9521965160663042
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.111509964573252,
+        1.1227852315364522,
+        1.1948612418351665
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8488707370177782,
+        0.8957494429031206,
+        0.9030829498710559
+      ]
+    },
+    {
+      "building": "building_train_8",
+      "weather": "fairbanks_8",
+      "N": 30,
+      "AHUs": 3,
+      "rooms_per_AHU": 10.0,
+      "max_electricity_w": 240000.0,
+      "max_gas_w": 615000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.004,
+      "start": "2023-10-22 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0256410256410255,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        6.90665237698705e-07,
+        7.410080557429668e-07,
+        7.980971864683761e-07
+      ],
+      "annual_gas_coefficient": [
+        3.389539434920159e-07,
+        3.6123262865315125e-07,
+        3.8087860642652167e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.11151208361445,
+        1.197145779702564
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8473848587300398,
+        0.9030815716328782,
+        0.9521965160663042
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0961111060180826,
+        1.107386372981283,
+        1.1810610485761974
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8578464724707662,
+        0.9057649606625804,
+        0.9130984676305155
+      ]
+    },
+    {
+      "building": "building_train_8",
+      "weather": "phoenix_4",
+      "N": 30,
+      "AHUs": 3,
+      "rooms_per_AHU": 10.0,
+      "max_electricity_w": 240000.0,
+      "max_gas_w": 615000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.004,
+      "start": "2023-06-04 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0256410256410255,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        6.90665237698705e-07,
+        7.410080557429668e-07,
+        7.980971864683761e-07
+      ],
+      "annual_gas_coefficient": [
+        3.389539434920159e-07,
+        3.6123262865315125e-07,
+        3.8087860642652167e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.11151208361445,
+        1.197145779702564
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8473848587300398,
+        0.9030815716328782,
+        0.9521965160663042
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.1078818626389197,
+        1.1191571296021199,
+        1.1916162757349449
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.850981284074833,
+        0.8981091839986213,
+        0.9054426909665565
+      ]
+    },
+    {
+      "building": "building_train_8",
+      "weather": "singapore_7",
+      "N": 30,
+      "AHUs": 3,
+      "rooms_per_AHU": 10.0,
+      "max_electricity_w": 240000.0,
+      "max_gas_w": 615000.0,
+      "weights": {
+        "energy_cost_weight": 0.2,
+        "carbon_emission_weight": 0.2,
+        "productivity_weight": 0.6
+      },
+      "uniform_room_small_deviation_comfort_slope": 0.004,
+      "start": "2023-10-15 06:00",
+      "pure_size_correction_relative_to_39room4AHU": 1.0256410256410255,
+      "annual_all_month_daytype_hour_electric_coefficient": [
+        6.90665237698705e-07,
+        7.410080557429668e-07,
+        7.980971864683761e-07
+      ],
+      "annual_gas_coefficient": [
+        3.389539434920159e-07,
+        3.6123262865315125e-07,
+        3.8087860642652167e-07
+      ],
+      "annual_actual_to_proxy_electric_ratio": [
+        1.0359978565480574,
+        1.11151208361445,
+        1.197145779702564
+      ],
+      "annual_actual_to_proxy_heat_ratio": [
+        0.8473848587300398,
+        0.9030815716328782,
+        0.9521965160663042
+      ],
+      "start_month_actual_to_proxy_electric_ratio": [
+        1.0961111060180826,
+        1.107386372981283,
+        1.1810610485761974
+      ],
+      "start_month_actual_to_proxy_heat_ratio": [
+        0.8578464724707662,
+        0.9057649606625804,
+        0.9130984676305155
+      ]
+    }
+  ],
+  "replays": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "steps": 8640,
+      "serialized_actions_matched": 8640,
+      "score": 0.042054280236423575,
+      "uniform_room_slope": 0.003076923076923077,
+      "stat": {
+        "all": {
+          "room_calls": 336960,
+          "positive_coil_calls": 114620,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 103217.99572868373,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        },
+        "occupied_comfort": {
+          "room_calls": 114816,
+          "positive_coil_calls": 99047,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 86502.52209709314,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        }
+      }
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "steps": 8640,
+      "serialized_actions_matched": 8640,
+      "score": 0.01425497381918393,
+      "uniform_room_slope": 0.003076923076923077,
+      "stat": {
+        "all": {
+          "room_calls": 336960,
+          "positive_coil_calls": 0,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.0,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        },
+        "occupied_comfort": {
+          "room_calls": 126906,
+          "positive_coil_calls": 0,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.0,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        }
+      }
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "steps": 8640,
+      "serialized_actions_matched": 8640,
+      "score": 0.00475623131417451,
+      "uniform_room_slope": 0.0014117647058823528,
+      "stat": {
+        "all": {
+          "room_calls": 734400,
+          "positive_coil_calls": 0,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.0,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        },
+        "occupied_comfort": {
+          "room_calls": 263415,
+          "positive_coil_calls": 0,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.0,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        }
+      }
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "steps": 8640,
+      "serialized_actions_matched": 8640,
+      "score": 0.00472149613367155,
+      "uniform_room_slope": 0.0022222222222222222,
+      "stat": {
+        "all": {
+          "room_calls": 466560,
+          "positive_coil_calls": 73471,
+          "below_proxy_marginal_calls": 16,
+          "below_exact_nominal_marginal_calls": 6,
+          "positive_skip_utility_calls": 30,
+          "coil_kwh": 17094.478726799105,
+          "below_proxy_coil_kwh": 9.19264097518056,
+          "below_exact_nominal_coil_kwh": 5.776461307848946,
+          "positive_skip_coil_kwh": 9.195607438615296,
+          "proxy_skip_utility_sum": 2.5690032779038567,
+          "nominal_skip_utility_sum": 1.294649597188322,
+          "positive_skip_comfort_increase_sum": 8.4657256484345,
+          "proxy_skip_nominal_score_credit": 6.60751871888852e-07,
+          "proxy_skip_nominal_fraction_of_score": 0.0001399454438131744,
+          "nominal_skip_score_credit": 3.329860075072845e-07,
+          "nominal_skip_fraction_of_score": 7.052552794284437e-05
+        },
+        "occupied_comfort": {
+          "room_calls": 175554,
+          "positive_coil_calls": 62366,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 14,
+          "coil_kwh": 13210.245734563343,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0029664634347381226,
+          "proxy_skip_utility_sum": 0.002678723124941168,
+          "nominal_skip_utility_sum": 0.001947790494088368,
+          "positive_skip_comfort_increase_sum": 0.0008810329967445796,
+          "proxy_skip_nominal_score_credit": 6.889719971556502e-10,
+          "proxy_skip_nominal_fraction_of_score": 1.459223893549795e-07,
+          "nominal_skip_score_credit": 5.009749213190247e-10,
+          "nominal_skip_fraction_of_score": 1.0610512158345334e-07
+        }
+      }
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "steps": 8640,
+      "serialized_actions_matched": 8640,
+      "score": 0.004184114703192553,
+      "uniform_room_slope": 0.0015189873417721519,
+      "stat": {
+        "all": {
+          "room_calls": 682560,
+          "positive_coil_calls": 5,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.015034548898217691,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        },
+        "occupied_comfort": {
+          "room_calls": 244900,
+          "positive_coil_calls": 0,
+          "below_proxy_marginal_calls": 0,
+          "below_exact_nominal_marginal_calls": 0,
+          "positive_skip_utility_calls": 0,
+          "coil_kwh": 0.0,
+          "below_proxy_coil_kwh": 0.0,
+          "below_exact_nominal_coil_kwh": 0.0,
+          "positive_skip_coil_kwh": 0.0,
+          "proxy_skip_utility_sum": 0.0,
+          "nominal_skip_utility_sum": 0.0,
+          "positive_skip_comfort_increase_sum": 0.0,
+          "proxy_skip_nominal_score_credit": 0.0,
+          "proxy_skip_nominal_fraction_of_score": 0.0,
+          "nominal_skip_score_credit": 0.0,
+          "nominal_skip_fraction_of_score": 0.0
+        }
+      }
+    }
+  ],
+  "sources": {
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.gin": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/phoenix_5/config.gin": "dfaa4ef2a34123e9462dc29714b69f3f167e078383158ed9e6aa44070895eb28",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_2/singapore_1/config.gin": "a259a6b3da0e352ec335d3bed7b65328ffb6341d0209629445e99f0138230253",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_4/denver_2/config.gin": "9e0ad79fd478cdeba7e551f386c38756d974802e3e91fa8a1092c5a8c6f17c88",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_5/atlanta_6/config.gin": "c6c3b6ecda0765c8fa13ef9478ed6ec542e0ea724b321d7f21d973fbfcfa1eac",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_7/atlanta_8/config.gin": "dc5c1f96b7f5c2cf1948fb1ce8c5dd3a387e7178d8aa935fe79bd75b3dce686c",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_7/denver_5/config.gin": "3ffb5d9999ea2e758ef2ce69561d811181b7e65c05338d3cba8fe4232a33e0f0",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_7/fairbanks_7/config.gin": "e24796050ad0799d84df28491f128c2e0f4f92d79078df53caece84e28c67450",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_7/phoenix_3/config.gin": "e1baa451f480fb133605faf891cb6de284b7c3be3c5515fe2c55167e9749466d",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_7/singapore_6/config.gin": "5c1e8b08bb3da92194c1dda038898ccbd5c2a203b3d4206c7cb81dcbd7a2fd99",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_8/atlanta_1/config.gin": "625215f4f28bd7e0269d8890a65cceddc8944683bca9406b7911df81f0f5a10b",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_8/denver_6/config.gin": "c6d2a87adc9f485e7f12e8505e21493a1e2658b86d6db05c5490ec9f91d55771",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_8/fairbanks_8/config.gin": "9b66ad48ad40d477f9d5c18ecde294deb7c8c1c4ddc9a5813bd0d31cb3253f61",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_8/phoenix_4/config.gin": "a786272e319742f47971be222fb96bc1d5d08571ba70188da0296a8690a8dd6f",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_8/singapore_7/config.gin": "7ac1569a4be2d92a1bbe994766ece7c0de8103edad0d3c931f88dceacf7df3c5",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-singapore_1.npz": "1e6010acfd013afdb63f8bc1f032051b401454cb5bf09917eb6a57bf2900a65a",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005"
+  },
+  "script_sha256": "024898050ca36c3e33e9b16ed26a7927cecb10780436fb30d57568b489bfeb92",
+  "actual_control_gain_proven": false
+}

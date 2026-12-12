@@ -1,0 +1,29 @@
+{
+  "hypothesis": "The existing approximate, one-interval allocator objective may prefer an inefficient pattern of full correction versus off. Coarse energy-price changes test the physical long-run tradeoff.",
+  "variants": {
+    "half": 0.5,
+    "double": 2.0
+  },
+  "cases": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "selection": "Select lowest pooled actual weighted loss only if at least 1% lower than notebook24, both climates improve, no additional comfort component above 0.0002 per case. Otherwise reject.",
+  "validation": "A passing setting requires unchanged longer episodes and separate climates/seeds before a notebook is produced. No forecast or proxy result qualifies a submission.",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "sources": {
+    "experiments/evidence/v98-economic-effort-20261211/controller-half.py": "5d6c131b3c78e808caebaf4798701cfc85e4aa6b82e19c4341a77936f1bf6441",
+    "experiments/evidence/v98-economic-effort-20261211/controller-double.py": "10bd235a298fb58cc1e6dd49ec56662e5e518ba05db90cdb1199778f7434d1a2"
+  },
+  "submission_modified": false,
+  "public_score": false
+}

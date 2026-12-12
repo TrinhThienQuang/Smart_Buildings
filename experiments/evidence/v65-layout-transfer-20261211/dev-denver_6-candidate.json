@@ -1,0 +1,27 @@
+{
+  "label": "dev-denver_6-candidate",
+  "case": "denver_6",
+  "pair": [
+    "building_train_8",
+    "denver_6"
+  ],
+  "steps": 8640,
+  "sha256": "5f8e94c6d4d65d2553b09af05d7f553822adbe6e32658594c07ee822eac70487",
+  "config_sha256": "c6d2a87adc9f485e7f12e8505e21493a1e2658b86d6db05c5490ec9f91d55771",
+  "score": 0.003217722973482961,
+  "components": [
+    8.008926247801264e-05,
+    0.0024533355731376073,
+    0.0006842981391498513
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.00328826269367255,
+  "baseline_sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966",
+  "gain": 0.021451972290816412,
+  "component_deltas": [
+    -2.9947397097017516e-05,
+    -2.9075941716925294e-05,
+    -1.151638121747831e-05
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "integrity_passes": true,
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "held_rows": 36036,
+      "test_prediction_exact": true,
+      "test_metrics_exact": true
+    },
+    {
+      "weather": "phoenix_5",
+      "held_rows": 36036,
+      "test_prediction_exact": true,
+      "test_metrics_exact": true
+    }
+  ],
+  "qualified": false,
+  "report_sha256": "057bdcb96304b0a7a5b874f69adc6d342e6db7ccae5fddfc1f3f8069cbb35a45",
+  "verifier_sha256": "0060d5ea4ebd7a4c64e1cc68c74bc9c02b21ece32c4e16474859be9c2d0724d3",
+  "decision": "Bothclimates regressinMSE versusuniform. No expectedweightcontroller or furtherphysicaltrial follows this model. Privilegedcounts remainoffline labels only."
+}

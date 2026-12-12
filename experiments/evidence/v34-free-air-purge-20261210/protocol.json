@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-12-10T16:57:01.012486+00:00",
+  "hypothesis": "Pure outside-air ventilation during already-hot unoccupied AHU-off periods may displace later compressor work without active deep cooling. Unlike old freecooling criteria, OAT need not be below comfort lower bound.",
+  "audits": [
+    "results/v23-audit-20261209/full-fairbanks_1",
+    "results/v23-audit-20261209/full-phoenix_5"
+  ],
+  "sources": {
+    "smart_buildings/learning/economic_thermal_policy.py": "7ea7aaa8c81d9a1b9f7c5a3e2811326a5c37be641a094475e88b45ac78ac0e6f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "smart_buildings/learning/vacancy_aware_thermal_policy.py": "56f5065fb94a51bf1155248f58e87c022e4c29b72202f35a04c2e4e04a34ce4c",
+    "smart_buildings/learning/stored_cooling_policy.py": "2de6a38d980de1166ef577b37fc423fb3a7be62ddb69b16dc22f0bf52ae8eae6",
+    "smart_buildings/learning/ramped_thermal_policy.py": "d0293ef5981824bc0bfd7d6b5a974a47506501a856b9a85ae2055931bff232f8",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/night_band_thermal_policy.py": "4022218082bbfed73713447225a46cd504ee0e2f1c9416526aa1118e519f4360",
+    "scripts/diagnose_free_air_purge_opportunity.py": "cfad45331ddd0a7c656e441e7c51410d27740a554dbc8e7aabaed882abb00757",
+    "tests/test_free_air_purge_opportunity.py": "9fbe26823197b37181841860813559734f1ae7448223135655660074ab9c0034"
+  },
+  "causal_criteria": "After288 observations; past24h maxOAT>comfortUpper+3; comfort flag false; observed aggregate count0; AHU reference off; comfortLower+0.5<=currentOAT<=305K; at least one room>comfortUpper+0.5 and >OAT+1.",
+  "counterfactual": "200Pa pure outside-air305K setpoint, full damper for eligible hot rooms and min0.1others, cap20m3/s. Only evaluate times thermal removal/3.5 exceeds fan watts. No actual commands or simulator branches.",
+  "opportunity_screen": {
+    "minimum_ahu_steps": 72,
+    "minimum_pair_budget_fraction": 0.02
+  },
+  "scope": "Optimistic displacement budget on unchanged baseline states, not actual saving/global bound/qualification. Repeated removal, changed future temperatures, rebound and future weather not simulated.",
+  "zero_electric_reference_steps": "Coefficient imputed to largest measured electrical reward coefficient; deliberately generous estimate, no guarantee it bounds unseen time prices.",
+  "on_pass": "Only justify a fixed small prospective closed-loop warm screen, no deployment or export. Candidate mechanism must never request compressor/reheat for purge and must respect actual occupant observations.",
+  "on_fail": "Stop this unchanged eligibility/mechanism; do not lower budget gate after seeing result.",
+  "public_target_verified": false
+}

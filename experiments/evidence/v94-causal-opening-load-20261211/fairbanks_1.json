@@ -1,0 +1,21 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "score": 0.0420394297903756,
+  "baseline": 0.042054280236423575,
+  "gain": 0.0003531256738787958,
+  "component_deltas": [
+    3.2168676948489404e-06,
+    -6.907456410300273e-06,
+    -1.1159851958469914e-05
+  ],
+  "guard_zone_calls": 1482,
+  "exact_replayed_commands": 8640,
+  "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+  "baseline_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+  "raw_sha256": "4c277914271d13cf0256c580e56e8d6ee451af0c00da0642aed5d1b4e07fa2bf",
+  "manifest_sha256": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb"
+}

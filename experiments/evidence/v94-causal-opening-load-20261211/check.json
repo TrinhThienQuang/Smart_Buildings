@@ -1,0 +1,93 @@
+{
+  "passes": true,
+  "technical_passes": true,
+  "forecast_passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 2016,
+      "evaluated_room_calls": 1482,
+      "raw_rmse": 0.4220142100790524,
+      "corrected_rmse": 0.07861016946632762,
+      "rmse_reduction": 0.8137262499961737,
+      "phases": {
+        "1": {
+          "room_calls": 741,
+          "raw_rmse": 0.33582500664613607,
+          "corrected_rmse": 0.0848068671723822
+        },
+        "2": {
+          "room_calls": 741,
+          "raw_rmse": 0.49336958958615984,
+          "corrected_rmse": 0.07188124072006143
+        }
+      },
+      "maturity_exact_2calls": true,
+      "compensation_only_first2": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 2016,
+      "evaluated_room_calls": 1482,
+      "raw_rmse": 0.2870482400569694,
+      "corrected_rmse": 0.07317265065527079,
+      "rmse_reduction": 0.7450858760160017,
+      "phases": {
+        "1": {
+          "room_calls": 741,
+          "raw_rmse": 0.21937350520709117,
+          "corrected_rmse": 0.054693271888554405
+        },
+        "2": {
+          "room_calls": 741,
+          "raw_rmse": 0.34156792802129626,
+          "corrected_rmse": 0.08784713779037577
+        }
+      },
+      "maturity_exact_2calls": true,
+      "compensation_only_first2": true,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "disabled_exact_commands": 8640,
+      "enabled_valid_steps": 2016,
+      "evaluated_room_calls": 3230,
+      "raw_rmse": 0.40654706154180303,
+      "corrected_rmse": 0.09630529801177283,
+      "rmse_reduction": 0.7631140226508062,
+      "phases": {
+        "1": {
+          "room_calls": 1615,
+          "raw_rmse": 0.3140566760555267,
+          "corrected_rmse": 0.05434711035177525
+        },
+        "2": {
+          "room_calls": 1615,
+          "raw_rmse": 0.481590521835203,
+          "corrected_rmse": 0.12488319521330608
+        }
+      },
+      "maturity_exact_2calls": true,
+      "compensation_only_first2": true,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    }
+  ],
+  "pooled_warm_rmse_reduction": 0.759655529597378,
+  "evaluated_warm_room_calls": 4712,
+  "policy_sha256": "46414d8ecc1f04dcb1da0106ded74ce518a2899490f92ef25faafad8940ce38b",
+  "script_sha256": "f3d2c7a302c4ce962c9cc49bc04a084b1026239555a7106ba5d8aae6705a1635",
+  "scope": "Chronological same-policy baseline forecast test, not a control reward. Enabled2016steps are only technical validity on past baseline observations. Full new physical feedback still required."
+}

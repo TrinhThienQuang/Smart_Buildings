@@ -1,0 +1,17 @@
+{
+  "sources_rawhash_actionbounds_float32reward_and_metrics_verified": true,
+  "all4608commands_reproduced_from_own_current_recorded_sensors": true,
+  "storage_counters_and_original_gate_checked": true,
+  "gate_components_passed": {
+    "total_reduction": false,
+    "comfort": true,
+    "zone_calls": true,
+    "days": false,
+    "repayment_duration": true,
+    "terminal_room_debt": true,
+    "terminal_mass_debt": false
+  },
+  "relative_total_reduction": -0.003337953763340673,
+  "no_official_rollout_or_submission_started": true,
+  "receipt_serialization_corrected_without_result_changes": true
+}

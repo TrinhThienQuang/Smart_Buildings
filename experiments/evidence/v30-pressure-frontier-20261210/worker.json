@@ -1,0 +1,7 @@
+{
+  "pid": 434435,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/diagnose_pressure_frontier.py"
+  ]
+}

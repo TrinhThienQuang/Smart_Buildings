@@ -1,0 +1,5 @@
+{
+  "scope":"Known V22 Fairbanks and Phoenix month. For each joule of coil heat and mechanical cooling electricity, allow purchase at the cheapest normalized coefficient for the same fuel in the preceding three hours or current call. Perfect foresight, unlimited plant capacity, lossless storage, no extra fans or changes to comfort. No cross-fuel switching and no weather-dependent efficiency changes. This bounds only pure advance time shifting of the recorded demand within this horizon.",
+  "lookback_calls":36,"pairs":["full-fairbanks_1","full-phoenix_5"],
+  "gate":"Pursue thermal storage driven by the reward tariff alone only if the idealized reduction is >=3% of the pooled total loss or >=5% on either pair. Validate coefficients against all nonzero audited sources with <0.000002 absolute weighted loss discrepancy per step."
+}

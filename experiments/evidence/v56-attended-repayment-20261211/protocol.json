@@ -1,0 +1,5 @@
+{
+  "scope":"Account for maturation of the second weekend of the failed V54 research variant. Official replay for V32 and V54, common seed/config, 5184 calls (18 days). Reproduce both existing 4608-step prefixes bit-for-bit. Resume 576 additional calls on each evolved physical state. During the extension both policies use ordinary V32 feedback; disable extra night setback only in the V54 arm after step 4607. At least 2 attended sessions are required in the extra 48h, explicitly graded from official counts. Never promote the failed V54 cold gate from this posthoc diagnostic.",
+  "profile":"screen-building_train_1-fairbanks_1","seed":42,"steps":5184,"known_prefix":4608,
+  "metrics":"Report cumulative and extension weighted loss difference, comfort, energy and carbon, end state room differences, number of attended post-weekend openings and prefix verification. V22 official reference over identical 5184 steps. Diagnose whether concentrated morning deficits reveal a feasible mechanism."
+}

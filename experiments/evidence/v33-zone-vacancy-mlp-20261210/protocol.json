@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-12-10T16:49:52.159369+00:00",
+  "hypothesis": "Fixed nonlinear residual classifier with spatial centering and 3-call aggregate arrival abstention can identify empty rooms at 99.5% precision; offline labels only.",
+  "scope": "Exploratory reused same-geometry validation, not untouched holdout or measured reward gain.",
+  "sources": {
+    "smart_buildings/learning/economic_thermal_policy.py": "7ea7aaa8c81d9a1b9f7c5a3e2811326a5c37be641a094475e88b45ac78ac0e6f",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "scripts/diagnose_zone_vacancy_signal.py": "ec48035e327ccc605700e5c06ef96288687b3eae8fddd8a15ce39106f89c2bc6",
+    "smart_buildings/learning/vacancy_aware_thermal_policy.py": "56f5065fb94a51bf1155248f58e87c022e4c29b72202f35a04c2e4e04a34ce4c",
+    "smart_buildings/learning/stored_cooling_policy.py": "2de6a38d980de1166ef577b37fc423fb3a7be62ddb69b16dc22f0bf52ae8eae6",
+    "smart_buildings/learning/ramped_thermal_policy.py": "d0293ef5981824bc0bfd7d6b5a974a47506501a856b9a85ae2055931bff232f8",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/night_band_thermal_policy.py": "4022218082bbfed73713447225a46cd504ee0e2f1c9416526aa1118e519f4360",
+    "scripts/diagnose_zone_vacancy_mlp.py": "3ec9a92447952e223b4890fb5fdfccbc77a37b3492544579dce2e9c3a10fdcd2",
+    "tests/test_zone_vacancy_mlp.py": "a90ed2a53d3d3b86c331429639b6610a66a5033266bf4beb32fa0bdd837fcc66"
+  },
+  "audits": [
+    "results/v23-audit-20261209/full-fairbanks_1",
+    "results/v23-audit-20261209/full-phoenix_5"
+  ],
+  "model": {
+    "hidden_widths": [
+      24,
+      12
+    ],
+    "seed": 42,
+    "regularization": 0.001,
+    "maxiter": 300,
+    "ftol": 1e-09
+  },
+  "split": {
+    "fit_days": [
+      0,
+      13
+    ],
+    "purge_days": [
+      14,
+      20
+    ],
+    "calibration_days": [
+      15,
+      19
+    ],
+    "test_days": [
+      21,
+      29
+    ]
+  },
+  "test_gate": {
+    "minimum_precision": 0.995,
+    "minimum_recall": 0.2,
+    "minimum_classifications": 100,
+    "minimum_days": 5,
+    "minimum_day_precision": 0.98
+  },
+  "accepted_variant": "arrival_guarded only; unguarded same model diagnostic control",
+  "arrival_guard": "Abstain for all rooms if total count increases >1e-4 at t,t-1,t-2. Guarded rows remain in recall denominator.",
+  "feature_spec": "Old 15 causal features plus 5 median-centered same-time residual/power features. No room/building/weather ID, future observation, true state or occupancy labels in features.",
+  "retries_or_hyperparameter_search": false,
+  "on_failure": "Retain failure; no deployment or same-architecture tuning on these test days.",
+  "on_pass": "Still require distinct train geometries, current candidate observation regime and closed-loop official reward validation.",
+  "submission_exported": false,
+  "public_target_verified": false
+}

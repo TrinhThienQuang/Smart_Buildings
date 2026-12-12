@@ -1,0 +1,8 @@
+{
+  "experiments/evidence/v45-orthogonal-spatial-20261211/protocol.json": "38edf6637d383ff1e753238567a52d7190686220f4fbde71dcacd09082cf2f23",
+  "scripts/identify_orthogonal_spatial_response.py": "86c7c2d11d2bf5e74ed20561b0fa24649ea85d750306db88e894e21c8b043e0a",
+  "scripts/diagnose_two_channel_spatial_response.py": "820ec1573415d0c4f2e8f9518affa2191e7b002d1f16e71d83372c2c51fee2d9",
+  "scripts/oracle_branch_runtime.py": "e17c11f02e016b26cd87ef69cc90a59dd717bfe43b884aa52f27d8d2b5823d3a",
+  "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+  "experiments/evidence/v35-controlled-excitation-20261211/protocol.json": "876591b86301dafcda6d30af15872f1a682293382b4f35dee02e4357f74da05a"
+}

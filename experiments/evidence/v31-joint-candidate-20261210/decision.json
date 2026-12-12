@@ -1,0 +1,7 @@
+{
+  "all_complete": true,
+  "passes_joint_total_reward_gate": false,
+  "started_full_train": false,
+  "submission_exported": false,
+  "next": "Full train/robustness only if gate passes; no automatic export"
+}

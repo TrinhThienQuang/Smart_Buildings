@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-12-09T17:46:50.225214+00:00",
+  "finding": "Paused processes no longer exist. Partial outputs are preserved and excluded; reruns use new directories. No restart was based on a timeout.",
+  "rows": [
+    {
+      "old_pid": 207142,
+      "old_output": "results/v24-aligned-band-20261209/full-building_train_1-fairbanks_1",
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "old_pid": 207144,
+      "old_output": "results/v24-aligned-band-20261209/full-building_train_1-phoenix_5",
+      "process_missing": true,
+      "sources_unchanged": true
+    },
+    {
+      "old_pid": 207147,
+      "old_output": "results/v24-aligned-band-20261209/full-building_train_4-denver_2",
+      "process_missing": true,
+      "sources_unchanged": true
+    }
+  ]
+}

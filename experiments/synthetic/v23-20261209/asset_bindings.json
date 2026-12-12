@@ -1,0 +1,10 @@
+{
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/fairbanks_1/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/fairbanks_1/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/fairbanks_1/config.yaml": "6a3b7abb09cf6c1cfc31635d64c51fd9a9dd997d62b3efb77f5c2a51f1a9432e",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/phoenix_5/floor_plan.npy": "ca7b71a758dc30e61f8034260106b0bb18965302427693249bde2bba376d01b3",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/phoenix_5/zone_map.npy": "985efc96044283a32c80af32580d4c3f0669eb279a4c8250bfc30b57cd6ec7e3",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/training_scenarios/building_train_1/phoenix_5/config.yaml": "5cdc7acc65c9e20122b83ccdbff4ed97883de45c6bc7e07e5fc8188da18f5664",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/weather/csv/fairbanks.csv": "8d4d3ce00237a0fd4e74053b903941c04595f871bc1bb46cffe70a3377712f7b",
+  "/home/sora/Downloads/Smart_Buildings/smart_buildings/weather/csv/phoenix.csv": "85385aa7f05be8a73e32fbac19e755e7b13761062afe718aa6c74e1260d284ac"
+}

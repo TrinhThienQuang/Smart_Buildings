@@ -1,0 +1,40 @@
+{
+  "pair": [
+    "building_train_8",
+    "phoenix_4"
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "score": 0.009400463806763702,
+  "baseline_v22": 0.009548394374107419,
+  "relative_gain_vs_v22": 0.015492716528850425,
+  "components": [
+    1.1135259649420623e-05,
+    0.007640252960852481,
+    0.0017490755793226579
+  ],
+  "component_deltas": [
+    -8.404292614892247e-05,
+    -5.1708902774154355e-05,
+    -1.217874160947402e-05
+  ],
+  "elapsed_seconds": 300.43580057500003,
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "raw_sha256": "d7886a4c9aae53e129c9917e60009e0bd61e9903e49ef64eaa222555f90183ae",
+  "baseline_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+  "scenario_sha256": "a786272e319742f47971be222fb96bc1d5d08571ba70188da0296a8690a8dd6f",
+  "runner_sha256": "646cda004e5da3e7333f52c737aae1d0431bfe3bc0b4f346cfc9696cebe3fdee",
+  "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+  "environment": "/home/sora/Downloads/Smart_Buildings/.venv-final24",
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.16.3",
+    "numba": "0.60.0",
+    "pandas": "2.3.3",
+    "gymnasium": "1.2.0"
+  },
+  "identical_initial_and_exogenous": true,
+  "attendance_expired_calls": 7,
+  "reserve_zone_calls": 30,
+  "public_score": false
+}

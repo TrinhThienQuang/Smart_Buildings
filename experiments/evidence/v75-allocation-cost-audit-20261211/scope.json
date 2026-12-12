@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-11T04:32:45.042649+00:00",
+  "scope": "Exploratory analytic source normalization and fixed-tape coil-allocation audit, not a prospective physical intervention.",
+  "outcome": "All15 configs normalize max power by AHUcount. Exact five monthly V60 action replays. Coil skipping potential under unchanged proxy is only0.00094432%ofpanel loss.",
+  "correction": "Initial month parsing assumptions and action-time pricing corrected. Exact nominal prices use rewardtimestamp t+1. Original attempt files and logs retained.",
+  "limitation": "Uniform occupancy is used only for nominal comfort slope. Exact calendar/tariff values are diagnostic inputs absent from the participant metadata. No controller source, reward or simulator changes.",
+  "artifact_hashes": {
+    "report.json": "f54b10207cf9430475825a538cc5fb586a13763a7fc78a47a1e4a2f585a45321",
+    "initial-month-assumption.log": "39f919288cb7df733d7cc89f09e863610c243b0e0f8ed91e1a08bebff54ec098",
+    "replay-atlanta_6.json": "b5b2d50f4f1f209691bdee84774c921f93b90493f2257053050277d9facef2d4",
+    "run.log": "d9a8b09b6d114992b4c75c496819f0c7d69eddceb61cf3999058994ada2573c7",
+    "price_verification.json": "d5bd02c390521dac573675f409bfebd86b8cb8349a42606ac0752d58eaf35bca",
+    "replay-denver_2.json": "20333432b0a05872b4fe500460a66617d4a0408c6600ccd85178377772f7faf5",
+    "verify_prices-action-timestamp.py": "5c9b4c8e83d192834940137e7572df8d4d558cbed283ea9b2a85f18db5251c80",
+    "normalization.json": "09ed1632712303697bc1551e3a57359c7e0f6d3c77e2118df26516f090e083e0",
+    "initial-month-assumption.py": "898c341602c187af166fa96134dcc3dcaecea69caa50b838be20c1f6ccc5f0a6",
+    "replay-singapore_1.json": "ffb3ba5c307713c6590802c2de6c5c407f89d648a69e7c60e33c3979c231ddc6",
+    "run.py": "024898050ca36c3e33e9b16ed26a7927cecb10780436fb30d57568b489bfeb92",
+    "replay-fairbanks_1.json": "83422006168b729d17ff8ad2b80c8c2a59b8abd3d58d0fc5a84ff585db56a3e9",
+    "initial-fairbanks-approx-prices.json": "83422006168b729d17ff8ad2b80c8c2a59b8abd3d58d0fc5a84ff585db56a3e9",
+    "final-report.json": "e2247418c0377e32cf9c5574cf761b9ef3db9b9c3fae01f55c351f4b27c998f8",
+    "finalize.py": "c971a6be26dcb60030f46ae618cc02c8c3207b9a9e506ff13e37ef8122c16993",
+    "replay-phoenix_5.json": "73c916869a1f73d81f7d1fc75d5699d13ec7820a9efeb5dc911904e44ec56d98",
+    "run-exact-denver.py": "a7871e4a1acaf3db2e8eb9dc058687dc2af2f64ad714da7d643c33c015022254",
+    "verify_prices.py": "04b4b81bf5dc7bc08cc42a1c6f5d2cc9e5ba3add88a7c2dbadc0792f7c14dc93",
+    "corrected-denver/report.json": "5c2f52f6a9cd19ea3adfbe3017221cd9a07572416ae92f7061773ff707329750",
+    "corrected-denver/run.log": "6001182b518dfdea1e7c21a4373fb9552e66c31b520f7963d860b23f8de56b0f",
+    "corrected-denver/replay-denver_2.json": "3f8bb4efb8c7b3f048842fb997a8e33e9fc632a4d793bfaa5f539eaed23f105d",
+    "corrected-denver/normalization.json": "09ed1632712303697bc1551e3a57359c7e0f6d3c77e2118df26516f090e083e0"
+  }
+}

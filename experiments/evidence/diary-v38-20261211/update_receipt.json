@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-10T18:06:45.557666+00:00",
+  "document_url": "https://docs.google.com/document/d/1SCMpxPBIKTViorR_-ry1XxWO6ssqhk10e0wdSNTqZ9w/edit?tab=t.53s2vfun2i8i",
+  "milestones_added": [
+    64,
+    65
+  ],
+  "saved_to_Drive_observed": true,
+  "old_content_exact_prefix_preserved": true,
+  "new_headings_each_once": true,
+  "failed_fixed5percent_gate_and_privileged_scope_explicit": true,
+  "not_global_month_or_public_gain_explicit": true,
+  "before_sha256": "a338045aa5152dd632c2de7ea552e83ce5a7a5b3b317b2edf13e4a0bed093795",
+  "after_sha256": "7f131d07870aae58a3c530c477d58bbf112fcff3e81792b88c4f52c4243d51df"
+}

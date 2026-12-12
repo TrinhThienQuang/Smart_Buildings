@@ -1,0 +1,1700 @@
+{
+  "scope": "Descriptive actual V60 feedback temperatures. Passive windows must have six successive AHU-off commands. Closing-time drift has absent scheduled occupant heat and hence may differ from prior occupied drift. Future temperatures serve grading only. No causal saving claim.",
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "building": "building_train_1",
+      "closing_count": 21,
+      "closing_semantics": [
+        {
+          "step": 444,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 732,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1020,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1308,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1596,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2460,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2748,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3036,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3324,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3612,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4476,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4764,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5052,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5340,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5628,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6492,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6780,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7068,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7356,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7644,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 8508,
+          "all_last_hour_soon_false": true
+        }
+      ],
+      "schedule_widening_ignored_count": 9828,
+      "schedule_widening_checked_count": 9828,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 154,
+            "mean": -0.23770149052143097,
+            "p05_p50_p95": [
+              -0.8202835083007811,
+              -0.0156402587890625,
+              0.05445404052734374
+            ],
+            "max_abs": 17.612152099609375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 154,
+            "mean": 3.5727531909942627,
+            "p05_p50_p95": [
+              0.0,
+              2.7923736572265625,
+              8.694927978515624
+            ],
+            "max_abs": 19.99713134765625
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -2.3187947273254395,
+            "p05_p50_p95": [
+              -5.970484924316406,
+              -2.134033203125,
+              -0.1255661010742189
+            ],
+            "max_abs": 8.157257080078125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 3.16621732711792,
+            "p05_p50_p95": [
+              0.0,
+              2.43597412109375,
+              8.801322937011697
+            ],
+            "max_abs": 22.129913330078125
+          }
+        },
+        {
+          "ahu": "ahu_2",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 160,
+            "mean": -0.28916075825691223,
+            "p05_p50_p95": [
+              -0.9303329467773437,
+              -0.044464111328125,
+              0.008058166503906249
+            ],
+            "max_abs": 18.355682373046875
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 160,
+            "mean": 5.110224723815918,
+            "p05_p50_p95": [
+              0.5706558227539062,
+              5.718994140625,
+              12.709057617187497
+            ],
+            "max_abs": 20.0294189453125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -3.166271448135376,
+            "p05_p50_p95": [
+              -6.604638671875,
+              -2.6402587890625,
+              -0.3835708618164063
+            ],
+            "max_abs": 7.384033203125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 4.172064781188965,
+            "p05_p50_p95": [
+              0.0,
+              3.2761993408203125,
+              8.952886962890615
+            ],
+            "max_abs": 22.00323486328125
+          }
+        },
+        {
+          "ahu": "ahu_3",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": {
+            "windows": 151,
+            "mean": -0.23946134746074677,
+            "p05_p50_p95": [
+              -0.26351623535156243,
+              -0.023284912109375,
+              0.03449401855468749
+            ],
+            "max_abs": 19.137786865234375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 151,
+            "mean": 3.9727704524993896,
+            "p05_p50_p95": [
+              0.0,
+              3.090576171875,
+              8.73951721191406
+            ],
+            "max_abs": 20.017608642578125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -2.807279348373413,
+            "p05_p50_p95": [
+              -6.6757568359375,
+              -2.20452880859375,
+              -0.3387817382812501
+            ],
+            "max_abs": 7.737060546875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 3.7322564125061035,
+            "p05_p50_p95": [
+              0.0,
+              2.743865966796875,
+              9.633905029296871
+            ],
+            "max_abs": 22.2806396484375
+          }
+        },
+        {
+          "ahu": "ahu_4",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 267,
+            "mean": -0.14988921582698822,
+            "p05_p50_p95": [
+              -0.2252105712890625,
+              -0.03271484375,
+              0.05074310302734371
+            ],
+            "max_abs": 17.789337158203125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 267,
+            "mean": 7.664669036865234,
+            "p05_p50_p95": [
+              0.0,
+              5.6761016845703125,
+              19.11705169677734
+            ],
+            "max_abs": 19.957855224609375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -2.1573729515075684,
+            "p05_p50_p95": [
+              -5.274095153808593,
+              -1.88140869140625,
+              0.19474639892578074
+            ],
+            "max_abs": 6.25946044921875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 3.022071361541748,
+            "p05_p50_p95": [
+              0.0,
+              2.2756195068359375,
+              7.137335205078115
+            ],
+            "max_abs": 20.939971923828125
+          }
+        }
+      ]
+    },
+    {
+      "weather": "phoenix_5",
+      "building": "building_train_1",
+      "closing_count": 21,
+      "closing_semantics": [
+        {
+          "step": 444,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 732,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1020,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1308,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1596,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2460,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2748,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3036,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3324,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3612,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4476,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4764,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5052,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5340,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5628,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6492,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6780,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7068,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7356,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7644,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 8508,
+          "all_last_hour_soon_false": true
+        }
+      ],
+      "schedule_widening_ignored_count": 9828,
+      "schedule_widening_checked_count": 9828,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 1.3117077350616455,
+            "p05_p50_p95": [
+              0.11711730957031251,
+              1.3026275634765625,
+              2.6791259765624993
+            ],
+            "max_abs": 3.5003662109375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 1.2982832193374634,
+            "p05_p50_p95": [
+              0.0992218017578125,
+              1.2902374267578125,
+              2.663310241699218
+            ],
+            "max_abs": 3.4847412109375
+          }
+        },
+        {
+          "ahu": "ahu_2",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 1.6708474159240723,
+            "p05_p50_p95": [
+              0.2607421875,
+              1.59295654296875,
+              2.805624389648437
+            ],
+            "max_abs": 3.25103759765625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 1.6570653915405273,
+            "p05_p50_p95": [
+              0.248162841796875,
+              1.5792999267578125,
+              2.7913452148437496
+            ],
+            "max_abs": 3.236541748046875
+          }
+        },
+        {
+          "ahu": "ahu_3",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 1.4863394498825073,
+            "p05_p50_p95": [
+              0.185302734375,
+              1.2298583984375,
+              2.84315185546875
+            ],
+            "max_abs": 3.51068115234375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 1.4697304964065552,
+            "p05_p50_p95": [
+              0.14964599609375,
+              1.217926025390625,
+              2.8293395996093746
+            ],
+            "max_abs": 3.494842529296875
+          }
+        },
+        {
+          "ahu": "ahu_4",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 1.2198494672775269,
+            "p05_p50_p95": [
+              0.0732208251953125,
+              1.242401123046875,
+              2.279281616210936
+            ],
+            "max_abs": 2.829437255859375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 1.2032763957977295,
+            "p05_p50_p95": [
+              0.012831115722656251,
+              1.2300872802734375,
+              2.2658126831054677
+            ],
+            "max_abs": 2.814483642578125
+          }
+        }
+      ]
+    },
+    {
+      "weather": "singapore_1",
+      "building": "building_train_2",
+      "closing_count": 21,
+      "closing_semantics": [
+        {
+          "step": 444,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 732,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1020,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1308,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1596,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2460,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2748,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3036,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3324,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3612,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4476,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4764,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5052,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5340,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5628,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6492,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6780,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7068,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7356,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7644,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 8508,
+          "all_last_hour_soon_false": true
+        }
+      ],
+      "schedule_widening_ignored_count": 21420,
+      "schedule_widening_checked_count": 21420,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "rooms": 6,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.2890796363353729,
+            "p05_p50_p95": [
+              0.1356719970703125,
+              0.2730712890625,
+              0.3337768554687499
+            ],
+            "max_abs": 3.51654052734375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 6.644868850708008,
+            "p05_p50_p95": [
+              3.54842529296875,
+              6.7752532958984375,
+              9.466119384765625
+            ],
+            "max_abs": 10.873138427734375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.5624682903289795,
+            "p05_p50_p95": [
+              0.32480621337890625,
+              0.5877685546875,
+              1.0066909790039062
+            ],
+            "max_abs": 1.12255859375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.984624445438385,
+            "p05_p50_p95": [
+              0.3489990234375,
+              0.594329833984375,
+              1.0789794921875
+            ],
+            "max_abs": 10.092041015625
+          }
+        },
+        {
+          "ahu": "ahu_2",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.3007373511791229,
+            "p05_p50_p95": [
+              0.16809844970703125,
+              0.26953125,
+              0.36263885498046877
+            ],
+            "max_abs": 3.533477783203125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 6.773656845092773,
+            "p05_p50_p95": [
+              3.661549377441406,
+              6.8536376953125,
+              9.851382446289064
+            ],
+            "max_abs": 10.997039794921875
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.3718160092830658,
+            "p05_p50_p95": [
+              0.13789062500000002,
+              0.289825439453125,
+              0.991754150390625
+            ],
+            "max_abs": 1.12774658203125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.8123141527175903,
+            "p05_p50_p95": [
+              0.149114990234375,
+              0.274932861328125,
+              1.0765197753906248
+            ],
+            "max_abs": 10.303863525390625
+          }
+        },
+        {
+          "ahu": "ahu_3",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.31904029846191406,
+            "p05_p50_p95": [
+              0.215814208984375,
+              0.2770843505859375,
+              0.39218902587890603
+            ],
+            "max_abs": 3.69342041015625
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 7.1497626304626465,
+            "p05_p50_p95": [
+              3.954081726074219,
+              7.19573974609375,
+              10.287966918945312
+            ],
+            "max_abs": 11.396240234375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.29337432980537415,
+            "p05_p50_p95": [
+              0.11931915283203125,
+              0.2796783447265625,
+              0.7525619506835931
+            ],
+            "max_abs": 0.881317138671875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7541701793670654,
+            "p05_p50_p95": [
+              0.08796997070312501,
+              0.2733154296875,
+              0.8401321411132808
+            ],
+            "max_abs": 10.67462158203125
+          }
+        },
+        {
+          "ahu": "ahu_4",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.31459349393844604,
+            "p05_p50_p95": [
+              0.20374603271484376,
+              0.273468017578125,
+              0.38224945068359373
+            ],
+            "max_abs": 3.55926513671875
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 7.071906566619873,
+            "p05_p50_p95": [
+              3.9157028198242188,
+              7.128143310546875,
+              10.21212158203125
+            ],
+            "max_abs": 11.1005859375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.322375625371933,
+            "p05_p50_p95": [
+              0.19116058349609377,
+              0.2752532958984375,
+              0.7936203002929687
+            ],
+            "max_abs": 0.89056396484375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7424237728118896,
+            "p05_p50_p95": [
+              0.024838256835937513,
+              0.2607879638671875,
+              0.8551712036132808
+            ],
+            "max_abs": 10.460418701171875
+          }
+        },
+        {
+          "ahu": "ahu_5",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.28128939867019653,
+            "p05_p50_p95": [
+              0.13626861572265625,
+              0.268707275390625,
+              0.31679534912109353
+            ],
+            "max_abs": 2.989105224609375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 6.47850227355957,
+            "p05_p50_p95": [
+              3.50810546875,
+              6.6379547119140625,
+              9.060243225097656
+            ],
+            "max_abs": 9.4913330078125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.5879983305931091,
+            "p05_p50_p95": [
+              0.2994705200195313,
+              0.6172332763671875,
+              0.9750946044921874
+            ],
+            "max_abs": 1.073760986328125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.9876701831817627,
+            "p05_p50_p95": [
+              0.34948272705078126,
+              0.599761962890625,
+              1.0398406982421873
+            ],
+            "max_abs": 8.821441650390625
+          }
+        },
+        {
+          "ahu": "ahu_6",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.2986288368701935,
+            "p05_p50_p95": [
+              0.1683868408203125,
+              0.266754150390625,
+              0.35933685302734375
+            ],
+            "max_abs": 3.310394287109375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 6.76710844039917,
+            "p05_p50_p95": [
+              3.727490234375,
+              6.86151123046875,
+              9.534078979492188
+            ],
+            "max_abs": 10.3978271484375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4070597290992737,
+            "p05_p50_p95": [
+              0.16070098876953126,
+              0.41656494140625,
+              0.8395584106445304
+            ],
+            "max_abs": 0.97662353515625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.8196099996566772,
+            "p05_p50_p95": [
+              0.08377685546875001,
+              0.4313201904296875,
+              0.936434936523437
+            ],
+            "max_abs": 9.76373291015625
+          }
+        },
+        {
+          "ahu": "ahu_7",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.3190843462944031,
+            "p05_p50_p95": [
+              0.2563446044921875,
+              0.2688446044921875,
+              0.39138031005859353
+            ],
+            "max_abs": 3.3929443359375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 7.08297872543335,
+            "p05_p50_p95": [
+              3.9469924926757813,
+              7.138519287109375,
+              10.031674194335936
+            ],
+            "max_abs": 10.715850830078125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.2619944214820862,
+            "p05_p50_p95": [
+              0.19352569580078127,
+              0.2620697021484375,
+              0.6785385131835932
+            ],
+            "max_abs": 0.8345947265625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.6933063268661499,
+            "p05_p50_p95": [
+              0.018836975097656257,
+              0.237640380859375,
+              0.7426376342773434
+            ],
+            "max_abs": 10.080780029296875
+          }
+        },
+        {
+          "ahu": "ahu_8",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.3182145059108734,
+            "p05_p50_p95": [
+              0.23210601806640627,
+              0.2707366943359375,
+              0.3852050781249997
+            ],
+            "max_abs": 3.562286376953125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 7.1302313804626465,
+            "p05_p50_p95": [
+              3.9897186279296877,
+              7.1774749755859375,
+              10.14483184814453
+            ],
+            "max_abs": 11.0177001953125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.2667974531650543,
+            "p05_p50_p95": [
+              0.14778900146484375,
+              0.2510833740234375,
+              0.6832489013671869
+            ],
+            "max_abs": 0.78839111328125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7192249298095703,
+            "p05_p50_p95": [
+              0.003985595703125002,
+              0.2458038330078125,
+              0.7532836914062495
+            ],
+            "max_abs": 10.30291748046875
+          }
+        },
+        {
+          "ahu": "ahu_9",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.299130380153656,
+            "p05_p50_p95": [
+              0.1716522216796875,
+              0.272918701171875,
+              0.3614410400390624
+            ],
+            "max_abs": 3.265167236328125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 6.803177833557129,
+            "p05_p50_p95": [
+              3.7433975219726565,
+              6.9095306396484375,
+              9.58538360595703
+            ],
+            "max_abs": 10.465362548828125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4658156633377075,
+            "p05_p50_p95": [
+              0.13459472656250002,
+              0.4727783203125,
+              0.9296600341796866
+            ],
+            "max_abs": 1.090606689453125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.8760688304901123,
+            "p05_p50_p95": [
+              0.15339508056640627,
+              0.4495391845703125,
+              1.0418167114257806
+            ],
+            "max_abs": 9.885711669921875
+          }
+        }
+      ]
+    },
+    {
+      "weather": "denver_2",
+      "building": "building_train_4",
+      "closing_count": 21,
+      "closing_semantics": [
+        {
+          "step": 444,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 732,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1020,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1308,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1596,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2460,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2748,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3036,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3324,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3612,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4476,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4764,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5052,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5340,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5628,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6492,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6780,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7068,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7356,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7644,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 8508,
+          "all_last_hour_soon_false": true
+        }
+      ],
+      "schedule_widening_ignored_count": 13608,
+      "schedule_widening_checked_count": 13608,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "rooms": 6,
+          "occupied_passive_30min_delta_K": {
+            "windows": 36,
+            "mean": 0.10006953775882721,
+            "p05_p50_p95": [
+              -0.02773284912109375,
+              0.1093597412109375,
+              0.20449066162109375
+            ],
+            "max_abs": 0.28955078125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 36,
+            "mean": 0.0006835372187197208,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max_abs": 0.047607421875
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.9068516492843628,
+            "p05_p50_p95": [
+              -2.4033966064453125,
+              -0.663238525390625,
+              -0.2083740234375
+            ],
+            "max_abs": 3.6754150390625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.480805903673172,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              2.3969650268554688
+            ],
+            "max_abs": 3.6734619140625
+          }
+        },
+        {
+          "ahu": "ahu_2",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.13547217845916748,
+            "p05_p50_p95": [
+              0.10001373291015625,
+              0.1365814208984375,
+              0.1827178955078125
+            ],
+            "max_abs": 0.269439697265625
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 21,
+            "mean": 2.0490373572101817e-05,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "max_abs": 0.004302978515625
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.508286714553833,
+            "p05_p50_p95": [
+              -1.7341644287109375,
+              -0.5211944580078125,
+              0.30917816162109363
+            ],
+            "max_abs": 2.457427978515625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.3156978189945221,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              1.7295166015624985
+            ],
+            "max_abs": 2.450897216796875
+          }
+        },
+        {
+          "ahu": "ahu_3",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.8833761811256409,
+            "p05_p50_p95": [
+              -3.107244873046875,
+              -0.59423828125,
+              -0.018359375000000292
+            ],
+            "max_abs": 4.684539794921875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.5945557355880737,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              3.0823547363281247
+            ],
+            "max_abs": 4.68377685546875
+          }
+        },
+        {
+          "ahu": "ahu_4",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.5221409201622009,
+            "p05_p50_p95": [
+              -1.010247802734375,
+              -0.60198974609375,
+              0.28677368164062494
+            ],
+            "max_abs": 2.5252685546875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.228408083319664,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              0.999835205078125
+            ],
+            "max_abs": 2.518402099609375
+          }
+        },
+        {
+          "ahu": "ahu_5",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.7310881018638611,
+            "p05_p50_p95": [
+              -2.14659423828125,
+              -0.6712646484375,
+              0.21085052490234374
+            ],
+            "max_abs": 2.96868896484375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.4643942713737488,
+            "p05_p50_p95": [
+              0.0,
+              0.046234130859375,
+              2.1305572509765627
+            ],
+            "max_abs": 2.964263916015625
+          }
+        },
+        {
+          "ahu": "ahu_6",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": null,
+          "occupied_passive_30min_final_violation_K": null,
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": -0.5215995907783508,
+            "p05_p50_p95": [
+              -1.46708984375,
+              -0.4844207763671875,
+              0.29635925292968707
+            ],
+            "max_abs": 2.444366455078125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.251324325799942,
+            "p05_p50_p95": [
+              0.0,
+              0.0,
+              1.4542724609374995
+            ],
+            "max_abs": 2.43865966796875
+          }
+        }
+      ]
+    },
+    {
+      "weather": "atlanta_6",
+      "building": "building_train_5",
+      "closing_count": 21,
+      "closing_semantics": [
+        {
+          "step": 444,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 732,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1020,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1308,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 1596,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2460,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 2748,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3036,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3324,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 3612,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4476,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 4764,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5052,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5340,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 5628,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6492,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 6780,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7068,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7356,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 7644,
+          "all_last_hour_soon_false": true
+        },
+        {
+          "step": 8508,
+          "all_last_hour_soon_false": true
+        }
+      ],
+      "schedule_widening_ignored_count": 19908,
+      "schedule_widening_checked_count": 19908,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "rooms": 9,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15871773660182953,
+            "p05_p50_p95": [
+              0.0847198486328125,
+              0.1314697265625,
+              0.21299591064453124
+            ],
+            "max_abs": 2.307525634765625
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.8019888401031494,
+            "p05_p50_p95": [
+              1.8889389038085938,
+              3.870361328125,
+              5.373707580566406
+            ],
+            "max_abs": 5.62078857421875
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.49663063883781433,
+            "p05_p50_p95": [
+              -0.127850341796875,
+              0.45562744140625,
+              1.20086669921875
+            ],
+            "max_abs": 1.539337158203125
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7083065509796143,
+            "p05_p50_p95": [
+              0.010540771484375,
+              0.4456787109375,
+              1.4839660644531247
+            ],
+            "max_abs": 4.93670654296875
+          }
+        },
+        {
+          "ahu": "ahu_2",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15791738033294678,
+            "p05_p50_p95": [
+              0.0896881103515625,
+              0.1392059326171875,
+              0.20408020019531248
+            ],
+            "max_abs": 2.36767578125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.7969634532928467,
+            "p05_p50_p95": [
+              2.0784637451171877,
+              3.848358154296875,
+              5.341081237792968
+            ],
+            "max_abs": 5.696868896484375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4706946909427643,
+            "p05_p50_p95": [
+              -0.16471862792968736,
+              0.42523193359375,
+              1.1104660034179688
+            ],
+            "max_abs": 1.500579833984375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.6884765625,
+            "p05_p50_p95": [
+              0.06747741699218751,
+              0.43743896484375,
+              1.444090270996093
+            ],
+            "max_abs": 4.953277587890625
+          }
+        },
+        {
+          "ahu": "ahu_3",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15203507244586945,
+            "p05_p50_p95": [
+              0.0866180419921875,
+              0.125732421875,
+              0.20327911376953126
+            ],
+            "max_abs": 2.2415771484375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.7424967288970947,
+            "p05_p50_p95": [
+              2.0502670288085936,
+              3.7778778076171875,
+              5.274069213867187
+            ],
+            "max_abs": 5.502685546875
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4385230541229248,
+            "p05_p50_p95": [
+              -0.134320068359375,
+              0.3737945556640625,
+              1.1423889160156249
+            ],
+            "max_abs": 1.405670166015625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.6423079967498779,
+            "p05_p50_p95": [
+              0.03509368896484378,
+              0.359832763671875,
+              1.3673873901367186
+            ],
+            "max_abs": 4.84552001953125
+          }
+        },
+        {
+          "ahu": "ahu_4",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15770377218723297,
+            "p05_p50_p95": [
+              0.085748291015625,
+              0.12884521484375,
+              0.2062713623046875
+            ],
+            "max_abs": 2.235992431640625
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.7855894565582275,
+            "p05_p50_p95": [
+              1.8964324951171876,
+              3.8431243896484375,
+              5.319783020019531
+            ],
+            "max_abs": 5.626708984375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4947597086429596,
+            "p05_p50_p95": [
+              -0.16359863281249998,
+              0.4449462890625,
+              1.2116226196289062
+            ],
+            "max_abs": 1.436004638671875
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7055991291999817,
+            "p05_p50_p95": [
+              0.0,
+              0.43310546875,
+              1.3856842041015622
+            ],
+            "max_abs": 4.87286376953125
+          }
+        },
+        {
+          "ahu": "ahu_5",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15035517513751984,
+            "p05_p50_p95": [
+              0.09417877197265626,
+              0.120330810546875,
+              0.20792236328125
+            ],
+            "max_abs": 2.2452392578125
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.77500057220459,
+            "p05_p50_p95": [
+              2.2069412231445313,
+              3.8125457763671875,
+              5.198167419433593
+            ],
+            "max_abs": 5.52655029296875
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.3872060179710388,
+            "p05_p50_p95": [
+              -0.2002349853515623,
+              0.3018035888671875,
+              1.0969161987304685
+            ],
+            "max_abs": 1.490081787109375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.5943394303321838,
+            "p05_p50_p95": [
+              0.0636077880859375,
+              0.2867889404296875,
+              1.443409729003906
+            ],
+            "max_abs": 4.832427978515625
+          }
+        },
+        {
+          "ahu": "ahu_6",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.1520111858844757,
+            "p05_p50_p95": [
+              0.07853546142578126,
+              0.1240234375,
+              0.21356353759765626
+            ],
+            "max_abs": 2.24896240234375
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.6253249645233154,
+            "p05_p50_p95": [
+              1.8949508666992188,
+              3.675628662109375,
+              5.202398681640625
+            ],
+            "max_abs": 5.548126220703125
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.49000751972198486,
+            "p05_p50_p95": [
+              -0.12041778564453122,
+              0.441680908203125,
+              1.201678466796875
+            ],
+            "max_abs": 1.561676025390625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.6760493516921997,
+            "p05_p50_p95": [
+              0.0,
+              0.3802642822265625,
+              1.5137557983398438
+            ],
+            "max_abs": 4.84991455078125
+          }
+        },
+        {
+          "ahu": "ahu_7",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15860486030578613,
+            "p05_p50_p95": [
+              0.08721466064453125,
+              0.134674072265625,
+              0.20500030517578124
+            ],
+            "max_abs": 2.116668701171875
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.7661852836608887,
+            "p05_p50_p95": [
+              1.8953826904296875,
+              3.8226470947265625,
+              5.340367126464844
+            ],
+            "max_abs": 5.67669677734375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.5110357403755188,
+            "p05_p50_p95": [
+              -0.1563064575195312,
+              0.481353759765625,
+              1.2205520629882811
+            ],
+            "max_abs": 1.463043212890625
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.7330052256584167,
+            "p05_p50_p95": [
+              0.092059326171875,
+              0.473724365234375,
+              1.4146728515624996
+            ],
+            "max_abs": 4.940460205078125
+          }
+        },
+        {
+          "ahu": "ahu_8",
+          "rooms": 10,
+          "occupied_passive_30min_delta_K": {
+            "windows": 148,
+            "mean": 0.15653876960277557,
+            "p05_p50_p95": [
+              0.0860809326171875,
+              0.117584228515625,
+              0.20919952392578126
+            ],
+            "max_abs": 2.341766357421875
+          },
+          "occupied_passive_30min_final_violation_K": {
+            "windows": 148,
+            "mean": 3.81687331199646,
+            "p05_p50_p95": [
+              1.975311279296875,
+              3.8795013427734375,
+              5.312693786621094
+            ],
+            "max_abs": 5.876312255859375
+          },
+          "postclose_passive_30min_delta_K": {
+            "windows": 21,
+            "mean": 0.4555550813674927,
+            "p05_p50_p95": [
+              -0.2005264282226562,
+              0.3642120361328125,
+              1.2103836059570312
+            ],
+            "max_abs": 1.51116943359375
+          },
+          "postclose_passive_30min_violation_vs_prior_occupied_band_K": {
+            "windows": 21,
+            "mean": 0.6788514852523804,
+            "p05_p50_p95": [
+              0.010752868652343775,
+              0.3596954345703125,
+              1.4642242431640622
+            ],
+            "max_abs": 5.095123291015625
+          }
+        }
+      ]
+    }
+  ]
+}

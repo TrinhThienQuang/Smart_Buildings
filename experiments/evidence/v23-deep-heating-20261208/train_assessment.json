@@ -1,0 +1,71 @@
+{
+  "assessed_utc": "2026-12-09T08:38:32.700880+00:00",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04489411922375573,
+      "candidate_score": 0.04338596796146198,
+      "relative_reduction": 0.03359351488280715,
+      "comfort_delta": -7.532031807904274e-05,
+      "evidence_type": "New full8640step rollout",
+      "trajectory_sha256": "4edb2e470522da1ee3c88e867579de4932775874127fbf99624244637827e26a"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.014408632463046498,
+      "candidate_score": 0.014408632463046498,
+      "relative_reduction": 0.0,
+      "comfort_delta": 0.0,
+      "evidence_type": "Verified reference reuse",
+      "trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "baseline_score": 0.004823880778188591,
+      "candidate_score": 0.004823880778188591,
+      "relative_reduction": 0.0,
+      "comfort_delta": 0.0,
+      "evidence_type": "Verified reference reuse",
+      "trajectory_sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.005288840732615191,
+      "candidate_score": 0.005336837832389089,
+      "relative_reduction": -0.009075164521009205,
+      "comfort_delta": -5.9077702220141075e-06,
+      "evidence_type": "New full8640step rollout",
+      "trajectory_sha256": "f34e2ff076d3eccc614814132980d1cd48ceb1b1d55b73501415cfa8f70c95cb"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "baseline_score": 0.004269368091921633,
+      "candidate_score": 0.004269368091921633,
+      "relative_reduction": 0.0,
+      "comfort_delta": 0.0,
+      "evidence_type": "Verified reference reuse",
+      "trajectory_sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c"
+    }
+  ],
+  "baseline_mean": 0.014736968257905528,
+  "candidate_mean": 0.014444937425401556,
+  "mean_score_reduction": 0.019816208286077552,
+  "passes_train_gate": false,
+  "equivalence_proof_sha256": "7bbdf2de7156a2c219219f36ba70706bbb79ef74994528b0884fe5bb85765164",
+  "decision": "Reject standalone candidate: improvement below the declared3% train gate. Development scores are not used to override it. No export."
+}

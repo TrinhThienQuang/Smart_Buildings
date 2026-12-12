@@ -1,0 +1,11 @@
+{
+  "all_sources_reference_raw_environment_and_error_array_hashes_verified": true,
+  "all_phase_metrics_and_gain_ratios_exact": true,
+  "primary_frozen_cold_gate_failed": true,
+  "unchanged_failed_model_not_promoted": true,
+  "scored_predictions": 8639,
+  "recovery_samples": 8940,
+  "recovery_rmse_ratio": 1.164630207538656,
+  "no_control_or_score_gain": true,
+  "public_target_verified": false
+}

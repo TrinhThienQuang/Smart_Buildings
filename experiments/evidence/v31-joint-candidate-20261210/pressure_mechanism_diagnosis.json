@@ -1,0 +1,14 @@
+{
+  "scope": "Exact replay of completed joint cold16day trajectory. Baseline allocation at same learned state/bands is a model counterfactual only, not a closed-loop reward gain.",
+  "all4608_actual_actions_exact": true,
+  "mechanism": {
+    "changed_ahu_steps": 1711,
+    "predicted_added_violation_k_sum": 3979.7624924018446,
+    "changed_occupied_ahu_steps": 1472,
+    "predicted_added_occupied_violation_k_sum": 3608.231976591929
+  },
+  "comfort_loss_on_pressure_change_steps_sum": 17.498706499933903,
+  "total_comfort_loss_sum": 19.20278030457209,
+  "steps_with_pressure_change": 1015,
+  "next": "Only pressure_frontier flag will be disabled in an independent causal16day rollout to isolate full feedback effect; old gates and final10% requirement unchanged."
+}

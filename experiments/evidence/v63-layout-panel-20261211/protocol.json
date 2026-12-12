@@ -1,0 +1,5 @@
+{
+  "candidate": "Unchanged frozen V60 layout load-recovery policy with both controls enabled throughout the entire episode; no test-specific switching. Full normal constructor, seed 42 and default participant observations.",
+  "pair_order_and_gates": "Use V32 protocol's declared training five, V22 and AlignedBand references, unchanged per-pair/win/leave-one-out and pooled 5% gates. Grade 4608-step screen, then 8640-step full month if the screen passes. Stress and original development requirements apply after full train. Explicitly report cold weight and all per-pair deltas.",
+  "reuse": "First 4608 official V60 Fairbanks transitions precede its intervention shutoff and may be reused only after independent replay. Other screen cases: try full causal action replay on verified V32 tapes, reuse official reward only upon exact equality of every command; otherwise simulate the entire changed case. Each month-long run must reproduce its 4608-step screen prefix bit for bit. Retain raw scores and compare exogenous inputs across baselines; no promotion on incomplete panels."
+}

@@ -1,0 +1,80 @@
+{
+  "profile": "results/stored-cooling-20261208/full-building_train_1-fairbanks_1",
+  "scope": "Own full train Fairbanks telemetry only; not development tuning",
+  "rows": [
+    {
+      "period": "occupied",
+      "steps": 3276,
+      "contribution_to_full_score": 0.036102914724720166,
+      "energy_carbon_contribution": [
+        0.009964474343380937,
+        0.025003905570301868
+      ],
+      "ahu_on_fraction": [
+        0.9984737484737485,
+        0.9975579975579976,
+        0.9984737484737485,
+        0.996031746031746
+      ],
+      "zone_temperature_quantiles_k": [
+        285.7688903808594,
+        294.091552734375,
+        294.1178283691406,
+        296.52547760009764,
+        296.9461669921875
+      ]
+    },
+    {
+      "period": "precondition",
+      "steps": 264,
+      "contribution_to_full_score": 0.007728357941636609,
+      "energy_carbon_contribution": [
+        0.0023713331162515615,
+        0.005345848514525979
+      ],
+      "ahu_on_fraction": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "zone_temperature_quantiles_k": [
+        274.0968017578125,
+        282.7406463623047,
+        294.1540222167969,
+        294.3897247314453,
+        296.6178894042969
+      ]
+    },
+    {
+      "period": "unoccupied",
+      "steps": 5100,
+      "contribution_to_full_score": 0.0017419178288997097,
+      "energy_carbon_contribution": [
+        0.0005204254413119661,
+        0.0012214923903297017
+      ],
+      "ahu_on_fraction": [
+        0.23254901960784313,
+        0.22686274509803922,
+        0.24,
+        0.1711764705882353
+      ],
+      "zone_temperature_quantiles_k": [
+        273.96087646484375,
+        274.1139831542969,
+        287.36566162109375,
+        294.7522705078125,
+        297.5208740234375
+      ]
+    }
+  ],
+  "comfort_band": [
+    294.0,
+    297.0
+  ],
+  "eco_band": [
+    289.0,
+    298.0
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "observed_utc": "2026-12-11T12:58:17.275009+00:00",
+  "old_tool_sessions": [
+    53662,
+    14942
+  ],
+  "tool_sessions_missing": true,
+  "host_process_scan": "No matching Python run_final.py process found through host /proc",
+  "completed_result_files_exist": false,
+  "resumable_physics_checkpoint": false,
+  "accepted_as_score": false,
+  "action": "Restart only the same two frozen thirty-day cases; preserve incomplete progress."
+}

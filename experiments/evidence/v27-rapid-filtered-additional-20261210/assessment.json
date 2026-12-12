@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "12": {
+      "mean_rmse_reduction_vs_legacy": 0.4548534768004828,
+      "worst_pair_relative_regression": -0.324866021457478
+    },
+    "36": {
+      "mean_rmse_reduction_vs_legacy": 0.5390716826560864,
+      "worst_pair_relative_regression": -0.4610556311666024
+    }
+  },
+  "one_step_exact_to_legacy": true,
+  "cold_pair_p95_k": {
+    "12": 0.6487142910376121,
+    "36": 1.33186720676789
+  },
+  "weather": null,
+  "passes_causal3h_model_gate": false,
+  "scope": "Additional5weather combinations on known building geometries. Frozen rapid filtered blend, original weather forecast, same3h gate. Diagnostic development panel, not hidden buildings or reward.",
+  "reward_improvement_proven": false
+}

@@ -1,0 +1,199 @@
+{
+  "script_sha256": "b8be4e50c0ccf9138b0913caa7333df537ca065f2ccae0e8222bbf71c1b003bc",
+  "source_hashes_rechecked": true,
+  "raw_targets_exact": true,
+  "source_coefficients_exact_v76": true,
+  "independent_direct_branch_power_equation_max_residual_k": 5.218048215738236e-14,
+  "max_matrix_condition": 1.5269830974102963,
+  "replayed": [
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "own_arx",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "own_linear",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "own_oracle",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "neighbor_arx",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "neighbor_linear",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "model": "neighbor_oracle",
+      "steps": 160,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "own_arx",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "own_linear",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "own_oracle",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "neighbor_arx",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "neighbor_linear",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "model": "neighbor_oracle",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "own_arx",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "own_linear",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "own_oracle",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "neighbor_arx",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "neighbor_linear",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "model": "neighbor_oracle",
+      "steps": 36,
+      "prediction_replay_exact": true,
+      "metrics_exact": true
+    }
+  ],
+  "future_truth_poison_checks": [
+    {
+      "family": "v45",
+      "origin": 744,
+      "fill": -1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "fill": 1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "fill": -1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "fill": 1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "fill": -1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "fill": 1234.0,
+      "state_exact": true,
+      "primary_predictions_exact": true
+    }
+  ],
+  "no_new_fit_parameters_or_controller": true
+}

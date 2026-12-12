@@ -1,3 +1,42 @@
+# Notebook của nhánh MLP và điều khiển nhiệt
+
+Bản cuối của Quang là [25_submit_thermal_control.ipynb](25_submit_thermal_control.ipynb).
+Notebook có sẵn bộ điều khiển và mô hình cây. Trên Kaggle, gắn dữ liệu
+Smart Buildings Competition, dùng CPU, tắt Internet rồi Save & Run All.
+Người dùng tự thực hiện Submit to Competition.
+
+| Bản | Điểm Public đã xác nhận |
+| --- | --- |
+| [22](22_candidate_vacancy_thermal.ipynb) | 0,01028 |
+| [23](23_candidate_startup_load.ipynb) | 0,00965 |
+| [24 final](24_submit_adaptive_opening.ipynb) | 0,00958 |
+| [25 final](25_submit_thermal_control.ipynb) | Chưa có điểm xác nhận, dự đoán khoảng 0,00949 |
+
+## Đọc theo quá trình phát triển
+
+- 02–04 thu thập dữ liệu, huấn luyện baseline và đóng gói bản nộp đầu.
+- 05–10 thử MLP và hiệu chỉnh quanh Ridge.
+- 11–17 tối ưu bộ điều khiển adaptive và học lại từ dữ liệu của bộ điều khiển.
+- 18–20 thử giảm năng lượng và tìm tham số theo tổng reward.
+- 21–22 chuyển sang nhận dạng tải nhiệt trực tuyến và điều khiển khi vắng người.
+- 23 thêm bù tải, bảo vệ nhiệt độ đầu giờ.
+- 24 thêm học theo giai đoạn, phân phối sưởi theo phòng và chỉnh quỹ đạo làm mát.
+- 25 điều chỉnh nước theo tải, nghỉ đúng bước đóng cửa và dùng gió ngoài khi giảm điện.
+
+Giữ cả hai file 24 để thấy bản ứng viên và bản cuối. Các mục bên dưới ghi lại
+hướng dẫn tại thời điểm tạo từng notebook. Điểm dự đoán và lệnh đóng gói cũ
+trong phần lịch sử không thay thế hướng dẫn của bản cuối ở đầu trang.
+
+[Báo cáo bản 25](../experiments/2026-12-12-notebook25-final.md) ghi rõ năm ca
+chạy trực tiếp với mã cuối, một ca khớp đủ lệnh với lượt mô phỏng đã chạy và
+bốn ca tính lại điện trên lịch sử đã đo. Dự đoán dùng điểm Public 24 làm mốc.
+
+Có thể đóng gói lại bản 25 từ mã và các ô đã lưu bằng
+`python experiments/evidence/notebook25-20261212/package.py final --release`.
+Mã này kiểm tra nguồn và giữ đúng nội dung của notebook đã thử nghiệm.
+
+## Hướng dẫn và kết quả theo từng giai đoạn
+
 # Kaggle collection and training notebooks
 
 `02_collect.ipynb` collects teacher observation/action/reward data with the new
@@ -207,3 +246,199 @@ Cách đưa lên Kaggle Submission Notebook:
 2. Bấm **Add Input**, gắn output của notebook `03_train_baseline` (ví dụ `Ridge Baseline` chứa `zone_ridge.npz`) cùng dataset cuộc thi `Smart Buildings Competition`.
 3. Kiểm tra `EXPECTED_MODEL_SHA256` khớp bản model muốn nộp (hoặc đặt `None` nếu chỉ gắn 1 version).
 4. Bắt buộc tắt **Internet: Off**, chạy **Run All** kiểm tra kịch bản công khai, sau đó **Save Version → Save & Run All → Submit**.
+
+## Notebook09–10: MLP hiệu chỉnh Ridge (01/12/2026)
+
+Đây là thí nghiệm mới sau khi MLP submission V3 đạt Public 0.07517, kém V2 0.06927.
+Giữ Ridge của submission nhóm V5 (0.05387) làm nền, chỉ học hiệu chỉnh zone có giới hạn;
+không mặc định coi imitation MAE thấp là điểm điều khiển tốt.
+
+| Notebook | Input | Mục đích |
+| --- | --- | --- |
+| [09_train_anchored_mlp.ipynb](09_train_anchored_mlp.ipynb) | Output `exp-quang-collect-rollouts` (20 episode) + `Ridge v2 - 20 scenerios` đúng hash V5 | Train MLP nhỏ, export bundle Ridge + MLP |
+| [10_validate_anchored_mlp.ipynb](10_validate_anchored_mlp.ipynb) | Competition + output notebook09 | So Ridge, ba mức hiệu chỉnh MLP và pump fix riêng |
+
+Chạy09 trước, lưu output Succeeded. Tạo notebook/session mới cho10, chạy smoke rồi full.
+Cả hai đều không dùng Submit to Competition. Chỉ đóng gói submission khi có kết quả
+vòng kín đủ10 kịch bản và không có suy giảm lớn ở từng khí hậu.
+
+[Hướng dẫn Input, hash model, cấu hình và tiêu chí đánh giá](../experiments/2026-12-01-mlp-next-experiment.md).
+Sinh lại notebook bằng `python scripts/build_anchored_notebooks.py`.
+
+## Notebook18–19: tối ưu sau MLP V5 (05/12/2026)
+
+**Đã có kết quả notebook18 v1/run378309374:** pressure reset giảm mean5 train
+1,66%; hai biến thể lead làm score xấu hơn38–47%. Không candidate nào đạt train
+gate5%, nên không có validation10/bundle. **Chưa chạy notebook19 cho Output này**;
+không cần chạy lại cùng grid. Chi tiết trong tài liệu nghiên cứu bên dưới.
+
+Tạo **notebook Kaggle mới**, import `18_optimize_efficiency.ipynb`. Gắn duy nhất
+**Smart Buildings Competition**, chọn **CPU/Accelerator None**, **Internet Off**.
+Không cần Output MLP, rollout dataset hay Output notebook11: cấu hình champion
+đúng hash đã được nhúng trong notebook.
+
+1. Chạy mặc định `MODE="smoke"` để kiểm tra runtime và action.
+2. Sau khi smoke thành công, mở session mới, đặt `MODE="full"`, giữ `WORKERS=4`,
+   rồi **Save Version → Save & Run All**.
+3. Full screen so 4 cấu hình trên 5 train pairs, mỗi episode đủ8.640 bước. Chỉ
+   chọn theo kết quả train; cấu hình đạt gate mới được so với champion trên
+   đủ10 pairs buildings7/8. Nếu tới bước validation thì tổng cộng40 episode,
+   có thể mất vài giờ. Console in tiến độ mỗi1.440 bước.
+4. Đọc `efficiency-full/screen/report.json` và
+   `efficiency-full/validation/report.json` nếu có. Chỉ khi gate cuối đạt mới
+   có `efficiency-full/efficiency_submission.json`.
+5. Khi đã có bundle, lưu Output Succeeded, import
+   `19_submit_efficiency.ipynb` vào notebook submission mới; gắn **Competition +
+   toàn bộ Output notebook18 full**, CPU/None, Internet Off. Run All rồi lưu và
+   submit để có điểm Public mới.
+
+Nếu không có bundle, không dùng notebook19: candidate chưa vượt đối chứng.
+Notebook19 tự kiểm tra đủ20 kết quả paired,8.640 bước, đúng source/config,
+champion và gate; không fallback về cấu hình mặc định. Nếu gắn nhiều bundle,
+đặt `BUNDLE_PATH` tới đúng file cần dùng.
+
+Đây là tối ưu policy theo simulator reward, không train MLP lại. Chưa có bằng
+chứng đạt Public0,01. Hai cơ chế thử nghiệm là giảm áp suất quạt đồng thời bù
+damper để giữ lưu lượng và dự báo nhiệt độ ngắn từ lịch sử quan sát.
+Buildings7/8 đã được xem trước đây, nên được gọi là development validation.
+
+Chi tiết nghiên cứu, bằng chứng và giới hạn:
+[`2026-12-05-efficiency-research.md`](../experiments/2026-12-05-efficiency-research.md).
+Rebuild bằng `python scripts/build_efficiency_notebooks.py`.
+
+## Notebook20: tìm kiếm trực tiếp reward sau kết quả notebook18
+
+**Kết quả V1/run378359282 đã hoàn tất:** trial03 mean5 train0,030220214,
+chỉ giảm0,72%; trial05 mean0,034087056,xấu hơn11,98%. Pressure reset của vòng18
+vẫn tốt nhất ở0,029934130. Không candidate nào đạt gate,`selected=null`,không
+có validation10 hoặc bundle; chưa dùng notebook19 cho Output này. Kết quả đã
+được ghi vào Mốc18 trong Nhật ký Quang trên Google Docs.
+
+`20_search_full_reward.ipynb` thay grid lead đã thất bại bằng tìm kiếm6 tham số
+Plant trên episode đủ30 ngày. Tám cấu hình mới đều giữ pressure reset và
+`lead_steps=0`; lấy mẫu Latin hypercube để phủ các khoảng đã đặt trước.
+
+- **Input:** Smart Buildings Competition + **toàn bộ Output**
+  `exp_quang_optimize` Version1/run378309374 (notebook18). Không cần model MLP,
+  rollout dataset hoặc cài thêm package.
+- **Thiết lập:** CPU/None, Internet Off,4 worker. Chạy `MODE="smoke"`; sau khi
+  thành công, dùng session mới, đặt `MODE="full"`, `N_TRIALS=8`, Save & Run All.
+- **Tìm kiếm:** đo8 trial mới trên Fairbanks1/Phoenix5, mỗi episode8640 bước;
+  chọn3 trial/ứng viên tốt nhất theo mean+0.15×max để đo đủ5 train pairs. Hai
+  đối chứng champion và pressure reset vẫn có trong bảng cuối. Chỉ chọn theo
+  mean5 và gate đã đặt, sau đó cố định candidate trước validation10.
+- **Tiết kiệm lượt chạy:** kiểm tra20 receipt và source của Output18; chỉ tái
+  dùng10 episode champion/pressure nếu toàn bộ126 file simulator/scenario,
+  source policy/evaluator, Python và packages khớp. Cache tách theo config,
+  scenario,seed,horizon. Nếu khác thì tính lại baseline. Cache không trộn smoke
+  với full. Resume cùng thư mục Output chỉ khi search manifest khớp; Input cũ
+  gắn riêng không tự khôi phục cache vào `/kaggle/working`.
+- **Ngân sách:** cache khớp thì tối đa25 episode train mới; nếu đạt gate,
+  thêm20 episode validation. Nếu cache không tương thích thì có thể cần thêm10
+  baseline. Dự trù vài giờ; runtime không được bảo đảm.
+- **Đọc kết quả:** `reward-search-full/search_report.json`, `stage1.json`,
+  `train_results.json`, `chosen_candidate.json` nếu có, rồi
+  `validation/report.json` nếu train gate đạt. Chỉ có
+  `efficiency_submission.json` khi validation10 cũng đạt. Khi đó dùng lại
+  notebook19, gắn Competition + Output notebook20 đã lưu thành công.
+
+Smoke và các kiểm thử xác nhận pipeline, không phải kết quả score mới. Mục tiêu
+Public khoảng0,01 vẫn chưa được chứng minh. Không thay ngưỡng gate theo kết quả
+một trial và không chọn lại tham số bằng panel7/8. Các pair7/8 đã dùng trước đây
+nên được gọi là development validation.
+
+Rebuild bằng `python scripts/build_full_reward_notebook.py`.
+
+## Notebook21: nộp controller nhận dạng tải nhiệt — 05/12/2026
+
+**Dùng bản này cho lượt nộp tiếp theo.** Đã đo đủ30 ngày trên10 cặp
+development local: mean **0,019837183 →0,009628108**, giảm51,46%, thắng10/10.
+Đây chưa phải Public mới. Controller nhận dạng tải nhiệt online, bù độ trễ
+sensor và giới hạn coil; không train lại MLP.
+
+1. Tạo **New Notebook** trên Kaggle, chọn **File → Import Notebook**, nhập
+   `21_submit_thermal_load.ipynb`.
+2. Gắn **Smart Buildings Competition**. Chọn **Accelerator None (CPU)**,
+   **Internet Off**. Không cần Output18/20, rollout hoặc model MLP.
+3. **Save Version → Save & Run All**. Khi thành công, **Submit to Competition**.
+   Run All chạy scenario mẫu; điểm Public chỉ có sau khi submit và chấm xong.
+
+Notebook đã tự chứa source/config cố định. Bản vector hóa khớp từng action trên
+15 trajectory candidate đủ8640 bước (5 train +10 development). Không chọn lại
+tham số theo development. Panel10 đã dùng trước đây, nên chưa phải test độc lập.
+
+[Bảng kết quả và bằng chứng](../experiments/2026-12-05-efficiency-research.md#kết-quả-cuối-controller-nhận-dạng-tải-nhiệt-đủ30-ngày).
+Rebuild sau khi có đủ bằng chứng bằng:
+`python scripts/build_thermal_submission.py --validation artifacts/thermal-paired-v1 --optimized`.
+
+
+### 22_candidate_vacancy_thermal.ipynb
+
+Ứng viên tự phát triển để chấm tiếp sau notebook21. Đủ5train+10development,
+8640bước/ca; developmentmean0.009628108→0.007600565 (−21.06%), thắng10/10.
+Đã đối chiếu25920hành động trênPython3.13/NumPy2.1 và adapter reset.
+**Chưa vượt25%gate development; Public<0.01chưa được xác nhận.**
+Import file vào Kaggle, gắn Smart Buildings Competition, CPU/InternetOff,
+SaveVersion→Save&RunAll để kiểm tra runtime rồi người dùng tự Submit.
+Notebook có toàn bộ controller; không cần gắn output/weights từ notebook khác.
+Chế độ export nghiêm ngặt vẫn bị chặn; file này là candidate-only có ghi rõ
+trạng thái, không phải chứng nhận score ẩn. Evidence ở
+experiments/evidence/vacancy-thermal-20261208/handoff_report.json.
+
+
+## Notebook24 — đầu giờ thích nghi (11/12/2026)
+
+File để nộp tiếp: `24_submit_adaptive_opening.ipynb`. Gắn Smart Buildings
+Competition, CPU / Internet Off, Save Version → Save & Run All → Submit.
+Không cần Output hoặc model từ notebook khác. Notebook23 được giữ nguyên.
+
+Hướng chính: học thời điểm cảm biến bắt đầu ghi nhận có người từ các buổi
+trước; kết thúc bảo vệ đầu giờ sớm khi đã quá khoảng thường lệ mà tòa nhà
+vẫn trống. Giữ bảo vệ mặc định khi chưa đủ lịch sử. Bổ sung dự trữ lạnh nhỏ
+trước những lần mở cửa đầu tiên và bù tải theo giai đoạn.
+
+| Ca | Chu kỳ thực tế | Giảm tổng loss so với notebook23 |
+|---|---:|---:|
+| Fairbanks1 / building1 |30 ngày|0,157%|
+| Phoenix5 / building1 |7 ngày|0,051%|
+| Singapore1 / building2 |7 ngày|0,171%|
+| Atlanta8 / building7 |14 ngày|1,028%|
+
+Đây là kết quả simulator/reward chính thức trên các ca local đã biết, không
+phải điểm Kaggle. Không gộp các chu kỳ khác nhau thành điểm Public. Bản ghép
+được đo trực tiếp ở Atlanta; ba kết quả còn lại chỉ tái dùng sau khi mọi
+hành động trên chính lịch sử đó khớp hoàn toàn với bản ghép.
+Mốc Public <0,0095 **chưa được xác nhận**; notebook23 vẫn đang chờ chấm theo
+cập nhật cuối của người dùng.
+
+Bằng chứng: `experiments/evidence/submission24-adaptive-opening-final-20261211/final-assessment.json`.
+Rebuild: `python scripts/build_adaptive_opening_submission.py`.
+
+
+### Review cuối notebook24 và môi trường riêng — 11/12/2026
+
+Đã tạo `.venv-final24`: Python3.12.14 / NumPy2.0.2 / Numba0.60.0, dùng
+thư viện đã cài sẵn trên máy, tách riêng môi trường kiểm tra. Không đổi
+notebook24 (SHA256 `6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa`).
+
+Hai ca mới đều đủ8640bước/30ngày, cùngseed42 và môi trường với baselineV22;
+initial observation và toàn bộ chuỗi exogenous khớp hoàn toàn:
+
+| Ca | Notebook24 local | V22 local | Giảm loss |
+|---|---:|---:|---:|
+| building8 / Phoenix4 |0.009400464|0.009548394|1.55%|
+| building7 / Fairbanks7 |0.007116684|0.007907384|10.00%|
+
+Ước lượng Kaggle tương đối khoảng **0.0096**, khoảng tham khảo **0.0093–0.0100**.
+Hiệu chuẩn từ PublicV21=0.01269 và PublicV22=0.01028; cập nhật2ca fullmonth
+vào panelnềnV78,8ca còn lại là proxy cũ. Phép tỷ lệ trực tiếp cho0.00956468;
+hiệu chỉnh theo mức chuyển giao lịch sử cho0.00964039. Không phải điểm Kaggle
+đã chấm hoặc khoảng tin cậy thống kê; chưa nên cam kết Public<0.0095.
+
+Review độc lập không tìm thấy lỗi code/đóng gói chặn nộp. Đã kiểm tra giao diện
+server đã tải về, reset, dtype/shape/range và hàng đợi cảm biến. Chưa chạy RPC
+Kaggle thật. Rủi ro còn lại: buổi đến muộn/thưa khác lịch sử; một ca lạnh cũ
+đánh đổi tăngcomfortpenalty khoảng6.3%để giảm tổngloss. Giữ nguyên bản đã test.
+
+Evidence: `experiments/evidence/final24-local-audit-20261211/` gồm environment,
+hai kết quả fullmonth, `prediction.json`, `review.json`, `summary.json`.

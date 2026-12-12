@@ -1,0 +1,13 @@
+{
+  "declared_utc": "2026-12-11T07:52:10.200229+00:00",
+  "scope": "Independent prospective fullmonth cold cost diagnostic, same alreadyfrozen V89 policy. Evaluate additional heating on knowntraincoldcase while two diagnoseddevelopmentbenefitcases run. This is evidence collection only and doesnot waive or replace the original paired prescreen.",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "basis": "Freshtrainparity finds firstdifferentcommand290 versusV78, and V88partition found no existingV78startupcomfortloss onthiscase. The addedenergy may worsen totalreward. Must quantify this tradeoff before broader qualification.",
+  "metrics": "Officialfullmonthlytotalreward/comfort/energy/carbon vsV78andV22. Exactownactionreplay andsource/input/version checks through existingphysicalhelper. Report evenif originalprescreenfails. No refit orpolicychange.",
+  "action": "Bothpairpositive>=0.5%prescreen remains required forpromotion. This diagnostic alone onlydocumentsknowncold cost; no standalonegainthreshold selects anotherpolicy."
+}

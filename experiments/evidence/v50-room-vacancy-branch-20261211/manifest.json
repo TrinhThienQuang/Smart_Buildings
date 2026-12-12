@@ -1,0 +1,5 @@
+{
+  "experiments/evidence/v50-room-vacancy-branch-20261211/protocol.json": "88aabb6481d978ca752c3d45ff7af41e4f1a2d8d0e9d5ffeb6ee381130db7748",
+  "scripts/probe_confirmed_room_vacancy.py": "c43d6716ec537fbfb1e7e6333195d90e00db4171839ad45ba432ed95d7971b93",
+  "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31"
+}

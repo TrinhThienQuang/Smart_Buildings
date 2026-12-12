@@ -1,0 +1,27 @@
+{
+  "label": "dev-atlanta_1-candidate",
+  "case": "atlanta_1",
+  "pair": [
+    "building_train_8",
+    "atlanta_1"
+  ],
+  "steps": 8640,
+  "sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae",
+  "config_sha256": "625215f4f28bd7e0269d8890a65cceddc8944683bca9406b7911df81f0f5a10b",
+  "score": 0.004016886770455972,
+  "components": [
+    3.5906081124221285e-05,
+    0.0012257965408934979,
+    0.0027551841479638555
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.004700259871119501,
+  "baseline_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407",
+  "gain": 0.145390493164533,
+  "component_deltas": [
+    -0.0001725033482641041,
+    -0.00018310323943869326,
+    -0.0003277665165417904
+  ]
+}

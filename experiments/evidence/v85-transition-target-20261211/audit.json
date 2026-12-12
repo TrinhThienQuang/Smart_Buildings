@@ -1,0 +1,91 @@
+{
+  "integrity_passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "prefix_exact": 288,
+      "all_commands_replayed": 2880,
+      "source_sha256": "db8d017a27efa7e0c2e3ba42c64aad84980b8ba7216afd18f22c3c8c469f83e1",
+      "phase_accounting": {
+        "preparation": {
+          "steps": 264,
+          "changed_calls": 102,
+          "net_mean_loss_delta": -6.098289094451401e-05,
+          "mean_component_delta": [
+            1.2748082711671788e-05,
+            -2.3221317161288528e-05,
+            -5.0509629978073966e-05
+          ]
+        },
+        "opening": {
+          "steps": 252,
+          "changed_calls": 218,
+          "net_mean_loss_delta": -9.968053394307693e-05,
+          "mean_component_delta": [
+            2.6393504531370126e-05,
+            -4.052994255390432e-05,
+            -8.554405636257596e-05
+          ]
+        },
+        "other": {
+          "steps": 2364,
+          "changed_calls": 0,
+          "net_mean_loss_delta": 0.00011053487515811058,
+          "mean_component_delta": [
+            2.1169654154225744e-06,
+            3.1300155969802295e-05,
+            7.711779238888994e-05
+          ]
+        }
+      },
+      "accounting_limit": "Descriptive partition of evolved feedback differences; future states can carry prior-phase effects. It is not isolated causal attribution."
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "prefix_exact": 288,
+      "all_commands_replayed": 2880,
+      "source_sha256": "cc1f5eb7859f62bbe6097fc94e6c00bf8f3298ec413106d2299c3953afd5d399",
+      "phase_accounting": {
+        "preparation": {
+          "steps": 264,
+          "changed_calls": 246,
+          "net_mean_loss_delta": -3.229543516580533e-05,
+          "mean_component_delta": [
+            0.0,
+            -2.6509589580301612e-05,
+            -5.785841979862501e-06
+          ]
+        },
+        "opening": {
+          "steps": 252,
+          "changed_calls": 252,
+          "net_mean_loss_delta": 1.1560991050727252e-05,
+          "mean_component_delta": [
+            1.100426285423358e-05,
+            4.4943519040114353e-07,
+            1.0730834522595009e-07
+          ]
+        },
+        "other": {
+          "steps": 2364,
+          "changed_calls": 0,
+          "net_mean_loss_delta": 1.8348465932326183e-05,
+          "mean_component_delta": [
+            -2.1298237555811283e-08,
+            1.486460781759686e-05,
+            3.5051606957697206e-06
+          ]
+        }
+      },
+      "accounting_limit": "Descriptive partition of evolved feedback differences; future states can carry prior-phase effects. It is not isolated causal attribution."
+    }
+  ],
+  "script_sha256": "892ef74df3e5a2144a5d6156326cf4d30a8cd00edcd72a963594b0facd4e0474",
+  "scope": "Independent second replay, reward/exogenous/prefix/source checks, no new physical rollout or threshold change."
+}

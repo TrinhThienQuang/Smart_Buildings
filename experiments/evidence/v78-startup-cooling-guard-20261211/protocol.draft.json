@@ -1,0 +1,46 @@
+{
+  "status": "draft_for_root_review_before_freeze_or_physical_rollout",
+  "hypothesis": "Preserving occupied cooling during the first12 comfort calls can avoid early-arrival hot penalties while the aggregate count still reports zero. The current count covers a past interval and official reward uses later occupancy. An hour later the existing vacancy behavior resumes even on empty holidays.",
+  "controller": {
+    "parent": "Frozen LayoutRecoveryPolicy V60 with V32 protocol options and frozen V60 map model",
+    "only_change": "Count consecutive current-comfort calls before invoking the parent. First current-comfort observation after reset or false-to-true is call1. For calls1..12 inclusive, only when enabled and parent observed_vacant is true, preserve returned lower and cap returned upper at current raw zone upper +0.1K -parent comfort_margin. Require both current raw zone bounds to exist, be finite and be ordered. Parent vacant allocator subtracts0.1K, yielding occupied raw upper minus parent comfort_margin. Guard stops on call13 even if count stayszero.",
+    "inputs": "Current participant comfort flag, current valid per-zone raw bounds, and existing parent observed_vacant state. Existing parent inputs and learned model unchanged. No future occupancy, weather, clock lookup, scenario identifier or per-room private occupancy.",
+    "new_tunable_parameters": [],
+    "disabled": "startup_cooling_guard=false gives exact V60 commands on both existing own monthly histories. The boolean is for ablation and verification. Guard duration is fixed at12calls.",
+    "risk": "Running a shared AHU can add fan energy, impose minimum airflow and overcool other rooms. Official total weighted reward over the full month must establish benefit. A local same-history action comparison does not prove a feedback score."
+  },
+  "prescreen": {
+    "seed": 42,
+    "steps": 8640,
+    "pairs": [
+      [
+        "building_train_7",
+        "denver_5"
+      ],
+      [
+        "building_train_7",
+        "singapore_6"
+      ]
+    ],
+    "references": "Completed V65 V60 monthly own feedback tapes and canonical V22 monthly tapes on exactly matching scenario, assets, simulator, reward, seed and exogenous observations. Development cases were inspected to diagnose this mechanism and are reused diagnostics.",
+    "gate": {
+      "positive_total_score_gain_vs_v60_on_each_pair": true,
+      "minimum_pooled_total_score_reduction_vs_v60": 0.005
+    },
+    "components": "Record official comfort/energy/carbon differences versus both references. No per-room occupancy labels enter control. Report activated room/call counts, session counters and exact own-history command parity.",
+    "action_on_failure": "Stop promotion of this unchanged rule. Preserve protocol, raw trajectories, receipts and failed outcome. No automatic parameter or threshold changes from results."
+  },
+  "promotion": {
+    "full_train": "Only after the two diagnostic full-month pairs pass, evaluate the unchanged candidate on the existing five30day train pairs versus V22. Apply V32 whole-month gates of >=5% pooled reduction, >=4/5wins, <=5% pairregression, all leave-one-out mean differences<=0 and <=5%pairregression against aligned reference.",
+    "stress": "Only after trainpasses, apply unchanged eight V65 synthetic thermal-capacity/sparse-occupancy tests and <=5%relative regression on each versus matchedV22.",
+    "development": "Only after stresspasses, evaluate the unchanged candidate on all ten reused8640call developmentpairs. Apply unchanged >=10%mean loss reduction vsV22, >=8wins, <=3%pairregression and nonpositive LOO differences for every omission. Denver5 and Singapore6 were used for diagnosis and are not independent holdouts.",
+    "runtime": "A promoted artifact must still pass participant runtime input-scope, reset, NumPy compatibility and exact serialized command checks before any notebook preparation.",
+    "publication": "Prepare a notebook after candidate qualification. User performs Kaggle submission."
+  },
+  "verification": {
+    "before_freeze": "Root reviews draft then freezes exact policy, harness, verification script, protocol, frozen model/options and both reference bindings. No physical simulator run before freeze.",
+    "before_rollout": "Synthetic guard/reset/bound validity checks and disabled exact full-history action parity on both existing V60 monthly tapes pass. Enabled diagnostic replay may only establish action scope and command validity, not feedback outcome.",
+    "during_rollout": "Capture official response from same compute_reward invocation used by step. Require exact exogenous observations and identical initial observation, full8640steps without termination, finite in-range actions, float32 reward reconstruction bound and full own-history command replay before writing receipt. Check source manifest before and after.",
+    "resources": "Use local official simulator with single BLAS/OMP/Numba threads. Root schedules physical jobs around current V65 workers. Preserve >=8GiBfree."
+  }
+}

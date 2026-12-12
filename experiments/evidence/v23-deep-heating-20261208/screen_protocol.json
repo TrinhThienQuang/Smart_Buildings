@@ -1,0 +1,39 @@
+{
+  "declared_utc": "2026-12-08T15:21:46.470451+00:00",
+  "options": {
+    "setback_k": 30.0,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "heating_recovery": true,
+    "heating_recovery_gap_k": 4.0,
+    "startup_setback_k": 15.0
+  },
+  "steps": 2016,
+  "seed": 42,
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "baseline_prefix": {
+    "score": 0.04106489824394769,
+    "comfort_loss": 0.0004966186029681315,
+    "trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+  },
+  "screen_gate": {
+    "minimum_score_reduction": 0.03,
+    "maximum_absolute_comfort_increase": 0.0002
+  },
+  "hypothesis": "Reduce vacant-floor heating from274K to259K after learning opening phase; heat cold rooms along3h trajectory instead of rushing in final hour. Preserve v22 first unknown night. Measure total reward and actual coil/standing/storage energy separately, not just night savings.",
+  "source_scope": "Own code and original simulator; no reward or dynamics changes",
+  "sources": {
+    "smart_buildings/learning/deep_heating_recovery_policy.py": "6ff7b9ee84ae1e7cc516f003d0fa78d12cdb2f6e9ee689aca1d801b461a7cd50",
+    "scripts/run_deep_heating.py": "fe265f630ce39dc12969b2f822fae8c603f590d34aafebfa13a1e88bc2ace34d"
+  }
+}

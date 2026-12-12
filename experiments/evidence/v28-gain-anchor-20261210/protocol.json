@@ -1,0 +1,29 @@
+{
+  "declared_utc": "2026-12-10T14:24:55.165195+00:00",
+  "scope": "Single cold-case model prescreen after measured5-10x HVAC gain discrepancy and oracle forcing fails to remove8K recovery error. Never override earlier failed model/guard gates. No reward or Public score.",
+  "hypothesis": "Steady-state heating/temperature collinearity biases absolute HVAC gain. Anchor the slow model instantaneous gain to independently identified difference-response gain; fit remaining slow coefficients in the reparameterized linear equation.",
+  "profiles": [
+    "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1"
+  ],
+  "steps": 8640,
+  "calibration_start": 1440,
+  "scoring_start": 2016,
+  "stride": 12,
+  "gate": {
+    "minimum_preparation_rmse_reduction": 0.1,
+    "maximum_global_relative_rmse_regression": 0.05,
+    "maximum_preparation_p95_k": {
+      "12": 0.6,
+      "36": 1.1
+    },
+    "maximum_zone_preparation_p95_k": 2.0
+  },
+  "next_if_passes": "Unchanged observer on train5 and additional5weather cases, same online guard gate, before any planning reward screen.",
+  "sources": {
+    "smart_buildings/learning/gain_anchored_mass_observer.py": "883068145ae8cda23b4b4ce6d4cd0ada0ea0114adfbf9a74d44ffe3ea3d9de61",
+    "scripts/evaluate_gain_anchored_mass.py": "c76078e012e29f4ea961ab5491fca41a7104c6875be8a168733a4fc4ce014ad1",
+    "smart_buildings/learning/rolling_forecast_guard.py": "9f8c4607916949cb72ffab0e1299f809463f6984c17fd255770ab3aae5396abe",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f"
+  }
+}

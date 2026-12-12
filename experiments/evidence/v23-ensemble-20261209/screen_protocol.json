@@ -1,0 +1,48 @@
+{
+  "declared_utc": "2026-12-09T07:44:22.282808+00:00",
+  "purpose": "Reward test of causal per-zone model selection; v22 control bands unchanged",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12
+  },
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_4",
+      "denver_2"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "selection": {
+    "warmup_steps": 288,
+    "error_ema_rate": 0.02,
+    "required_mse_reduction": 0.1,
+    "error_delay_calls": 2
+  },
+  "gate": {
+    "minimum_mean_score_reduction": 0.03,
+    "maximum_pair_relative_regression": 0.01,
+    "maximum_absolute_pair_comfort_increase": 0.0002
+  },
+  "sources": {
+    "smart_buildings/learning/ensemble_thermal_policy.py": "921cd11fd77ac4af51a1bce5ba8d802391824280d0a157b69bf308a805c4cfae",
+    "smart_buildings/learning/exchange_thermal_observer.py": "20874f82e0c6e3c16f50f3fe57a7480529af01d9d8de20e8338acf4afe121d61",
+    "scripts/run_ensemble_thermal.py": "7593dddcb466996934b8d8088f15709a1ca22416f5de3702c4521b7599e6c2a1"
+  }
+}

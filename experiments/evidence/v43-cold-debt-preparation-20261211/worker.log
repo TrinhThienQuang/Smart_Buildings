@@ -1,0 +1,17 @@
+{'steps': 288, 'cold_debt_zone_calls': 0}
+{'steps': 576, 'cold_debt_zone_calls': 1109}
+{'steps': 864, 'cold_debt_zone_calls': 2233}
+{'steps': 1152, 'cold_debt_zone_calls': 3376}
+{'steps': 1440, 'cold_debt_zone_calls': 4548}
+{'steps': 1728, 'cold_debt_zone_calls': 4548}
+{'steps': 2016, 'cold_debt_zone_calls': 4548}
+{'steps': 2304, 'cold_debt_zone_calls': 5952}
+{'steps': 2592, 'cold_debt_zone_calls': 7128}
+{'steps': 2880, 'cold_debt_zone_calls': 8295}
+{'steps': 3168, 'cold_debt_zone_calls': 9475}
+{'steps': 3456, 'cold_debt_zone_calls': 10605}
+{'steps': 3744, 'cold_debt_zone_calls': 10605}
+{'steps': 4032, 'cold_debt_zone_calls': 10605}
+{'steps': 4320, 'cold_debt_zone_calls': 12006}
+{'steps': 4608, 'cold_debt_zone_calls': 12006}
+{'passed': False, 'gain_vs_joint': -0.009374701734183422, 'gain_vs_v22': 0.04687856928991985, 'comfort_delta_vs_joint': -0.0005746264776623433}

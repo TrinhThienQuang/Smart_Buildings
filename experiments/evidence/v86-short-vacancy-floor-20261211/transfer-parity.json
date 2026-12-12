@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "first_difference": null,
+      "checked_steps": 8640,
+      "exact_full_history": true,
+      "short_floor_zone_calls": 15912,
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "metadata_sha256": "36a3d276ce5e0885c0d873bc9dffa444edbaf9ecc97554ea3aac97627cee3204"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "first_difference": null,
+      "checked_steps": 8640,
+      "exact_full_history": true,
+      "short_floor_zone_calls": 32640,
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-singapore_1.npz",
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98",
+      "metadata_sha256": "77ca79e7cc830a17bbac97515b4fc80cd70ac0073a3ae4e70e324ce92b363a78"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "first_difference": null,
+      "checked_steps": 8640,
+      "exact_full_history": true,
+      "short_floor_zone_calls": 22032,
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-denver_2.npz",
+      "source_sha256": "c8ac2e6c25f71e474db2892054e519786cafff1da8d761b5f4ecd461ccfd3c97",
+      "metadata_sha256": "bd16fdf92aa2759f7c1b855a231f10ac8c093d66d4277e85f0f836985cc2f7aa"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "first_difference": null,
+      "checked_steps": 8640,
+      "exact_full_history": true,
+      "short_floor_zone_calls": 30336,
+      "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-atlanta_6.npz",
+      "source_sha256": "ce9949c14d41634380f5c82db63ce6bef05ed4f355bc28169179142be2b2d898",
+      "metadata_sha256": "c0e5681cf43f0852f9c41794c7c19e505a3560b75e75e9b3d30de1f9e84d3195"
+    }
+  ],
+  "policy_sha256": "4a1ce79a0dda08f7a2940f23cb236303fce1983c5b12ea11b0fc231eb91c6be8",
+  "script_sha256": "cb8d65b07a01932a7be69636d606cb222cc0adc41d35f20083837ed8bb3f1e5d",
+  "scope": "Read-only own-history replay. Exact match proves deterministic trajectory reuse only after cold qualification. A mismatch requires new physical feedback, never reward inference from off-policy commands."
+}

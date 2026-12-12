@@ -1,0 +1,26 @@
+{
+  "status": "running_singapore",
+  "supervisor_pid": 213205,
+  "retained_completed_cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "sha256": "aad7c92eb64e6d27b3d568bf23482690de405b7ebd7a5dd484ba4a2cf5172489",
+      "receipt_sha256": "627185bba4df611f6043c271dbaa1fed52c699b3907a7ebe7035c608077ac958"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "sha256": "f9e38a78c1a3ffa95955c97dcfc6f3aa1b6e6139a81edf3aca7bffebfcc4d423",
+      "receipt_sha256": "12064b2a349725d1c5851061cb34fe5f81adb8ec8512ced46a559fab7c666ca9"
+    }
+  ],
+  "manifest_sha256": "28c5e8d1100338f4f29c31538f9babf3f27cde826c143339bb14329e9d36b8f7",
+  "qualification_manifest_sha256": "564c03ab26b7011f6de5f794cd6861fd0a4f325083f66a81a5d3c2508e55a88e",
+  "updated_utc": "2026-12-11T08:49:39.699804+00:00",
+  "singapore_pid": 213381
+}

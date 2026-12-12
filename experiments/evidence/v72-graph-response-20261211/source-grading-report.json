@@ -1,0 +1,653 @@
+{
+  "scope": {
+    "scope": "Diagnosis only after V72 failure. No coefficient refit. Actual future temperatures/water/OAT are grader inputs exclusively. Evaluate sourcepowerproxy error and unchanged model performance with true start/true end versus frozen origin source; use all six held branches, zero-statefirst6/12/36. Better oracle inputs do not qualify an inference feature. Learnedk already includes fitted reference airflow effects, so score changes cannot attribute causality without caveat."
+  },
+  "model_sha256": "e9adcf5bdd8df3af6a7e282cd2af04b6ff459bd1704abb57a8dca925e8793742",
+  "script_sha256": "b99e503cf5673d3a25160d2a90a21354a83591fbaa22583bf72982ccbd0690a5",
+  "protocol_sha256": "92f89dc67aa36517b64087b4f3e0481848233b759adac5dc1492d776b5290a6b",
+  "rows": {
+    "v45-744": {
+      "frozen": {
+        "6": {
+          "rmse_k": 0.05113432929423938,
+          "source_error_rms_kw_by_channel": [
+            0.0029155813038388607,
+            0.09448291419661746
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8144015436369306,
+            0.5960530860265052
+          ]
+        },
+        "12": {
+          "rmse_k": 0.05639367333190316,
+          "source_error_rms_kw_by_channel": [
+            0.0037398975562669395,
+            0.09742096454761826
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8141268318409843,
+            0.592157154896188
+          ]
+        },
+        "36": {
+          "rmse_k": 0.06810727803076905,
+          "source_error_rms_kw_by_channel": [
+            0.009157689689509417,
+            0.10051905159338119
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8192131627344552,
+            0.593447074923463
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 0.06562176886054638,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.09147971035685243
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8144015436369306,
+            0.5960530860265052
+          ]
+        },
+        "12": {
+          "rmse_k": 0.06770912225999358,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.09179270630131092
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8141268318409843,
+            0.592157154896188
+          ]
+        },
+        "36": {
+          "rmse_k": 0.08161821495562292,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.09434668615561384
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8192131627344552,
+            0.593447074923463
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 0.05445871629510628,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8144015436369306,
+            0.5960530860265052
+          ]
+        },
+        "12": {
+          "rmse_k": 0.057701359629721206,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8141268318409843,
+            0.592157154896188
+          ]
+        },
+        "36": {
+          "rmse_k": 0.06863396112183583,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            0.8192131627344552,
+            0.593447074923463
+          ]
+        }
+      }
+    },
+    "v35-564": {
+      "frozen": {
+        "6": {
+          "rmse_k": 1.5153308664398675,
+          "source_error_rms_kw_by_channel": [
+            0.9404538889365104,
+            3.171526389992614
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.546533493560066,
+            3.171526389992614
+          ]
+        },
+        "12": {
+          "rmse_k": 1.2873077286225023,
+          "source_error_rms_kw_by_channel": [
+            0.9545816346167135,
+            2.635174581182481
+          ],
+          "source_actual_rms_kw_by_channel": [
+            10.2403950831953,
+            2.635174581182481
+          ]
+        },
+        "36": {
+          "rmse_k": 0.9410379348784741,
+          "source_error_rms_kw_by_channel": [
+            0.5814637705494583,
+            1.530804314365606
+          ],
+          "source_actual_rms_kw_by_channel": [
+            5.915199791276926,
+            1.530804314365606
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 1.0395789821676664,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            2.522711010534396
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.546533493560066,
+            3.171526389992614
+          ]
+        },
+        "12": {
+          "rmse_k": 1.2712205203813338,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            2.042970189919788
+          ],
+          "source_actual_rms_kw_by_channel": [
+            10.2403950831953,
+            2.635174581182481
+          ]
+        },
+        "36": {
+          "rmse_k": 1.1036374770653417,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            1.2215621258098046
+          ],
+          "source_actual_rms_kw_by_channel": [
+            5.915199791276926,
+            1.530804314365606
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 1.0693943765701424,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.546533493560066,
+            3.171526389992614
+          ]
+        },
+        "12": {
+          "rmse_k": 1.1943324711818393,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            10.2403950831953,
+            2.635174581182481
+          ]
+        },
+        "36": {
+          "rmse_k": 1.0037961109018507,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            5.915199791276926,
+            1.530804314365606
+          ]
+        }
+      }
+    },
+    "v35-852": {
+      "frozen": {
+        "6": {
+          "rmse_k": 2.4827027600550955,
+          "source_error_rms_kw_by_channel": [
+            1.5439961253032242,
+            4.631491646539445
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.802917831253863,
+            4.631491646539445
+          ]
+        },
+        "12": {
+          "rmse_k": 2.2764263056373713,
+          "source_error_rms_kw_by_channel": [
+            1.529132149778243,
+            4.094016250282621
+          ],
+          "source_actual_rms_kw_by_channel": [
+            13.870509433551046,
+            4.094016250282621
+          ]
+        },
+        "36": {
+          "rmse_k": 1.4799154059932433,
+          "source_error_rms_kw_by_channel": [
+            0.9206453589174538,
+            2.3785918342621835
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.012397694519661,
+            2.3785918342621835
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 1.7669766793553323,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            3.664978171815271
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.802917831253863,
+            4.631491646539445
+          ]
+        },
+        "12": {
+          "rmse_k": 1.9300977639330366,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            2.9529595769191603
+          ],
+          "source_actual_rms_kw_by_channel": [
+            13.870509433551046,
+            4.094016250282621
+          ]
+        },
+        "36": {
+          "rmse_k": 1.5702585437622734,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            1.7788029944792152
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.012397694519661,
+            2.3785918342621835
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 1.6820395184276853,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.802917831253863,
+            4.631491646539445
+          ]
+        },
+        "12": {
+          "rmse_k": 1.8121662073671008,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            13.870509433551046,
+            4.094016250282621
+          ]
+        },
+        "36": {
+          "rmse_k": 1.3821400790004417,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.012397694519661,
+            2.3785918342621835
+          ]
+        }
+      }
+    },
+    "v35-1140": {
+      "frozen": {
+        "6": {
+          "rmse_k": 2.598951757689679,
+          "source_error_rms_kw_by_channel": [
+            1.8040046145568671,
+            4.8312323807165605
+          ],
+          "source_actual_rms_kw_by_channel": [
+            16.873274378195372,
+            4.8312323807165605
+          ]
+        },
+        "12": {
+          "rmse_k": 2.488540079314611,
+          "source_error_rms_kw_by_channel": [
+            1.8595851878592347,
+            4.403344168150688
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.238220047184821,
+            4.403344168150688
+          ]
+        },
+        "36": {
+          "rmse_k": 1.6272912707639802,
+          "source_error_rms_kw_by_channel": [
+            1.1346511841586768,
+            2.560744028126553
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.805445153703815,
+            2.560744028126553
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 1.9040902387618008,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            3.8589024691984677
+          ],
+          "source_actual_rms_kw_by_channel": [
+            16.873274378195372,
+            4.8312323807165605
+          ]
+        },
+        "12": {
+          "rmse_k": 2.057046789494468,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            3.2332972134857294
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.238220047184821,
+            4.403344168150688
+          ]
+        },
+        "36": {
+          "rmse_k": 1.744439076587112,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            1.9761062045910185
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.805445153703815,
+            2.560744028126553
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 1.6151918134226884,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            16.873274378195372,
+            4.8312323807165605
+          ]
+        },
+        "12": {
+          "rmse_k": 1.89051215517983,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            15.238220047184821,
+            4.403344168150688
+          ]
+        },
+        "36": {
+          "rmse_k": 1.4993288220013106,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            8.805445153703815,
+            2.560744028126553
+          ]
+        }
+      }
+    },
+    "v35-2292": {
+      "frozen": {
+        "6": {
+          "rmse_k": 4.229951566154893,
+          "source_error_rms_kw_by_channel": [
+            3.234756633709792,
+            6.766794806437968
+          ],
+          "source_actual_rms_kw_by_channel": [
+            20.088580848680493,
+            6.766794806437968
+          ]
+        },
+        "12": {
+          "rmse_k": 4.948131404703832,
+          "source_error_rms_kw_by_channel": [
+            3.9078480571934264,
+            6.896563263127426
+          ],
+          "source_actual_rms_kw_by_channel": [
+            19.88827261946826,
+            6.896563263127426
+          ]
+        },
+        "36": {
+          "rmse_k": 3.0045570373242807,
+          "source_error_rms_kw_by_channel": [
+            2.374758123974048,
+            4.025086556749624
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.506382863296972,
+            4.025086556749624
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 2.2228526694661075,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            4.465300585096187
+          ],
+          "source_actual_rms_kw_by_channel": [
+            20.088580848680493,
+            6.766794806437968
+          ]
+        },
+        "12": {
+          "rmse_k": 2.6808711521541553,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            4.647019028182096
+          ],
+          "source_actual_rms_kw_by_channel": [
+            19.88827261946826,
+            6.896563263127426
+          ]
+        },
+        "36": {
+          "rmse_k": 2.363312944952152,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            2.9589912935562954
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.506382863296972,
+            4.025086556749624
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 1.7147931884581276,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            20.088580848680493,
+            6.766794806437968
+          ]
+        },
+        "12": {
+          "rmse_k": 2.3307536611070696,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            19.88827261946826,
+            6.896563263127426
+          ]
+        },
+        "36": {
+          "rmse_k": 1.830378491639195,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            11.506382863296972,
+            4.025086556749624
+          ]
+        }
+      }
+    },
+    "v35-4308": {
+      "frozen": {
+        "6": {
+          "rmse_k": 4.952149689472543,
+          "source_error_rms_kw_by_channel": [
+            3.547192341823433,
+            7.36110377597085
+          ],
+          "source_actual_rms_kw_by_channel": [
+            22.298501339991848,
+            7.36110377597085
+          ]
+        },
+        "12": {
+          "rmse_k": 5.207495129281567,
+          "source_error_rms_kw_by_channel": [
+            4.099839361936647,
+            7.127240807590144
+          ],
+          "source_actual_rms_kw_by_channel": [
+            21.23617704301562,
+            7.127240807590144
+          ]
+        },
+        "36": {
+          "rmse_k": 3.22518222248201,
+          "source_error_rms_kw_by_channel": [
+            2.4550744784566603,
+            4.145131855326091
+          ],
+          "source_actual_rms_kw_by_channel": [
+            12.278011574802141,
+            4.145131855326091
+          ]
+        }
+      },
+      "oracle_start": {
+        "6": {
+          "rmse_k": 2.4877628788225272,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            4.9449494909458656
+          ],
+          "source_actual_rms_kw_by_channel": [
+            22.298501339991848,
+            7.36110377597085
+          ]
+        },
+        "12": {
+          "rmse_k": 3.2767196444922835,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            5.02276464583901
+          ],
+          "source_actual_rms_kw_by_channel": [
+            21.23617704301562,
+            7.127240807590144
+          ]
+        },
+        "36": {
+          "rmse_k": 2.641121114082761,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            3.1034374811344443
+          ],
+          "source_actual_rms_kw_by_channel": [
+            12.278011574802141,
+            4.145131855326091
+          ]
+        }
+      },
+      "oracle_end": {
+        "6": {
+          "rmse_k": 2.295646087024454,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            22.298501339991848,
+            7.36110377597085
+          ]
+        },
+        "12": {
+          "rmse_k": 2.7501630461752065,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            21.23617704301562,
+            7.127240807590144
+          ]
+        },
+        "36": {
+          "rmse_k": 2.1099624241175863,
+          "source_error_rms_kw_by_channel": [
+            0.0,
+            0.0
+          ],
+          "source_actual_rms_kw_by_channel": [
+            12.278011574802141,
+            4.145131855326091
+          ]
+        }
+      }
+    }
+  },
+  "no_refit": true
+}

@@ -1,0 +1,76 @@
+{
+  "recorded_utc": "2026-12-10T17:50:21.137104+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v35_terminal": {
+    "root_steps_exact": 4309,
+    "branch_simulation_steps": 380,
+    "test_identified_rmse_k": 3.7575684959661535,
+    "test_original_arx_rmse_k": 1.3719715055553066,
+    "passes_conditional_response_gate": false,
+    "independent_raw_sources_actions_theta_forcing_nnls_kkt_metrics_verified": true,
+    "no_model_deployment_or_control": true
+  },
+  "v36_terminal": {
+    "original_single_source_map_reconstruction_failed_rmse_k": 0.2992893278636001,
+    "corrected_two_source_map_reconstruction_rmse_k": 1.6297867767136644e-05,
+    "corrected_max_error_k": 5.284321354581678e-05,
+    "unchanged0_05K_tolerance_passed": true,
+    "coil_uniform_map_and_air_diffuser_map_are_distinct_in_current_physics": true,
+    "source_maps_verified_against_actual_method_all39VAVs": true,
+    "private_geometry_future_forcing_and_shuffle_not_deployable_inputs": true,
+    "independent_metrics_and_sources_verified": true,
+    "not_an_actual_score_improvement": true
+  },
+  "v37_terminal": {
+    "new_observer_only": true,
+    "unit_tests_passed": 4,
+    "disabled8639_predictions_and_theta_exact": true,
+    "recovery_old_end_rmse_k": 0.14244245438510236,
+    "recovery_new_end_rmse_k": 0.16589278521283732,
+    "relative_recovery_rmse_reduction": -0.1646302075386561,
+    "passes_cold_prescreen": false,
+    "independent_source_raw_environment_errors_metrics_gate_verified": true,
+    "input_absolute_correlation_at_least0_98_rooms": 38,
+    "input_correlation_median": -0.9879455062905516,
+    "remaining4train_not_started": true,
+    "control_rollout_not_started": true
+  },
+  "live_workers": [],
+  "free_disk_bytes": 8552108032,
+  "resource_policy": "PYTHONDONTWRITEBYTECODE=1 for all future Python. New simulation trajectories keep8GiB guard; current free slightly below8. Read-only in-memory replay/algebra can use a64MiB report guard with <=16MiB outputs, prospectively stated before evaluation. uv cache prune offline removed0; pip cache purge removed17HTTP download files35MB, no installed/source/raw files changed. Cache now offers little additional headroom.",
+  "diary_through_milestone": 63,
+  "diary_receipt": "experiments/evidence/diary-v37-20261211/update_receipt.json",
+  "research_log": "experiments/2026-12-11-v37-research.md",
+  "browser_diary": {
+    "browser": "iab",
+    "browser_id": "2",
+    "tab_id": "1",
+    "handle": "journalV37"
+  },
+  "user_constraints": "No official simulator/reward/notebook22 changes. No Kaggle browser/upload/submission; user does manual Public actions. All trials in Nhật ký Quang. No outside solution code or subagents.",
+  "next_steps": [
+    "Keep V37 failed. Do not tune contrast covariance/features/gate on its evaluated cold reference or launch unchanged observer control/remaining4pair validation. Its source/test/runner/protocol hashes are frozen.",
+    "High-value distinct diagnostic before more identification variants: temperature-preserving instantaneous energy allocation using BOTH true source maps, on existing V30 exact-allocation saved matched states. Prior single-net-gain/proxy allocator probe gave only2.1799%actual sampled gain; do not repeat unchanged. New test would directly minimize physical energy at every baseline next-room temperature with true two-channel geometry. Uses privileged geometry/current/free/next target; strictly offline and not deployable. No fresh simulator trajectories necessary for initial algebraic budget.",
+    "Inspect scripts/probe_exact_allocation_headroom.py and experiments/evidence/v30-exact-allocation-headroom-20261210/protocol.json/raw results. These20samples store true_start_k,true_end_k,no_hvac_end_k,baseline_end_k and reference command/obs. Build true operator source matrices Bc=Q*A^-1*P_uniform and Ba=Q*A^-1*P_diffuser from current fixed geometry, as verified V36. First reproduce baseline nextT from (I+Ba*diag(g))*T=free+Bc*coil+Ba*(g*Ts) at a strict predeclared tolerance. Do not use private matrices in any policy.",
+    "For hypothetical temperature-preserving energy optimization, fixed target baseline_end allows coil=Bc^-1*(target-free-Ba*(g*(Ts-target))). Optimize flows under actual damper floor/shared pressure/coil water+discharge bounds, same AHU run/supply/recirc if appropriate. Include fan, actualCOP3.5 cooling, pressure-reset water pump and true energy/carbon coefficients. Baseline must remain feasible. Declare algorithm/budget/headroom criterion/source bindings BEFORE seeing results; no global/month gain claim, terminal fabric field can differ even when room means match. If algebraic headroom is weak, stop this unchanged mechanism.",
+    "This is a new privileged diagnosis, not permission to bypass failed causal model/control qualification. Any promising command must eventually be validated in exact matched simulator branches, and a causal observer/allocator must separately pass actual reward/fulltrain/stress/finaldevelopment checks. Public target remains unverified.",
+    "Another available bounded diagnosis, if justified separately: keep V37 frozen and replay it on existing V35 excited branches to measure whether independent input excitation improves learned source identification. No model tuning or production excitation qualified by such a diagnostic.",
+    "Before any actual new simulation worker, reclaim sufficient safe regenerable task cache or await space; do not delete/compress/rename source-bound experiment raw data. Keep max3workers and inspect actual argv/terminal artifacts before restart. Update diary saved-content prefix after each trial."
+  ],
+  "superseded_by": "experiments/evidence/v38-continuation-20261211/state.json"
+}

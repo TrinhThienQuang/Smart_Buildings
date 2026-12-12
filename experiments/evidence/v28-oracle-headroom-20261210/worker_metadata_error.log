@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/sora/Downloads/Smart_Buildings/scripts/run_oracle_recovery_headroom.py", line 142, in <module>
+    main()
+  File "/home/sora/Downloads/Smart_Buildings/scripts/run_oracle_recovery_headroom.py", line 50, in main
+    assert meta == ref_meta['meta']
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()

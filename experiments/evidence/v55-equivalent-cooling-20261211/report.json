@@ -1,0 +1,109 @@
+{
+  "audits": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.04489411922375573,
+      "eligible": 0,
+      "changed_ahu_calls": 0,
+      "max_retained_room_duty_error_w": 0.0,
+      "optimistic_credit": 1.9346132046646543e-05,
+      "optimistic_fraction": 0.0004309279785671691,
+      "trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "metered_max_errors_w": [
+        0.004310223463107832,
+        0.04050545670452266
+      ],
+      "known_step_credit_fraction": 0.0
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.014408632463046498,
+      "eligible": 16015,
+      "changed_ahu_calls": 39,
+      "max_retained_room_duty_error_w": 0.0002882962926378241,
+      "optimistic_credit": 7.977332215499756e-06,
+      "optimistic_fraction": 0.0005536495039316912,
+      "trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "metered_max_errors_w": [
+        0.0037121725326869637,
+        0.05817864340497181
+      ],
+      "known_step_credit_fraction": 4.593196223224997e-05
+    }
+  ],
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "score": 0.046639045101875984,
+      "eligible": 0,
+      "changed_ahu_calls": 0,
+      "max_retained_room_duty_error_w": 0.0,
+      "optimistic_credit": 0.00010046957888536983,
+      "optimistic_fraction": 0.002154194595234725,
+      "trajectory_sha256": "7fb495cdd84c9accf510463d996e2dde8bf680bb0a9bacabb6fba035dd6a15bf"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "score": 0.013438809166662699,
+      "eligible": 8439,
+      "changed_ahu_calls": 37,
+      "max_retained_room_duty_error_w": 0.0002395137626081123,
+      "optimistic_credit": 9.868605266460256e-06,
+      "optimistic_fraction": 0.0007343362900740525,
+      "trajectory_sha256": "fe53b893698f0b21b86272f1a6949e4a97443d25ae57676ea85bfa1e6ad8dffe"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "score": 0.004377966240017233,
+      "eligible": 17541,
+      "changed_ahu_calls": 772,
+      "max_retained_room_duty_error_w": 0.0003831819967672345,
+      "optimistic_credit": 1.075739121699264e-05,
+      "optimistic_fraction": 0.0024571663250080923,
+      "trajectory_sha256": "8de16e7967f3938db8d83259da2a8843abe3e3e1fb35bd1f6f1654ddd14e942a"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "score": 0.0044983673592800715,
+      "eligible": 539,
+      "changed_ahu_calls": 0,
+      "max_retained_room_duty_error_w": 0.0,
+      "optimistic_credit": 4.057966968199861e-06,
+      "optimistic_fraction": 0.0009020977265959237,
+      "trajectory_sha256": "2ea1cfef725c3e358f9e185800cd7e9ab1b9e0982343b2f98e9a6fa12d486ebd"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "score": 0.004119977887073547,
+      "eligible": 15317,
+      "changed_ahu_calls": 654,
+      "max_retained_room_duty_error_w": 0.00015069914798004902,
+      "optimistic_credit": 9.888553895953796e-06,
+      "optimistic_fraction": 0.0024001473228725785,
+      "trajectory_sha256": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886"
+    }
+  ],
+  "pooled_optimistic_fraction": 0.0018480142036230293,
+  "pursue_control": false
+}

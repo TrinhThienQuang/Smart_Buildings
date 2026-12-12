@@ -1,0 +1,123 @@
+{
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "test_rows": 36036,
+      "metrics": {
+        "uniform": {
+          "mse": 1.0655645287629558,
+          "mae": 0.734880525760679,
+          "weight_quantiles": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "low_weight_fraction": 0.0,
+          "actual_mean_share_when_weight_below03": null
+        },
+        "global": {
+          "mse": 1.0655645287629558,
+          "mae": 0.734880525760679,
+          "weight_quantiles": [
+            0.9999999999999993,
+            0.9999999999999993,
+            0.9999999999999994,
+            1.0000000000000002,
+            1.0000000000000007,
+            1.0000000000000007,
+            1.0000000000000007
+          ],
+          "low_weight_fraction": 0.0,
+          "actual_mean_share_when_weight_below03": null
+        },
+        "full": {
+          "mse": 1.0751364085556578,
+          "mae": 0.7268038752518112,
+          "weight_quantiles": [
+            0.19609954706038965,
+            0.470155935155723,
+            0.6436005173903809,
+            1.0013023687475495,
+            1.3295563582841774,
+            1.6253399671156712,
+            2.256809551554098
+          ],
+          "low_weight_fraction": 0.00041625041625041625,
+          "actual_mean_share_when_weight_below03": 0.0
+        }
+      },
+      "relative_mse_reduction": -0.008982918945147578,
+      "source_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "audit_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "weather": "phoenix_5",
+      "test_rows": 36036,
+      "metrics": {
+        "uniform": {
+          "mse": 1.1119048389662984,
+          "mae": 0.7418954419672038,
+          "weight_quantiles": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "low_weight_fraction": 0.0,
+          "actual_mean_share_when_weight_below03": null
+        },
+        "global": {
+          "mse": 1.1119048389662984,
+          "mae": 0.7418954419672038,
+          "weight_quantiles": [
+            0.9999999999999993,
+            0.9999999999999993,
+            0.9999999999999996,
+            1.0000000000000002,
+            1.0000000000000007,
+            1.0000000000000007,
+            1.0000000000000007
+          ],
+          "low_weight_fraction": 0.0,
+          "actual_mean_share_when_weight_below03": null
+        },
+        "full": {
+          "mse": 1.2351649681328325,
+          "mae": 0.7714939354839654,
+          "weight_quantiles": [
+            0.04344282908828741,
+            0.1637231819771054,
+            0.4127503991849757,
+            0.9091054315974691,
+            1.89717248394253,
+            2.6950859996933483,
+            4.159162950650605
+          ],
+          "low_weight_fraction": 0.023226773226773228,
+          "actual_mean_share_when_weight_below03": 0.46698074660424993
+        }
+      },
+      "relative_mse_reduction": -0.11085492647115824,
+      "source_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "audit_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "checks": {
+    "each_climate_mse_reduction_at_least10pct": false,
+    "each_beats_global_ablation": false
+  },
+  "qualifies_control_feasibility_study": false,
+  "features": 34,
+  "train_rows": 114036,
+  "model_sha256": "7507e44658fc8df8c14e136106b82888a53292845b8a08d7a76f3f2ef9afe59a",
+  "scope": "Prospective expected room comfort-weight prediction from causal participant sensors. Reuses known geometry/climates and previouslyexaminedchronologicaldates. No physicalcontrol or score claim.",
+  "limitations": "Known one-geometry chronological test from reused research data. Privileged reward occupancy is a supervised label only. Prediction metrics do not qualify a controller, actual totalreward saving, geometry transfer or Kaggle score.",
+  "source_sha256": "2ee1da529859c488ffebb6bf1349bdf5ff56cf16f54bd38e779adf844c276120"
+}

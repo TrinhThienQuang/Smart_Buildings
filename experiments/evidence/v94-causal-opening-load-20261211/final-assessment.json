@@ -1,0 +1,42 @@
+{
+  "status": "Rejected unchanged candidate at original mechanism screen",
+  "pooled_gain_vs_v78": 0.0029704814448713313,
+  "threshold": 0.005,
+  "passes": false,
+  "case_gains": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "gain_vs_v78": 0.0003531256738787958
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "gain_vs_v78": 0.004403890524645071
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "gain_vs_v78": 0.02178285930795365
+    }
+  ],
+  "notebook_created": false,
+  "kaggle_action": false,
+  "evidence": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/policy.py": "46414d8ecc1f04dcb1da0106ded74ce518a2899490f92ef25faafad8940ce38b",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/protocol.json": "9b43247c33798ca2299acd0582641ae037eb3716e3d5e0a1a7e64a8421e25577",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/manifest.json": "ce2bcd1f4e3615d08492b606fbb55b9179effae94dfd2e494ae1ad21a6dd1dbb",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/check.json": "9b7cfbee5247ee007c73112e8ca2d7b68215d34190220245a0c098d6204d2a63",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/report.json": "ecfe34875bcc1745e04eed0f6d7e771cbdd8bb78fd6b2259cd75339383010d46",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/forecast-verification.json": "b5b2f34a6966f1378b8681ab91d478c7c7d96832dac80a391dfb740c08664c5b",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/transfer-forecast.json": "d2d3ad40f121b1f92e02a143e3fc717f181d66a97c4582ba7ee1d833231732f7",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/qualification/final-assessment.json": "7e999395aae2593e1bc10b3f927c003676deae94c5f75880d12a91cfc3b1c2f2"
+  },
+  "scope": "All three fullmonthly official feedback episodes completed, inputs/rewards/source hashes independently checked and all8640owncommands replayed percase. Original0.5%pooledgate remains unmet. Components can inform a separately preregistered joint hypothesis, not promotion of this unchanged variant. No Kaggle score inferred."
+}

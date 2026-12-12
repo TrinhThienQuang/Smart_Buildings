@@ -1,0 +1,6 @@
+{'origin': 564, 'finished_spatial_response': True}
+{'origin': 852, 'finished_spatial_response': True}
+{'origin': 1140, 'finished_spatial_response': True}
+{'origin': 2292, 'finished_spatial_response': True}
+{'origin': 4308, 'finished_spatial_response': True}
+{'pooled_geometry_rmse_k': 1.6297867767136644e-05}

@@ -1,0 +1,8 @@
+{
+  "cold_complete": true,
+  "remaining_screen_started": true,
+  "whole_panel_complete": true,
+  "passes_joint_total_reward_gate": false,
+  "started_full_train": false,
+  "submission_exported": false
+}

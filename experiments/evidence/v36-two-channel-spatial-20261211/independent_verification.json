@@ -1,0 +1,12 @@
+{
+  "all_sources_protocol_and_result_hashes_current": true,
+  "all_sensor_targets_match_original_V35_response_exactly": true,
+  "all_linear_component_sums_row_metrics_and_fixed_tolerance_verified": true,
+  "coil_uniform_map_verified_against_actual_apply_thermal_power_zone_all39VAVs": true,
+  "maximum_map_difference": 0.0,
+  "pooled_geometry_rmse_k": 1.6297867767136644e-05,
+  "passes_unchanged0_05K_reconstruction_tolerance": true,
+  "contribution_scope": "Conditional realized source-heat decomposition, not a counterfactual command intervention holding feedback unchanged.",
+  "original_single_map_reconstruction_failure_preserved": true,
+  "no_deployable_model_or_reward_gain": true
+}

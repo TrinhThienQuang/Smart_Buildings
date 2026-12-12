@@ -1,0 +1,69 @@
+{
+  "script_sha256": "6cf869e1e8a5da1c645a9ec3eff1f3b854b6113d707545efa43841291ea49d37",
+  "source_hashes_rechecked": true,
+  "fold_predictions_replayed_exact": true,
+  "full_own_coefficients_exact_v74": true,
+  "replayed": [
+    {
+      "origin": "v45-216",
+      "neighbor": false,
+      "steps": 160,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v45-216",
+      "neighbor": true,
+      "steps": 160,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v45-468",
+      "neighbor": false,
+      "steps": 160,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v45-468",
+      "neighbor": true,
+      "steps": 160,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-564",
+      "neighbor": false,
+      "steps": 36,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-564",
+      "neighbor": true,
+      "steps": 36,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-852",
+      "neighbor": false,
+      "steps": 36,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-852",
+      "neighbor": true,
+      "steps": 36,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-1140",
+      "neighbor": false,
+      "steps": 36,
+      "metrics_exact": true
+    },
+    {
+      "origin": "v35-1140",
+      "neighbor": true,
+      "steps": 36,
+      "metrics_exact": true
+    }
+  ],
+  "original_held_branch_labels_opened": false
+}

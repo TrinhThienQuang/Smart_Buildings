@@ -1,0 +1,129 @@
+{
+  "scope": "Validate forecast qualification using only matured, actually executed history.\n\nOld parameters and exogenous forecasts are frozen at issue time. The replay\ndoes not occur until the executed commands and delayed room target exist.\nNo future command, room sensor or simulator state is supplied to the guard.\nThis is conditional model qualification, not reward improvement.\n",
+  "sources": {
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/rolling_forecast_guard.py": "9f8c4607916949cb72ffab0e1299f809463f6984c17fd255770ab3aae5396abe",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "scripts/evaluate_rolling_forecast_guard.py": "4ba2047ffa1d2893027b8cf2e800798c481edafdb79816d5c14b3ee2aacbaef4"
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 0,
+      "eligible_preparation_days": 0,
+      "eligibility_fraction": 0.0,
+      "metrics": {
+        "12": null,
+        "36": null
+      },
+      "passes_guard_gate": false,
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 16,
+      "eligible_preparation_days": 8,
+      "eligibility_fraction": 0.5,
+      "metrics": {
+        "12": {
+          "rmse_k": 0.08616704757644661,
+          "legacy_rmse_k": 0.37166642191931915,
+          "absolute_error_p95_k": 0.20840934006422743,
+          "interval_coverage": 1.0,
+          "maximum_empirical_radius_k": 0.5934002110174135,
+          "origins": 16
+        },
+        "36": {
+          "rmse_k": 0.19645839520459316,
+          "legacy_rmse_k": 1.001024989449244,
+          "absolute_error_p95_k": 0.4696170413385545,
+          "interval_coverage": 0.9967948717948718,
+          "maximum_empirical_radius_k": 1.0397332790733913,
+          "origins": 16
+        }
+      },
+      "passes_guard_gate": true,
+      "reference_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 8,
+      "eligible_preparation_days": 4,
+      "eligibility_fraction": 0.25,
+      "metrics": {
+        "12": {
+          "rmse_k": 0.1827470102180013,
+          "legacy_rmse_k": 0.5618050583404953,
+          "absolute_error_p95_k": 0.4025201236132971,
+          "interval_coverage": 0.925,
+          "maximum_empirical_radius_k": 0.43246663148325953,
+          "origins": 8
+        },
+        "36": {
+          "rmse_k": 0.3383920089493749,
+          "legacy_rmse_k": 1.2923288904363837,
+          "absolute_error_p95_k": 0.8830453627310674,
+          "interval_coverage": 0.9161764705882353,
+          "maximum_empirical_radius_k": 1.0854442272911335,
+          "origins": 8
+        }
+      },
+      "passes_guard_gate": false,
+      "reference_trajectory_sha256": "4084f7755c07bd0298ba175e12fe33870888dd09c9b928d1b738f94157e9c242"
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 0,
+      "eligible_preparation_days": 0,
+      "eligibility_fraction": 0.0,
+      "metrics": {
+        "12": null,
+        "36": null
+      },
+      "passes_guard_gate": false,
+      "reference_trajectory_sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89"
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 0,
+      "eligible_preparation_days": 0,
+      "eligibility_fraction": 0.0,
+      "metrics": {
+        "12": null,
+        "36": null
+      },
+      "passes_guard_gate": false,
+      "reference_trajectory_sha256": "34c65a0fa9a67fafe8b48e9f495e131725aaac0830cad8cf95dabf814506034c"
+    }
+  ],
+  "passes_guarded_research_gate": false,
+  "old_unconditional_model_gate_still_failed": true,
+  "reward_improvement_proven": false,
+  "public_target_verified": false
+}

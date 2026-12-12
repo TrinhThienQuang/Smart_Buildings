@@ -1,0 +1,34 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "score": 0.04212415455671766,
+  "comparisons": {
+    "v78": {
+      "score": 0.042054280236423575,
+      "gain": -0.0016615269575714908,
+      "component_deltas": [
+        -6.922461087876062e-05,
+        4.705803908850448e-05,
+        9.204090970780233e-05
+      ]
+    },
+    "v22": {
+      "score": 0.04489411922375573,
+      "gain": 0.06169994455693306,
+      "component_deltas": [
+        -0.0005375353119984439,
+        -0.000734321994612873,
+        -0.0014981073697600989
+      ]
+    }
+  },
+  "raw_sha256": "d56f59a1901c31d0ffc362883c0b06f8f2e890ec1b29aef25c47eaa09f6ec6bc",
+  "manifest_sha256": "6c1b2a0c039aa170bd8c0295cd11177ad1260dc6e2833f6fbe180434e8638283",
+  "exact_replayed_commands": 8640,
+  "heating_guard_zone_calls": 780,
+  "cold_total_score_improves": false,
+  "scope": "Independent monthly known-cold cost tradeoff under frozen V89. No promotion, notebook or Kaggle qualification follows from this diagnostic."
+}

@@ -1,0 +1,40 @@
+{
+  "controller_sha256": "0a2e97689091ce28aeb71715dbcffc6a0c9eb886b3235dd981d559d83d8a74d4",
+  "n": 1,
+  "before": 0.003194806373340321,
+  "after": 0.0030084682531615406,
+  "gain": 0.058325325044332854,
+  "n_better": 1,
+  "rows": [
+    {
+      "weather": "denver_6",
+      "building": "building_train_8",
+      "before": 0.003194806373340321,
+      "after": 0.0030084682531615406,
+      "gain": 0.058325325044332854,
+      "savings_comfort_energy_carbon": [
+        1.686236573662489e-05,
+        7.414357176843255e-05,
+        9.53321865954927e-05
+      ],
+      "savings_at_closing": 1.7490837726823143e-05,
+      "savings_elsewhere": 0.00016884728245195724,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "e06d52efe6a8d3bf88c578dadd4b544df9b9a364521df81703b5b9991674731a",
+      "original_sha256": "4967f3fdf9e1e84f1a4823d605843a8c0bc2fda8402be0a01c7d11460451be14",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/denver_6.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/air/denver_6.json",
+      "gain_vs_water_closing": 0.01437101854495737,
+      "recirc_changes": 872,
+      "max_room_temperature_change_vs_balanced": 0.0
+    }
+  ],
+  "component_savings": [
+    1.686236573662489e-05,
+    7.414357176843255e-05,
+    9.53321865954927e-05
+  ]
+}

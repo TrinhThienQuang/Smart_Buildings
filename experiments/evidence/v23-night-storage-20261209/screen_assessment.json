@@ -1,0 +1,9 @@
+{
+  "assessed_utc": "2026-12-09T08:36:25.421343+00:00",
+  "baseline_score": 0.012349300060397207,
+  "candidate_score": 0.0132487314610718,
+  "relative_score_reduction": -0.07283258130223658,
+  "comfort_increase": 0.00010696701584666223,
+  "passes_screen": false,
+  "decision": "Reject: total score is worse than v22 on the declared screen. No submission export."
+}

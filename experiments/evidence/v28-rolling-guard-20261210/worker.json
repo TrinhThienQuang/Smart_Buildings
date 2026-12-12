@@ -1,0 +1,11 @@
+{
+  "pid": 148480,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/evaluate_rolling_forecast_guard.py",
+    "--protocol",
+    "experiments/evidence/v28-rolling-guard-20261210/protocol.json",
+    "--output",
+    "experiments/evidence/v28-rolling-guard-20261210/report.json"
+  ]
+}

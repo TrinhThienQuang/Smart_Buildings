@@ -1,0 +1,465 @@
+{
+  "scope": "Validate reward metering for private difference-branch environment only.\n\nPer-room occupancy labels remain grading inputs inside the environment. Never\nsend these labels, private geometry or future baseline states to a policy.\n",
+  "all8640_audited_reward_components_exact": true,
+  "rows": [
+    {
+      "kind": "multistep",
+      "origin": 564,
+      "maximum_component_abs_error": 2.041459083557129e-06,
+      "maximum_total_abs_error": 1.2069940567016602e-06
+    },
+    {
+      "kind": "multistep",
+      "origin": 852,
+      "maximum_component_abs_error": 6.109476089477539e-06,
+      "maximum_total_abs_error": 3.6656856536865234e-06
+    },
+    {
+      "kind": "multistep",
+      "origin": 1140,
+      "maximum_component_abs_error": 6.079673767089844e-06,
+      "maximum_total_abs_error": 3.6656856536865234e-06
+    },
+    {
+      "kind": "multistep",
+      "origin": 2292,
+      "maximum_component_abs_error": 3.039836883544922e-06,
+      "maximum_total_abs_error": 1.8477439880371094e-06
+    },
+    {
+      "kind": "multistep",
+      "origin": 4308,
+      "maximum_component_abs_error": 1.1920928955078125e-07,
+      "maximum_total_abs_error": 5.960464477539063e-08
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 0.8,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 1.0,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 1.2,
+      "maximum_component_abs_error": 0.0,
+      "maximum_total_abs_error": 0.0
+    }
+  ],
+  "maximum_counterfactual_component_error": 6.109476089477539e-06,
+  "maximum_baseline_component_error": 1.1920928955078125e-07,
+  "counterfactual_total_rmse": 5.215461853419598e-07,
+  "passes_frozen_reward_gate": true,
+  "errors_sha256": "b6d65608f6819b3fb6cdacc20034406b43a180dd78b3b9555bc226c0537ab4b0",
+  "occupancy_is_environment_only_and_hvac_independent": true,
+  "official_reward_timestamp_is_command_end_to_next_interval": true,
+  "policy_full_observation_and_new_weather_geometries_not_qualified": true,
+  "public_improvement_or_new_policy": false
+}

@@ -1,0 +1,27 @@
+{
+  "label": "stress-fairbanks_1-heavy-candidate",
+  "case": "fairbanks_1-heavy",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 2880,
+  "sha256": "78e9e1efe79fa67fa4811b8c520d2cde149496ecc4801f2e28ce44c9d297428c",
+  "config_sha256": "3aa6f642608830fe320fa22c863bd0b1b6be658def891ade8ba9277541b90fa8",
+  "score": 0.048584696926440706,
+  "components": [
+    0.0012779132364458808,
+    0.013512884688820526,
+    0.03379389901286534
+  ],
+  "control": "candidate",
+  "replayed_commands": 2880,
+  "baseline": 0.05186368483997891,
+  "baseline_sha256": "c9384f4f3ba9edd85198a981f530f17ceaa546cd16b824caa878759b847a9c45",
+  "gain": 0.06322319603119697,
+  "component_deltas": [
+    -0.0003947108631842274,
+    -0.0009195892683328578,
+    -0.0019646877999305937
+  ]
+}

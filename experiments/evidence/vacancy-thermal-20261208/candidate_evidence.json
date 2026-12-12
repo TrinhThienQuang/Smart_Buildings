@@ -1,0 +1,24 @@
+{
+  "notebook_sha256": "45d181772a4d184321adbaf8dcffd13fbe6a57a202f0ad15614dffc728e052f9",
+  "source_sha256": "eaff4f73aeff22cd46007e49a7acaf7cccbc260690489c342e5b4d73e5a6ba72",
+  "selected_sha256": "2a1b0ebbfc97d760e392a26f8e89cb3c9fa649aa714d09535ad78a4371e303f6",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12
+  },
+  "reports": {
+    "train": "cfb1a3cd12ce7b630d36068580cdd8a1f02f7d3eeaf606fa864eb22efa9dfdb5",
+    "development": "8755e200e79fc8b3b1ecbaa445f5e68101b97f3ac139d80b7a8d851e5ab29555"
+  },
+  "public_target_verified": false,
+  "candidate_only": true,
+  "development_report_passes_declared_gate": false
+}

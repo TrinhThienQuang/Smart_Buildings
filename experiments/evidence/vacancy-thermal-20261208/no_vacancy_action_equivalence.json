@@ -1,0 +1,29 @@
+{
+  "scope": "Two separately executed full train rollouts per profile; no sustained scheduled vacancy in these scenarios",
+  "rows": [
+    {
+      "profile": "full-building_train_1-phoenix_5",
+      "steps": 8640,
+      "exact_arrays": {
+        "observations": true,
+        "actions": true,
+        "discrete": true,
+        "reward": true
+      },
+      "baseline_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "candidate_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f"
+    },
+    {
+      "profile": "full-building_train_4-denver_2",
+      "steps": 8640,
+      "exact_arrays": {
+        "observations": true,
+        "actions": true,
+        "discrete": true,
+        "reward": true
+      },
+      "baseline_trajectory_sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89",
+      "candidate_trajectory_sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89"
+    }
+  ]
+}

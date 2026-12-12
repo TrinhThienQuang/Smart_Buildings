@@ -1,0 +1,14 @@
+{
+  "observed_from": "User-provided Kaggle screenshot",
+  "observed_client_date": "2026-12-09",
+  "notebook_title": "exp-quang-thermal-v22-vacancy",
+  "script_version_id": 379771490,
+  "public_score": 0.01028,
+  "runtime_seconds": 862,
+  "prior_v21_public_score": 0.01269,
+  "relative_reduction_vs_v21": 0.1899133175728921,
+  "target": 0.0095,
+  "required_relative_reduction_to_target": 0.07587548638132291,
+  "image_path": "/tmp/codex-clipboard-d4f9338e-f1cf-44fb-a6a3-afe67a6c67e7.png",
+  "browser_control_used": false
+}

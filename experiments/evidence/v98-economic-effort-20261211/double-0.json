@@ -1,0 +1,37 @@
+{
+  "label": "double",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "score": 0.12956651383587492,
+  "baseline24": 0.03825176478005868,
+  "gain": -2.387203559910528,
+  "components": [
+    0.09753098797130708,
+    0.00928995544612022,
+    0.02274557031275421
+  ],
+  "component_deltas": [
+    0.09739071482995683,
+    -0.0014451465156829118,
+    -0.00463081945175266
+  ],
+  "raw_sha256": "ea52c01595fa49dd4e16662e836bd6152c9c4ebd595789c551121b80694bc406",
+  "baseline_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f",
+  "controller_sha256": "10bd235a298fb58cc1e6dd49ec56662e5e518ba05db90cdb1199778f7434d1a2",
+  "protocol_sha256": "b6913774cb8d4c506d38ce77ec93c82ad8380ceb8744b6c0e6f3b61dae0c0770",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "scenario_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+  "elapsed_seconds": 181.34472844099946,
+  "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "pandas": "2.3.3"
+  },
+  "identical_initial_and_exogenous": true,
+  "scope": "Seven-day training-climate physical screen; not a Kaggle score or submission qualification."
+}

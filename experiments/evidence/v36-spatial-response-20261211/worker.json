@@ -1,0 +1,9 @@
+{
+  "pid": 795037,
+  "argv": [
+    "/home/sora/Downloads/Smart_Buildings/.venv/bin/python",
+    "scripts/diagnose_spatial_heat_response.py",
+    "--directory",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v36-spatial-response-20261211"
+  ]
+}

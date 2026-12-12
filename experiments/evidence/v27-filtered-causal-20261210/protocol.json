@@ -1,0 +1,22 @@
+{
+  "declared_utc": "2026-12-10T13:42:40.647361+00:00",
+  "scope": "Uniform5train causal-weather/schedule/count/water audit. Recorded future commands are prescribed offline interventions, never a policy input. Qualifies prototype planning at most3h, not18h control or reward.",
+  "start_condition": "Filtered mass conditional model passes its fixed model gate.",
+  "maximum_control_horizon_steps": 36,
+  "gate": {
+    "minimum_mean_rmse_reduction_vs_legacy": {
+      "12": 0.4,
+      "36": 0.5
+    },
+    "maximum_pair_relative_regression": 0.05,
+    "one_step_must_equal_legacy": true,
+    "cold_pair_max_p95_k": {
+      "12": 0.6,
+      "36": 1.1
+    }
+  },
+  "sources": {
+    "scripts/evaluate_filtered_causal_planning.py": "206ead470d230c157bdd018b53a701e7cfaf97912ed7f3b30739ca0ea93b6b91",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d"
+  }
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/sora/Downloads/Smart_Buildings/scripts/verify_room_vacancy_branches.py", line 67, in <module>
+    main()
+  File "/home/sora/Downloads/Smart_Buildings/scripts/verify_room_vacancy_branches.py", line 16, in main
+    report=read(D/'report.json')
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sora/Downloads/Smart_Buildings/scripts/assess_predictive_trials.py", line 18, in read
+    return json.loads(path.read_text())
+                      ^^^^^^^^^^^^^^^^
+  File "/home/sora/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sora/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sora/Downloads/Smart_Buildings/experiments/evidence/v50-room-vacancy-branch-20261211/report.json'

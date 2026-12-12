@@ -1,0 +1,37 @@
+{
+  "declared_utc": "2026-12-10T13:43:46.978740+00:00",
+  "hypothesis": "The4hour room smoother is a biased proxy for latent fabric temperature. Correct its state from past air-temperature innovations after parameter fitting, without fitting to the corrected target or accessing simulator mass.",
+  "steps": 2880,
+  "warmup_steps": 2016,
+  "sampling_interval_steps": 24,
+  "horizon_steps": [
+    1,
+    12,
+    36
+  ],
+  "profiles": [
+    "results/v23-stress-20261209/v22-fairbanks_1-light",
+    "results/v23-stress-20261209/v22-fairbanks_1-heavy",
+    "results/v23-stress-20261209/v22-phoenix_5-light",
+    "results/v23-stress-20261209/v22-phoenix_5-heavy"
+  ],
+  "gate": {
+    "minimum_mean_rmse_reduction": 0.1,
+    "improvement_horizons": [
+      12,
+      36
+    ],
+    "maximum_pair_relative_regression": 0.05
+  },
+  "parameters": {
+    "process_variance_k2": 0.0004,
+    "model_variance_k2": 0.01,
+    "maximum_state_correction_k": 0.5
+  },
+  "scope": "Paired known-geometry synthetic tests: heat-capacity0.5x/1.5x, unchanged observer parameters. Oracle forcing only in offline diagnostics. Not independent hidden buildings or reward gains.",
+  "sources": {
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "scripts/evaluate_filtered_mass.py": "6aabb4883efbc955c884c4a23b4c64843daf9afd2d1b64d2542abb24c7d8aa71"
+  }
+}

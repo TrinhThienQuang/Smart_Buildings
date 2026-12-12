@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/physical-forcing-memory-diagnosis/run.py", line 81, in <module>
+    result['metrics'][label]={'train_residual_lag1_quantiles':np.quantile(corr,[0,.5,1]).tolist(),'passive_spectral_radius':radius(coef[:,:5],True),'errors':{}}
+                                                                                                                            ^^^^^^
+NameError: name 'radius' is not defined

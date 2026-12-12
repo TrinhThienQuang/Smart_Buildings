@@ -1,0 +1,26 @@
+{
+  "public23": 0.00965,
+  "source": "User-provided Kaggle screenshot, notebook23 Public Score0.00965",
+  "full_month_direct_projection": 0.009569686512274328,
+  "equal_case_ratio_projection": 0.009577931645788622,
+  "equal_case_relative_gain": 0.007468223234339738,
+  "reported_rough_point": 0.00957,
+  "region_of_central_expectation": [
+    0.00955,
+    0.0096
+  ],
+  "region_is_not_a_confidence_interval": true,
+  "older22_anchored_projections": [
+    0.009446903809429141,
+    0.009534587653326211
+  ],
+  "interpretation": "The nearer notebook23 public anchor shifts the central expectation modestly upward. Below0.0095 remains plausible but is not the central expectation supported by these paired results.",
+  "limitations": [
+    "Only one comparison is full30days; other measured comparisons last7/14days and may understate later phase learning.",
+    "Equal-case relative changes are a rough sensitivity calculation, not pooled physical reward or the unknown Kaggle scenario weighting.",
+    "No calibrated probability of beating0.0095 is available."
+  ],
+  "notebook_modified": false,
+  "optimization_restarted": false,
+  "new_physical_simulations_run": false
+}

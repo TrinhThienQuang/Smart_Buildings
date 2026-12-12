@@ -1,0 +1,92 @@
+{
+  "recorded_utc": "2026-12-10T18:14:27.776117+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "no progress (journal status verification only); revalidated and new V39 assessment completed",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v36_terminal": {
+    "original_single_source_map_reconstruction_failed_rmse_k": 0.2992893278636001,
+    "corrected_two_source_map_reconstruction_rmse_k": 1.6297867767136644e-05,
+    "corrected_max_error_k": 5.284321354581678e-05,
+    "unchanged0_05K_tolerance_passed": true,
+    "coil_uniform_map_and_air_diffuser_map_are_distinct_in_current_physics": true,
+    "source_maps_verified_against_actual_method_all39VAVs": true,
+    "private_geometry_future_forcing_and_shuffle_not_deployable_inputs": true,
+    "independent_metrics_and_sources_verified": true,
+    "not_an_actual_score_improvement": true
+  },
+  "v37_terminal": {
+    "new_observer_only": true,
+    "unit_tests_passed": 4,
+    "disabled8639_predictions_and_theta_exact": true,
+    "recovery_old_end_rmse_k": 0.14244245438510236,
+    "recovery_new_end_rmse_k": 0.16589278521283732,
+    "relative_recovery_rmse_reduction": -0.1646302075386561,
+    "passes_cold_prescreen": false,
+    "independent_source_raw_environment_errors_metrics_gate_verified": true,
+    "input_absolute_correlation_at_least0_98_rooms": 38,
+    "input_correlation_median": -0.9879455062905516,
+    "remaining4train_not_started": true,
+    "control_rollout_not_started": true
+  },
+  "v38_terminal": {
+    "samples": 20,
+    "eligible": 18,
+    "converged_eligible": 17,
+    "algebraic_sampled_headroom_fraction": 0.0004357394649141533,
+    "device_verified_headroom_fraction": 0.00043575111503957277,
+    "passes_fixed5percent_gate": false,
+    "maximum_device_temperature_error_k": 1.2758061416207056e-06,
+    "source_raw_geometry_matrices_commands_device_power_verified": true,
+    "no_actual_new_reward_trajectory_or_notebook": true
+  },
+  "live_workers": [],
+  "free_disk_bytes": 41951088640,
+  "resource_policy": "PYTHONDONTWRITEBYTECODE=1. New official simulation trajectory8GiBguard; current free~40GiB. Existingdata in-memory algebra/replay output<=16MiB uses64MiBreportguard. No cleanup needed this turn.",
+  "diary_through_milestone": 68,
+  "diary_receipt": "experiments/evidence/diary-v39-20261211/update_receipt.json",
+  "research_log": "experiments/2026-12-11-v39-research.md",
+  "browser_diary": {
+    "browser": "iab",
+    "browser_id": "2",
+    "tab_id": "1",
+    "handle": "journalV39"
+  },
+  "user_constraints": "No official simulator/reward/notebook22 changes. No Kaggle browser/upload/submission; user does manual Public actions. All trials in Nh\u1eadt k\u00fd Quang. No outside solution code or subagents.",
+  "next_steps": [
+    "Build a reusable matched difference environment wrapper using frozen V39device/state/reward helpers, with candidate temperatures and water updated endogenously. Baseline future states stay inside environment. Policy onlygets129verifiedcurrent/laggedparticipantfields; preserve allfiniteguard. Sensor atnextstep gets STARTtemperaturedelta, not justcomputedENDtemperature. Seedcontrollerhistory onlywithpastrealcommands and participantobservations.",
+    "Before new storage policy, validate >=24h matched branches against actual untouched officialsim and full controller feedback. Current5x36step and60single-step statecases do not prove overnightrepayment, arbitrarywatertankregimes, unseenweather or fullobservationAPI. Full8640auditedrewardrebuild exact is not a new reward rollout. Freshsim8GiBguard now satisfiable (~40GiBfree).",
+    "Reward timing caveat: officialreward_info timestamps start atcommandEND and spanfollowinginterval. ComfortwindowandmeterOAT atcommandEND. Reuseofficialrewardpath; no assumption startband or startreturn forcompressionbill. Perroomoccupancy labels remain grading-only; controls neversee them.",
+    "Only after longbranchvalidation prospectively choose a distinct causal multi-step mechanism and prescreen with original reward including >=24h repayment. Fixedtopology/recirc/SATsameTflowallocatorV38 failed and is stopped; two-sourceobserverV37failed, do notretune. JointV32staysfailed4.6996%vs5%screen. Finaldevelopment10%gate unchanged, Publicbest.01028,target<.0095unverified. No newnotebook.",
+    "All experiments recorded and exportedreadback through M\u1ed1c68 in Nh\u1eadt k\u00fd Quang, exactprefix preserved. Browseriab2/tab1,journalV39. Keep allfuturetrials in diary. No Kaggle interaction; user submits manually."
+  ],
+  "v39_terminal": {
+    "state_cases": 65,
+    "temperature_rmse_k": 1.0826115345800481e-05,
+    "maximum_temperature_error_k": 3.0406700602725323e-05,
+    "water_error_k": 0.0,
+    "state_gate_passed": true,
+    "all8640_audited_reward_components_exact": true,
+    "candidate_reward_total_rmse": 5.215461853419598e-07,
+    "candidate_reward_max_component_error": 6.109476089477539e-06,
+    "reward_gate_passed": true,
+    "all8640_reference_actions_exact_three_observation_variants": true,
+    "retained_input_fields": 129,
+    "unused_input_fields": 223,
+    "no_new_policy_or_public_score": true
+  },
+  "diary_pending_milestones": [],
+  "superseded_by": "experiments/evidence/v42-continuation-20261211/state.json"
+}

@@ -1,0 +1,133 @@
+{
+  "scope": "Causal free-air purge opportunity budget, not a rollout or savings bound.\n\nOnly observed room/outdoor temperatures, total occupancy, schedule and past\nweather select opportunities. Privileged audit energy coefficients weight an\noffline, deliberately optimistic displacement calculation, never a command.\n",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "reference_score": 0.04489411922375573,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "steps": 0,
+          "hours": 0.0,
+          "days": [],
+          "room_calls": 0,
+          "removed_thermal_kwh_gross": 0.0,
+          "extra_fan_kwh_gross": 0.0,
+          "optimistic_score_budget": 0.0
+        },
+        {
+          "ahu": "ahu_2",
+          "steps": 0,
+          "hours": 0.0,
+          "days": [],
+          "room_calls": 0,
+          "removed_thermal_kwh_gross": 0.0,
+          "extra_fan_kwh_gross": 0.0,
+          "optimistic_score_budget": 0.0
+        },
+        {
+          "ahu": "ahu_3",
+          "steps": 0,
+          "hours": 0.0,
+          "days": [],
+          "room_calls": 0,
+          "removed_thermal_kwh_gross": 0.0,
+          "extra_fan_kwh_gross": 0.0,
+          "optimistic_score_budget": 0.0
+        },
+        {
+          "ahu": "ahu_4",
+          "steps": 0,
+          "hours": 0.0,
+          "days": [],
+          "room_calls": 0,
+          "removed_thermal_kwh_gross": 0.0,
+          "extra_fan_kwh_gross": 0.0,
+          "optimistic_score_budget": 0.0
+        }
+      ],
+      "ahu_steps": 0,
+      "optimistic_score_budget": 0.0,
+      "optimistic_fraction_of_reference_score": 0.0,
+      "zero_load_price_coefficient_replaced_by_observed_maximum": true,
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+      "audit_diagnostics_sha256": "ecae6cb02772f273c337ca3bb0bfef4a24938cff79ca553c7f4fd8b21431ade9"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "reference_score": 0.014408632463046498,
+      "groups": [
+        {
+          "ahu": "ahu_1",
+          "steps": 142,
+          "hours": 11.833333333333334,
+          "days": [
+            6,
+            14
+          ],
+          "room_calls": 1034,
+          "removed_thermal_kwh_gross": 316.1455230275133,
+          "extra_fan_kwh_gross": 25.12488161701188,
+          "optimistic_score_budget": 5.410266207753126e-05
+        },
+        {
+          "ahu": "ahu_2",
+          "steps": 151,
+          "hours": 12.583333333333334,
+          "days": [
+            6,
+            14
+          ],
+          "room_calls": 1146,
+          "removed_thermal_kwh_gross": 350.38644627715564,
+          "extra_fan_kwh_gross": 27.69686744728216,
+          "optimistic_score_budget": 6.008620779869456e-05
+        },
+        {
+          "ahu": "ahu_3",
+          "steps": 151,
+          "hours": 12.583333333333334,
+          "days": [
+            6,
+            14
+          ],
+          "room_calls": 978,
+          "removed_thermal_kwh_gross": 299.2075669100211,
+          "extra_fan_kwh_gross": 23.801409855534004,
+          "optimistic_score_budget": 5.1185255453104686e-05
+        },
+        {
+          "ahu": "ahu_4",
+          "steps": 118,
+          "hours": 9.833333333333334,
+          "days": [
+            6,
+            14
+          ],
+          "room_calls": 913,
+          "removed_thermal_kwh_gross": 290.4610375514769,
+          "extra_fan_kwh_gross": 22.01179494266834,
+          "optimistic_score_budget": 5.0596625752525115e-05
+        }
+      ],
+      "ahu_steps": 562,
+      "optimistic_score_budget": 0.00021597075108185563,
+      "optimistic_fraction_of_reference_score": 0.014988983280387716,
+      "zero_load_price_coefficient_replaced_by_observed_maximum": true,
+      "reference_trajectory_sha256": "a8f565a5c52ea89341b7c5ca880013c36eaba502efdb5d4b83e4aeffbe079c5f",
+      "audit_diagnostics_sha256": "f1bb2ee54dc200b4ad4fea1ab90741407f1a3c8bda0d36f1b9dc2770f49b59c0"
+    }
+  ],
+  "passes_opportunity_screen": false,
+  "actual_energy_or_reward_gain_proven": false,
+  "not_a_global_or_closed_loop_bound": true,
+  "all_reference_audits_and_sources_verified": true,
+  "submission_exported": false,
+  "public_target_verified": false
+}

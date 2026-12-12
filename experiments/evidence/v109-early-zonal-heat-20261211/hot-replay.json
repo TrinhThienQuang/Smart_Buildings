@@ -1,0 +1,10 @@
+{
+  "exact": true,
+  "exact_commands": 2016,
+  "first_mismatch": null,
+  "baseline24": 0.01219078251285412,
+  "raw_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907",
+  "controller_sha256": "bd35ec9bf75a93ba5689c6532d2215b78cfe7a1d0f28eb8be0d7677b13a301b6",
+  "meaning": "Exact full action induction on its own saved observations permits deterministic original physical result reuse only when exact=True.",
+  "public_score": false
+}

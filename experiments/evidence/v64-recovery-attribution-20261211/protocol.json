@@ -1,0 +1,4 @@
+{
+  "question": "Did the learned room-selection model change the known V60 control result? Is it likely to make different selections on other recorded histories?",
+  "comparison": "Keep long-vacancy duration, schedule phase, cold-weather gate, group median rule, >=0.5 K room threshold, ramp, floor and repayment horizon identical. Replace the fitted forecast only by the current measured deficit relative to the last occupied heating window. These are offline ablations only. Replay both controllers on the same actual 5184-step V60 trajectory to identify the first causal action difference; exact command equality through the end verifies an indistinguishable single-case trajectory. Check the selected-set differences across all full V22 histories with actual historical commands. Future outcomes are used only for retrospective deficit and occupancy grading. No deployment or promotion based on reused histories."
+}

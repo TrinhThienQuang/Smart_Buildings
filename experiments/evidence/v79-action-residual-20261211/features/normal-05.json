@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-05",
+    "kind": "normal",
+    "split": "test",
+    "building": "building_train_7",
+    "profile_index": 5,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-atlanta_8/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-atlanta_8/trajectory.npz"
+  },
+  "rows": 300636,
+  "rooms": 36,
+  "issues": 8351,
+  "features": 42,
+  "sha256": "f510cf1ac62d66f371a825ebb24b0319a7cfdcc55baede1730cdf7ea3fedc454",
+  "elapsed_s": 7.677568043000065,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12"
+}

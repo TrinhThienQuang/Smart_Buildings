@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-12-10T13:36:50.391894+00:00",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04489411922375573,
+      "candidate_score": 0.04415077105003278,
+      "relative_reduction": 0.016557807271327607,
+      "comfort_delta": -0.000747717845155825,
+      "trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.014408632463046498,
+      "candidate_score": 0.014333775793767456,
+      "relative_reduction": 0.005195265371021551,
+      "comfort_delta": -7.468346396152014e-05,
+      "trajectory_sha256": "627ac7ca7aed4f53de7a7656a099409144ce371ee188694b2021db56acae70d2"
+    }
+  ],
+  "all5_required_before_adjudication": true,
+  "passes_gate": null,
+  "public_target_verified": false
+}

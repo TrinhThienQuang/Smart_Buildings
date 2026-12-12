@@ -1,0 +1,7 @@
+{
+  "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests -p test_late_warm_storage.py",
+  "exit_code": 0,
+  "tests": 2,
+  "source_sha256": "3df7fe542b1eabc3f4f3f5595916389da3423b68b0388a046fece78334316e75",
+  "before_protocol_evaluation": true
+}

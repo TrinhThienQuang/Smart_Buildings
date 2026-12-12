@@ -1,0 +1,38 @@
+{
+  "assessed_utc": "2026-12-09T08:16:20.219383+00:00",
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04106489824394769,
+      "candidate_score": 0.04098679765015082,
+      "relative_reduction": 0.0019018820729302943,
+      "comfort_delta": 2.318407409586062e-05
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "baseline_score": 0.0035169510321021147,
+      "candidate_score": 0.003511638575890261,
+      "relative_reduction": 0.0015105289107987252,
+      "comfort_delta": 1.1544278586803742e-05
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.012349300060397207,
+      "candidate_score": 0.012359716671256585,
+      "relative_reduction": -0.0008434980774969514,
+      "comfort_delta": 1.1675068991020727e-05
+    }
+  ],
+  "mean_score_reduction": 0.0012821880464409796,
+  "passes_screen": false,
+  "decision": "Reject for submission: score gain below3% gate; forecast RMSE gain did not transfer to enough energy savings."
+}

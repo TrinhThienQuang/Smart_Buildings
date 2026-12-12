@@ -1,0 +1,7 @@
+{
+  "scope": "Actual export validator run over full StoredCooling train5 and development10 evidence",
+  "expected_rejection": "Export gate failed",
+  "gate_not_bypassed": true,
+  "notebook22_exists": false,
+  "validator_sha256": "e8a59fba613b0b2028c78fb59df9912e28c493cfc635d53a1aad87787e6b31db"
+}

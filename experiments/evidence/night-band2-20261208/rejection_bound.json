@@ -1,0 +1,40 @@
+{
+  "status": "rejected_initial_train20_gate",
+  "maximum_possible_relative_reduction": 0.1961735666996277,
+  "reason": "All remaining losses nonnegative; even zero future loss cannot satisfy original20%train gate. No full5 or development claim.",
+  "rows": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "steps": 8640,
+      "score": 0.04562021491904791,
+      "evidence": "Exact action replay over full350K closed-loop trajectory; deterministic equivalence inferred"
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "steps": 8640,
+      "score": 0.01584520437836882,
+      "observed_file": "results/night-band2-20261208/full-building_train_1-phoenix_5/summary.json",
+      "observed_sha256": "9605ad2973a01ec4d333f5f27a4f2e6a5f5a4fe7dc01aeba318d8d71166f4145"
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "steps": 7488,
+      "score": 0.005325961913117958,
+      "observed_file": "results/night-band2-20261208/full-building_train_2-singapore_1/progress.json",
+      "observed_sha256": "146a4912cbb51644b90755f18376d02b98190793c3bc10aa92c75a2bbf50554c"
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "steps": 8640,
+      "score": 0.005308840085464268,
+      "observed_file": "results/night-band2-20261208/full-building_train_4-denver_2/summary.json",
+      "observed_sha256": "6b444c8517509b017f58d9d47c36c29f0fb3416b2450468ba4e53d180dc3e87c"
+    }
+  ],
+  "missing_atlanta_assumed_zero": true,
+  "equivalence_receipt_sha256": "26f82bc0de5ad531b55f7066643f34527c7abf146dc0cfd1dcba36d80b5ee907"
+}

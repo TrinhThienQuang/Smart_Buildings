@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-15",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_2",
+    "profile_index": 15,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261209/full-building_train_2-atlanta_3/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261209/full-building_train_2-atlanta_3/trajectory.npz"
+  },
+  "rows": 101405,
+  "rooms": 85,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "bbb52d32743133b5e7405cb2ebea1b25242e499959446eca4ff3676d5d6f54d7",
+  "elapsed_s": 7.980079307999404,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "8ef88f10954d7b19fe214a104cc8e3a854d59e3a2770c5391e9775a6b8b176e6"
+}

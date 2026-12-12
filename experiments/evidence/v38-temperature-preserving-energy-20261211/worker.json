@@ -1,0 +1,9 @@
+{
+  "pid": 885161,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/probe_temperature_preserving_energy.py",
+    "--directory",
+    "experiments/evidence/v38-temperature-preserving-energy-20261211"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "coefficient": 0.998,
+      "sse": 865.3582310021101,
+      "count": 137553,
+      "rmse": 0.07931638845946543,
+      "baseline_sse": 865.3582310020054,
+      "baseline_rmse": 0.07931638845946062,
+      "gain": -6.061817714453355e-14
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "coefficient": 0.998,
+      "sse": 56.88953201476199,
+      "count": 32292,
+      "rmse": 0.04197287410631441,
+      "baseline_sse": 56.8895320147616,
+      "baseline_rmse": 0.04197287410631426,
+      "gain": -3.552713678800501e-15
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "coefficient": 0.998,
+      "sse": 196.66880208429345,
+      "count": 70380,
+      "rmse": 0.0528619409217536,
+      "baseline_sse": 196.66880208429444,
+      "baseline_rmse": 0.05286194092175374,
+      "gain": 2.6645352591003757e-15
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "coefficient": 0.99,
+      "sse": 951.9226545647281,
+      "count": 137553,
+      "rmse": 0.08318897973467466,
+      "baseline_sse": 865.3582310020054,
+      "baseline_rmse": 0.07931638845946062,
+      "gain": -0.04882460422656987
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "coefficient": 0.99,
+      "sse": 99.10710617750782,
+      "count": 32292,
+      "rmse": 0.05539938273240993,
+      "baseline_sse": 56.8895320147616,
+      "baseline_rmse": 0.04197287410631426,
+      "gain": -0.31988537625722957
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "coefficient": 0.99,
+      "sse": 240.11515015551285,
+      "count": 70380,
+      "rmse": 0.05840972347537138,
+      "baseline_sse": 196.66880208429444,
+      "baseline_rmse": 0.05286194092175374,
+      "gain": -0.10494852169407598
+    }
+  ],
+  "comparisons": [
+    {
+      "coefficient": 0.998,
+      "pooled_rmse_gain": -4.6407322429331543e-14,
+      "passes": false
+    },
+    {
+      "coefficient": 0.99,
+      "pooled_rmse_gain": -0.07420864254938642,
+      "passes": false
+    }
+  ],
+  "protocol_sha256": "8517f3e46d528d12337ae60a4df8e2e4ea8af819b34f6ae403eeb9d38c6a9116"
+}

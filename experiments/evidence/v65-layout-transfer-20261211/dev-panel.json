@@ -1,0 +1,279 @@
+{
+  "rows": [
+    {
+      "label": "dev-atlanta_8-candidate",
+      "case": "atlanta_8",
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 8640,
+      "sha256": "8696051e7fa26d3b9114b2fea0582ce6ce76f691c1c00fd870d930583a854292",
+      "config_sha256": "dc5c1f96b7f5c2cf1948fb1ce8c5dd3a387e7178d8aa935fe79bd75b3dce686c",
+      "score": 0.0060164017428068865,
+      "components": [
+        0.0002747834316750305,
+        0.0016647995284835848,
+        0.004076818797688315
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.006557105898818244,
+      "baseline_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12",
+      "gain": 0.08246079358102276,
+      "component_deltas": [
+        7.78965498771456e-05,
+        -0.0002178937735563388,
+        -0.000400706919849822
+      ]
+    },
+    {
+      "label": "dev-denver_5-candidate",
+      "case": "denver_5",
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "steps": 8640,
+      "sha256": "f48dcf018e2f4fcdf4087df4789584eb8fa2574a79bc01afeb66d92c69c4d981",
+      "config_sha256": "3ffb5d9999ea2e758ef2ce69561d811181b7e65c05338d3cba8fe4232a33e0f0",
+      "score": 0.004385080758408077,
+      "components": [
+        0.00014239187711375027,
+        0.0033733988163050055,
+        0.000869290065504713
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.004341530779193245,
+      "baseline_sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd",
+      "gain": -0.010031019340815295,
+      "component_deltas": [
+        8.893040415209047e-05,
+        -2.8629479829928462e-05,
+        -1.6750945495813533e-05
+      ]
+    },
+    {
+      "label": "dev-fairbanks_7-candidate",
+      "case": "fairbanks_7",
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "steps": 8640,
+      "sha256": "330a237fb06a24a52ae1522179f7fb887c621061d9be2d6d8ce36f65c35ba029",
+      "config_sha256": "e24796050ad0799d84df28491f128c2e0f4f92d79078df53caece84e28c67450",
+      "score": 0.007245549907885881,
+      "components": [
+        0.00017314147781847722,
+        0.0018425274728111549,
+        0.005229880949044417
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.007907383596095012,
+      "baseline_sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90",
+      "gain": 0.08369818918813698,
+      "component_deltas": [
+        -9.739713709614611e-06,
+        -0.00022242627147803706,
+        -0.00042966771194591705
+      ]
+    },
+    {
+      "label": "dev-phoenix_3-candidate",
+      "case": "phoenix_3",
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "steps": 8640,
+      "sha256": "0f98cf7d6459343e9859230f85efeb20b7704f4672bab0d9bf2ba5732b7fb60a",
+      "config_sha256": "e1baa451f480fb133605faf891cb6de284b7c3be3c5515fe2c55167e9749466d",
+      "score": 0.005689578237383507,
+      "components": [
+        0.00016081627495837203,
+        0.0044372263099969,
+        0.0010915356554882978
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.005691200978507941,
+      "baseline_sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306",
+      "gain": 0.00028513157953169443,
+      "component_deltas": [
+        3.78324152466547e-05,
+        -3.187570382444209e-05,
+        -7.579453338419501e-06
+      ]
+    },
+    {
+      "label": "dev-singapore_6-candidate",
+      "case": "singapore_6",
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "steps": 8640,
+      "sha256": "308aba9a8fb055373bc86419008215b2785c155ee5d7c24c2e3a8f26cc5ff54b",
+      "config_sha256": "5c1e8b08bb3da92194c1dda038898ccbd5c2a203b3d4206c7cb81dcbd7a2fd99",
+      "score": 0.0057817000134357715,
+      "components": [
+        0.0002936185712933881,
+        0.004451402970706904,
+        0.0010366784669826185
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.005687106513046703,
+      "baseline_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+      "gain": -0.016632974988610272,
+      "component_deltas": [
+        0.00013982267221738156,
+        -3.65895638145099e-05,
+        -8.639612021262835e-06
+      ]
+    },
+    {
+      "label": "dev-atlanta_1-candidate",
+      "case": "atlanta_1",
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "steps": 8640,
+      "sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae",
+      "config_sha256": "625215f4f28bd7e0269d8890a65cceddc8944683bca9406b7911df81f0f5a10b",
+      "score": 0.004016886770455972,
+      "components": [
+        3.5906081124221285e-05,
+        0.0012257965408934979,
+        0.0027551841479638555
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.004700259871119501,
+      "baseline_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407",
+      "gain": 0.145390493164533,
+      "component_deltas": [
+        -0.0001725033482641041,
+        -0.00018310323943869326,
+        -0.0003277665165417904
+      ]
+    },
+    {
+      "label": "dev-denver_6-candidate",
+      "case": "denver_6",
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "steps": 8640,
+      "sha256": "5f8e94c6d4d65d2553b09af05d7f553822adbe6e32658594c07ee822eac70487",
+      "config_sha256": "c6d2a87adc9f485e7f12e8505e21493a1e2658b86d6db05c5490ec9f91d55771",
+      "score": 0.003217722973482961,
+      "components": [
+        8.008926247801264e-05,
+        0.0024533355731376073,
+        0.0006842981391498513
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.00328826269367255,
+      "baseline_sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966",
+      "gain": 0.021451972290816412,
+      "component_deltas": [
+        -2.9947397097017516e-05,
+        -2.9075941716925294e-05,
+        -1.151638121747831e-05
+      ]
+    },
+    {
+      "label": "dev-fairbanks_8-candidate",
+      "case": "fairbanks_8",
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640,
+      "sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+      "config_sha256": "9b66ad48ad40d477f9d5c18ecde294deb7c8c1c4ddc9a5813bd0d31cb3253f61",
+      "score": 0.020086001728107778,
+      "components": [
+        0.00012884677765990263,
+        0.005349320502646488,
+        0.014607834441794022
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.022816785620276885,
+      "baseline_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b",
+      "gain": 0.11968311126797393,
+      "component_deltas": [
+        -0.0005858151552708009,
+        -0.0007129917580149837,
+        -0.0014319769915797469
+      ]
+    },
+    {
+      "label": "dev-phoenix_4-candidate",
+      "case": "phoenix_4",
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "steps": 8640,
+      "sha256": "303ae9419c23966e01474cf8b7b2306f360137ef40a215bcf7cc6daa34032583",
+      "config_sha256": "a786272e319742f47971be222fb96bc1d5d08571ba70188da0296a8690a8dd6f",
+      "score": 0.009417736857772838,
+      "components": [
+        2.772583459983164e-05,
+        0.0076409062698052435,
+        0.0017491047529479065
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.009548394374107419,
+      "baseline_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85",
+      "gain": 0.013683715943791253,
+      "component_deltas": [
+        -6.745235119851145e-05,
+        -5.10555938213926e-05,
+        -1.2149567984225335e-05
+      ]
+    },
+    {
+      "label": "dev-singapore_7-candidate",
+      "case": "singapore_7",
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "steps": 8640,
+      "sha256": "8dc8b143053de022e698ab310184f842e22457edb4f480233928b5c276d40e1f",
+      "config_sha256": "7ac1569a4be2d92a1bbe994766ece7c0de8103edad0d3c931f88dceacf7df3c5",
+      "score": 0.0053706582196133045,
+      "components": [
+        0.00012782896002252168,
+        0.00423956452605578,
+        0.0010032647320608872
+      ],
+      "control": "candidate",
+      "replayed_commands": 8640,
+      "baseline": 0.005467615069000502,
+      "baseline_sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80",
+      "gain": 0.01773293257912567,
+      "component_deltas": [
+        -5.635118517764522e-05,
+        -3.252493706954601e-05,
+        -8.080727967622967e-06
+      ]
+    }
+  ],
+  "gain": 0.06286806933518141,
+  "wins": 8,
+  "worst_relative_regression": 0.016632974988610272,
+  "worst_loo": -0.00022750492136843544,
+  "passes": false
+}

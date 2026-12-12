@@ -1,0 +1,15 @@
+{
+  "all5_raw_metadata_sources_exogenous_reward_verified": true,
+  "all_report_scores_and_comfort_deltas_exact": true,
+  "baseline_v22_mean": 0.01533553914132588,
+  "candidate_mean": 0.01507335511968064,
+  "relative_reduction": 0.017096498481668165,
+  "mean_components": [
+    0.0009117047979729993,
+    0.006295286813848939,
+    0.007866363510816448
+  ],
+  "passes_original5percent_screen": false,
+  "started_full_train": false,
+  "public_target_verified": false
+}

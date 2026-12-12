@@ -1,0 +1,12 @@
+{
+  "exact": true,
+  "exact_commands": 2016,
+  "first_mismatch": null,
+  "reused_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v101-cooling-curve-20261211/late-0.npz",
+  "raw_sha256": "4ec3ecc7019280c334026b76a4008c7c8e186b85ccf9fd779124d745c3b48ac4",
+  "score": 0.012150044883402723,
+  "baseline24": 0.01219078251285412,
+  "gain_vs24": 0.0033416746963077504,
+  "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "meaning": "Reuse the prior actual hot score only if every command matches its own recorded physical history from reset. Otherwise a new physical run is required."
+}

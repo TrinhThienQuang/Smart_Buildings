@@ -1,0 +1,673 @@
+{
+  "cold": {
+    "steps_checked": 5184,
+    "first_divergence": null,
+    "issues": [
+      [
+        2280,
+        39,
+        19.880980491638184
+      ],
+      [
+        4296,
+        39,
+        19.879852771759033
+      ],
+      [
+        4584,
+        39,
+        19.89376926422119
+      ]
+    ],
+    "exact_same_full_reward": true
+  },
+  "unchanged_v22_history": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 39,
+          "learned": 39,
+          "simple": 39,
+          "difference": 0,
+          "severe": 39,
+          "learned_hits": 39,
+          "simple_hits": 39
+        },
+        {
+          "t": 4296,
+          "rooms": 39,
+          "learned": 39,
+          "simple": 39,
+          "difference": 0,
+          "severe": 39,
+          "learned_hits": 39,
+          "simple_hits": 39
+        },
+        {
+          "t": 4584,
+          "rooms": 39,
+          "learned": 39,
+          "simple": 39,
+          "difference": 0,
+          "severe": 39,
+          "learned_hits": 39,
+          "simple_hits": 39
+        },
+        {
+          "t": 6312,
+          "rooms": 39,
+          "learned": 39,
+          "simple": 39,
+          "difference": 0,
+          "severe": 39,
+          "learned_hits": 39,
+          "simple_hits": 39
+        },
+        {
+          "t": 8328,
+          "rooms": 39,
+          "learned": 28,
+          "simple": 39,
+          "difference": 11,
+          "severe": 30,
+          "learned_hits": 28,
+          "simple_hits": 30
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 48,
+          "difference": 48,
+          "severe": 12,
+          "learned_hits": 0,
+          "simple_hits": 12
+        },
+        {
+          "t": 4296,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 46,
+          "difference": 46,
+          "severe": 2,
+          "learned_hits": 0,
+          "simple_hits": 2
+        },
+        {
+          "t": 6312,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 51,
+          "difference": 51,
+          "severe": 6,
+          "learned_hits": 0,
+          "simple_hits": 6
+        },
+        {
+          "t": 8328,
+          "rooms": 54,
+          "learned": 3,
+          "simple": 52,
+          "difference": 49,
+          "severe": 21,
+          "learned_hits": 3,
+          "simple_hits": 21
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "events": [
+        {
+          "t": 8328,
+          "rooms": 79,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 32,
+          "difference": 32,
+          "severe": 9,
+          "learned_hits": 0,
+          "simple_hits": 9
+        },
+        {
+          "t": 4296,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 35,
+          "difference": 35,
+          "severe": 9,
+          "learned_hits": 0,
+          "simple_hits": 9
+        },
+        {
+          "t": 6312,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 35,
+          "difference": 35,
+          "severe": 8,
+          "learned_hits": 0,
+          "simple_hits": 8
+        },
+        {
+          "t": 8328,
+          "rooms": 36,
+          "learned": 12,
+          "simple": 36,
+          "difference": 24,
+          "severe": 19,
+          "learned_hits": 12,
+          "simple_hits": 19
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 35,
+          "difference": 35,
+          "severe": 8,
+          "learned_hits": 0,
+          "simple_hits": 8
+        },
+        {
+          "t": 4296,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 35,
+          "difference": 35,
+          "severe": 8,
+          "learned_hits": 0,
+          "simple_hits": 8
+        },
+        {
+          "t": 6312,
+          "rooms": 36,
+          "learned": 4,
+          "simple": 36,
+          "difference": 32,
+          "severe": 9,
+          "learned_hits": 3,
+          "simple_hits": 9
+        },
+        {
+          "t": 8328,
+          "rooms": 36,
+          "learned": 0,
+          "simple": 35,
+          "difference": 35,
+          "severe": 8,
+          "learned_hits": 0,
+          "simple_hits": 8
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 30,
+          "difference": 30,
+          "severe": 7,
+          "learned_hits": 0,
+          "simple_hits": 7
+        },
+        {
+          "t": 4296,
+          "rooms": 30,
+          "learned": 11,
+          "simple": 30,
+          "difference": 19,
+          "severe": 9,
+          "learned_hits": 6,
+          "simple_hits": 9
+        },
+        {
+          "t": 6312,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 30,
+          "difference": 30,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 8328,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 30,
+          "difference": 30,
+          "severe": 6,
+          "learned_hits": 0,
+          "simple_hits": 6
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 4296,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 6312,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 6600,
+          "rooms": 30,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 30,
+          "learned": 30,
+          "simple": 30,
+          "difference": 0,
+          "severe": 30,
+          "learned_hits": 30,
+          "simple_hits": 30
+        },
+        {
+          "t": 4296,
+          "rooms": 30,
+          "learned": 30,
+          "simple": 30,
+          "difference": 0,
+          "severe": 30,
+          "learned_hits": 30,
+          "simple_hits": 30
+        },
+        {
+          "t": 6312,
+          "rooms": 30,
+          "learned": 30,
+          "simple": 30,
+          "difference": 0,
+          "severe": 30,
+          "learned_hits": 30,
+          "simple_hits": 30
+        },
+        {
+          "t": 8328,
+          "rooms": 30,
+          "learned": 30,
+          "simple": 30,
+          "difference": 0,
+          "severe": 30,
+          "learned_hits": 30,
+          "simple_hits": 30
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "events": []
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "atlanta_3"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 85,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 6312,
+          "rooms": 85,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "denver_7"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 39,
+          "learned": 0,
+          "simple": 33,
+          "difference": 33,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 4296,
+          "rooms": 39,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 4584,
+          "rooms": 39,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 6312,
+          "rooms": 39,
+          "learned": 0,
+          "simple": 32,
+          "difference": 32,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 8328,
+          "rooms": 39,
+          "learned": 0,
+          "simple": 5,
+          "difference": 5,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "fairbanks_2"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 85,
+          "learned": 50,
+          "simple": 85,
+          "difference": 35,
+          "severe": 48,
+          "learned_hits": 41,
+          "simple_hits": 48
+        },
+        {
+          "t": 2568,
+          "rooms": 85,
+          "learned": 29,
+          "simple": 64,
+          "difference": 35,
+          "severe": 35,
+          "learned_hits": 25,
+          "simple_hits": 34
+        },
+        {
+          "t": 4296,
+          "rooms": 85,
+          "learned": 45,
+          "simple": 85,
+          "difference": 40,
+          "severe": 46,
+          "learned_hits": 40,
+          "simple_hits": 46
+        },
+        {
+          "t": 6312,
+          "rooms": 85,
+          "learned": 28,
+          "simple": 79,
+          "difference": 51,
+          "severe": 28,
+          "learned_hits": 19,
+          "simple_hits": 28
+        },
+        {
+          "t": 8328,
+          "rooms": 85,
+          "learned": 49,
+          "simple": 85,
+          "difference": 36,
+          "severe": 48,
+          "learned_hits": 41,
+          "simple_hits": 48
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_4",
+        "phoenix_8"
+      ],
+      "events": [
+        {
+          "t": 2280,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 4296,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 36,
+          "difference": 36,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 6312,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        },
+        {
+          "t": 8328,
+          "rooms": 54,
+          "learned": 0,
+          "simple": 0,
+          "difference": 0,
+          "severe": 0,
+          "learned_hits": 0,
+          "simple_hits": 0
+        }
+      ]
+    },
+    {
+      "pair": [
+        "building_train_5",
+        "singapore_4"
+      ],
+      "events": []
+    }
+  ],
+  "summary": {
+    "all": {
+      "events": 47,
+      "different_events": 26,
+      "rooms": 2180,
+      "difference": 880,
+      "severe": 652,
+      "learned_hits": 494,
+      "simple_hits": 651,
+      "learned": 535,
+      "simple": 1415
+    },
+    "development": {
+      "events": 21,
+      "different_events": 12,
+      "rooms": 684,
+      "difference": 372,
+      "severe": 220,
+      "learned_hits": 141,
+      "simple_hits": 220,
+      "learned": 147,
+      "simple": 519
+    }
+  }
+}

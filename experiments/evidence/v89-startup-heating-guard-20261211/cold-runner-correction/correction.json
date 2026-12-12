@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-11T07:52:29.552501+00:00",
+  "stopped_pids": [
+    76525
+  ],
+  "reason": "Auxiliary cold runner final output filename still targeted report.json. Stopped before completion to prevent collision with paired prescreen. No completed cold output or score accepted. Correction changes runner output filename only, policy/protocol thresholds remain.",
+  "recovery": "Use cold-report.json at both entry and publication, rebind corrected runner source before a fresh run."
+}

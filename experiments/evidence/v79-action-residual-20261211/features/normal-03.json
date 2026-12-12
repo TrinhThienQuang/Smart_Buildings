@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-03",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_4",
+    "profile_index": 3,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_4-denver_2/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_4-denver_2/trajectory.npz"
+  },
+  "rows": 64422,
+  "rooms": 54,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "c4cfa79a5fbb3aa6a384753b8055392fe7e2869d02fad41c79c664c0e99b8f27",
+  "elapsed_s": 6.136149980000482,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "1bd32751a00115b72489fe3568e51bbc6390693887e5cd001a7927911a50be89"
+}

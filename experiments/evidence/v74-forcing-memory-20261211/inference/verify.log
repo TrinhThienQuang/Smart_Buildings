@@ -1,0 +1,57 @@
+{
+  "script_sha256": "5d4b878359d25365f21d3c8e396127d5b286c90e7e0cc66563b0274aeac681f1",
+  "source_hashes_rechecked": true,
+  "raw_target_arrays_exact": true,
+  "causal_prediction_replay_exact": true,
+  "root_future_truth_replacement": [
+    {
+      "family": "v45",
+      "origin": 744,
+      "graph": true,
+      "replayed_steps": 160,
+      "future_root_trajectory_invariant": true
+    },
+    {
+      "family": "v45",
+      "origin": 744,
+      "graph": false,
+      "replayed_steps": 160,
+      "future_root_trajectory_invariant": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "graph": true,
+      "replayed_steps": 36,
+      "future_root_trajectory_invariant": true
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "graph": false,
+      "replayed_steps": 36,
+      "future_root_trajectory_invariant": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "graph": true,
+      "replayed_steps": 36,
+      "future_root_trajectory_invariant": true
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "graph": false,
+      "replayed_steps": 36,
+      "future_root_trajectory_invariant": true
+    }
+  ],
+  "dependencies": {
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/learning/aligned_band_policy.py": "3877f9940896a253d29b0c4113a46ddf041764286b43fd75e0336c6262c4d994",
+    "/home/sora/Downloads/Smart_Buildings/scripts/estimate_delayed_state.py": "dff3360e7d67ee07197ed29f6e1fd10364f5bd200585e57a001f5fed93bd845d",
+    "/home/sora/Downloads/Smart_Buildings/smart_buildings/learning/layout_recovery_policy.py": "b8b0df8eeb95565014472f285b40bbf5f7182d0b4516ee0381d1fed73c67ce28",
+    "/tmp/physical-forcing-memory-diagnosis/run.py": "4283b83efdfe59fde5fb1c5999801350a92d46815621abd4a39dfda74f996db7"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests -p test_cold_debt_preparation.py",
+  "tests": 3,
+  "exit_code": 0,
+  "before_evaluation": true
+}

@@ -1,0 +1,53 @@
+{
+  "recorded_utc": "2026-12-10T13:36:50.392703+00:00",
+  "goal_status": "active",
+  "public_best": 0.01028,
+  "target": 0.0095,
+  "target_verified": false,
+  "new_export_created": false,
+  "completed_findings": {
+    "predictive_screen_gain": 0.004107908295565066,
+    "predictive_gate_pass": false,
+    "pulse_screen_gain": -0.0411549122875734,
+    "pulse_gate_pass": false
+  },
+  "active_train_dispatcher": {
+    "pid": 17123
+  },
+  "active_pipeline_finisher": {
+    "pid": 43144
+  },
+  "live_status": "experiments/evidence/v26-resume-20261210/status.json",
+  "research_log": "experiments/2026-12-10-v26-research.md",
+  "next_steps": [
+    "Inspect live workers and completed assessment before restarting anything. Do not overwrite completed runs.",
+    "Finisher runs assessment after5full train episodes, then launches and assesses4predeclared synthetic cases only if train gate passes.",
+    "Aligned fix is a small component; it does not establish the final10% combined/development target or Public<0.0095.",
+    "No further rollout for rejected predictive or unchanged pulse candidates. Preserve v22 notebook. No Kaggle upload/submission, no external solution code."
+  ],
+  "completed_aligned_pairs": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "baseline_score": 0.04489411922375573,
+      "candidate_score": 0.04415077105003278,
+      "relative_reduction": 0.016557807271327607,
+      "comfort_delta": -0.000747717845155825,
+      "trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.014408632463046498,
+      "candidate_score": 0.014333775793767456,
+      "relative_reduction": 0.005195265371021551,
+      "comfort_delta": -7.468346396152014e-05,
+      "trajectory_sha256": "627ac7ca7aed4f53de7a7656a099409144ce371ee188694b2021db56acae70d2"
+    }
+  ],
+  "superseded_by": "experiments/evidence/v27-continuation-20261210/state.json"
+}

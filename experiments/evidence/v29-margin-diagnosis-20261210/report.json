@@ -1,0 +1,77 @@
+{
+  "scope": "Offline steady occupied one-step residual diagnosis, not future policy margins or measured savings. All commands and temperatures are recorded aligned references.",
+  "rows": [
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steady_samples": 2380,
+      "cooling_margin_quantiles_k": [
+        0.01240472447662512,
+        0.0131373053686508,
+        0.01600588931717141,
+        0.01817264567746179,
+        0.028456940435427784
+      ],
+      "heating_margin_quantiles_k": [
+        0.019680102975835327,
+        0.02300661262791607,
+        0.02504209058877268,
+        0.02727907478950499,
+        0.03900387449951151
+      ],
+      "fraction_cooling_margin_below_0_05": 1.0,
+      "fraction_heating_margin_below_0_05": 1.0,
+      "reference_trajectory_sha256": "3f28a3025861ea3cca755e307338d502594f1fabed76f6880206b05f1b75ffb3"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steady_samples": 2499,
+      "cooling_margin_quantiles_k": [
+        0.011916590976190947,
+        0.012984600737687514,
+        0.01344243595599778,
+        0.01585331861498446,
+        0.018111573766325363
+      ],
+      "heating_margin_quantiles_k": [
+        0.033330694641254,
+        0.03620847803158313,
+        0.03750249661094131,
+        0.040882270491912315,
+        0.04276667046209808
+      ],
+      "fraction_cooling_margin_below_0_05": 1.0,
+      "fraction_heating_margin_below_0_05": 1.0,
+      "reference_trajectory_sha256": "627ac7ca7aed4f53de7a7656a099409144ce371ee188694b2021db56acae70d2"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steady_samples": 2261,
+      "cooling_margin_quantiles_k": [
+        0.04989259884519925,
+        0.0571405596249781,
+        0.061550299925395395,
+        0.06763860666968412,
+        0.07772463411721219
+      ],
+      "heating_margin_quantiles_k": [
+        0.013387983548066132,
+        0.01774519189693024,
+        0.01864893395089439,
+        0.01923889780946752,
+        0.02228867825687985
+      ],
+      "fraction_cooling_margin_below_0_05": 0.02564102564102564,
+      "fraction_heating_margin_below_0_05": 1.0,
+      "reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd"
+    }
+  ]
+}

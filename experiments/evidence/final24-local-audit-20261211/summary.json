@@ -1,0 +1,82 @@
+{
+  "status": "final_review_complete",
+  "environment": ".venv-final24",
+  "notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+  "notebook_changed": false,
+  "notebook_sha256": "6a252f104ec382e410214048a7e41f4e02e032f812ce6f8a0e09bf33a42e0efa",
+  "new_full_month_tests": [
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "local_final24": 0.007116683851092131,
+      "local_v22": 0.007907383596095012,
+      "relative_gain_vs_v22": 0.09999511663925864,
+      "local_v78": 0.007247565414575176,
+      "relative_gain_vs_v78": 0.018058693643500878,
+      "components": [
+        3.9908379369630136e-05,
+        0.0018399022528269094,
+        0.005236873214115029
+      ],
+      "component_deltas": [
+        -0.00014297281215846168,
+        -0.00022505149146228275,
+        -0.00042267544687530495
+      ],
+      "steps": 8640,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "numba": "0.60.0",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      }
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "local_final24": 0.009400463806763702,
+      "local_v22": 0.009548394374107419,
+      "relative_gain_vs_v22": 0.015492716528850425,
+      "local_v78": 0.009433206113583658,
+      "relative_gain_vs_v78": 0.0034709627273814547,
+      "components": [
+        1.1135259649420623e-05,
+        0.007640252960852481,
+        0.0017490755793226579
+      ],
+      "component_deltas": [
+        -8.404292614892247e-05,
+        -5.1708902774154355e-05,
+        -1.217874160947402e-05
+      ],
+      "steps": 8640,
+      "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.16.3",
+        "numba": "0.60.0",
+        "pandas": "2.3.3",
+        "gymnasium": "1.2.0"
+      }
+    }
+  ],
+  "rough_kaggle_prediction": 0.0096,
+  "informal_range": [
+    0.0093,
+    0.01
+  ],
+  "blocking_code_issues": [],
+  "remaining_concerns": [
+    "The actual remote Kaggle RPC was not executed locally",
+    "Arrival window learned from last5sessions may under-protect an unusual late/sparse arrival",
+    "Cold existing local case has ~6.3%higher weighted comfort penalty; total score nevertheless improves; no promise all components improve"
+  ],
+  "actual_kaggle_score_verified": false,
+  "background_tests_running": false
+}

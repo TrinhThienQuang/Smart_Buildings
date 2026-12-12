@@ -1,0 +1,29 @@
+{
+  "declared_utc": "2026-12-10T13:47:39.575118+00:00",
+  "scope": "Uniform5train causal-weather/schedule/count/water audit. Recorded future commands are prescribed offline interventions, never a policy input. Qualifies prototype planning at most3h, not18h control or reward.",
+  "start_condition": "Prior causal audit failed cold1h P95 gate; keep the same thermal gate and change only causal weather forecasting.",
+  "maximum_control_horizon_steps": 36,
+  "gate": {
+    "minimum_mean_rmse_reduction_vs_legacy": {
+      "12": 0.4,
+      "36": 0.5
+    },
+    "maximum_pair_relative_regression": 0.05,
+    "one_step_must_equal_legacy": true,
+    "cold_pair_max_p95_k": {
+      "12": 0.6,
+      "36": 1.1
+    }
+  },
+  "sources": {
+    "scripts/evaluate_adaptive_weather_planning.py": "48c25af52025dbf2ab93119d70fd2a2bd8196c9765ff18861be53585d3d0a4e0",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "smart_buildings/learning/adaptive_weather_forecast.py": "522b86483250f48eadab4ab1ff32e2b9571b859b663e5cb17403ab55a1c4ecf3"
+  },
+  "hypothesis": "Yesterday-shape forecast misses observed weather fronts. Blend daily shape, persistence, damped recent trend and damped daily-residual trend, weighted only by forecast errors already observed at the matching lead.",
+  "additional_weather_gate": {
+    "minimum_cold_one_hour_weather_rmse_reduction": 0.3,
+    "maximum_pair_one_hour_weather_relative_regression": 0.05
+  },
+  "reference_report": "experiments/evidence/v27-filtered-causal-20261210/forecast_report.json"
+}

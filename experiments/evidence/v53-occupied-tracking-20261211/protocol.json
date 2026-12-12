@@ -1,0 +1,7 @@
+{
+  "profiles":["full-fairbanks_1","full-phoenix_5"],
+  "scope":"Two previously audited V22 month-long development profiles. Is there persistent excess heating/cooling when people are present? Offline labels verify individual occupancy, never enter controller inputs. Compare retrospectively eligible room-calls with a causal screen requiring three consecutive matured eligible outcomes (commands t-4..t-2).",
+  "mechanism":"Hold 0.1 K inside each steady occupied band. Assess marginal heating coil reduction at fixed airflow, and marginal cooling-flow reduction at fixed SAT with zero coil, using the local identified ARX sensitivity and actual start/end. Allocate measured coil, fan and compressor loss by confirmed component duty. This is a single-step model estimate, not additive achievable closed-loop savings.",
+  "selection":"Whole-building positive current count and unchanged comfort mode over previous two calls, current call and following two calls for grading. Causal history uses only already-matured temperatures and historical actuator operation; grade present-room and all-room contributions separately. Exclude insufficient heating/cooling power (<100 W effective action).",
+  "gate":"Run an official causal servo trial if the pooled single-step attributable estimate on the causal subset exceeds 1% of total baseline score or exceeds 2% on either profile with at least 500 eligible room-calls. Control must still pass the official weighted reward gate."
+}

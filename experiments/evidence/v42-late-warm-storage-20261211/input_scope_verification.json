@@ -1,0 +1,8 @@
+{
+  "verifier_sha256": "70d1cdbe53e8c3453cf49b38c5f629a7abb8ab438548efc5a0491d72f9504b43",
+  "all8640_disabled_policy_actions_equal_reference": true,
+  "all8640_enabled_actions_exact_with223unused_fields_filled_both_signs": true,
+  "all_inputs_current_or_past_participant_fields": true,
+  "enabled_fixed_telemetry_storage_zone_calls": 5109,
+  "scope": "Historical fixed-telemetry action check, not a feedback reward trajectory or evidence of scoregain."
+}

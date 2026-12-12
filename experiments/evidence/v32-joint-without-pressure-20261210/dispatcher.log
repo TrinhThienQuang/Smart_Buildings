@@ -1,0 +1,8 @@
+{"label": "building_train_1-phoenix_5", "status": "running", "pid": 619826}
+{"label": "building_train_2-singapore_1", "status": "running", "pid": 619827}
+{"label": "building_train_4-denver_2", "status": "running", "pid": 619828}
+{"label": "building_train_1-phoenix_5", "status": "complete"}
+{"label": "building_train_5-atlanta_6", "status": "running", "pid": 644661}
+{"label": "building_train_4-denver_2", "status": "complete"}
+{"label": "building_train_2-singapore_1", "status": "complete"}
+{"label": "building_train_5-atlanta_6", "status": "complete"}

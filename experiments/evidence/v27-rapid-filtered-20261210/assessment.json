@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "12": {
+      "mean_rmse_reduction_vs_legacy": 0.5062416477609151,
+      "worst_pair_relative_regression": -0.2322464779799528
+    },
+    "36": {
+      "mean_rmse_reduction_vs_legacy": 0.6351654545277707,
+      "worst_pair_relative_regression": -0.35569501877184795
+    }
+  },
+  "one_step_exact_to_legacy": true,
+  "cold_pair_p95_k": {
+    "12": 0.4246243229816059,
+    "36": 0.8725401080467349
+  },
+  "weather": null,
+  "passes_causal3h_model_gate": true,
+  "scope": "Uniform5train causal-weather/schedule/count/water audit. Recorded future commands are prescribed offline interventions, never a policy input. Qualifies prototype planning at most3h, not18h control or reward.",
+  "reward_improvement_proven": false
+}

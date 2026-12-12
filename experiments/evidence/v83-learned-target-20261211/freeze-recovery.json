@@ -1,0 +1,10 @@
+{
+  "scope": "Before any physicalstep, stale transient-source paths were rebound to byte-identical archived V79 files. No source/model/protocol or threshold change.",
+  "relocations": {
+    "/tmp/v79-action-residual/engine.py": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/engine.py",
+    "/tmp/v79-action-residual/freeze.py": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/freeze.py",
+    "/tmp/v79-action-residual/study.py": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/study.py",
+    "/tmp/v79-action-residual/protocol.json": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/protocol.json",
+    "/tmp/v79-action-residual/cases.json": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/cases.json"
+  }
+}

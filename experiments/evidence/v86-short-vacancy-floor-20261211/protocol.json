@@ -1,0 +1,19 @@
+{
+  "declared_utc": "2026-12-11T07:33:42.184842+00:00",
+  "scope": "Prospective fullmonth cold trial, fixed short-vacancy floor-restoration schedule. Prior timed/deep-floor trials and failures remain preserved.",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "mechanism": "While existing parent is already in preparing mode, comfort_now andcomfort_soon bothfalse, and positive globalcount observed less than288calls/24h ago, keep extra15Klowering at3htoopen and linearly remove it by1htoopen. Exactly15*clip((remaining_hours-1)/2,0,1)K subtracted from parent lower. Parentcooling/recovery/ML/occupiedband/onehourheating/startupcoolingguard unchanged. Longorunknownlastpresence retains parent. Currentparticipant historyonly.",
+  "basis": "V82observed last3-to1h energy/carbon share2.495%ofFairbanks1and3.977%ofFairbanks8 loss. These are gross retrospective budgets, not actualsavings. Distinct from V54unconditionalrestoration and V23alldeepnight+3hheatingtrajectory. Newshortgapguard avoids changing the knownlongvacancyrecovery mechanism.",
+  "gate": {
+    "minimum_relative_loss_reduction_vs_v78_cold": 0.01
+  },
+  "metrics": "Report officialtotal and comfort/energy/carbon versus V78andV22 over complete30days, including multipleweekends and nextdayfeedback. Full own command replay/source/input/ULPverified.",
+  "decision": "Failure stops unchanged variant. Passingcoldgate justifies fixedfulltrain5 and stress/development/runtime checks, no automaticnotebook or Kaggleclaim. No retuningfromresult.",
+  "risk": "Deferringheating can create deeper morningdeficits or require later gas recovery. Fulltotalreward decides benefit. The existingwallmass state must evolve uninterrupted.",
+  "preflight": "Disabledexact8640commands onFairbanksandPhoenix, 2hshortgap yields\u22127.5Klower/unchangedupper;24horunknownpresence and authoritativecomfortflags skip. Resetchecked."
+}

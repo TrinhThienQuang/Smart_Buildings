@@ -1,0 +1,27 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "weather": "fairbanks_1",
+      "exact_disabled_commands": 8640,
+      "short_gap_2h_lower_offset": -7.5,
+      "long_or_unknown_unchanged": true,
+      "authoritative_flags_take_precedence": true,
+      "upper_unchanged": true,
+      "reset_passes": true,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "weather": "phoenix_5",
+      "exact_disabled_commands": 8640,
+      "short_gap_2h_lower_offset": -7.5,
+      "long_or_unknown_unchanged": true,
+      "authoritative_flags_take_precedence": true,
+      "upper_unchanged": true,
+      "reset_passes": true,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    }
+  ],
+  "policy_sha256": "4a1ce79a0dda08f7a2940f23cb236303fce1983c5b12ea11b0fc231eb91c6be8",
+  "script_sha256": "81d920295c5a4e3359140fb46e3670d9a72e77fdbf699aa3bb75f4f29dc5fb5c"
+}

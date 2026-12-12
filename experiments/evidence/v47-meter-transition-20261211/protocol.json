@@ -1,0 +1,8 @@
+{
+  "parent":"experiments/evidence/v32-joint-without-pressure-20261210/protocol.json",
+  "building":"building_train_1","weather":"fairbanks_1","steps":4608,"candidate_off_step":4320,
+  "mechanism":"Only if the next 5-minute tick matches a past observed schedule transition, consecutive ticks are regular, and the public one-hour flag supports that transition, use the past next-mode room window with 0.1K inward margin. Existing vacancy takes precedence. No observation rewriting. Gate uses official feedback under original seed and full weighted reward.",
+  "repayment":"Disable the new behavior for the final 288 steps; retain the candidate physical state and ordinary feedback. Full 4608 steps scored, including both weekend returns.",
+  "gate":{"minimum_reduction_vs_joint":0.01,"minimum_reduction_vs_v22":0.05,"maximum_comfort_increase_vs_joint":0.00002,"minimum_correct_openings":3,"minimum_correct_closings":3,"maximum_false_transitions":0},
+  "decision":"Only a positive result qualifies a new prospective always-on official panel. Preserve existing 5% panel and 10% development gates. Do not select transitions or retune after results."
+}

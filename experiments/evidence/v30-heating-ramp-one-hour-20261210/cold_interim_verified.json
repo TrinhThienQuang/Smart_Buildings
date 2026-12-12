@@ -1,0 +1,33 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "candidate_score": 0.04742933233594234,
+  "baseline_score": 0.04874234596146544,
+  "gain": 0.026937842231909315,
+  "comfort_delta": 0.00038567776301784803,
+  "diagnostics": {
+    "heating_timing_zone_calls": 5388,
+    "heating_trigger_zone_calls": 0,
+    "held_cooling_zone_calls": 0,
+    "recovery_days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15
+    ],
+    "policy_cpu_s": 12.129189862001386,
+    "minimum_room_temperature_k": 273.538330078125
+  },
+  "verified_raw_sources_exogenous_reward": true,
+  "panel_pending": true
+}

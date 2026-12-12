@@ -1,0 +1,594 @@
+{
+  "scope": "Private matched-state environment validation, never a submitted predictor.\n\nOnly baseline future states live in this environment. Candidate future sensors\nare loaded for grading after all candidate states have been generated. No\nreward or full observation compatibility is claimed by this temperature test.\n",
+  "rows": [
+    {
+      "kind": "multistep",
+      "origin": 564,
+      "steps": 36,
+      "rmse_k": 1.2449076987514315e-05,
+      "maximum_abs_error_k": 3.0406700602725323e-05,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "multistep",
+      "origin": 852,
+      "steps": 36,
+      "rmse_k": 1.2406155724114011e-05,
+      "maximum_abs_error_k": 2.9759449887478695e-05,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "multistep",
+      "origin": 1140,
+      "steps": 36,
+      "rmse_k": 1.237232109221754e-05,
+      "maximum_abs_error_k": 2.9260995574986737e-05,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "multistep",
+      "origin": 2292,
+      "steps": 36,
+      "rmse_k": 1.2503882182465569e-05,
+      "maximum_abs_error_k": 3.0404151345919672e-05,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "multistep",
+      "origin": 4308,
+      "steps": 36,
+      "rmse_k": 1.2769163637577891e-05,
+      "maximum_abs_error_k": 3.0155395620568015e-05,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 4.1711665841452416e-14,
+      "maximum_abs_error_k": 5.684341886080802e-14,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 4.7296583394304646e-14,
+      "maximum_abs_error_k": 1.1368683772161603e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2280,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 5.2288340328220776e-14,
+      "maximum_abs_error_k": 1.1368683772161603e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 4.816448300382054e-14,
+      "maximum_abs_error_k": 1.1368683772161603e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 4.1711665841452416e-14,
+      "maximum_abs_error_k": 1.1368683772161603e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2286,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 4.0706417737478254e-14,
+      "maximum_abs_error_k": 1.1368683772161603e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 3.752946280278165e-14,
+      "maximum_abs_error_k": 5.684341886080802e-14,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 3.752946280278165e-14,
+      "maximum_abs_error_k": 5.684341886080802e-14,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2292,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 3.752946280278165e-14,
+      "maximum_abs_error_k": 5.684341886080802e-14,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.64904656521013e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 2.24624194936344e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2298,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 2.299101933279099e-13,
+      "maximum_abs_error_k": 5.115907697472721e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.370078519503374e-13,
+      "maximum_abs_error_k": 5.115907697472721e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 2.025118712920247e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2304,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 2.1112469010276007e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.8898689802292327e-13,
+      "maximum_abs_error_k": 7.958078640513122e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 2.1268859807002749e-13,
+      "maximum_abs_error_k": 5.115907697472721e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2310,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.9837854110054217e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.4609714517931933e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.9308749315506403e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2316,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 2.1092838630382486e-13,
+      "maximum_abs_error_k": 5.115907697472721e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.188324922424059e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 2.093513295174605e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2322,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.8654024055248714e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.8090327744158525e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.8764731401390827e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2328,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.589636429707302e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.6051960478406123e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.753213645140987e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2334,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.61548587146514e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2568,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2574,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 0.0,
+      "maximum_abs_error_k": 0.0,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 2.2015361458940203e-13,
+      "maximum_abs_error_k": 5.684341886080801e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.7859868299233935e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2580,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.797546735911271e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.9754149710928052e-13,
+      "maximum_abs_error_k": 6.252776074688882e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.702871627217286e-13,
+      "maximum_abs_error_k": 4.547473508864641e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2586,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.374406849270119e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.193746498514468e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.14774774832686e-13,
+      "maximum_abs_error_k": 3.410605131648481e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2592,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.0012454889965503e-13,
+      "maximum_abs_error_k": 2.2737367544323206e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.1035869458671083e-13,
+      "maximum_abs_error_k": 3.410605131648481e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.2041120750955137e-13,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2598,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.2413789002020368e-13,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.1368683772161603e-13,
+      "maximum_abs_error_k": 3.979039320256561e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 8.587028228863857e-14,
+      "maximum_abs_error_k": 2.2737367544323206e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2604,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.0846560911011562e-13,
+      "maximum_abs_error_k": 2.2737367544323206e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.0217229763303716e-13,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.0417980377630039e-13,
+      "maximum_abs_error_k": 3.410605131648481e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2610,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 1.0378140918593055e-13,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 1.1513513607993293e-13,
+      "maximum_abs_error_k": 3.410605131648481e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 1.0094863315994535e-13,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2616,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 8.964658587106208e-14,
+      "maximum_abs_error_k": 1.7053025658242404e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 0.8,
+      "steps": 1,
+      "rmse_k": 8.242421382442265e-14,
+      "maximum_abs_error_k": 1.7053025658242404e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 1.0,
+      "steps": 1,
+      "rmse_k": 9.675805038523759e-14,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    },
+    {
+      "kind": "onestep",
+      "origin": 2622,
+      "scale": 1.2,
+      "steps": 1,
+      "rmse_k": 9.056606209193109e-14,
+      "maximum_abs_error_k": 2.8421709430404007e-13,
+      "maximum_water_error_k": 0.0
+    }
+  ],
+  "pooled_temperature_rmse_k": 1.0826115345800481e-05,
+  "maximum_temperature_abs_error_k": 3.0406700602725323e-05,
+  "maximum_water_abs_error_k": 0.0,
+  "passes_frozen_state_gate": true,
+  "candidate_future_sensors_used_only_after_generation": true,
+  "actual_device_methods_and_endogenous_candidate_start_and_water": true,
+  "errors_sha256": "0463e93bc38537181fc27f9e3b356907c615f829dba705bc37b1ce05543ab0a6",
+  "reward_and_full_observation_compatibility_verified": false,
+  "deployable_predictor_or_public_improvement": false
+}

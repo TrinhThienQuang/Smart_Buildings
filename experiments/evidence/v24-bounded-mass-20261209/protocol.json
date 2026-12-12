@@ -1,0 +1,41 @@
+{
+  "declared_utc": "2026-12-09T08:52:10.784658+00:00",
+  "purpose": "Isolate parameter-fitting method: same mass equation, prior, bounds, forgetting and2K innovation clip; replace clipped RLS with bounded EWLS, scaled features, six warm-started coordinate sweeps per update. Forecast audit under oracle future forcing only, never actor inputs.",
+  "prior_parameters": [
+    0.02,
+    0.3,
+    0.35,
+    0.3,
+    0.1,
+    0.01
+  ],
+  "parameter_order": [
+    "outside_exchange",
+    "fabric_exchange",
+    "hvac_gain",
+    "schedule_gain",
+    "people_gain",
+    "drift"
+  ],
+  "mass_rate": 0.020833333333333332,
+  "forgetting": 0.998,
+  "profiles": "Original five train profiles, not development or hidden buildings",
+  "gate_before_mpc_research": {
+    "three_hour_mean_rmse_reduction": 0.25,
+    "one_hour_mean_rmse_reduction": 0.15,
+    "maximum_pair_rmse_regression_each_horizon": 0.1
+  },
+  "sources": {
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "scripts/evaluate_bounded_mass_horizon.py": "2417cc40c6db5d7c5ff3f12ddacf0aeb64b800fe5acad1c5e415f3a1b430bf5c"
+  },
+  "coordinate_sweeps": 6,
+  "feature_scale": [
+    20,
+    5,
+    5,
+    1,
+    1,
+    1
+  ]
+}

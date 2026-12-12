@@ -1,0 +1,11 @@
+{"steps": 288, "score": 0.0016369931044108751, "elapsed_s": 23.0, "pid": 94293}
+{"steps": 576, "score": 0.011221846525990663, "elapsed_s": 41.3, "pid": 94293}
+{"steps": 864, "score": 0.01316324274187166, "elapsed_s": 61.3, "pid": 94293}
+{"steps": 1152, "score": 0.01416360470082307, "elapsed_s": 79.3, "pid": 94293}
+{"steps": 1440, "score": 0.014770048867244947, "elapsed_s": 104.1, "pid": 94293}
+{"steps": 1728, "score": 0.014683748909764862, "elapsed_s": 128.5, "pid": 94293}
+{"steps": 2016, "score": 0.012586070494084169, "elapsed_s": 146.6, "pid": 94293}
+{"steps": 2304, "score": 0.011805348429460436, "elapsed_s": 165.2, "pid": 94293}
+{"steps": 2592, "score": 0.012680917962409884, "elapsed_s": 187.0, "pid": 94293}
+{"steps": 2880, "score": 0.0131491676391104, "elapsed_s": 218.1, "pid": 94293}
+{"building": "building_train_1", "weather": "phoenix_5", "seed": 42, "steps": 2880, "baseline": false, "options": {"setback_k": 15, "pump_reset": true, "full_precondition": true, "water_temperature": 350, "comfort_margin": 0.1, "cooling_setback_k": 15, "demand_water": true, "recovery_hours": 3, "storage_k": 2.5, "vacancy_grace_steps": 12, "align_bands": true}, "score": 0.0131491676391104, "comfort_loss": 4.538845852342395e-05, "energy_loss": 0.010668004830448708, "carbon_loss": 0.0024357743295048647, "elapsed_s": 218.24730093999983, "trajectory_sha256": "65c14036b7a2fa7a45eb2dff677ad0ae04b4770423e9eeb963c130b240f6d404", "metadata_sha256": "237875606034221522cb510563eec1445565bd2248b59da69b4c23b96bbf68b3"}

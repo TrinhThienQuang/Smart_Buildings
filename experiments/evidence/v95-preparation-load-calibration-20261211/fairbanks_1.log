@@ -1,0 +1,16 @@
+fairbanks_1 576 0
+fairbanks_1 1152 0
+fairbanks_1 1728 1404
+fairbanks_1 2304 1404
+fairbanks_1 2880 4212
+fairbanks_1 3456 7020
+fairbanks_1 4032 7020
+fairbanks_1 4608 8424
+fairbanks_1 5184 11232
+fairbanks_1 5760 12636
+fairbanks_1 6336 14040
+fairbanks_1 6912 16848
+fairbanks_1 7488 19656
+fairbanks_1 8064 19656
+fairbanks_1 8640 22464
+{'pair': ['building_train_1', 'fairbanks_1'], 'steps': 8640, 'score': 0.04204895947041728, 'baseline': 0.042054280236423575, 'gain': 0.00012652139036462007, 'component_deltas': [1.0165159269867607e-05, -6.263494417199645e-06, -9.222470290737306e-06], 'guard_zone_calls': 22464, 'exact_replayed_commands': 8640, 'baseline_source': '/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz', 'baseline_sha256': '6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88', 'raw_sha256': 'aad7c92eb64e6d27b3d568bf23482690de405b7ebd7a5dd484ba4a2cf5172489', 'manifest_sha256': '28c5e8d1100338f4f29c31538f9babf3f27cde826c143339bb14329e9d36b8f7'}

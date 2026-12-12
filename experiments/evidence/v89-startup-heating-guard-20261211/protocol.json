@@ -1,0 +1,26 @@
+{
+  "declared_utc": "2026-12-11T07:48:54.442867+00:00",
+  "scope": "Prospective fullmonth startup heating guard test. Two reused developmentcases were inspected to identify the mechanism; they are not independent holdouts.",
+  "seed": 42,
+  "steps": 8640,
+  "pairs": [
+    [
+      "building_train_7",
+      "atlanta_8"
+    ],
+    [
+      "building_train_7",
+      "fairbanks_7"
+    ]
+  ],
+  "hypothesis": "V88locates officialcoldcomfortloss duringfirst12comfortcalls withcurrentaggregatecount0andparentobservedvacant. Futurecount isgradingonly. FrozenV78 protectsupperband butstillrelaxeslowerband. Restoreoccupiedloweronlyduringthesame first12vacantcalls, preservingexistingcoolingguard.",
+  "policy": "After super zoneband, ifenabled+observedvacant+session1..12 andvalidrawperzonebounds, lower=max(parentlower,rawlower-.1+comfort_margin); upper=parentupper. Unoccupiedallocatoradds.1 soeffectiveheatinglower=rawlower+occupiedmargin. No futurecounts, privateoccupancy/date/ID lookup, no newtimeparameter. Stopaftercall12evenonemptyholidays.",
+  "risks": "Additionalheater/fanactivitymaycostenergyand affectotherrooms. Full30dayofficialtotalreward includesalleffects andmultipleweekends. Recordallcomponents versusfrozenV78andV22.",
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_regression": 0.0
+  },
+  "decision": "Requirepositivegainoneachpairand0.5%pooledreduction. Failurestops unchangedcandidate. Passmotivatesfixedfulltrain5,stress8,development10,runtimebeforeartifactpreparation. UserwillperformKagglesubmission. No scoreguarantee fromlocaldata.",
+  "preflight": "Disabled17280monthlycommands exact; enabled17280same-telemetrycommandsvalid andactivationonlyfirst12parentvacant. Loweroffset/marginexact, upperpreserved,session13disabled,resetchecked. Samehistoriesarevalidationinputs andnotfeedbackreward.",
+  "verification": "Source/model/baselinesfrozensha atstart/end. Officialrewardcaptured onceperstep, exactinitial/exogenousobservations versusV78, finitecommands, fullown-historyreplay, protobufULP rewardreconstruction beforepublishingreceipt."
+}

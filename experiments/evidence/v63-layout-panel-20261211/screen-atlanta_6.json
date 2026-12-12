@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_5",
+    "atlanta_6"
+  ],
+  "steps": 4608,
+  "method": "exact V32 trajectory replay",
+  "source": "results/v32-joint-without-pressure-20261210/screen-building_train_5-atlanta_6/trajectory.npz",
+  "source_hash": "6ab1e092b20044f7f6a61bf7f5a8fb0250cd96fa09558ffca4177caf9b9b1886",
+  "score": 0.004119977887073547,
+  "components": [
+    9.411161504991511e-05,
+    0.003273240799123123,
+    0.0007526254735359494
+  ],
+  "references": {
+    "v22": [
+      0.00418732730491299,
+      0.00011155819439435296
+    ],
+    "aligned": [
+      0.004166914451535004,
+      8.836751428743146e-05
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": false
+}

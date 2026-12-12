@@ -1,0 +1,6 @@
+{
+  "scope": "Champion-only baseline computation may fill spare train-stage slots. No development result is read until the candidate is fixed by train gate.",
+  "candidate_source_unchanged": true,
+  "workers_total": 4,
+  "orchestrator_sha256": "5354d58c1f990ea922915d67ec2d4800af3d9eaa9f1fb4745a87ee097e08a8a9"
+}

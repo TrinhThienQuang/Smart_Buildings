@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-12-11T02:19:35.648431+00:00",
+  "reason": "User resumed explicitly paused goal; original worker terminal143 confirmed and /proc PID absent",
+  "completed_origins": [
+    564
+  ],
+  "reusable_branches": {
+    "852": [
+      "baseline"
+    ]
+  },
+  "preserved_hashes": {
+    "experiments/evidence/v40-long-difference-20261211/origin-564/baseline.npz": "ea99298d02975bf14274db00014bf7fe69dfebd4d3661772509459c808d084db",
+    "experiments/evidence/v40-long-difference-20261211/origin-564/shadow.npz": "a9af5a0780be26512deefcf6fadc4e71bcee0ca498b6c7df0fc5e608b5f88007",
+    "experiments/evidence/v40-long-difference-20261211/origin-564/excited_feedback.npz": "da02dbbed93a4efa902a0085044b14e7ecd7f8538f0c2340c967c3339531d8b3",
+    "experiments/evidence/v40-long-difference-20261211/origin-564/summary.json": "b69c3e2555e0d4bc7fa3b6e625da3334bd18211b5749641db364fe1e12c80ca6",
+    "experiments/evidence/v40-long-difference-20261211/origin-852/baseline.npz": "1c369b2334040e5a0032bc528b907ced28187d37f8dc13a96e33e86a3ddb397d",
+    "experiments/evidence/v40-long-difference-20261211/protocol.json": "edc08690282f7405b7b14e60b702ab6f5448bf12bb40b04d8d12425614cef3ac",
+    "scripts/validate_long_difference_branches.py": "604545e3482b4b1257c99303c7007099f84bf7d201434c64bdfaa2007eb8160a"
+  },
+  "resume_source_sha256": "d3c356eb98a05f38a9a5699eab3e232ad51713f1a84bf3e6f33b1aac37859c2c",
+  "baseline852_commands_observations_rewards_all288_exact": true,
+  "frozen_original_protocol_and_gates_unchanged": true,
+  "root_replay_needed": "No in-memory root checkpoint survived stop; replay853 rootsteps, skip completed564 and existing852baseline; only missing852modified branch newly generated."
+}

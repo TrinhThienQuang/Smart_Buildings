@@ -1,0 +1,42 @@
+{
+  "declared_utc": "2026-12-09T07:57:35.285742+00:00",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "bias_rate": 0.25
+  },
+  "steps": 2016,
+  "seed": 42,
+  "pairs": [
+    [
+      "building_train_1",
+      "fairbanks_1"
+    ],
+    [
+      "building_train_4",
+      "denver_2"
+    ],
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "gate": {
+    "minimum_mean_score_reduction": 0.03,
+    "maximum_pair_relative_regression": 0.01,
+    "maximum_absolute_pair_comfort_increase": 0.0002
+  },
+  "selected_from_forecast_assessment": "select25, no pair RMSE regression on fixed v22 commands; closed-loop reward still unverified",
+  "sources": {
+    "smart_buildings/learning/bias_thermal_policy.py": "500c9d01e3c158b7bbe56bf46da204474703dd2d6617551a39f9bd07af5b86e3",
+    "scripts/run_bias_thermal.py": "c17e693ebd8c9636fe37386c7c9b0120897625709b9af07bd1ab0a05fbb97ca1"
+  }
+}

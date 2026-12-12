@@ -1,0 +1,29 @@
+{
+  "hypothesis": "Earlier2h heating increased full-month energy. Test a gradual later one-hour ramp, keeping the learned selective2h recovery override for risky rooms and the original final opening target.",
+  "mechanism": "Only the HeatingTimingPolicy ramp ratio changes from r to sqrt(r). Cold rooms begin the same one-hour interval at the same temperature and reach the same final target, with less heat in its first part. The existing risk-based SelectiveRecoveryPolicy can still raise their targets. No change to cooling, airflow selection, model, margins, vacancy, opening guard or preparation length.",
+  "prior_evidence": "V1092h heating failed. EarlierV30late-half-hour rule is a different discontinuous timing policy; its results are not relabeled. This new joint candidate must be evaluated on actual full-month loss.",
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "steps": 8640
+    }
+  ],
+  "seed": 42,
+  "decision": "Run B1/Fairbanks1 full30days first. Expand only if total-loss gain vs the fixed V108 parent>=0.5% and comfort-component increase<=0.0001. Otherwise reject. These screening thresholds do not qualify a notebook or a Kaggle score.",
+  "controller_sha256": "aa3113e57ff983b0a8a706b603f455e1332ebe1f07690a96b79ef1871fdf1d8d",
+  "parent_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "wrapper_sha256": "7c5fefa05ce6938f0f58d988794c572f0259a806183f646d8534df7e3331cd82",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "submission_modified": false,
+  "public_score": false
+}

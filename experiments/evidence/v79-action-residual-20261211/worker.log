@@ -1,0 +1,55 @@
+features normal-00 46527 5.27
+features normal-01 46527 4.88
+features normal-02 101405 8.06
+features normal-03 64422 6.14
+features normal-04 94247 7.32
+features normal-15 101405 7.98
+features normal-16 46527 4.77
+features normal-17 101405 8.81
+features normal-18 64422 6.08
+features normal-19 94247 7.43
+features v35-564-baseline 1404 0.04
+features v35-564-excited 1404 0.05
+features v35-852-baseline 1404 0.05
+features v35-852-excited 1404 0.04
+features v35-1140-baseline 1404 0.05
+features v35-1140-excited 1404 0.04
+features v45-216-baseline 6240 0.2
+features v45-216-excited 6240 0.2
+features v45-468-baseline 6240 0.19
+features v45-468-excited 6240 0.22
+fit full 13.27
+fit ablation 9.95
+features normal-05 300636 7.68
+features normal-06 300636 6.84
+features normal-07 300636 7.36
+features normal-08 300636 7.1
+features normal-09 300636 7.26
+features normal-10 250530 7.91
+features normal-11 250530 8.28
+features normal-12 250530 6.78
+features normal-13 250530 5.96
+features normal-14 250530 6.08
+features v35-2292-baseline 1404 0.05
+features v35-2292-excited 1404 0.04
+features v35-4308-baseline 1404 0.03
+features v35-4308-excited 1404 0.03
+features v45-744-baseline 6240 0.16
+features v45-744-excited 6240 0.18
+grade normal-05 0.3373132014132948
+grade normal-06 0.17725251368089945
+grade normal-07 0.3473426983557929
+grade normal-08 0.12617654932340694
+grade normal-09 0.23990942013301297
+grade normal-10 0.3057894420409444
+grade normal-11 0.18481575549619167
+grade normal-12 0.44755393616857386
+grade normal-13 0.4424784369268011
+grade normal-14 0.2820020880915337
+grade v35-2292-baseline 0.3905654303462849
+grade v35-2292-excited 0.19219823394223745
+grade v35-4308-baseline 0.2931947983651345
+grade v35-4308-excited 0.13357122082002637
+grade v45-744-baseline 0.24082351091106047
+grade v45-744-excited 0.20061312360309735
+checks {'normal_gain_at_least20': True, 'both_test_buildings_improve': True, 'normal_p95_improves': True, 'no_branch_arm_regression_above10pct': True}

@@ -1,0 +1,30 @@
+{
+  "steps": 4608,
+  "own_action_replay_exact": true,
+  "alternating_unused_fills_exact": true,
+  "unused_fields": 223,
+  "valid_openings": 10,
+  "valid_closings": 9,
+  "false_events": 0,
+  "independently_reconstructed_gate": false,
+  "first_intervention_step": 575,
+  "daily_mean_loss_difference_vs_joint": [
+    0.0,
+    0.00012244191020727158,
+    -0.0005223865358251109,
+    -0.0002902137539422256,
+    -0.00020939989942942501,
+    -0.00036355905341325625,
+    7.411941558327978e-05,
+    8.225032231873936e-05,
+    -0.00033522760996776115,
+    -0.00030620960150271357,
+    -0.0002890777731307834,
+    0.00012439309011824662,
+    -0.00020335085542279153,
+    7.0742243123176095e-06,
+    8.29377612616453e-05,
+    -1.2782466001226567e-05
+  ],
+  "verifier_sha256": "3785bb66b7cceb072ff4e4c045d5b6bd625106590230f3dcf9d9270293b03e13"
+}

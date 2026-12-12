@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "v45-468-excited",
+    "kind": "branch",
+    "split": "train",
+    "family": "v45",
+    "origin": 468,
+    "arm": "excited",
+    "building": "building_train_1",
+    "horizon": 160,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-468/excited.npz",
+    "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+  },
+  "rows": 6240,
+  "rooms": 39,
+  "issues": 160,
+  "features": 42,
+  "sha256": "a64c531fabbfe1ebf140a5c0584e10fe784d37677c5e6991bc8bb88c17063979",
+  "elapsed_s": 0.21729651299938268,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "cbfdbaf603cfb65e3b4571f795e79860de413ca257255acc83a1496d0b8b7395"
+}

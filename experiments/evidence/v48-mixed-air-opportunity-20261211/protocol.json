@@ -1,0 +1,6 @@
+{
+  "scope":"Inspect all 5 V32 16-day trajectories for an economizer change DURING current AHU operation. V34 only considered unoccupied OFF-unit purging. V38 held recirculation fixed. Maintain all air and water flows, run switches and supply temperature command. Compute the minimum fan plus compressor power over recirculation [0,0.7] while holding physical start-of-step supply temperature fixed.",
+  "decision":"Screen in for actual controller trials only if the optimistic reduction is >=1% of the pooled five-pair weighted total or >=3% of any pair with >=72 changed AHU calls on that pair. No controller qualification from this offline screen.",
+  "upper_estimate":"Privileged true start and end room temperatures from two-call matured participant sensors. Absolute reward uses official end OAT and end return. Max credit uses all recorded weighted energy and carbon times the removable fraction of fan plus compressor. Actual pump/gas shrink the electric share if nonnegative. At final call without matured END credit all recorded energy/carbon. No horizon extrapolation.",
+  "checks":"Compare reconstructed baseline fan and cooling against independently metered raw power on the two available full V22 audits. Absolute max 2 W per component and nonnegative raw gas energy. If reconstruction fails, investigate before interpreting."
+}

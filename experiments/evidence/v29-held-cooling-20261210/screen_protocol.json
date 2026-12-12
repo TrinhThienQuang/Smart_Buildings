@@ -1,0 +1,39 @@
+{
+  "declared_utc": "2026-12-10T15:04:38.547591+00:00",
+  "scope": "New causal actual-reward screen, not a qualification or Public result. Earlier failed gates remain failed.",
+  "hypothesis": "Keep already causally charged comfort-band cold storage for2h after opening before releasing it. Compare actual24h charging/holding/recovery losses in7day closed loop. No forecast or unqualified model.",
+  "options": {
+    "setback_k": 15,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "align_bands": true,
+    "hold_cooling_hours": 2.0
+  },
+  "pairs": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "reference_root": "results/v26-aligned-band-resume-20261210",
+  "gate": {
+    "minimum_mean_score_reduction": 0.02,
+    "maximum_pair_relative_regression": 0.01,
+    "maximum_absolute_pair_comfort_increase": 2e-05,
+    "minimum_held_cooling_zone_calls": 1
+  },
+  "next_if_passes": "Freeze unchanged candidate for full train5, then development10/synthetic stress and runtime export checks. Final10% combined/development objective and Public<0.0095 unverified.",
+  "sources": {
+    "smart_buildings/learning/held_cooling_policy.py": "e6f8651821ac7018c9d4dc906a8d1be356fdb1c3a06bbbe565d9acc465b2ea05",
+    "scripts/run_held_cooling.py": "35cbac74a51e73c94c1905a5025875b699c08b0c2fa922f4f57fc245d44f31b9"
+  }
+}

@@ -1,0 +1,1668 @@
+{
+  "rows": {
+    "normal-05": {
+      "case": {
+        "id": "normal-05",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_7",
+        "profile_index": 5,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-atlanta_8/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-atlanta_8/trajectory.npz"
+      },
+      "rows": 300636,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.06175151624478298,
+          "p95_k": 0.08545526332427755,
+          "worst_room_p95_k": 0.1433421050008974,
+          "samples": 300636
+        },
+        "full": {
+          "rmse_k": 0.040921914608130154,
+          "p95_k": 0.04094043157794157,
+          "worst_room_p95_k": 0.08208708252381607,
+          "samples": 300636
+        },
+        "ablation": {
+          "rmse_k": 0.04459882749619554,
+          "p95_k": 0.03864993476432885,
+          "worst_room_p95_k": 0.08682303681386602,
+          "samples": 300636
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.3231535728466121,
+          "p95_k": 0.550756835738639,
+          "worst_room_p95_k": null,
+          "samples": 3381
+        },
+        "full": {
+          "rmse_k": 0.2543527116201777,
+          "p95_k": 0.5175474693298776,
+          "worst_room_p95_k": null,
+          "samples": 3381
+        },
+        "ablation": {
+          "rmse_k": 0.2821949787609824,
+          "p95_k": 0.5700854269759019,
+          "worst_room_p95_k": null,
+          "samples": 3381
+        }
+      },
+      "active_rows": 3381,
+      "gain": 0.3373132014132948,
+      "target_abs_quantiles": [
+        0.015227071491182187,
+        0.056640533435398766,
+        0.08545526332427755,
+        0.33920048402110364,
+        0.5717176199291188,
+        1.610906981758717
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.364114932999655,
+        "ablation": 2.097177791998547
+      },
+      "error_sha256": "a404bca017a59093603c13c42461cd36a30e65f489161e4da01506a1d98dda59"
+    },
+    "normal-06": {
+      "case": {
+        "id": "normal-06",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_7",
+        "profile_index": 6,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-denver_5/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-denver_5/trajectory.npz"
+      },
+      "rows": 300636,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.05464878456013702,
+          "p95_k": 0.06912845736862039,
+          "worst_room_p95_k": 0.11796343676408583,
+          "samples": 300636
+        },
+        "full": {
+          "rmse_k": 0.0449621501272468,
+          "p95_k": 0.04601585953520156,
+          "worst_room_p95_k": 0.0906757449950792,
+          "samples": 300636
+        },
+        "ablation": {
+          "rmse_k": 0.044775558617406695,
+          "p95_k": 0.04268753768770607,
+          "worst_room_p95_k": 0.08649826967856244,
+          "samples": 300636
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.39582070204091546,
+          "p95_k": 0.6521764882170572,
+          "worst_room_p95_k": null,
+          "samples": 2080
+        },
+        "full": {
+          "rmse_k": 0.3273209624090649,
+          "p95_k": 0.7254756525850347,
+          "worst_room_p95_k": null,
+          "samples": 2080
+        },
+        "ablation": {
+          "rmse_k": 0.33989794422822844,
+          "p95_k": 0.674469517174683,
+          "worst_room_p95_k": null,
+          "samples": 2080
+        }
+      },
+      "active_rows": 2080,
+      "gain": 0.17725251368089945,
+      "target_abs_quantiles": [
+        0.011193872461632282,
+        0.048981893877680704,
+        0.06912845736862039,
+        0.27509224905330876,
+        0.5842000813063748,
+        1.185039951414069
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.109274930999163,
+        "ablation": 2.1656568789985613
+      },
+      "error_sha256": "5ef35fa14f94e7be1f74900d3ed53cc0b37af324684fa95c14e4afec151042e1"
+    },
+    "normal-07": {
+      "case": {
+        "id": "normal-07",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_7",
+        "profile_index": 7,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-fairbanks_7/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-fairbanks_7/trajectory.npz"
+      },
+      "rows": 300636,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.060870143163357746,
+          "p95_k": 0.07893345390527884,
+          "worst_room_p95_k": 0.14376787936978985,
+          "samples": 300636
+        },
+        "full": {
+          "rmse_k": 0.039727343387693646,
+          "p95_k": 0.030804790211655015,
+          "worst_room_p95_k": 0.06686275419307415,
+          "samples": 300636
+        },
+        "ablation": {
+          "rmse_k": 0.043537406869180804,
+          "p95_k": 0.030684159563409995,
+          "worst_room_p95_k": 0.08376818258848207,
+          "samples": 300636
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.3297073509246791,
+          "p95_k": 0.5489031968459727,
+          "worst_room_p95_k": null,
+          "samples": 3660
+        },
+        "full": {
+          "rmse_k": 0.2644064980449129,
+          "p95_k": 0.5460122424165805,
+          "worst_room_p95_k": null,
+          "samples": 3660
+        },
+        "ablation": {
+          "rmse_k": 0.29090858258840346,
+          "p95_k": 0.5848061264717803,
+          "worst_room_p95_k": null,
+          "samples": 3660
+        }
+      },
+      "active_rows": 3660,
+      "gain": 0.3473426983557929,
+      "target_abs_quantiles": [
+        0.012021295680284538,
+        0.04966012102593709,
+        0.07893345390527884,
+        0.33969130065907704,
+        0.5707889027132655,
+        1.5948852859275462
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.1162536259998888,
+        "ablation": 2.3824258470012865
+      },
+      "error_sha256": "d8fdaf5bdf6b07e1f1150542d34903135fb93f994933993e64e3e3044b5e6792"
+    },
+    "normal-08": {
+      "case": {
+        "id": "normal-08",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_7",
+        "profile_index": 8,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-phoenix_3/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-phoenix_3/trajectory.npz"
+      },
+      "rows": 300636,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.04910163776814895,
+          "p95_k": 0.053399086357003966,
+          "worst_room_p95_k": 0.08274514522787513,
+          "samples": 300636
+        },
+        "full": {
+          "rmse_k": 0.042906162548436044,
+          "p95_k": 0.029146185967418782,
+          "worst_room_p95_k": 0.054399527829955684,
+          "samples": 300636
+        },
+        "ablation": {
+          "rmse_k": 0.04111540567878239,
+          "p95_k": 0.0276336232286694,
+          "worst_room_p95_k": 0.05069418125871205,
+          "samples": 300636
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.3859900017575466,
+          "p95_k": 0.6947539783610494,
+          "worst_room_p95_k": null,
+          "samples": 2722
+        },
+        "full": {
+          "rmse_k": 0.3368676118438358,
+          "p95_k": 0.7475043599599184,
+          "worst_room_p95_k": null,
+          "samples": 2722
+        },
+        "ablation": {
+          "rmse_k": 0.3309887258601064,
+          "p95_k": 0.6563618598790442,
+          "worst_room_p95_k": null,
+          "samples": 2722
+        }
+      },
+      "active_rows": 2722,
+      "gain": 0.12617654932340694,
+      "target_abs_quantiles": [
+        0.010407749442919112,
+        0.03936029240901462,
+        0.053399086357003966,
+        0.18308549496518764,
+        0.5824476214501986,
+        1.0400323226792807
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 4.750465385999632,
+        "ablation": 3.6382325159993343
+      },
+      "error_sha256": "3ee2e7c0e3223c486667c40cb8233aae3ca852cea21824e9fd3426b687147820"
+    },
+    "normal-09": {
+      "case": {
+        "id": "normal-09",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_7",
+        "profile_index": 9,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-singapore_6/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_7-singapore_6/trajectory.npz"
+      },
+      "rows": 300636,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.04952115287898206,
+          "p95_k": 0.04135756286798653,
+          "worst_room_p95_k": 0.057956594285940355,
+          "samples": 300636
+        },
+        "full": {
+          "rmse_k": 0.037640561807467186,
+          "p95_k": 0.017622995175051424,
+          "worst_room_p95_k": 0.030998407532564526,
+          "samples": 300636
+        },
+        "ablation": {
+          "rmse_k": 0.044618191171844346,
+          "p95_k": 0.03958255439009714,
+          "worst_room_p95_k": 0.07184357785891571,
+          "samples": 300636
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.4181442387177116,
+          "p95_k": 0.7244614744742301,
+          "worst_room_p95_k": null,
+          "samples": 3285
+        },
+        "full": {
+          "rmse_k": 0.31182782943927284,
+          "p95_k": 0.5863188014696357,
+          "worst_room_p95_k": null,
+          "samples": 3285
+        },
+        "ablation": {
+          "rmse_k": 0.3325273382689265,
+          "p95_k": 0.6210281660704927,
+          "worst_room_p95_k": null,
+          "samples": 3285
+        }
+      },
+      "active_rows": 3285,
+      "gain": 0.23990942013301297,
+      "target_abs_quantiles": [
+        0.008520508631846724,
+        0.028744149919532447,
+        0.04135756286798653,
+        0.18963937014448057,
+        0.6659977426681655,
+        0.8666382783879385
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 4.26114533100008,
+        "ablation": 3.1626696170005744
+      },
+      "error_sha256": "714165b1e1b8a451fbc6fe168b5689dd47dcd9f154b6678d66c98b8529d7600d"
+    },
+    "normal-10": {
+      "case": {
+        "id": "normal-10",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_8",
+        "profile_index": 10,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-atlanta_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-atlanta_1/trajectory.npz"
+      },
+      "rows": 250530,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.06002129579269889,
+          "p95_k": 0.06281644504324219,
+          "worst_room_p95_k": 0.10188921180028387,
+          "samples": 250530
+        },
+        "full": {
+          "rmse_k": 0.04166741724167501,
+          "p95_k": 0.029643121301540305,
+          "worst_room_p95_k": 0.05832508888153177,
+          "samples": 250530
+        },
+        "ablation": {
+          "rmse_k": 0.045183344513186785,
+          "p95_k": 0.02738362375975271,
+          "worst_room_p95_k": 0.053545988379666246,
+          "samples": 250530
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.35391545436928956,
+          "p95_k": 0.590113832661683,
+          "worst_room_p95_k": null,
+          "samples": 2284
+        },
+        "full": {
+          "rmse_k": 0.3077366505613026,
+          "p95_k": 0.5723415006335641,
+          "worst_room_p95_k": null,
+          "samples": 2284
+        },
+        "ablation": {
+          "rmse_k": 0.32965471702795657,
+          "p95_k": 0.6296705118260881,
+          "worst_room_p95_k": null,
+          "samples": 2284
+        }
+      },
+      "active_rows": 2284,
+      "gain": 0.3057894420409444,
+      "target_abs_quantiles": [
+        0.01712522505468428,
+        0.043993964026464036,
+        0.06281644504324219,
+        0.3211552301345549,
+        0.5799120970532406,
+        2.1166749200992285
+      ],
+      "target_tail_fraction_over2": 3.9915379395681155e-06,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.3621614099993167,
+        "ablation": 2.259683022999525
+      },
+      "error_sha256": "2554778ee52876a8a1f51122a1ecb3732ca2092057fb6f3d4a021ac76f90bad7"
+    },
+    "normal-11": {
+      "case": {
+        "id": "normal-11",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_8",
+        "profile_index": 11,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-denver_6/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-denver_6/trajectory.npz"
+      },
+      "rows": 250530,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.04657605246526594,
+          "p95_k": 0.04287230477283115,
+          "worst_room_p95_k": 0.05333003560178895,
+          "samples": 250530
+        },
+        "full": {
+          "rmse_k": 0.03796806414086755,
+          "p95_k": 0.025257105970409158,
+          "worst_room_p95_k": 0.03646245835619284,
+          "samples": 250530
+        },
+        "ablation": {
+          "rmse_k": 0.03876655165809754,
+          "p95_k": 0.02427178024931393,
+          "worst_room_p95_k": 0.04029580277407502,
+          "samples": 250530
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.3361143449056447,
+          "p95_k": 0.630241987788341,
+          "worst_room_p95_k": null,
+          "samples": 1470
+        },
+        "full": {
+          "rmse_k": 0.20764450980931717,
+          "p95_k": 0.4726032717117574,
+          "worst_room_p95_k": null,
+          "samples": 1470
+        },
+        "ablation": {
+          "rmse_k": 0.267015529345676,
+          "p95_k": 0.49014480563072477,
+          "worst_room_p95_k": null,
+          "samples": 1470
+        }
+      },
+      "active_rows": 1470,
+      "gain": 0.18481575549619167,
+      "target_abs_quantiles": [
+        0.011389161546361493,
+        0.03308768505661419,
+        0.04287230477283115,
+        0.20237320008019877,
+        0.5531089079222988,
+        0.9127250371875562
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.022118970999145,
+        "ablation": 2.050797992000298
+      },
+      "error_sha256": "55f7769e65220bddf9d1d2ab95a4c429f5635b31cbee6aae5fc9557e51298c6e"
+    },
+    "normal-12": {
+      "case": {
+        "id": "normal-12",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_8",
+        "profile_index": 12,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-fairbanks_8/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-fairbanks_8/trajectory.npz"
+      },
+      "rows": 250530,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.09019975787822855,
+          "p95_k": 0.15277120314300688,
+          "worst_room_p95_k": 0.18767403717410502,
+          "samples": 250530
+        },
+        "full": {
+          "rmse_k": 0.04983050119837503,
+          "p95_k": 0.06130023483474555,
+          "worst_room_p95_k": 0.0867263760503732,
+          "samples": 250530
+        },
+        "ablation": {
+          "rmse_k": 0.05308500712649057,
+          "p95_k": 0.06246452971960301,
+          "worst_room_p95_k": 0.08905307847001413,
+          "samples": 250530
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.4048641276800178,
+          "p95_k": 0.6774170295512706,
+          "worst_room_p95_k": null,
+          "samples": 4805
+        },
+        "full": {
+          "rmse_k": 0.2814332413459578,
+          "p95_k": 0.6340252199312516,
+          "worst_room_p95_k": null,
+          "samples": 4805
+        },
+        "ablation": {
+          "rmse_k": 0.30015669195059047,
+          "p95_k": 0.6109744650176997,
+          "worst_room_p95_k": null,
+          "samples": 4805
+        }
+      },
+      "active_rows": 4805,
+      "gain": 0.44755393616857386,
+      "target_abs_quantiles": [
+        0.024866067095445032,
+        0.09985968931633807,
+        0.15277120314300688,
+        0.4205208209346498,
+        0.6957783608570121,
+        2.3235536689467153
+      ],
+      "target_tail_fraction_over2": 7.983075879136231e-06,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.59121304799919,
+        "ablation": 1.9982840200009377
+      },
+      "error_sha256": "796502bc37ac2da3f21a5bda619bfa6d3e66e3cc19b434689530c2e2761770ef"
+    },
+    "normal-13": {
+      "case": {
+        "id": "normal-13",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_8",
+        "profile_index": 13,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-phoenix_4/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-phoenix_4/trajectory.npz"
+      },
+      "rows": 250530,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.055756801939418496,
+          "p95_k": 0.08319447940876895,
+          "worst_room_p95_k": 0.10062435598487696,
+          "samples": 250530
+        },
+        "full": {
+          "rmse_k": 0.031085619369227366,
+          "p95_k": 0.03981527369274804,
+          "worst_room_p95_k": 0.06160329148122749,
+          "samples": 250530
+        },
+        "ablation": {
+          "rmse_k": 0.037475760563091244,
+          "p95_k": 0.04156629195960079,
+          "worst_room_p95_k": 0.06699155585399162,
+          "samples": 250530
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.2560878134295098,
+          "p95_k": 0.6642085329306155,
+          "worst_room_p95_k": null,
+          "samples": 7829
+        },
+        "full": {
+          "rmse_k": 0.1396402026748572,
+          "p95_k": 0.3832298946676138,
+          "worst_room_p95_k": null,
+          "samples": 7829
+        },
+        "ablation": {
+          "rmse_k": 0.17494170637551149,
+          "p95_k": 0.4293981218331955,
+          "worst_room_p95_k": null,
+          "samples": 7829
+        }
+      },
+      "active_rows": 7829,
+      "gain": 0.4424784369268011,
+      "target_abs_quantiles": [
+        0.014398225531635944,
+        0.05338879083961956,
+        0.08319447940876895,
+        0.16891701744443527,
+        0.7150989741220657,
+        0.9460281345737371
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.023491607998949,
+        "ablation": 2.0938166520008963
+      },
+      "error_sha256": "cb16dd764a0ea4779b404d2e22a96ba1cc75f5474130e8c14bd0a1307c9c388c"
+    },
+    "normal-14": {
+      "case": {
+        "id": "normal-14",
+        "kind": "normal",
+        "split": "test",
+        "building": "building_train_8",
+        "profile_index": 14,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-singapore_7/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/vacancy-thermal-20261208/full-building_train_8-singapore_7/trajectory.npz"
+      },
+      "rows": 250530,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.04936414203602039,
+          "p95_k": 0.043793798567000386,
+          "worst_room_p95_k": 0.057894740952150414,
+          "samples": 250530
+        },
+        "full": {
+          "rmse_k": 0.03544335090501558,
+          "p95_k": 0.02006603190452944,
+          "worst_room_p95_k": 0.029714036670542027,
+          "samples": 250530
+        },
+        "ablation": {
+          "rmse_k": 0.04098306766897973,
+          "p95_k": 0.023070477008882123,
+          "worst_room_p95_k": 0.035582756106196184,
+          "samples": 250530
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.39937966254109974,
+          "p95_k": 0.716254545042915,
+          "worst_room_p95_k": null,
+          "samples": 2939
+        },
+        "full": {
+          "rmse_k": 0.27999297184023936,
+          "p95_k": 0.5513664361270616,
+          "worst_room_p95_k": null,
+          "samples": 2939
+        },
+        "ablation": {
+          "rmse_k": 0.30626389297519746,
+          "p95_k": 0.6175730561515066,
+          "worst_room_p95_k": null,
+          "samples": 2939
+        }
+      },
+      "active_rows": 2939,
+      "gain": 0.2820020880915337,
+      "target_abs_quantiles": [
+        0.008184781864372326,
+        0.02760538355306609,
+        0.043793798567000386,
+        0.13067660524493488,
+        0.6797562073066912,
+        0.902129573392358
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 3.020821349000471,
+        "ablation": 2.022486134999781
+      },
+      "error_sha256": "191667de52094a3296b6b174d9c62dd18fd26942c68f31db43fa9e0510aeea4c"
+    },
+    "v35-2292-baseline": {
+      "case": {
+        "id": "v35-2292-baseline",
+        "kind": "branch",
+        "split": "test",
+        "family": "v35",
+        "origin": 2292,
+        "arm": "baseline",
+        "building": "building_train_1",
+        "horizon": 36,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-2292/baseline.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 1404,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.2578248502582132,
+          "p95_k": 0.46877272863635255,
+          "worst_room_p95_k": 0.9065253987838418,
+          "samples": 1404
+        },
+        "full": {
+          "rmse_k": 0.15712737666314772,
+          "p95_k": 0.290406483727942,
+          "worst_room_p95_k": 0.9176302199916642,
+          "samples": 1404
+        },
+        "ablation": {
+          "rmse_k": 0.16336895060931983,
+          "p95_k": 0.31019882820531103,
+          "worst_room_p95_k": 0.9852958758086566,
+          "samples": 1404
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.363794650977981,
+          "p95_k": 0.5400326664369146,
+          "worst_room_p95_k": null,
+          "samples": 226
+        },
+        "full": {
+          "rmse_k": 0.3286300947989041,
+          "p95_k": 0.6520907460997188,
+          "worst_room_p95_k": null,
+          "samples": 226
+        },
+        "ablation": {
+          "rmse_k": 0.35516243016835497,
+          "p95_k": 0.6272908227959851,
+          "worst_room_p95_k": null,
+          "samples": 226
+        }
+      },
+      "active_rows": 226,
+      "gain": 0.3905654303462849,
+      "target_abs_quantiles": [
+        0.1934094905528525,
+        0.28717910061860724,
+        0.46877272863635255,
+        0.6254087014853548,
+        1.737749233662589,
+        2.304589812715676
+      ],
+      "target_tail_fraction_over2": 0.0007122507122507123,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.00855586800025776,
+        "ablation": 0.007256706001498969
+      },
+      "error_sha256": "4c6e3eb6a4faba84a8c38793e3ce37e931dcad2691292fc4fb41cd3b6c8ec979"
+    },
+    "v35-2292-excited": {
+      "case": {
+        "id": "v35-2292-excited",
+        "kind": "branch",
+        "split": "test",
+        "family": "v35",
+        "origin": 2292,
+        "arm": "excited",
+        "building": "building_train_1",
+        "horizon": 36,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-2292/excited.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 1404,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.33783047534670935,
+          "p95_k": 0.5791522251522377,
+          "worst_room_p95_k": 1.0579611519329006,
+          "samples": 1404
+        },
+        "full": {
+          "rmse_k": 0.2729000546132052,
+          "p95_k": 0.41537820123241986,
+          "worst_room_p95_k": 0.958596912727998,
+          "samples": 1404
+        },
+        "ablation": {
+          "rmse_k": 0.2747653125943248,
+          "p95_k": 0.47083542969266023,
+          "worst_room_p95_k": 0.864431088389241,
+          "samples": 1404
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.4528326127350728,
+          "p95_k": 0.8813328340512777,
+          "worst_room_p95_k": null,
+          "samples": 528
+        },
+        "full": {
+          "rmse_k": 0.4102648077844794,
+          "p95_k": 0.9460253628369324,
+          "worst_room_p95_k": null,
+          "samples": 528
+        },
+        "ablation": {
+          "rmse_k": 0.41337037772604995,
+          "p95_k": 0.7987122468158044,
+          "worst_room_p95_k": null,
+          "samples": 528
+        }
+      },
+      "active_rows": 528,
+      "gain": 0.19219823394223745,
+      "target_abs_quantiles": [
+        0.20342934095612009,
+        0.3641719304761921,
+        0.5791522251522377,
+        1.4931774424856634,
+        2.4114748841036544,
+        2.5351030068782734
+      ],
+      "target_tail_fraction_over2": 0.004273504273504274,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.008482449000439374,
+        "ablation": 0.007217505000880919
+      },
+      "error_sha256": "e8a46a928e59bb42a19be89f1b07eae178b961813652bf70db8f351fb657e4f5"
+    },
+    "v35-4308-baseline": {
+      "case": {
+        "id": "v35-4308-baseline",
+        "kind": "branch",
+        "split": "test",
+        "family": "v35",
+        "origin": 4308,
+        "arm": "baseline",
+        "building": "building_train_1",
+        "horizon": 36,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-4308/baseline.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 1404,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.24957388744525344,
+          "p95_k": 0.47780547211385727,
+          "worst_room_p95_k": 0.6254618460145878,
+          "samples": 1404
+        },
+        "full": {
+          "rmse_k": 0.1764001218385396,
+          "p95_k": 0.39391861535100475,
+          "worst_room_p95_k": 0.6195892132035529,
+          "samples": 1404
+        },
+        "ablation": {
+          "rmse_k": 0.1711011341933816,
+          "p95_k": 0.3313672319982021,
+          "worst_room_p95_k": 0.47401354950569413,
+          "samples": 1404
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.3012090456175402,
+          "p95_k": 0.4692320066249067,
+          "worst_room_p95_k": null,
+          "samples": 441
+        },
+        "full": {
+          "rmse_k": 0.2814002230784117,
+          "p95_k": 0.526087814406797,
+          "worst_room_p95_k": null,
+          "samples": 441
+        },
+        "ablation": {
+          "rmse_k": 0.2691218243710644,
+          "p95_k": 0.46998516520570033,
+          "worst_room_p95_k": null,
+          "samples": 441
+        }
+      },
+      "active_rows": 441,
+      "gain": 0.2931947983651345,
+      "target_abs_quantiles": [
+        0.18282228941083645,
+        0.33427793512075255,
+        0.47780547211385727,
+        0.6538368581963706,
+        1.854140710011115,
+        2.106414809823036
+      ],
+      "target_tail_fraction_over2": 0.0014245014245014246,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.007951550998768653,
+        "ablation": 0.007798102000379004
+      },
+      "error_sha256": "7f8c4eda9f602a2dfa9407362d5c534840ceb66823aee58977cb7a89a8ec6243"
+    },
+    "v35-4308-excited": {
+      "case": {
+        "id": "v35-4308-excited",
+        "kind": "branch",
+        "split": "test",
+        "family": "v35",
+        "origin": 4308,
+        "arm": "excited",
+        "building": "building_train_1",
+        "horizon": 36,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v35-controlled-excitation-20261211/origin-4308/excited.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 1404,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.3294805544639703,
+          "p95_k": 0.5830409318218074,
+          "worst_room_p95_k": 1.7550546814556185,
+          "samples": 1404
+        },
+        "full": {
+          "rmse_k": 0.2854714345677586,
+          "p95_k": 0.43807951122754313,
+          "worst_room_p95_k": 1.8247651429234029,
+          "samples": 1404
+        },
+        "ablation": {
+          "rmse_k": 0.28646134827358594,
+          "p95_k": 0.49111164761956744,
+          "worst_room_p95_k": 1.638540856201937,
+          "samples": 1404
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.41620233857570066,
+          "p95_k": 0.7489358362030258,
+          "worst_room_p95_k": null,
+          "samples": 755
+        },
+        "full": {
+          "rmse_k": 0.3839856555137653,
+          "p95_k": 0.6612714699742179,
+          "worst_room_p95_k": null,
+          "samples": 755
+        },
+        "ablation": {
+          "rmse_k": 0.3833653456662473,
+          "p95_k": 0.7026510322299635,
+          "worst_room_p95_k": null,
+          "samples": 755
+        }
+      },
+      "active_rows": 755,
+      "gain": 0.13357122082002637,
+      "target_abs_quantiles": [
+        0.15766444924543066,
+        0.3903290466033413,
+        0.5830409318218074,
+        1.4746513754129422,
+        2.5554192797839606,
+        2.820319737319892
+      ],
+      "target_tail_fraction_over2": 0.004273504273504274,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.007863931999963825,
+        "ablation": 0.008641202999569941
+      },
+      "error_sha256": "11d691214e94a6f2ddfaf8b8a19781ef07e642d11e6d034c568e56319b9eb208"
+    },
+    "v45-744-baseline": {
+      "case": {
+        "id": "v45-744-baseline",
+        "kind": "branch",
+        "split": "test",
+        "family": "v45",
+        "origin": 744,
+        "arm": "baseline",
+        "building": "building_train_1",
+        "horizon": 160,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-744/baseline.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 6240,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.0585498549326069,
+          "p95_k": 0.05976054076897406,
+          "worst_room_p95_k": 0.07557231333895513,
+          "samples": 6240
+        },
+        "full": {
+          "rmse_k": 0.044449673304403234,
+          "p95_k": 0.03439261995172779,
+          "worst_room_p95_k": 0.04804857512241013,
+          "samples": 6240
+        },
+        "ablation": {
+          "rmse_k": 0.05839539955765498,
+          "p95_k": 0.13289858498134202,
+          "worst_room_p95_k": 0.20914305116593115,
+          "samples": 6240
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.10043420313604026,
+          "p95_k": 0.11888142531537937,
+          "worst_room_p95_k": null,
+          "samples": 6
+        },
+        "full": {
+          "rmse_k": 0.06393838381908779,
+          "p95_k": 0.08030209107569983,
+          "worst_room_p95_k": null,
+          "samples": 6
+        },
+        "ablation": {
+          "rmse_k": 0.03393739408845766,
+          "p95_k": 0.04250551502356282,
+          "worst_room_p95_k": null,
+          "samples": 6
+        }
+      },
+      "active_rows": 6,
+      "gain": 0.24082351091106047,
+      "target_abs_quantiles": [
+        0.029031029999316615,
+        0.05102191802855603,
+        0.05976054076897406,
+        0.3081204192889442,
+        0.5517448481430337,
+        0.5960360576399921
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.03519595699981437,
+        "ablation": 0.03121604199986905
+      },
+      "error_sha256": "50d71918d042733845312631abc757119858c9eec485276dec7d330df8a9e9ee"
+    },
+    "v45-744-excited": {
+      "case": {
+        "id": "v45-744-excited",
+        "kind": "branch",
+        "split": "test",
+        "family": "v45",
+        "origin": 744,
+        "arm": "excited",
+        "building": "building_train_1",
+        "horizon": 160,
+        "metadata": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/metadata.json",
+        "trajectory": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v45-orthogonal-spatial-20261211/origin-744/excited.npz",
+        "prefix": "/home/sora/Downloads/Smart_Buildings/results/v26-aligned-band-resume-20261210/full-building_train_1-fairbanks_1/trajectory.npz"
+      },
+      "rows": 6240,
+      "metrics": {
+        "raw": {
+          "rmse_k": 0.0657443077243805,
+          "p95_k": 0.09849939381068962,
+          "worst_room_p95_k": 0.1707982273737399,
+          "samples": 6240
+        },
+        "full": {
+          "rmse_k": 0.05255513679266929,
+          "p95_k": 0.07295853639050481,
+          "worst_room_p95_k": 0.11649695356015907,
+          "samples": 6240
+        },
+        "ablation": {
+          "rmse_k": 0.06991550547489109,
+          "p95_k": 0.1367993089488487,
+          "worst_room_p95_k": 0.22534236544566977,
+          "samples": 6240
+        }
+      },
+      "active_metrics": {
+        "raw": {
+          "rmse_k": 0.07495713169392458,
+          "p95_k": 0.11091913605292801,
+          "worst_room_p95_k": null,
+          "samples": 2659
+        },
+        "full": {
+          "rmse_k": 0.059364664930684694,
+          "p95_k": 0.082613928474711,
+          "worst_room_p95_k": null,
+          "samples": 2659
+        },
+        "ablation": {
+          "rmse_k": 0.07997338929268874,
+          "p95_k": 0.15897491065720065,
+          "worst_room_p95_k": null,
+          "samples": 2659
+        }
+      },
+      "active_rows": 2659,
+      "gain": 0.20061312360309735,
+      "target_abs_quantiles": [
+        0.027189882157330203,
+        0.07515609618592407,
+        0.09849939381068962,
+        0.3091587343945351,
+        0.5618474426918337,
+        0.6565012280783549
+      ],
+      "target_tail_fraction_over2": 0.0,
+      "prediction_clipped_fraction": {
+        "full": 0.0,
+        "ablation": 0.0
+      },
+      "predict_s": {
+        "full": 0.03596346700032882,
+        "ablation": 0.03374373100086814
+      },
+      "error_sha256": "a0ee17ed4a6580982db2acdb0e31870c49a73992e605136a4f4f3699e40bcf32"
+    }
+  },
+  "aggregate": {
+    "building_train_7": {
+      "raw": {
+        "rmse_k": 0.05544047105704578,
+        "p95_k": 0.06491977781921893,
+        "worst_room_p95_k": null,
+        "samples": 1503180
+      },
+      "ablation": {
+        "rmse_k": 0.043750820399180906,
+        "p95_k": 0.03571296433163433,
+        "worst_room_p95_k": null,
+        "samples": 1503180
+      },
+      "full": {
+        "rmse_k": 0.041309104395323024,
+        "p95_k": 0.03339496058038978,
+        "worst_room_p95_k": null,
+        "samples": 1503180
+      },
+      "gain": 0.254892615309531
+    },
+    "normal_all": {
+      "raw": {
+        "rmse_k": 0.058694428573138356,
+        "p95_k": 0.07298895757121214,
+        "worst_room_p95_k": null,
+        "samples": 2755830
+      },
+      "ablation": {
+        "rmse_k": 0.04362156296377396,
+        "p95_k": 0.03665637403201257,
+        "worst_room_p95_k": null,
+        "samples": 2755830
+      },
+      "full": {
+        "rmse_k": 0.040588876548860314,
+        "p95_k": 0.0350097804363509,
+        "worst_room_p95_k": null,
+        "samples": 2755830
+      },
+      "gain": 0.3084713909722615
+    },
+    "building_train_8": {
+      "raw": {
+        "rmse_k": 0.06237550867870635,
+        "p95_k": 0.08313598086631942,
+        "worst_room_p95_k": null,
+        "samples": 1252650
+      },
+      "ablation": {
+        "rmse_k": 0.043465946661309804,
+        "p95_k": 0.0377548767363312,
+        "worst_room_p95_k": null,
+        "samples": 1252650
+      },
+      "full": {
+        "rmse_k": 0.039707362689613813,
+        "p95_k": 0.036978462271151535,
+        "worst_room_p95_k": null,
+        "samples": 1252650
+      },
+      "gain": 0.3634142064613086
+    },
+    "v35-2292-baseline": {
+      "raw": {
+        "rmse_k": 0.2578248502582132,
+        "p95_k": 0.46877272863635255,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "ablation": {
+        "rmse_k": 0.16336895060931983,
+        "p95_k": 0.31019882820531103,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "full": {
+        "rmse_k": 0.15712737666314772,
+        "p95_k": 0.290406483727942,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "gain": 0.3905654303462849
+    },
+    "v35-2292-excited": {
+      "raw": {
+        "rmse_k": 0.33783047534670935,
+        "p95_k": 0.5791522251522377,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "ablation": {
+        "rmse_k": 0.2747653125943248,
+        "p95_k": 0.47083542969266023,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "full": {
+        "rmse_k": 0.2729000546132052,
+        "p95_k": 0.41537820123241986,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "gain": 0.19219823394223745
+    },
+    "v35-4308-baseline": {
+      "raw": {
+        "rmse_k": 0.24957388744525344,
+        "p95_k": 0.47780547211385727,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "ablation": {
+        "rmse_k": 0.1711011341933816,
+        "p95_k": 0.3313672319982021,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "full": {
+        "rmse_k": 0.1764001218385396,
+        "p95_k": 0.39391861535100475,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "gain": 0.2931947983651345
+    },
+    "v35-4308-excited": {
+      "raw": {
+        "rmse_k": 0.3294805544639703,
+        "p95_k": 0.5830409318218074,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "ablation": {
+        "rmse_k": 0.28646134827358594,
+        "p95_k": 0.49111164761956744,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "full": {
+        "rmse_k": 0.2854714345677586,
+        "p95_k": 0.43807951122754313,
+        "worst_room_p95_k": null,
+        "samples": 1404
+      },
+      "gain": 0.13357122082002637
+    },
+    "v45-744-baseline": {
+      "raw": {
+        "rmse_k": 0.0585498549326069,
+        "p95_k": 0.05976054076897406,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "ablation": {
+        "rmse_k": 0.05839539955765498,
+        "p95_k": 0.13289858498134202,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "full": {
+        "rmse_k": 0.044449673304403234,
+        "p95_k": 0.03439261995172779,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "gain": 0.24082351091106047
+    },
+    "v45-744-excited": {
+      "raw": {
+        "rmse_k": 0.0657443077243805,
+        "p95_k": 0.09849939381068962,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "ablation": {
+        "rmse_k": 0.06991550547489109,
+        "p95_k": 0.1367993089488487,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "full": {
+        "rmse_k": 0.05255513679266929,
+        "p95_k": 0.07295853639050481,
+        "worst_room_p95_k": null,
+        "samples": 6240
+      },
+      "gain": 0.20061312360309735
+    }
+  },
+  "contrasts": [
+    {
+      "family": "v45",
+      "origin": 744,
+      "rooms": 39,
+      "truth_rms_k": 0.37972666993693677,
+      "raw": {
+        "rmse_k": 0.05053114013275512,
+        "p95_k": 0.06963458109443091,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "ablation": {
+        "rmse_k": 0.05053114013275512,
+        "p95_k": 0.06963458109443091,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "full": {
+        "rmse_k": 0.05010455512052241,
+        "p95_k": 0.05414480618757125,
+        "worst_room_p95_k": null,
+        "samples": 39
+      }
+    },
+    {
+      "family": "v35",
+      "origin": 2292,
+      "rooms": 39,
+      "truth_rms_k": 4.840123137863504,
+      "raw": {
+        "rmse_k": 0.30359653743043435,
+        "p95_k": 0.3034625081595721,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "ablation": {
+        "rmse_k": 0.30359653743043435,
+        "p95_k": 0.3034625081595721,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "full": {
+        "rmse_k": 0.31997431071407106,
+        "p95_k": 0.2631201762445415,
+        "worst_room_p95_k": null,
+        "samples": 39
+      }
+    },
+    {
+      "family": "v35",
+      "origin": 4308,
+      "rooms": 39,
+      "truth_rms_k": 6.412800707158159,
+      "raw": {
+        "rmse_k": 0.18483435184504252,
+        "p95_k": 0.30824787825156363,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "ablation": {
+        "rmse_k": 0.18483435184504252,
+        "p95_k": 0.30824787825156363,
+        "worst_room_p95_k": null,
+        "samples": 39
+      },
+      "full": {
+        "rmse_k": 0.15873987329165617,
+        "p95_k": 0.26925104735061045,
+        "worst_room_p95_k": null,
+        "samples": 39
+      }
+    }
+  ],
+  "pooled_first_action_contrasts": {
+    "raw": {
+      "rmse_k": 0.20727436831797144,
+      "p95_k": 0.29741722583050884,
+      "worst_room_p95_k": null,
+      "samples": 117
+    },
+    "ablation": {
+      "rmse_k": 0.20727436831797144,
+      "p95_k": 0.29741722583050884,
+      "worst_room_p95_k": null,
+      "samples": 117
+    },
+    "full": {
+      "rmse_k": 0.20824054467003733,
+      "p95_k": 0.2598378685351462,
+      "worst_room_p95_k": null,
+      "samples": 117
+    }
+  },
+  "checks": {
+    "normal_gain_at_least20": true,
+    "both_test_buildings_improve": true,
+    "normal_p95_improves": true,
+    "no_branch_arm_regression_above10pct": true
+  },
+  "qualifies_new_counterfactual_branch_study": true,
+  "actual_controller_or_reward_qualified": false,
+  "protocol_sha256": "5145b7d4fa86c95bd6ae98c2b020194beeeb700d76b9fa3c30d38dedf9a416ac",
+  "source_sha256": "a5cf9aafb288061756b0cf557e28a59b547392931560b6e6adb2eed9a7a69935",
+  "manifest_sha256": "4293435c5b5ef8c4cf36d3c56dd688909e6eda0abe6f1213133ba67c950e290b",
+  "fit": {
+    "rows": 794518,
+    "features": 42,
+    "receipts": [
+      {
+        "case": "normal-00",
+        "rows": 46527,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-01",
+        "rows": 46527,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-02",
+        "rows": 101405,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-03",
+        "rows": 64422,
+        "unscaled_mass": 0.09375
+      },
+      {
+        "case": "normal-04",
+        "rows": 94247,
+        "unscaled_mass": 0.09375
+      },
+      {
+        "case": "normal-15",
+        "rows": 101405,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-16",
+        "rows": 46527,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-17",
+        "rows": 101405,
+        "unscaled_mass": 0.0625
+      },
+      {
+        "case": "normal-18",
+        "rows": 64422,
+        "unscaled_mass": 0.09375
+      },
+      {
+        "case": "normal-19",
+        "rows": 94247,
+        "unscaled_mass": 0.09375
+      },
+      {
+        "case": "v35-564-baseline",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v35-564-excited",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v35-852-baseline",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v35-852-excited",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v35-1140-baseline",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v35-1140-excited",
+        "rows": 1404,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v45-216-baseline",
+        "rows": 6240,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v45-216-excited",
+        "rows": 6240,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v45-468-baseline",
+        "rows": 6240,
+        "unscaled_mass": 0.025
+      },
+      {
+        "case": "v45-468-excited",
+        "rows": 6240,
+        "unscaled_mass": 0.025
+      }
+    ],
+    "sample_weight_sum": 794518.0000000007,
+    "sample_weight_mean": 1.0000000000000009,
+    "models_sha256": "75afdc4bef4610cb4c3055a2852b33474087530551037fef24cc4c4e6b49673f",
+    "fit": {
+      "full": {
+        "fit_s": 13.274049655999988,
+        "features": 42
+      },
+      "ablation": {
+        "fit_s": 9.945669450000423,
+        "features": 27
+      }
+    },
+    "candidate_residual_sensitivity": {
+      "full": {
+        "changed_residual_rooms": 39,
+        "rooms": 39,
+        "max_residual_change_k": 0.4476801859705289
+      },
+      "ablation": {
+        "changed_residual_rooms": 0,
+        "rooms": 39,
+        "max_residual_change_k": 0.0
+      }
+    },
+    "target_tail_fraction_over2": 0.0
+  },
+  "feature_names": [
+    "now_minus_reported",
+    "free_minus_now",
+    "reported_change_1",
+    "reported_change_6",
+    "reported_change_24",
+    "outside_minus_reported",
+    "matured_next_residual",
+    "previous_matured_next_residual",
+    "matured_residual_mean_6",
+    "theta_inertia",
+    "theta_gain",
+    "theta_drift",
+    "previous_coil_kw",
+    "previous_air_kw",
+    "matured_net_heat_kw",
+    "ahu_mean_reported_minus_own",
+    "adjacent_reported_minus_own",
+    "adjacent_change_minus_own",
+    "log_room_pixels",
+    "perimeter_per_pixel",
+    "exterior_fraction",
+    "log_aspect_ratio",
+    "relative_area",
+    "exposure_weather_gap",
+    "aggregate_occupants_per_room",
+    "reported_minus_295",
+    "water_minus_330",
+    "candidate_predicted_change",
+    "candidate_conductance_kw_per_k",
+    "candidate_supply_gap",
+    "candidate_coil_kw",
+    "candidate_air_kw",
+    "coil_change_from_previous",
+    "air_change_from_previous",
+    "net_heat_change_from_matured",
+    "adjacent_candidate_coil_kw",
+    "adjacent_candidate_air_kw",
+    "ahu_mean_candidate_coil_kw",
+    "ahu_mean_candidate_air_kw",
+    "candidate_coil_per_relative_area",
+    "candidate_air_per_relative_area",
+    "candidate_gain_times_net_heat"
+  ],
+  "base_features": 27,
+  "elapsed_s": 250.3791734380011,
+  "packages": {
+    "numpy": "2.0.2",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1"
+  },
+  "scope_verification": {
+    "case": "normal-00",
+    "issue": 289,
+    "future_suffix_poison_exact": true,
+    "candidate_base_features_exact": true,
+    "candidate_physical_features_changed": true,
+    "candidate_evaluation_pure": true,
+    "no_candidate_alternative_outcome_label_used": true
+  }
+}

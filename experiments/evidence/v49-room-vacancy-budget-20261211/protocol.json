@@ -1,0 +1,6 @@
+{
+  "pairs":["fairbanks_1","phoenix_5"],"horizon":8640,"empty_future_calls":12,
+  "scope":"Original 30-day V22 audited profiles. Restrict to occupied schedule with at least one occupant somewhere, a room with zero people throughout the current and next 11 metered intervals, and working HVAC. Separate current-empty diagnostic. Privileged labels are for headroom diagnosis only.",
+  "allocation":"Allocate measured gas coil-draw loss to rooms by canonical coil proportion. Allocate each AHU fan and compressor to its rooms by share of delivered flow. Storage, standing and water-pump losses excluded. Check reconstruction against measured power before interpretation. Ignore replacement airflow, thermal coupling, rebound and comfort consequences. This is an accounting allocation, not an achievable saving or a physical upper bound.",
+  "gate":"Investigate with matched role-isolated branches if the pooled directly attributed spend across both profiles exceeds 3% of the baseline weighted score and at least 500 qualifying active room-calls in each. Do not train another occupancy classifier from this test."
+}

@@ -1,0 +1,45 @@
+{
+  "updated_utc": "2026-12-08T09:01:02.584933+00:00",
+  "candidate_notebook": "/home/sora/Downloads/Smart_Buildings/notebooks/22_candidate_vacancy_thermal.ipynb",
+  "candidate_sha256": "45d181772a4d184321adbaf8dcffd13fbe6a57a202f0ad15614dffc728e052f9",
+  "train": {
+    "pairs": 5,
+    "baseline_mean": 0.017762564176398425,
+    "candidate_mean": 0.014736968257905528,
+    "relative_reduction": 0.1703355376197927,
+    "wins": 5,
+    "worst_relative_regression": -0.12098541205781677,
+    "worst_leave_one_out_delta": -0.0014135293421775256,
+    "gate_stage": "train",
+    "required_mean_reduction": 0.05,
+    "passes_gate": true
+  },
+  "development": {
+    "pairs": 10,
+    "baseline_mean": 0.00962810762440434,
+    "candidate_mean": 0.0076005645393838,
+    "relative_reduction": 0.21058583515220897,
+    "wins": 10,
+    "worst_relative_regression": -0.0894946684927207,
+    "worst_leave_one_out_delta": -0.0015273876897111394,
+    "gate_stage": "development",
+    "required_mean_reduction": 0.25,
+    "passes_gate": false
+  },
+  "all15_mean": 0.009979365778891044,
+  "all15_baseline_mean": 0.0123395931417357,
+  "all15_wins": 15,
+  "runtime": {
+    "python": "3.13.15",
+    "numpy": "2.1.3",
+    "profiles": 3,
+    "steps": 25920,
+    "all_actions_exact": true,
+    "scope": "Recorded-observation action replay plus official PolicyAgent with transport stub; not RPC/container evaluation"
+  },
+  "strict25percent_gate_passed": false,
+  "artifact_kind": "Explicitly uncertified research candidate for necessary Kaggle measurement; strict submission export remains rejected",
+  "public_target_verified": false,
+  "kaggle_upload_or_submit_performed": false,
+  "remaining_requirement": "User reserved Kaggle submission. Need actual new Public score to verify original goal below0.01. Do not mark goal complete from local metrics."
+}

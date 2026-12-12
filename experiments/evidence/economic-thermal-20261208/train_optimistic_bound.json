@@ -1,0 +1,63 @@
+{
+  "reason": "All future losses are nonnegative. Even if every remaining step had zero loss, the train20% gate cannot pass.",
+  "rows": [
+    {
+      "building": "building_train_1",
+      "weather": "fairbanks_1",
+      "observed_steps": 8640,
+      "observed_score": 0.050265312294348205,
+      "best_possible_full_score": 0.050265312294348205,
+      "baseline_full_score": 0.05436798144751012,
+      "observation_file": "results/economic-thermal-20261208/full-building_train_1-fairbanks_1/summary.json",
+      "file_sha256": "16e33332a4f51506f6542b70460dca371133066ed1b960297626a67229a6ff11",
+      "pid": null
+    },
+    {
+      "building": "building_train_1",
+      "weather": "phoenix_5",
+      "observed_steps": 8640,
+      "observed_score": 0.014704589954190968,
+      "best_possible_full_score": 0.014704589954190968,
+      "baseline_full_score": 0.016593709704557112,
+      "observation_file": "results/economic-thermal-20261208/full-building_train_1-phoenix_5/summary.json",
+      "file_sha256": "e711dd66e534fd2e6012b8b3d1408cbd00392e63e83d200919c3e509996ed1b8",
+      "pid": null
+    },
+    {
+      "building": "building_train_2",
+      "weather": "singapore_1",
+      "observed_steps": 5760,
+      "observed_score": 0.005177200682609219,
+      "best_possible_full_score": 0.0034514671217394793,
+      "baseline_full_score": 0.005901529362784878,
+      "observation_file": "results/economic-thermal-20261208/full-building_train_2-singapore_1/progress.json",
+      "file_sha256": "4f3513ce5e6513acf74c80435293c6eea51de1203d8d7bd3fb845715f7048af3",
+      "pid": 98468
+    },
+    {
+      "building": "building_train_4",
+      "weather": "denver_2",
+      "observed_steps": 7776,
+      "observed_score": 0.00477955813376574,
+      "best_possible_full_score": 0.0043016023203891664,
+      "baseline_full_score": 0.007092606921881699,
+      "observation_file": "results/economic-thermal-20261208/full-building_train_4-denver_2/progress.json",
+      "file_sha256": "88a4338db5daf852f3a2b67a43de35b65809b7bc52f81317f42df6670443e486",
+      "pid": 98494
+    },
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "observed_steps": 1440,
+      "observed_score": 0.005155938674801695,
+      "best_possible_full_score": 0.0008593231124669491,
+      "baseline_full_score": 0.004856993445258326,
+      "observation_file": "results/economic-thermal-20261208/full-building_train_5-atlanta_6/progress.json",
+      "file_sha256": "6a9f410d07d8ba6f4556e694d0eb51603cfd81d0b80c5c4785afeb70afd34241",
+      "pid": 141085
+    }
+  ],
+  "maximum_possible_relative_reduction": 0.17149017368893782,
+  "required_relative_reduction": 0.2,
+  "cannot_pass": true
+}

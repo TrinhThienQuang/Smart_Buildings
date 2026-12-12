@@ -1,0 +1,288 @@
+{
+  "rows": [
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 2.202541724761465e-07,
+      "score": 0.042054280236423575
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3
+      ],
+      "expired_calls": 0,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 0.0,
+      "score": 0.01425497381918393
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 1.65252354323726e-05,
+      "score": 0.004764831156368098
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_4",
+        "denver_2"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3
+      ],
+      "expired_calls": 0,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 0.0,
+      "score": 0.00472149613367155
+    },
+    {
+      "stage": "train",
+      "pair": [
+        "building_train_5",
+        "atlanta_6"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2
+      ],
+      "expired_calls": 8,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 1.1395942225741843e-05,
+      "score": 0.004188077704863036
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 3.1021556760943326e-07,
+      "score": 0.006017846174769922
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "expired_calls": 0,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 0.0,
+      "score": 0.004290959339703106
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "expired_calls": 2,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 2.9136697574156437e-08,
+      "score": 0.007247565414575176
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "expired_calls": 0,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 0.0,
+      "score": 0.00560731939724856
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "expired_calls": 0,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 0.0,
+      "score": 0.005599971217701068
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4
+      ],
+      "expired_calls": 6,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 1.2364329012160414e-07,
+      "score": 0.004016886770455972
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 1.0704196002161892e-06,
+      "score": 0.0032118973402593502
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 1.7876162625422396e-07,
+      "score": 0.020086001728107778
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4
+      ],
+      "expired_calls": 7,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 2.1801176006664284e-05,
+      "score": 0.009433206113583658
+    },
+    {
+      "stage": "development",
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "sessions": 21,
+      "first_presence_phases": [
+        2,
+        3,
+        4
+      ],
+      "expired_calls": 6,
+      "presence_next2_calls": 0,
+      "later_presence_same_session": 0,
+      "gross_credit": 6.238599997703676e-06,
+      "score": 0.005368849841276865
+    }
+  ],
+  "expired_calls": 64,
+  "late_presence_calls": 0,
+  "scope": "Prospective timing rule uses only current count and earlier sessions. Subsequent presence is loaded only to grade the timing. Existing known15monthly traces; gross credit is observed energy at selected oldcommands, not a physical saving.",
+  "train_gross_credit_fraction": 0.0004021143251495284,
+  "development_gross_credit_fraction": 0.00041974804615032765
+}

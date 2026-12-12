@@ -1,0 +1,244 @@
+{
+  "controller_sha256": "3646410f25d3fcc4d53f3de2bd570ef18bc39fce1570ac64d58a573c81d49a54",
+  "n": 10,
+  "before": 0.00698461109931098,
+  "after": 0.0069241319717731455,
+  "gain": 0.008658911237563571,
+  "n_better": 10,
+  "rows": [
+    {
+      "weather": "fairbanks_8",
+      "building": "building_train_8",
+      "before": 0.019913022397117352,
+      "after": 0.01984814940034438,
+      "gain": 0.0032578176973456774,
+      "savings_comfort_energy_carbon": [
+        2.448271145993788e-07,
+        1.681100972712561e-05,
+        4.78171794040666e-05
+      ],
+      "savings_at_closing": 5.8593197704121174e-05,
+      "savings_elsewhere": 6.27979906884893e-06,
+      "closing_count": 21,
+      "mean_water_target_K": 349.1960144042969,
+      "closing_comfort": 0.0,
+      "raw_sha256": "b258922745ff3c1752332633964ae3639df08d6079e3c6822c01922776b171a0",
+      "original_sha256": "60dcf68ae4da029c0e8e008a47844c433f12b1113ba6bf2068d714d17f5555e5",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-1.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/fairbanks_8.json"
+    },
+    {
+      "weather": "atlanta_8",
+      "building": "building_train_7",
+      "before": 0.00573528637248307,
+      "after": 0.005694892947497852,
+      "gain": 0.0070429656623631764,
+      "savings_comfort_energy_carbon": [
+        8.02529331076743e-07,
+        4.97679480750547e-06,
+        3.4614093121020095e-05
+      ],
+      "savings_at_closing": 1.7274764506206945e-05,
+      "savings_elsewhere": 2.311866047901074e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 322.0067443847656,
+      "closing_comfort": 0.0,
+      "raw_sha256": "760abba24b8d8815f7c217108093bd15c4e4a986cd7bf9d67c6d9496e7066929",
+      "original_sha256": "c2c5846c5af6cff5d7f5bb5a84ce751e40782c26fe69f16f2a05738da3cc240e",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-2.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/atlanta_8.json"
+    },
+    {
+      "weather": "denver_5",
+      "building": "building_train_7",
+      "before": 0.00426572068834469,
+      "after": 0.0041586785792561,
+      "gain": 0.025093557902434394,
+      "savings_comfort_energy_carbon": [
+        9.181228117301916e-06,
+        2.876645776921224e-05,
+        6.909442760047587e-05
+      ],
+      "savings_at_closing": 1.6551240567937215e-05,
+      "savings_elsewhere": 9.049086852065279e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 310.00482177734375,
+      "closing_comfort": 0.0,
+      "raw_sha256": "fadc0704a2ee3f3c0417d1427486c0872b857fbd20343d374311e5df405c6151",
+      "original_sha256": "462171470a853754375449eb8cfaee496d22aa4ce4f20c1554361f20b5db4d27",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/denver_5.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/denver_5.json"
+    },
+    {
+      "weather": "singapore_6",
+      "building": "building_train_7",
+      "before": 0.0055030497365822495,
+      "after": 0.005482448718467046,
+      "gain": 0.003743563860281962,
+      "savings_comfort_energy_carbon": [
+        8.650321183623077e-06,
+        9.720392077510603e-06,
+        2.230303937688369e-06
+      ],
+      "savings_at_closing": 2.434783554166289e-05,
+      "savings_elsewhere": -3.7468174264597985e-06,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "9a65ad277ae0923a6e1df2dbdae82e0a70c47596ebe6fc8af5a4f4474453a5db",
+      "original_sha256": "478ae78a8b0d392cb93bd474c39bc0fac368b48fdec065824286054c6d026037",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/singapore_6-retry1.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/singapore_6.json"
+    },
+    {
+      "weather": "phoenix_3",
+      "building": "building_train_7",
+      "before": 0.005567927996187589,
+      "after": 0.005460174195373139,
+      "gain": 0.019352585178585402,
+      "savings_comfort_energy_carbon": [
+        6.50813837371485e-06,
+        3.520209025577835e-05,
+        6.604357328849546e-05
+      ],
+      "savings_at_closing": 3.398659721129466e-05,
+      "savings_elsewhere": 7.376720360315521e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "8e497dca715921308a5e05414b30afa65fb6f2b56c53b335672bcb7b31c70def",
+      "original_sha256": "d3eb4a05aa5a178a8deda6e461a580df7942d46c633ddab628fe8bfa14827684",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/phoenix_3.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/phoenix_3.json"
+    },
+    {
+      "weather": "singapore_7",
+      "building": "building_train_8",
+      "before": 0.005266488561416286,
+      "after": 0.005251861198188176,
+      "gain": 0.0027774413743673065,
+      "savings_comfort_energy_carbon": [
+        3.176828383867217e-06,
+        9.243938998814392e-06,
+        2.2065922153328022e-06
+      ],
+      "savings_at_closing": 2.2924907195450336e-05,
+      "savings_elsewhere": -8.297543967341039e-06,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "120c35db694ca053d614d8d143f0d1cba367700aec991a8a349b756aca7ebb62",
+      "original_sha256": "234a5913c91cbf4063b458471fa3739cc5c2f819d74eda2d7bfbacf3bfb4318f",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/singapore_7.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/singapore_7.json"
+    },
+    {
+      "weather": "atlanta_1",
+      "building": "building_train_8",
+      "before": 0.004019697719021914,
+      "after": 0.003980733672561335,
+      "gain": 0.009693277749765694,
+      "savings_comfort_energy_carbon": [
+        3.3535214583797044e-06,
+        3.9586768193827435e-06,
+        3.165184171124297e-05
+      ],
+      "savings_at_closing": 4.939908431980358e-06,
+      "savings_elsewhere": 3.402413802859883e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 318.9919128417969,
+      "closing_comfort": 0.0,
+      "raw_sha256": "9a280b00a13628f6c7e95cd1557d7ae5658ade1f64d6afbe0597c49c621f3a20",
+      "original_sha256": "5cc4cb66f9b15f5a8e7c0ae438d95840db18d865106beeba035d52b0a8b01b3b",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/atlanta_1.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/atlanta_1.json"
+    },
+    {
+      "weather": "denver_6",
+      "building": "building_train_8",
+      "before": 0.003194806373340321,
+      "after": 0.00305233339295712,
+      "gain": 0.04459518472608992,
+      "savings_comfort_energy_carbon": [
+        1.686236573662489e-05,
+        3.829198309090358e-05,
+        8.731863597328507e-05
+      ],
+      "savings_at_closing": 1.7490837726823143e-05,
+      "savings_elsewhere": 0.00012498214265637788,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "3297f95c5423833df8dfd239807e3143abedf171e77400235a20dfd19909741a",
+      "original_sha256": "4967f3fdf9e1e84f1a4823d605843a8c0bc2fda8402be0a01c7d11460451be14",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/denver_6.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/denver_6.json"
+    },
+    {
+      "weather": "fairbanks_7",
+      "building": "building_train_7",
+      "before": 0.007072205374842505,
+      "after": 0.007030128473504899,
+      "gain": 0.005949615304906564,
+      "savings_comfort_energy_carbon": [
+        8.890377606165782e-07,
+        4.052312676186857e-06,
+        3.713556544392323e-05
+      ],
+      "savings_at_closing": 2.344016930414404e-05,
+      "savings_elsewhere": 1.8636732033462102e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 324.0986633300781,
+      "closing_comfort": 0.0,
+      "raw_sha256": "85253eaafb899aebbb882436d74c8be795adea8f7ddab8b839cb9a25f207ba63",
+      "original_sha256": "06b26efd386470f08a188329f2e54c8d509d842f39ea862a4c504b4d1a4a6a98",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/fairbanks_7.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/fairbanks_7.json"
+    },
+    {
+      "weather": "phoenix_4",
+      "building": "building_train_8",
+      "before": 0.009307905773773833,
+      "after": 0.0092819191395814,
+      "gain": 0.002791888403689491,
+      "savings_comfort_energy_carbon": [
+        1.2232293467799114e-06,
+        2.0105269738232914e-05,
+        4.658131616216239e-06
+      ],
+      "savings_at_closing": 4.5759293587050504e-05,
+      "savings_elsewhere": -1.977265939461648e-05,
+      "closing_count": 21,
+      "mean_water_target_K": 310.0,
+      "closing_comfort": 0.0,
+      "raw_sha256": "104a69b62681ddf69c2d336aa9f4f5a09f9796be0b6c26588a9de73fbddb0e20",
+      "original_sha256": "1427fe9dfd781fa4ca4d0d6a2bf57e1c9fefd8b9d491fb05b83e924ded66a4aa",
+      "paired_inputs": true,
+      "old_receipt": "experiments/evidence/v111-measured-panel-20261211/phoenix_4.json",
+      "new_receipt": "experiments/evidence/notebook25-20261212/balanced/phoenix_4.json"
+    }
+  ],
+  "component_savings": [
+    5.0892026806584266e-06,
+    1.7112892596065276e-05,
+    3.827703443117467e-05
+  ],
+  "projection_relative": 0.009497047630344141,
+  "projection_absolute": 0.009519520872462165,
+  "projection_by_building": {
+    "building_train_7": 0.009471801175362931,
+    "building_train_8": 0.009514086198736648
+  },
+  "actual_public": false,
+  "reference_public": 0.00958,
+  "source": "Actual paired 8640-step local episodes, development buildings 7 and 8. Forecast sensitivities only."
+}

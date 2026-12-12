@@ -1,0 +1,253 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "coefficient": 0.998,
+      "metrics": {
+        "all": {
+          "sse": 1466.4352027403313,
+          "count": 325689,
+          "rmse": 0.0671011392065182
+        },
+        "active": {
+          "sse": 865.3582310020054,
+          "count": 137553,
+          "rmse": 0.07931638845946062
+        },
+        "opening": {
+          "sse": 724.4893556654821,
+          "count": 29484,
+          "rmse": 0.15675550565113436
+        }
+      },
+      "source_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "coefficient": 0.99,
+      "metrics": {
+        "all": {
+          "sse": 106293.9280289816,
+          "count": 325689,
+          "rmse": 0.5712848181433487
+        },
+        "active": {
+          "sse": 82776.63617793554,
+          "count": 137553,
+          "rmse": 0.7757447651530773
+        },
+        "opening": {
+          "sse": 34104.057973672156,
+          "count": 29484,
+          "rmse": 1.0754985462430142
+        }
+      },
+      "source_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "coefficient": 0.9995,
+      "metrics": {
+        "all": {
+          "sse": 1422.836752675466,
+          "count": 325689,
+          "rmse": 0.0660961239414933
+        },
+        "active": {
+          "sse": 868.3875504490791,
+          "count": 137553,
+          "rmse": 0.07945509677532288
+        },
+        "opening": {
+          "sse": 715.4621301479538,
+          "count": 29484,
+          "rmse": 0.15577584808617245
+        }
+      },
+      "source_sha256": "d3f48f949affd0580440557ea526adbb94af50bb13eb28109f35c857763c7e5f"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "coefficient": 0.998,
+      "metrics": {
+        "all": {
+          "sse": 201.95985036859807,
+          "count": 67353,
+          "rmse": 0.05475881582620677
+        },
+        "active": {
+          "sse": 56.8895320147616,
+          "count": 32292,
+          "rmse": 0.04197287410631426
+        },
+        "opening": {
+          "sse": 50.65057038512017,
+          "count": 7020,
+          "rmse": 0.0849422213421649
+        }
+      },
+      "source_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "coefficient": 0.99,
+      "metrics": {
+        "all": {
+          "sse": 287.5641390771865,
+          "count": 67353,
+          "rmse": 0.06534146850492127
+        },
+        "active": {
+          "sse": 99.10710617750233,
+          "count": 32292,
+          "rmse": 0.055399382732408395
+        },
+        "opening": {
+          "sse": 94.04451706808369,
+          "count": 7020,
+          "rmse": 0.1157439192916992
+        }
+      },
+      "source_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "coefficient": 0.9995,
+      "metrics": {
+        "all": {
+          "sse": 191.8464123988053,
+          "count": 67353,
+          "rmse": 0.053370143284821286
+        },
+        "active": {
+          "sse": 54.459466151669815,
+          "count": 32292,
+          "rmse": 0.041066644433334576
+        },
+        "opening": {
+          "sse": 48.02624350893583,
+          "count": 7020,
+          "rmse": 0.08271242487796582
+        }
+      },
+      "source_sha256": "708e2327d262a2c5b527aec7b216322ac99f861e52a02e90262e65b71072b907"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "coefficient": 0.998,
+      "metrics": {
+        "all": {
+          "sse": 416.4820794798668,
+          "count": 146795,
+          "rmse": 0.053265073170800946
+        },
+        "active": {
+          "sse": 196.66880208429444,
+          "count": 70380,
+          "rmse": 0.05286194092175374
+        },
+        "opening": {
+          "sse": 182.36025949349008,
+          "count": 15300,
+          "rmse": 0.1091740409104877
+        }
+      },
+      "source_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "coefficient": 0.99,
+      "metrics": {
+        "all": {
+          "sse": 561.1845899400817,
+          "count": 146795,
+          "rmse": 0.06182971387969255
+        },
+        "active": {
+          "sse": 240.1151501555139,
+          "count": 70380,
+          "rmse": 0.0584097234753715
+        },
+        "opening": {
+          "sse": 228.13976146844817,
+          "count": 15300,
+          "rmse": 0.12211099672352857
+        }
+      },
+      "source_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "coefficient": 0.9995,
+      "metrics": {
+        "all": {
+          "sse": 401.1984661308217,
+          "count": 146795,
+          "rmse": 0.052278606199598524
+        },
+        "active": {
+          "sse": 194.34084903439222,
+          "count": 70380,
+          "rmse": 0.052548148266629395
+        },
+        "opening": {
+          "sse": 179.8106985565537,
+          "count": 15300,
+          "rmse": 0.108408178838086
+        }
+      },
+      "source_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71"
+    }
+  ],
+  "comparisons": [
+    {
+      "coefficient": 0.99,
+      "pooled_rmse_gain": -7.61872642583435,
+      "case_gains": [
+        -8.780384359653088,
+        -0.31988537625719293,
+        -0.10494852169407842
+      ],
+      "passes": false
+    },
+    {
+      "coefficient": 0.9995,
+      "pooled_rmse_gain": 0.000772786701007111,
+      "case_gains": [
+        -0.0017487976767014413,
+        0.021590841520270243,
+        0.005936078956858992
+      ],
+      "passes": false
+    }
+  ],
+  "protocol_sha256": "3591ac9b7b4ab0a6e02ddad03b834b59e92db7ce998954db9699061105f2e1d8",
+  "scope": "Forecast screening on three reused training cases; not controller reward or Kaggle evidence."
+}

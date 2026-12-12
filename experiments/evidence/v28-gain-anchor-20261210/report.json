@@ -1,0 +1,102 @@
+{
+  "scope": "Compare causal gain identification on all and preparation forecast windows.\n\nForecasts are replayed after actual commands and delayed targets arrive.\nUnfiltered future inputs are never passed into either validator. This is a\nmodel prescreen, not planning/reward qualification or a Public score.\n",
+  "sources": {
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d",
+    "scripts/evaluate_gain_anchored_mass.py": "c76078e012e29f4ea961ab5491fca41a7104c6875be8a168733a4fc4ce014ad1",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f",
+    "smart_buildings/learning/rolling_forecast_guard.py": "9f8c4607916949cb72ffab0e1299f809463f6984c17fd255770ab3aae5396abe",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff",
+    "smart_buildings/learning/gain_anchored_mass_observer.py": "883068145ae8cda23b4b4ce6d4cd0ada0ea0114adfbf9a74d44ffe3ea3d9de61"
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "metrics": {
+        "filtered": {
+          "12": {
+            "all": {
+              "rmse_k": 0.25855348162098135,
+              "absolute_error_p95_k": 0.46243275062096245,
+              "worst_zone_p95_k": 0.8650031181838359,
+              "origins": 549
+            },
+            "preparation": {
+              "rmse_k": 0.41953846408288736,
+              "absolute_error_p95_k": 0.7998867749599325,
+              "worst_zone_p95_k": 1.7537629074484573,
+              "origins": 32
+            }
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.48922304260429617,
+              "absolute_error_p95_k": 0.9021944310264018,
+              "worst_zone_p95_k": 1.247418520604322,
+              "origins": 549
+            },
+            "preparation": {
+              "rmse_k": 0.8376166252570476,
+              "absolute_error_p95_k": 0.8357412772583016,
+              "worst_zone_p95_k": 6.593021722296113,
+              "origins": 32
+            }
+          }
+        },
+        "anchored": {
+          "12": {
+            "all": {
+              "rmse_k": 0.26035912090481844,
+              "absolute_error_p95_k": 0.4579635766176864,
+              "worst_zone_p95_k": 0.9034470239249122,
+              "origins": 549
+            },
+            "preparation": {
+              "rmse_k": 0.5001399771895517,
+              "absolute_error_p95_k": 0.789374821694641,
+              "worst_zone_p95_k": 1.81911091653904,
+              "origins": 32
+            }
+          },
+          "36": {
+            "all": {
+              "rmse_k": 0.48258575775281287,
+              "absolute_error_p95_k": 0.9127748320528895,
+              "worst_zone_p95_k": 1.1984629960935878,
+              "origins": 549
+            },
+            "preparation": {
+              "rmse_k": 0.7273700337840747,
+              "absolute_error_p95_k": 0.8134072315201735,
+              "worst_zone_p95_k": 5.17724462307805,
+              "origins": 32
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "12": {
+          "preparation_rmse_reduction": -0.19211948368753173,
+          "global_relative_rmse_regression": 0.006983620071626007
+        },
+        "36": {
+          "preparation_rmse_reduction": 0.13161939262982092,
+          "global_relative_rmse_regression": -0.013566991481331003
+        }
+      },
+      "passes_prescreen": false,
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+    }
+  ],
+  "passes_prescreen": false,
+  "broader_model_and_guard_qualification_required": true,
+  "reward_improvement_proven": false,
+  "public_target_verified": false
+}

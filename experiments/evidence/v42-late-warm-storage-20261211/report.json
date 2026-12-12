@@ -1,0 +1,22 @@
+{
+  "scope": "Private matched-environment prescreen, not actual official rollout or score.\n\nThe tested controller receives only current participant sensors. Geometry,\nbaseline future state and per-room occupancy stay inside the environment.\nTwo final days disable new charging and account for thermal repayment.\n",
+  "baseline_shadow_reference_loss": 0.04874234596146544,
+  "candidate_shadow_loss": 0.04890504565860157,
+  "relative_total_reduction": -0.003337953763340673,
+  "absolute_comfort_increase": -6.159146626790509e-07,
+  "storage_zone_calls": 1872,
+  "storage_days": [
+    11,
+    12
+  ],
+  "last_storage_activation_step": 3611,
+  "minimum_terminal_room_delta_k": -0.001580619300224529,
+  "minimum_terminal_mass_delta_k": -0.020851786297384177,
+  "terminal_air_delta_rms_k": 0.0393137684570808,
+  "terminal_mass_delta_rms_k": 0.08241985079698572,
+  "passes_shadow_prescreen": false,
+  "trajectory_sha256": "3d26575644f0feea649cc68731c4f515bbec773f334e43326d33f60312becfbd",
+  "unchanged_final_development_gate": true,
+  "new_actual_simulator_reward_or_public_improvement": false,
+  "elapsed_s": 159.56216443899996
+}

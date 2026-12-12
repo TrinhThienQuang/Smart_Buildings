@@ -1,0 +1,8 @@
+{
+  "standalone_rejected": true,
+  "standalone_reason": "Large cold-climate forecast regressions",
+  "causal_mix_mean_rmse_reduction": 0.08067525059369518,
+  "causal_mix_worst_pair_regression": 0.0033716047968910257,
+  "causal_mix_eligible_for_closed_loop": true,
+  "not_a_reward_improvement": true
+}

@@ -1,0 +1,42 @@
+{
+  "status": "complete_full_episodes",
+  "steps": 8640,
+  "scenario_count": 5,
+  "comparisons": {
+    "champion": {
+      "mean_score": 0.0304400968928411,
+      "relative_improvement": 0.0,
+      "wins": 0,
+      "worst_relative_regression": 0.0,
+      "worst_leave_one_out_delta": 0.0,
+      "passes_gate": false
+    },
+    "pressure_reset": {
+      "mean_score": 0.029934130437070477,
+      "relative_improvement": 0.016621709764978343,
+      "wins": 4,
+      "worst_relative_regression": 0.0,
+      "worst_leave_one_out_delta": -0.0004062659811687034,
+      "passes_gate": false
+    },
+    "lead1": {
+      "mean_score": 0.04476791160829542,
+      "relative_improvement": -0.4706888669209177,
+      "wins": 0,
+      "worst_relative_regression": 1.9306408028455821,
+      "worst_leave_one_out_delta": 0.017275557247729917,
+      "passes_gate": false
+    },
+    "lead2_margin03": {
+      "mean_score": 0.04204553734469433,
+      "relative_improvement": -0.3812550430673103,
+      "wins": 0,
+      "worst_relative_regression": 1.3841483410867201,
+      "worst_leave_one_out_delta": 0.013752325015618683,
+      "passes_gate": false
+    }
+  },
+  "target_score": 0.01,
+  "metric": "mean(abs(total_reward / 8640)); lower is better",
+  "note": "Local development only. No new Kaggle Public/private score."
+}

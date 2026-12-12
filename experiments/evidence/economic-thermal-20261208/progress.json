@@ -1,0 +1,12 @@
+{
+  "stage": "train",
+  "completed": 4,
+  "total": 5,
+  "running": [
+    {
+      "building": "building_train_5",
+      "weather": "atlanta_6",
+      "pid": 141085
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-11T15:41:21.624236+00:00",
+  "notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+  "notebook_sha256": "4ee9235a59b3c7ad24755da1723d967ab1527b0c7ccd72ea3d9fead698ea7874",
+  "selected_controller": "experiments/evidence/v108-combined-allocation-20261211/controller-combined.py",
+  "selected_controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "packaged_controller_sha256": "e6a374d896e27a8701a807a40999e12084476aaffb7e257006d4db52141370ff",
+  "executable_controller_ast_equal": true,
+  "executable_controller_ast_sha256": "1953f4dc671090a61fd9353fdfd1238285d1bf7aef38269e0661608f472869ac",
+  "previous_notebook_sha256": "c4cd9bc4d3562c0f15e6347c796bca86f48026bb478e6ea7937962ec12bb7081",
+  "panel_sha256": "68c42ce6c0337780d7c08d17653b46f7ca005f2c9ac959e07f69bbeaa196be15",
+  "cells": 24,
+  "setup_and_kaggle_gateway_unchanged": true,
+  "projections": {
+    "direct": 0.009446903809429141,
+    "history_adjusted": 0.009534587653326211
+  },
+  "public_score_verified": false,
+  "kaggle_submission_performed": false,
+  "selection": "User explicitly requested the best measured version now, accepted a rough forecast around0.0095 and stopped further optimization. Package exactly V108, excluding all rejected later experiments.",
+  "build_script_sha256": "3c7f93272ee439021f147a2768f2907e21c7dadf2546ae50cd1cb0e0facc6b38"
+}

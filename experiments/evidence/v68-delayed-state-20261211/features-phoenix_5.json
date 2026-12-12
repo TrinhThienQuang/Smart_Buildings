@@ -1,0 +1,7 @@
+{
+  "building": "building_train_1",
+  "weather": "phoenix_5",
+  "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+  "features_sha256": "fcc78d9fa0e68d39a79aae9439c4d009058fa1a27d2b3e38517df143228067ea",
+  "rows": 325728
+}

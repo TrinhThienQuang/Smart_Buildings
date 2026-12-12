@@ -1,0 +1,11 @@
+{
+  "pid": 73351,
+  "argv": [
+    ".venv/bin/python",
+    "scripts/evaluate_filtered_mass.py",
+    "--protocol",
+    "experiments/evidence/v27-filtered-mass-stress-20261210/protocol.json",
+    "--output",
+    "experiments/evidence/v27-filtered-mass-stress-20261210/forecast_report.json"
+  ]
+}

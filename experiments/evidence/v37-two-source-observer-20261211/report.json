@@ -1,0 +1,114 @@
+{
+  "scope": "Causal two-source observer replay, not a simulator or reward rollout.",
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "reference_trajectory_sha256": "0e029aa999ad60f8382acaa67153f97e90eee12835dcdc48f2abbc6465a3aadd",
+  "scored_predictions": 8639,
+  "disabled_all8639_predictions_and_parameters_exact": true,
+  "metrics": {
+    "all_after_burnin": {
+      "old_now": {
+        "rmse_k": 0.03214649092070503,
+        "absolute_p95_k": 0.040674347514254784,
+        "worst_room_p95_k": 0.05043225289537071,
+        "samples": 258297,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "old_end": {
+        "rmse_k": 0.0680798335081026,
+        "absolute_p95_k": 0.1039796815549721,
+        "worst_room_p95_k": 0.12469707795826243,
+        "samples": 258297,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_now": {
+        "rmse_k": 0.03305509353234113,
+        "absolute_p95_k": 0.0411644344797537,
+        "worst_room_p95_k": 0.05311420579715214,
+        "samples": 258297,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_end": {
+        "rmse_k": 0.06925885991165161,
+        "absolute_p95_k": 0.10498314916309244,
+        "worst_room_p95_k": 0.1297075748783811,
+        "samples": 258297,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      }
+    },
+    "occupied_after_burnin": {
+      "old_now": {
+        "rmse_k": 0.032768905407993904,
+        "absolute_p95_k": 0.04882798417166612,
+        "worst_room_p95_k": 0.05478707663812937,
+        "samples": 90636,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "old_end": {
+        "rmse_k": 0.06317953503650109,
+        "absolute_p95_k": 0.11743774005329044,
+        "worst_room_p95_k": 0.13478855391932404,
+        "samples": 90636,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_now": {
+        "rmse_k": 0.03300838829219023,
+        "absolute_p95_k": 0.049632024649710615,
+        "worst_room_p95_k": 0.057533193095940745,
+        "samples": 90636,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_end": {
+        "rmse_k": 0.06383699837125573,
+        "absolute_p95_k": 0.11929551136361738,
+        "worst_room_p95_k": 0.13823971138832003,
+        "samples": 90636,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      }
+    },
+    "heating_recovery_after_burnin": {
+      "old_now": {
+        "rmse_k": 0.06670667530161181,
+        "absolute_p95_k": 0.11277513138951177,
+        "worst_room_p95_k": 0.2602964711275888,
+        "samples": 8940,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "old_end": {
+        "rmse_k": 0.14244245438510236,
+        "absolute_p95_k": 0.25125797086852514,
+        "worst_room_p95_k": 0.4807280155728506,
+        "samples": 8940,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_now": {
+        "rmse_k": 0.08290400494743014,
+        "absolute_p95_k": 0.11388173740352264,
+        "worst_room_p95_k": 0.30341553844155555,
+        "samples": 8940,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      },
+      "new_end": {
+        "rmse_k": 0.16589278521283732,
+        "absolute_p95_k": 0.2599827236736302,
+        "worst_room_p95_k": 0.5751144194945113,
+        "samples": 8940,
+        "rooms_with_at_least20_samples_fraction": 1.0
+      }
+    }
+  },
+  "recovery_end_rmse_reduction": -0.1646302075386561,
+  "passes_cold_observer_prescreen": false,
+  "final_coil_air_gain_ratio_min_median_max": [
+    0.9171965097913676,
+    0.9753634390819873,
+    2.313136475320298
+  ],
+  "error_arrays_sha256": "e77ade7efee9d1ca31353512bf010723f78920bcede7f88f5a4e3a4263dfda96",
+  "no_true_geometry_or_future_inputs_in_observer": true,
+  "no_control_or_reward_gain_proven": true,
+  "public_target_verified": false,
+  "submission_exported": false
+}

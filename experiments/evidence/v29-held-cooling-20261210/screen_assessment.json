@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "baseline_score": 0.012321655449687526,
+      "candidate_score": 0.01269748939245931,
+      "relative_reduction": -0.030501903279669618,
+      "comfort_delta": -8.071244205569071e-05,
+      "energy_carbon_reduction": -0.00045654638012084057,
+      "policy_diagnostics": {
+        "heating_trigger_zone_calls": 0,
+        "held_cooling_zone_calls": 4680,
+        "minimum_room_temperature_k": 294.0
+      },
+      "trajectory_sha256": "0cb84619fcf5a227b2ce447f81d75aa403bd5ca48752beed7d9ec953785bfdde"
+    }
+  ],
+  "mean_score_reduction": -0.030501903279669618,
+  "engagement": {
+    "heating_trigger_zone_calls": 0,
+    "held_cooling_zone_calls": 4680
+  },
+  "passes_screen": false,
+  "not_public_qualification": true,
+  "submission_exported": false
+}

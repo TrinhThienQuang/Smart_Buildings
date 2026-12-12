@@ -1,0 +1,26 @@
+{
+  "variant": "reserve",
+  "pair": [
+    "building_train_2",
+    "singapore_1"
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "score": 0.004332296193795281,
+  "components": [
+    6.503256251858282e-05,
+    0.00343182295571693,
+    0.0008354406722684785
+  ],
+  "notebook_sha256": "efd2b64009de7ace000344afa128cda21a50a75ce3c4b45bdd7f72c965fd7b9f",
+  "scenario_sha256": "a259a6b3da0e352ec335d3bed7b65328ffb6341d0209629445e99f0138230253",
+  "runner_sha256": "431033d917676367a018cb87b80002ba8f9f2dd7ee8f4300d6bf53bead9c645c",
+  "raw_sha256": "6298c9dae9b468c0c7808359b389b025f51582ef023cbeaa178125d880705a71",
+  "elapsed_seconds": 456.24978581999994,
+  "phase_zone_calls": 11889,
+  "phase_matured_calls": 11889,
+  "phase_raw_sse": 7.3898311143168485,
+  "phase_corrected_sse": 1.5885329402252026,
+  "reserve_zone_calls": 170,
+  "public_score": false
+}

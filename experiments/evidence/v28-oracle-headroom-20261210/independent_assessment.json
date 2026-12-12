@@ -1,0 +1,56 @@
+{
+  "all15_branches_raw_sources_actions_exogenous_reward_verified": true,
+  "all5_baseline_branches_exact_to_reference": true,
+  "rows": [
+    {
+      "origin": 2280,
+      "best_profile": "heating2",
+      "relative_reduction": 0.023557258491815558,
+      "comfort_loss_sum_delta": -0.32839625920169047,
+      "energy_carbon_loss_sum_reduction": 0.5217413388192682,
+      "end_interior_mass_mean_k_delta": 0.040311414817836067,
+      "end_room_mean_k_delta": 0.030914306640625
+    },
+    {
+      "origin": 2568,
+      "best_profile": "heating1_5",
+      "relative_reduction": 0.012295092741791636,
+      "comfort_loss_sum_delta": 0.05701813101768494,
+      "energy_carbon_loss_sum_reduction": 0.2954292522394084,
+      "end_interior_mass_mean_k_delta": -0.024182981399690107,
+      "end_room_mean_k_delta": -0.02557373046875
+    },
+    {
+      "origin": 2856,
+      "best_profile": "heating1_5",
+      "relative_reduction": 0.011214898413046792,
+      "comfort_loss_sum_delta": 0.031192515534348784,
+      "energy_carbon_loss_sum_reduction": 0.2781247761333354,
+      "end_interior_mass_mean_k_delta": -0.02342368091285607,
+      "end_room_mean_k_delta": -0.025360107421875
+    },
+    {
+      "origin": 3144,
+      "best_profile": "heating1_5",
+      "relative_reduction": 0.009772085953340448,
+      "comfort_loss_sum_delta": 0.06631453981390223,
+      "energy_carbon_loss_sum_reduction": 0.3006666959321578,
+      "end_interior_mass_mean_k_delta": -0.02259979083618191,
+      "end_room_mean_k_delta": -0.024932861328125
+    },
+    {
+      "origin": 3432,
+      "best_profile": "heating1_5",
+      "relative_reduction": 0.017281898879697444,
+      "comfort_loss_sum_delta": 0.014154052734374999,
+      "energy_carbon_loss_sum_reduction": 0.2876603948418044,
+      "end_interior_mass_mean_k_delta": -0.022615704694374017,
+      "end_room_mean_k_delta": -0.024139404296875
+    }
+  ],
+  "maximum_local_segment_gain": 0.023557258491815558,
+  "mean_local_segment_gain": 0.014824246895938375,
+  "scope": "Only5matched24h segments on baseline root states. No full-month, terminal-energy-equality or deployable gain proven. Not a global physical bound.",
+  "decision": "Deprioritize further model/planner development for this restricted profile bank; measured local headroom is small compared with final target. Investigate other actual energy levers.",
+  "public_target_verified": false
+}

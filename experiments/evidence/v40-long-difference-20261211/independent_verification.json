@@ -1,0 +1,21 @@
+{
+  "sources_and_preserved_files_unchanged": true,
+  "raw_hashes_and_metrics_independently_recomputed": true,
+  "rows": [
+    {
+      "origin": 564,
+      "fixed_room_max": 1.5697546530191175e-05,
+      "feedback_room_max": 9.359003809095157e-05,
+      "feedback_mean_loss_error": 1.7591648623915823e-09
+    },
+    {
+      "origin": 852,
+      "fixed_room_max": 1.572676001160289e-05,
+      "feedback_room_max": 0.00021958898378215963,
+      "feedback_mean_loss_error": 1.2158933582195885e-09
+    }
+  ],
+  "both_original_24h_gates_passed": true,
+  "unit_tests_passed": 2,
+  "not_new_policy_or_public_score": true
+}

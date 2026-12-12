@@ -1,0 +1,25 @@
+{
+  "declared_utc": "2026-12-11T05:09:53.067892+00:00",
+  "scope": "Prospective official ten-day screen of one unchanged learned damper policy. Reused research geometries and weather, no independent hidden score.",
+  "steps": 2880,
+  "seed": 42,
+  "pairs": [
+    [
+      "building_train_1",
+      "phoenix_5"
+    ],
+    [
+      "building_train_7",
+      "singapore_6"
+    ]
+  ],
+  "model": "Frozen V79 full numeric model, exact NumPy export. V80 warm physical action contrasts passed with15.12%pooled reduction. No refit or action threshold tuning.",
+  "policy": "Parent V78 baseline, rank same full-building commands with all-zone damperopening scales1,.8,1.2 clipped.1..1 using learned nexttemperature and existing proxy deviation+electricity/6000+heat/10000. Only comfort steady>=36calls, notvacant, notpreparing. Baseline wins ties. Commit selected actual command coherently to parentidentification, recoveryaction, marginprediction and independentfeatureengine histories.",
+  "gate": {
+    "minimum_pooled_gain_vs_v78": 0.005,
+    "maximum_pair_regression": 0.01
+  },
+  "decision": "Failure stops unchanged candidate. Passing only justifies longer paired30day train/stress/development/runtime qualification before notebook. Actual Kaggle score remains user submission.",
+  "verification": "Disabled exact17280commands; enabled history/scope checks on1152same-telemetrycalls. Official response captured once perstep, full owncommand replay, rawsource/config/assetidentity and exactexogenous baseline. No simulator/reward modifications.",
+  "risk": "Prediction improvement may not improve allocation objective. Proxy prices, interactions and accumulated state can harm comfort or energy. Report all components and both pair results without selecting a per-weather variant."
+}

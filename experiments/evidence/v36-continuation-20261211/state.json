@@ -1,0 +1,79 @@
+{
+  "recorded_utc": "2026-12-10T17:39:25.650035+00:00",
+  "local_date": "2026-12-11",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "goal_turn_classification": "progress",
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "v32_terminal": {
+    "raw_sources_metadata_exogenous_reward_all5verified": true,
+    "mean_v22": 0.01533553914132588,
+    "mean_candidate": 0.014614833150981906,
+    "mean_relative_reduction": 0.04699580391026692,
+    "wins": 5,
+    "passes_frozen5percent_gate": false,
+    "full_train_stress_development_started": false
+  },
+  "v33_terminal": {
+    "scope": "Offline exploratory reused known-geometry validation; not closed-loop control",
+    "optimizer_converged": false,
+    "fixed_iterations": 300,
+    "fit_records": 114777,
+    "calibration_records": 54405,
+    "neither_model_has_valid_calibration_threshold": true,
+    "classifications": 0,
+    "passes_predictability_gate": false,
+    "checkpoint_sources_audits_metrics_independently_verified": true,
+    "tests_passed": 4,
+    "deployed_or_control_rollouts_started": false
+  },
+  "v35_terminal": {
+    "root_steps_exact": 4309,
+    "branch_simulation_steps": 380,
+    "test_identified_rmse_k": 3.7575684959661535,
+    "test_original_arx_rmse_k": 1.3719715055553066,
+    "passes_conditional_response_gate": false,
+    "independent_raw_sources_actions_theta_forcing_nnls_kkt_metrics_verified": true,
+    "no_model_deployment_or_control": true
+  },
+  "v36_terminal": {
+    "original_single_source_map_reconstruction_failed_rmse_k": 0.2992893278636001,
+    "corrected_two_source_map_reconstruction_rmse_k": 1.6297867767136644e-05,
+    "corrected_max_error_k": 5.284321354581678e-05,
+    "unchanged0_05K_tolerance_passed": true,
+    "coil_uniform_map_and_air_diffuser_map_are_distinct_in_current_physics": true,
+    "source_maps_verified_against_actual_method_all39VAVs": true,
+    "private_geometry_future_forcing_and_shuffle_not_deployable_inputs": true,
+    "independent_metrics_and_sources_verified": true,
+    "not_an_actual_score_improvement": true
+  },
+  "live_workers": [],
+  "free_disk_bytes": 8593006592,
+  "python_environment_requirement": "Prefix future Python commands PYTHONDONTWRITEBYTECODE=1. Guard remains8GiB; only regenerable pyc in task venvs removed (~128MiB), no source/packages/versions/raw data changed. Receipt v36-two-channel.../environment_management.json. Free space is fluctuating near8GiB; inspect actual free space before any new run. Avoid large raw data; reclaim only demonstrably regenerable task cache if needed, preserve all experiment data/sources/receipts.",
+  "diary_through_milestone": 61,
+  "diary_receipt": "experiments/evidence/diary-v36-20261211/update_receipt.json",
+  "research_logs": [
+    "experiments/2026-12-11-v35-research.md",
+    "experiments/2026-12-11-v36-research.md"
+  ],
+  "browser_diary": {
+    "browser": "iab",
+    "browser_id": "2",
+    "tab_id": "1",
+    "handle": "journalV36a",
+    "note": "Host moved seat3→seat2; old browser3/tab2 gone. New anonymous editable Docs tab1 saved and exported through61. No sharing/access changes or takeover."
+  },
+  "user_constraints": "Keep official simulator/reward/notebook22 and terminal failed gates intact. No Kaggle browser/upload/submission; user performs manual Public actions. All trials go into Nhật ký Quang. No outside solution code. No subagents requested.",
+  "next_steps": [
+    "Material new hypothesis: single net-heat coefficient incorrectly forces coil-uniform and air-diffuser channels to have identical temperature response. Build a NEW causal observer keeping coil and air powers separate, using participant telemetry and actual command history only. Do NOT copy per-room geometry-derived gains (ratio0.940–0.988) or any future/hidden data into policy. Do not retune V35 fixed modal model.",
+    "Prefer observer-only prototype first, unable to issue actions. Four-parameter difference model can use a*dTprev + bc*dCoil_kW + ba*dAir_kW + drift; parameterize net/contrast if needed to regularize opposing large powers. Learn all coefficients from matured observations, initial equal source gains as baseline. Preserve a flag-disabled exact original model/history/reset parity.",
+    "Derive causal current/free and one-step predictions with separate bc/ba, solving implicit air term: now=(T+a*dT+bc*(coil_last-coil_old)/1000+ba*(g_last*Ts_last-air_old)/1000+c)/(1+ba*g_last/1000). free subtracts last coil/air separately. New command prediction=(free+bc*coil/1000+ba*g*Ts/1000)/(1+ba*g/1000). No future target enters updates; delayed end targets arrive2calls later. Validate derivation with synthetic two-source examples and correct history maturity.",
+    "Assess new observer against original on identical recorded Aligned/v22 actual commands, with fixed useful-recovery/occupied/per-room error gates before results; start cold prescreen, then all5train if it passes. No branch excitation or privileged geometry weights required for this causal evaluation. If qualified, only then design a separate inverse allocator/control experiment and actual official-reward qualification; no score claim from error metrics.",
+    "Cross-room contributions also matter (conditional own-source-only RMSE0.327–0.654K), but do not combine additional coupling features without a distinct controlled ablation. The source-map oracle proves conditional reconstruction only, not deployable forecasting or command-intervention savings.",
+    "V32 remains failed4.6996%<5%, V33 classifier failed, V35 failed. Do not lower gates or export any of these. Keep max3simworkers, verify actual argv before restart, and log all trials through remote saved-content readback."
+  ],
+  "superseded_by": "experiments/evidence/v37-continuation-20261211/state.json"
+}

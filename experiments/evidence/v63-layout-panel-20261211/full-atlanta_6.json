@@ -1,0 +1,28 @@
+{
+  "pair": [
+    "building_train_5",
+    "atlanta_6"
+  ],
+  "steps": 8640,
+  "method": "official feedback",
+  "source": "experiments/evidence/v63-layout-panel-20261211/full-atlanta_6.npz",
+  "source_hash": "81ae7621088a8bd65ff29413aff8d702cf5ca09b1a73308bb86ab43afa851005",
+  "score": 0.004184114703192553,
+  "components": [
+    0.00011502475354868282,
+    0.0032938520121920467,
+    0.00077523793600015
+  ],
+  "references": {
+    "v22": [
+      0.004269368091921633,
+      0.00016298539807712428
+    ],
+    "aligned": [
+      0.004215319368287272,
+      0.00010877453395714949
+    ]
+  },
+  "first_nonmatching_v32_step": null,
+  "full_prefix_verified": true
+}

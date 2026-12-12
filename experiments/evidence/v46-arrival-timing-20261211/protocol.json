@@ -1,0 +1,8 @@
+{
+  "scope":"Look for repeated gaps between scheduled opening and first positive participant whole-building count. Only completed prior attended sessions may predict the next gap. Future and private occupancy used for grading only. Existing five V32 seed42 Fairbanks/Phoenix/Singapore/Denver/Atlanta development trajectories.",
+  "source_protocol":"experiments/evidence/v32-joint-without-pressure-20261210/protocol.json",
+  "prior_sessions":3,"guard_steps":2,"minimum_delay_steps":3,"maximum_delay_steps":12,
+  "rule":"At each complete observed opening use the minimum first-positive delay of the last three completed attended sessions minus two calls (10 minutes for the participant/measurement timing margin). Skip if under 3 calls, cap at 12. First-positive history only. Never use the current session for its own decision. Prior fully empty sessions confer no evidence for an arrival delay.",
+  "grade":"Count any positive sensor before planned arrival and, where official reward-zone counts are available, any positive label during delayed prefix. Report gross weighted energy/carbon on baseline during the last planned-delay calls before opening and during delayed prefix, separately. These figures cover recorded windows only and cannot predict net closed-loop savings.",
+  "gate":"Require at least two eligible attended sessions in each of at least two pairs, zero early positives on either available timing measure, gross energy/carbon across selected before-opening windows >=1% of the pooled five-pair total loss (as a research threshold). If fail, no delayed-opening policy or rollout."
+}

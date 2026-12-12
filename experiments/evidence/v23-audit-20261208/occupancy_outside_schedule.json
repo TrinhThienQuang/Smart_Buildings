@@ -1,0 +1,92 @@
+[
+  {
+    "profile": "full-building_train_1-fairbanks_1",
+    "people_outside_comfort_steps": 19,
+    "comfort_loss_outside": 2.0983335820751055e-05,
+    "comfort_loss_total": 0.0014023069907569958
+  },
+  {
+    "profile": "full-building_train_1-phoenix_5",
+    "people_outside_comfort_steps": 21,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.0001498419700667202
+  },
+  {
+    "profile": "full-building_train_2-singapore_1",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.0001638267973563264
+  },
+  {
+    "profile": "full-building_train_4-denver_2",
+    "people_outside_comfort_steps": 21,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00019828532751287435
+  },
+  {
+    "profile": "full-building_train_5-atlanta_6",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00016298539807712428
+  },
+  {
+    "profile": "full-building_train_7-atlanta_8",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00019688688179788489
+  },
+  {
+    "profile": "full-building_train_7-denver_5",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 5.3461472961659795e-05
+  },
+  {
+    "profile": "full-building_train_7-fairbanks_7",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00018288119152809183
+  },
+  {
+    "profile": "full-building_train_7-phoenix_3",
+    "people_outside_comfort_steps": 21,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00012298385971171733
+  },
+  {
+    "profile": "full-building_train_7-singapore_6",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00015379589907600652
+  },
+  {
+    "profile": "full-building_train_8-atlanta_1",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00020840942938832538
+  },
+  {
+    "profile": "full-building_train_8-denver_6",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.00011003665957503016
+  },
+  {
+    "profile": "full-building_train_8-fairbanks_8",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 6.300325815876325e-06,
+    "comfort_loss_total": 0.0007146619329307036
+  },
+  {
+    "profile": "full-building_train_8-phoenix_4",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 9.517818579834309e-05
+  },
+  {
+    "profile": "full-building_train_8-singapore_7",
+    "people_outside_comfort_steps": 20,
+    "comfort_loss_outside": 0.0,
+    "comfort_loss_total": 0.0001841801452001669
+  }
+]

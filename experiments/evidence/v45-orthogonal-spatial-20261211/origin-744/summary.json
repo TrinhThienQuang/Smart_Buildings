@@ -1,0 +1,15 @@
+{
+  "command": {
+    "rank": 78,
+    "ratio": 0.9999999999888669
+  },
+  "forcing": {
+    "rank": 78,
+    "ratio": 0.7364442940106928
+  },
+  "sha256": {
+    "baseline.npz": "134ec647ce2d8a7e8a8565d20e0bc416042f5ae659e0beef06333cbe14f3b836",
+    "excited.npz": "27fa150c34b5dfd2debf9b2336daeb05a0fd56084266c0b430f8d75965f73755",
+    "response.npz": "b64c4f91c8c24bbddd735266e6435e87f7e3c7bca07e99a7acae7e5ad0be9f62"
+  }
+}

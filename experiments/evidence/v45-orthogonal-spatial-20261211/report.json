@@ -1,0 +1,108 @@
+{
+  "rows": {
+    "216": {
+      "command": {
+        "rank": 78,
+        "ratio": 0.9999999999888665
+      },
+      "forcing": {
+        "rank": 78,
+        "ratio": 0.6376584460870239
+      },
+      "sha256": {
+        "baseline.npz": "3685a5ed784cf1c771e858ee2318200bd9b5a957ac5dd252b7a27d68250c6c18",
+        "excited.npz": "cf90ee310d5a69a5b96b2ce6dd16c470205efb7fdedceb410c570008dd7c9c44",
+        "response.npz": "0408f0a62ad563a18a0ea36a74ccd9fec950768cc02496ec039243e4860dfae9"
+      }
+    },
+    "468": {
+      "command": {
+        "rank": 78,
+        "ratio": 0.9999999999888669
+      },
+      "forcing": {
+        "rank": 78,
+        "ratio": 0.6086699027022178
+      },
+      "sha256": {
+        "baseline.npz": "e368e0ad2fc075675557d6dac99980c651e089251ef35add355652c0774eb0ff",
+        "excited.npz": "cbfdbaf603cfb65e3b4571f795e79860de413ca257255acc83a1496d0b8b7395",
+        "response.npz": "b763325f03c13551a2ee9cce02c9b9ff366bfc4dba35e012f5e09b680cb1b69d"
+      }
+    },
+    "744": {
+      "command": {
+        "rank": 78,
+        "ratio": 0.9999999999888669
+      },
+      "forcing": {
+        "rank": 78,
+        "ratio": 0.7364442940106928
+      },
+      "sha256": {
+        "baseline.npz": "134ec647ce2d8a7e8a8565d20e0bc416042f5ae659e0beef06333cbe14f3b836",
+        "excited.npz": "27fa150c34b5dfd2debf9b2336daeb05a0fd56084266c0b430f8d75965f73755",
+        "response.npz": "b64c4f91c8c24bbddd735266e6435e87f7e3c7bca07e99a7acae7e5ad0be9f62"
+      }
+    }
+  },
+  "forecast": {
+    "own": {
+      "rmse_k": 0.09197118269966155,
+      "p95_k": 0.1881845928541531,
+      "worst_room_p95_k": 0.26956476013133107
+    },
+    "spatial": {
+      "rmse_k": 0.0917162354481095,
+      "p95_k": 0.18711828222719434,
+      "worst_room_p95_k": 0.2851974323309366
+    },
+    "relative_gain": 0.0027720340661987475,
+    "coverage": 1.0,
+    "passes": false
+  },
+  "public_target_verified": false,
+  "room_order": [
+    "VAV_1",
+    "VAV_2",
+    "VAV_3",
+    "VAV_4",
+    "VAV_5",
+    "VAV_6",
+    "VAV_7",
+    "VAV_8",
+    "VAV_9",
+    "VAV_10",
+    "VAV_11",
+    "VAV_12",
+    "VAV_13",
+    "VAV_14",
+    "VAV_15",
+    "VAV_16",
+    "VAV_17",
+    "VAV_18",
+    "VAV_19",
+    "VAV_20",
+    "VAV_21",
+    "VAV_22",
+    "VAV_23",
+    "VAV_24",
+    "VAV_25",
+    "VAV_26",
+    "VAV_27",
+    "VAV_28",
+    "VAV_29",
+    "VAV_30",
+    "VAV_31",
+    "VAV_32",
+    "VAV_33",
+    "VAV_34",
+    "VAV_35",
+    "VAV_36",
+    "VAV_37",
+    "VAV_38",
+    "VAV_39"
+  ],
+  "root_and_exogenous_checks": true,
+  "passed_fit_rank_gate": true
+}

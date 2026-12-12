@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-11T04:32:45.039528+00:00",
+  "scope": "Train-only representation diagnosis. Frozen leave-one-origin-out comparison across the five original fit origins. No historical held origins were opened.",
+  "limitation": "Recursive CV uses known matured future source powers exclusively as a diagnostic. It does not establish causal forecasting or score improvement.",
+  "outcome": "Lagged source representation reduces first12 RMSE by36.61% across fivefitLOO, warrants separate prospective causal-source inference experiment.",
+  "artifact_hashes": {
+    "train-only/report.json": "5eefb503a5b46bb7c013f72ca894bb1df4d8a4ea36139aa52f3a3ed47da43fb5",
+    "train-only/protocol.json": "3c9cb520f5495226e4fcffa451aee68cd5078eca1b8b062a7a8da5b38ff863f5",
+    "train-only/worker.log": "39a1381c4bef5c068eec559124730f42ffa51c041f84d209f8e60d9d4807275e",
+    "train-only/first-import-error.log": "cabf3b0e1fd8b39fc9b2ced274e0d240d6e79c4f9acc5b8e76c972c477390ccc",
+    "train-only/terminal-hashes.json": "986743e99bd1c0387d76ada2b3571e6888e5ab8fe6b3a66e7ec60762e4f1167d",
+    "train-only/run.py": "4283b83efdfe59fde5fb1c5999801350a92d46815621abd4a39dfda74f996db7",
+    "train-only/fold-models.npz": "5372601ed1e7c4943da8dc9533d7472d4b054699f5b620575000f485916a0774"
+  }
+}

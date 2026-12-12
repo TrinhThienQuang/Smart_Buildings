@@ -1,0 +1,171 @@
+{
+  "n": 10,
+  "old": 0.00698461109931098,
+  "new": 0.006911735586548846,
+  "gain": 0.010433725188983445,
+  "better": 10,
+  "relative": 0.00948004491268954,
+  "absolute": 0.009507124487237867,
+  "matched": {
+    "n": 6,
+    "old": 0.008207154001763165,
+    "new": 0.008137569120277804,
+    "gain": 0.008478564124715149,
+    "better": 6,
+    "relative": 0.009498775355685229,
+    "absolute": 0.009510415118514639
+  },
+  "direct": {
+    "n": 5,
+    "old": 0.009209623527447735,
+    "new": 0.009163389293701054,
+    "gain": 0.0050202088726958305,
+    "better": 5,
+    "relative": 0.009531906398999574,
+    "absolute": 0.009533765766253319
+  },
+  "water_closing_measured": 0.0069241319717731455,
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "by_building": {
+    "building_train_7": {
+      "n": 5,
+      "old": 0.005628838033688021,
+      "new": 0.0055601153921275535,
+      "gain": 0.01220902807101032,
+      "better": 5,
+      "relative": 0.009463037511079722,
+      "absolute": 0.009511277358439534
+    },
+    "building_train_8": {
+      "n": 5,
+      "old": 0.00834038416493394,
+      "new": 0.00826335578097014,
+      "gain": 0.009235591843317903,
+      "better": 5,
+      "relative": 0.009491523030141015,
+      "absolute": 0.009502971616036198
+    }
+  },
+  "public24": 0.00958,
+  "public25": null,
+  "note": "Forecast using public24 as anchor. Use the midpoint of proportional and absolute transfer as a rough estimate. Only direct and verified_all_actions have matching full simulator rewards. Other values use measured room trajectories and recompute fan and cooling energy, with no adjustment at the last step if temperature unavailable.",
+  "rough_projection": 0.009493584699963704,
+  "no_extra_air_gain_on_estimated_rows": 0.009488441978987927,
+  "rows": [
+    {
+      "weather": "fairbanks_8",
+      "building": "building_train_8",
+      "baseline": 0.019913022397117352,
+      "water_closing": 0.01984814940034438,
+      "result": 0.019872089662832573,
+      "method": "direct",
+      "simulation": "experiments/evidence/notebook25-20261212/final/fairbanks_8.json",
+      "recirc_changes": 0,
+      "gain": 0.0020555761686233964
+    },
+    {
+      "weather": "atlanta_8",
+      "building": "building_train_7",
+      "baseline": 0.00573528637248307,
+      "water_closing": 0.005694892947497852,
+      "result": 0.0057006688795291265,
+      "method": "direct",
+      "simulation": "experiments/evidence/notebook25-20261212/final/atlanta_8.json",
+      "recirc_changes": 178,
+      "gain": 0.006035878717413623
+    },
+    {
+      "weather": "denver_5",
+      "building": "building_train_7",
+      "baseline": 0.00426572068834469,
+      "water_closing": 0.0041586785792561,
+      "result": 0.0041408896243435925,
+      "method": "meter_estimate",
+      "simulation": null,
+      "meter_evidence": "meter/denver_5.json",
+      "recirc_changes": 740,
+      "gain": 0.02926376880281356
+    },
+    {
+      "weather": "singapore_6",
+      "building": "building_train_7",
+      "baseline": 0.0055030497365822495,
+      "water_closing": 0.005482448718467046,
+      "result": 0.005479060085054026,
+      "method": "meter_estimate",
+      "simulation": null,
+      "meter_evidence": "meter/singapore_6.json",
+      "recirc_changes": 237,
+      "gain": 0.004359337581259504
+    },
+    {
+      "weather": "phoenix_3",
+      "building": "building_train_7",
+      "baseline": 0.005567927996187589,
+      "water_closing": 0.005460174195373139,
+      "result": 0.005436533800973681,
+      "method": "meter_estimate",
+      "simulation": null,
+      "meter_evidence": "meter/phoenix_3.json",
+      "recirc_changes": 1020,
+      "gain": 0.02359840057268614
+    },
+    {
+      "weather": "singapore_7",
+      "building": "building_train_8",
+      "baseline": 0.005266488561416286,
+      "water_closing": 0.005251861198188176,
+      "result": 0.005235457633450342,
+      "method": "meter_estimate",
+      "simulation": null,
+      "meter_evidence": "meter/singapore_7.json",
+      "recirc_changes": 312,
+      "gain": 0.005892147605386255
+    },
+    {
+      "weather": "atlanta_1",
+      "building": "building_train_8",
+      "baseline": 0.004019697719021914,
+      "water_closing": 0.003980733672561335,
+      "result": 0.003962774255060393,
+      "method": "direct",
+      "simulation": "experiments/evidence/notebook25-20261212/final/atlanta_1.json",
+      "recirc_changes": 345,
+      "gain": 0.014161130497984842
+    },
+    {
+      "weather": "denver_6",
+      "building": "building_train_8",
+      "baseline": 0.003194806373340321,
+      "water_closing": 0.00305233339295712,
+      "result": 0.0030084682531615406,
+      "method": "verified_all_actions",
+      "simulation": "notebook25-20261212/air/denver_6.json",
+      "meter_evidence": "meter/denver_6.json",
+      "recirc_changes": 872,
+      "gain": 0.058325325044332854
+    },
+    {
+      "weather": "fairbanks_7",
+      "building": "building_train_7",
+      "baseline": 0.007072205374842505,
+      "water_closing": 0.007030128473504899,
+      "result": 0.007043424570737342,
+      "method": "direct",
+      "simulation": "experiments/evidence/notebook25-20261212/final/fairbanks_7.json",
+      "recirc_changes": 0,
+      "gain": 0.004069565655932861
+    },
+    {
+      "weather": "phoenix_4",
+      "building": "building_train_8",
+      "baseline": 0.009307905773773833,
+      "water_closing": 0.0092819191395814,
+      "result": 0.009237989100345845,
+      "method": "direct",
+      "simulation": "experiments/evidence/notebook25-20261212/final/phoenix_4.json",
+      "recirc_changes": 336,
+      "gain": 0.007511536443029709
+    }
+  ]
+}

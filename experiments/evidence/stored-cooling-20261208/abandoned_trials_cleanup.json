@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-08T05:06:48.251023+00:00",
+  "reason": "Release memory from superseded exploratory variants for complete main candidate validation",
+  "rows": [
+    {
+      "pid": 177250,
+      "output": "results/economic-water350-20261208/full-building_train_2-singapore_1",
+      "action": "SIGTERM and SIGCONT to deliver pending termination",
+      "result_scope": "Incomplete trial retained; excluded from final score and export"
+    },
+    {
+      "pid": 202188,
+      "output": "results/night-band5-20261208/full-building_train_1-phoenix_5",
+      "action": "SIGTERM and SIGCONT to deliver pending termination",
+      "result_scope": "Incomplete trial retained; excluded from final score and export"
+    }
+  ]
+}

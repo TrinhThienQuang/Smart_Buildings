@@ -1,0 +1,42 @@
+{
+  "pair": [
+    "building_train_7",
+    "singapore_6"
+  ],
+  "steps": 8640,
+  "seed": 42,
+  "score": 0.005482448718467046,
+  "baseline_v22": 0.005687106513046703,
+  "gain_vs_v22": 0.03598627775128782,
+  "components": [
+    2.7516605805959985e-05,
+    0.004423597599299805,
+    0.001031334508152363
+  ],
+  "component_deltas_vs_v22": [
+    -0.00012627929327004654,
+    -6.439493522160875e-05,
+    -1.3983570851518363e-05
+  ],
+  "raw_sha256": "9a65ad277ae0923a6e1df2dbdae82e0a70c47596ebe6fc8af5a4f4474453a5db",
+  "controller_sha256": "3646410f25d3fcc4d53f3de2bd570ef18bc39fce1570ac64d58a573c81d49a54",
+  "runner_sha256": "7b7a5c0b2b47e0b5b839d30f3097000545dab5603afd6ea717a8290abf4cce2b",
+  "inputs_sha256": "c73a728f5042a8312e3fe86a576b86cf36c0f1323ceaf958cce5c0aad1618ba7",
+  "baseline_v22_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1",
+  "identical_initial_and_exogenous": true,
+  "elapsed_seconds": 637.003941553,
+  "python": "3.12.14 (main, Sep  1 2026, 14:16:52) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.0.2",
+    "numba": "0.60.0",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "gymnasium": "1.2.0"
+  },
+  "counters": {
+    "arrival_expired_calls": 0,
+    "reserve_zone_calls": 199
+  },
+  "submission_modified": false,
+  "public_score": false
+}

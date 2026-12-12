@@ -305,7 +305,8 @@ class ZoneMLPFeatureEncoder:
 
 def _silu(x: np.ndarray) -> np.ndarray:
     """Numerically stable SiLU (Swish) activation in pure NumPy."""
-    sig = np.where(x >= 0.0, 1.0 / (1.0 + np.exp(-x)), np.exp(x) / (1.0 + np.exp(x)))
+    exp_neg_abs = np.exp(-np.abs(x))
+    sig = np.where(x >= 0.0, 1.0 / (1.0 + exp_neg_abs), exp_neg_abs / (1.0 + exp_neg_abs))
     return x * sig
 
 
@@ -466,6 +467,9 @@ def train_mlp_torch(
     weight_decay: float = 1e-4,
     seed: int = 42,
     device: str | None = None,
+    output_penalty: float = 0.0,
+    zero_init_output: bool = False,
+    min_feature_scale: float = 0.0,
 ) -> tuple[MLPNumpyModel, dict[str, Any]]:
     """Train Residual MLP with PyTorch (GPU when available) and export pure-NumPy model."""
     import torch
@@ -478,6 +482,9 @@ def train_mlp_torch(
     x_mean = x_train.mean(axis=0).astype(np.float32)
     x_scale = x_train.std(axis=0).astype(np.float32)
     x_scale[x_scale < 1e-6] = 1.0
+    if not np.isfinite(min_feature_scale) or min_feature_scale < 0:
+        raise ValueError("min_feature_scale must be finite and nonnegative")
+    x_scale = np.maximum(x_scale, min_feature_scale)
 
     x_tr_norm = ((x_train - x_mean) / x_scale).astype(np.float32)
     x_va_norm = ((x_valid - x_mean) / x_scale).astype(np.float32)
@@ -510,6 +517,11 @@ def train_mlp_torch(
             return self.out_proj(h)
 
     model = _TorchResMLP(x_tr_norm.shape[1], hidden_dim, num_blocks).to(resolved_device)
+    if not np.isfinite(output_penalty) or output_penalty < 0:
+        raise ValueError("output_penalty must be finite and nonnegative")
+    if zero_init_output:
+        nn.init.zeros_(model.out_proj.weight)
+        nn.init.zeros_(model.out_proj.bias)
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=max(1, epochs))
     criterion = nn.SmoothL1Loss(beta=0.05)
@@ -534,7 +546,7 @@ def train_mlp_torch(
             yb = y_tr_t[idx].to(resolved_device, non_blocking=True)
             optimizer.zero_grad(set_to_none=True)
             pred = model(xb)
-            loss = criterion(pred, yb)
+            loss = criterion(pred, yb) + output_penalty * pred.square().mean()
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             optimizer.step()
@@ -558,6 +570,8 @@ def train_mlp_torch(
                 "val_mse": val_mse,
             }
         )
+        print(f"epoch {epoch}/{epochs} loss={history[-1]['train_loss']:.6f} "
+              f"val_mae={val_mae:.6f}", flush=True)
         if val_mae < best_val_mae:
             best_val_mae = val_mae
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
@@ -581,11 +595,24 @@ def train_mlp_torch(
         w_out=state["out_proj.weight"].T,
         b_out=state["out_proj.bias"],
     )
+    # Check the exported inference against the actual selected Torch checkpoint.
+    # Save/load parity alone would miss an incorrect transpose or activation.
+    model.eval()
+    probe = x_va_norm[:128]
+    with torch.no_grad():
+        torch_probe = model(torch.from_numpy(probe).to(resolved_device)).clamp(-1, 1).cpu().numpy()
+    numpy_probe = numpy_model.predict(x_valid[:128])
+    np.testing.assert_allclose(numpy_probe, torch_probe, rtol=2e-5, atol=2e-5)
+    export_error = float(np.max(np.abs(numpy_probe - torch_probe)))
     return numpy_model, {
         "device": resolved_device,
         "hidden_dim": hidden_dim,
         "num_blocks": num_blocks,
         "epochs": epochs,
+        "output_penalty": output_penalty,
+        "zero_init_output": zero_init_output,
+        "min_feature_scale": min_feature_scale,
+        "torch_numpy_max_abs_error": export_error,
         "best_val_mae": best_val_mae,
         "history": history,
     }

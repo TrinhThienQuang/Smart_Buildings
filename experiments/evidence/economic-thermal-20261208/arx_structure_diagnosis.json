@@ -1,0 +1,113 @@
+{
+  "scope": "Own train telemetry only. Time-held-out one-step prediction with observed current temperature; not a delayed-observer or closed-loop score test.",
+  "hypothesis": "Add persistent HVAC load and current outside-to-room heat exchange to our difference ARX, with positive physical bounds.",
+  "parameter_order": [
+    "a_delta_temperature",
+    "b_delta_hvac",
+    "d_persistent_hvac",
+    "e_outside_exchange",
+    "c_drift"
+  ],
+  "rows": [
+    {
+      "profile": "fairbanks1",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 39,
+      "sensor_actual_alignment_max_k": 1.525872914953652e-05,
+      "rmse_k": {
+        "difference_arx": 0.024600342495373975,
+        "exchange_arx": 0.02236222682640317
+      },
+      "relative_rmse_reduction": 0.09097904508409493,
+      "exchange_parameter_median": [
+        0.526008543786976,
+        0.3116479582673867,
+        0.007816766903174184,
+        0.01128606830875113,
+        0.007449193192208011
+      ],
+      "trajectory_sha256": "3b6a508eb55710f30262d7c0e7074d0a0e095dd5fcfe60f4e1b851000c231ac1"
+    },
+    {
+      "profile": "phoenix5",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 39,
+      "sensor_actual_alignment_max_k": 1.5258748248925258e-05,
+      "rmse_k": {
+        "difference_arx": 0.022568938768363408,
+        "exchange_arx": 0.022485819784402672
+      },
+      "relative_rmse_reduction": 0.0036828928827282725,
+      "exchange_parameter_median": [
+        0.5469863844694512,
+        0.36222335045918164,
+        0.0037780108160273378,
+        1.3185345157805867e-09,
+        0.005031521033429
+      ],
+      "trajectory_sha256": "4b352247fb5c0cf46676edf81c49400810a497e4e90a57dded808dc87b8d77ee"
+    },
+    {
+      "profile": "singapore1",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 85,
+      "sensor_actual_alignment_max_k": 1.5258781274951616e-05,
+      "rmse_k": {
+        "difference_arx": 0.022798843921801527,
+        "exchange_arx": 0.022576526764497794
+      },
+      "relative_rmse_reduction": 0.00975124695209395,
+      "exchange_parameter_median": [
+        0.5351402303886815,
+        0.521147604548367,
+        0.009221634625487899,
+        0.011023091550073492,
+        0.0035450125932410476
+      ],
+      "trajectory_sha256": "f8f843041215b23637500f92eeca5582968d02b23e8f3d806cac77bb47c5ab18"
+    },
+    {
+      "profile": "denver2",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 54,
+      "sensor_actual_alignment_max_k": 1.5258767973591603e-05,
+      "rmse_k": {
+        "difference_arx": 0.02574236472883691,
+        "exchange_arx": 0.023998850151865016
+      },
+      "relative_rmse_reduction": 0.06772938676526441,
+      "exchange_parameter_median": [
+        0.5451064117685102,
+        0.33283084020263326,
+        0.010885548426455359,
+        0.012432653025884501,
+        0.009987364090382773
+      ],
+      "trajectory_sha256": "68b67881e27a5926f13a5f199871b708ebd27701c2a0cab876d2bf9dabd17ee4"
+    },
+    {
+      "profile": "atlanta6",
+      "training_steps": 5760,
+      "held_out_steps": 2878,
+      "zones": 79,
+      "sensor_actual_alignment_max_k": 1.5258777523285971e-05,
+      "rmse_k": {
+        "difference_arx": 0.021862787093052134,
+        "exchange_arx": 0.02165701419025202
+      },
+      "relative_rmse_reduction": 0.009412016040054927,
+      "exchange_parameter_median": [
+        0.4974415631959625,
+        0.5265923714080964,
+        0.007029797479681682,
+        0.011309130282756171,
+        0.002580221467947422
+      ],
+      "trajectory_sha256": "f5c8d9775be9ca91eacfcd2769b76ba9c895bdbff0f98ca5f031b5c4250f8797"
+    }
+  ]
+}

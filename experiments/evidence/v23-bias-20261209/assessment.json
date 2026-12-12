@@ -1,0 +1,42 @@
+{
+  "metrics": {
+    "raw": {
+      "mean_rmse_reduction": 0.0,
+      "worst_regression": 0,
+      "eligible": false
+    },
+    "bias02": {
+      "mean_rmse_reduction": 0.03100582295402752,
+      "worst_regression": 0.002911959516894047,
+      "eligible": false
+    },
+    "bias10": {
+      "mean_rmse_reduction": 0.048192062074152255,
+      "worst_regression": 0.0325020287564699,
+      "eligible": false
+    },
+    "bias25": {
+      "mean_rmse_reduction": 0.010369731847032737,
+      "worst_regression": 0.09116432269242436,
+      "eligible": false
+    },
+    "select02": {
+      "mean_rmse_reduction": 0.027056663068374197,
+      "worst_regression": 0,
+      "eligible": false
+    },
+    "select10": {
+      "mean_rmse_reduction": 0.06524838073579627,
+      "worst_regression": 0,
+      "eligible": true
+    },
+    "select25": {
+      "mean_rmse_reduction": 0.06708501894375334,
+      "worst_regression": 0,
+      "eligible": true
+    }
+  },
+  "selected_for_possible_reward_test": "select25",
+  "reward_test_not_started": true,
+  "not_a_score_improvement": true
+}

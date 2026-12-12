@@ -1,0 +1,22 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "weather": "denver_5",
+      "disabled_exact": 8640,
+      "enabled_scoped_history_steps": 576,
+      "evaluated": 72,
+      "changed": 36,
+      "enabled_seconds": 3.407213240000033
+    },
+    {
+      "weather": "singapore_6",
+      "disabled_exact": 8640,
+      "enabled_scoped_history_steps": 576,
+      "evaluated": 38,
+      "changed": 16,
+      "enabled_seconds": 2.7069343280000453
+    }
+  ],
+  "scope": "Existing telemetry only, no physical feedback score"
+}

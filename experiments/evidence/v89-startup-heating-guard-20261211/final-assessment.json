@@ -1,0 +1,17 @@
+{
+  "status": "Rejected unchanged V89 for promotion at original fulltrain gate",
+  "paired_prescreen_passes": true,
+  "cold_diagnostic_gain_vs_v78": -0.0016615269575714908,
+  "train_gain_vs_v22": 0.04928161417156307,
+  "train_passes": false,
+  "notebook_created": false,
+  "kaggle_action": false,
+  "scope": "V89 reduced cold-start penalties in two reused dev cases, but lost0.16615%againstV78onFairbanks1 and fulltrain5missed5%gaincriterion. This does not prove no useful risk-limited variant exists. No local result establishes Public<0.0095.",
+  "evidence": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v89-startup-heating-guard-20261211/train-assessment.json": "6f39ded168e7fb8244d9ad30bb655534ebcc66916986944a96f8fec8d6bea486",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v89-startup-heating-guard-20261211/prescreen-assessment.json": "e7091b0ddeed6efd3851baa89968c5be2a39f6980de35f7f4001912d696ff987",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v89-startup-heating-guard-20261211/cold-report.json": "d474b4c90fc9fa48e3661bc6da3c9902e99180562eba420a8be1438359046e8f",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v89-startup-heating-guard-20261211/cold-audit.json": "0b2c56664529e86e297768d9211369b22c6b2dcbda51c580e3de326caeed8888",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v89-startup-heating-guard-20261211/train-parity.json": "314ae391d4b9f74149c3986cd41699e97aa18d215ed4ef1fdf1c3b62f12d7529"
+  }
+}

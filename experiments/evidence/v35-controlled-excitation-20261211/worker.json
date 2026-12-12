@@ -1,0 +1,9 @@
+{
+  "pid": 729349,
+  "argv": [
+    "/home/sora/Downloads/Smart_Buildings/.venv/bin/python",
+    "scripts/identify_excited_thermal_response.py",
+    "--directory",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v35-controlled-excitation-20261211"
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "weather": "fairbanks_8",
+    "commands": 2410,
+    "clean_matches": true,
+    "only_air_changes": 0,
+    "reset_correct": true
+  },
+  {
+    "weather": "denver_6",
+    "commands": 900,
+    "clean_matches": true,
+    "only_air_changes": 58,
+    "reset_correct": true
+  },
+  {
+    "weather": "phoenix_3",
+    "commands": 700,
+    "clean_matches": true,
+    "only_air_changes": 67,
+    "reset_correct": true
+  }
+]

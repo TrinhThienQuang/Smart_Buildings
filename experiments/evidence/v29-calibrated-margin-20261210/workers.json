@@ -1,0 +1,40 @@
+[
+  {
+    "pid": 262361,
+    "label": "building_train_2-singapore_1",
+    "output": "results/v29-calibrated-margin-20261210/screen-building_train_2-singapore_1",
+    "argv": [
+      ".venv/bin/python",
+      "scripts/run_calibrated_margin.py",
+      "--building",
+      "building_train_2",
+      "--weather",
+      "singapore_1",
+      "--options",
+      "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01}",
+      "--steps",
+      "2016",
+      "--output",
+      "results/v29-calibrated-margin-20261210/screen-building_train_2-singapore_1"
+    ]
+  },
+  {
+    "pid": 262362,
+    "label": "building_train_1-phoenix_5",
+    "output": "results/v29-calibrated-margin-20261210/screen-building_train_1-phoenix_5",
+    "argv": [
+      ".venv/bin/python",
+      "scripts/run_calibrated_margin.py",
+      "--building",
+      "building_train_1",
+      "--weather",
+      "phoenix_5",
+      "--options",
+      "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 12, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01}",
+      "--steps",
+      "2016",
+      "--output",
+      "results/v29-calibrated-margin-20261210/screen-building_train_1-phoenix_5"
+    ]
+  }
+]

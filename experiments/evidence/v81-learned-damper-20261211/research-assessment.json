@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-12-11T05:14:52.817863+00:00",
+  "goal": "Research a qualified notebook targeting Kaggle<0.0095. User submits. Goal remains active.",
+  "conclusions": {
+    "V78": "Fulltrain5.02299% passes, prescreen Denver/Singapore positive. Transfer stress/dev chain live, no final qualification.",
+    "V79": "Shared action-conditioned predictor passes frozen forecast study, normalRMSE\u221230.847%, exact38000NumPy predictions.",
+    "V80": "Warm held-geometry physical damper contrasts8, pooledRMSE\u221215.1247%, bothgeometries improve. Limited action-response evidence, no score.",
+    "V81": "Learned three-scale wholebuildingdamper ranking changes0commands across two10dayrollouts. Totalrewardgain0, fixed0.5%screenfails. Unchanged variant rejected."
+  },
+  "sources": {
+    "v78_fulltrain": {
+      "path": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/train/full-panel.json",
+      "sha256": "203d9c7777fafc73353a9b1c358f445e5f96db89c260dae03f367593b879d94e"
+    },
+    "v79_predictor": {
+      "path": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v79-action-residual-20261211/report.json",
+      "sha256": "3251baf8769d67c2eed1a194cee423b37802d122047e82a3fe2321e5a1fd78f8"
+    },
+    "v80_action_contrasts": {
+      "path": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v80-warm-action-contrast-20261211/report.json",
+      "sha256": "58b554cde5bc0bfdb18442a29a616462654b1c581423dcef8afc52cf345164b0"
+    },
+    "v81_damper_screen": {
+      "path": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v81-learned-damper-20261211/report.json",
+      "sha256": "6cc979a13cf811dd637afa99c3e707fd7335ce7900fa8a408a82947e0438b1f2"
+    }
+  },
+  "next_required": "Inspect current live V78 transfer chain /tmp/run_v78_transfer.py parent453256, session32899. Continue safe qualification, diagnose any recoverable failures. No notebook until qualifying evidence and runtime checks. Preserve V81 failure, avoid repeating this action space as a new improvement claim."
+}

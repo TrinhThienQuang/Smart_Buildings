@@ -1,0 +1,65 @@
+{
+  "pair": [
+    "building_train_7",
+    "denver_5"
+  ],
+  "steps": 8640,
+  "score": 0.004290959339703106,
+  "components": [
+    4.803340048821782e-05,
+    0.0033736076618126596,
+    0.0008693182795940192
+  ],
+  "comparisons": {
+    "v22": {
+      "score": 0.004341530779193245,
+      "gain": 0.011648296893920995,
+      "component_deltas": [
+        -5.428072473441978e-06,
+        -2.8420634322274315e-05,
+        -1.6722731406507347e-05
+      ]
+    },
+    "v60": {
+      "score": 0.004385080758408077,
+      "gain": 0.021464010331964767,
+      "component_deltas": [
+        -9.435847662553245e-05,
+        2.0884550765414706e-07,
+        2.8214089306186074e-08
+      ]
+    }
+  },
+  "raw_sha256": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+  "config_sha256": "3ffb5d9999ea2e758ef2ce69561d811181b7e65c05338d3cba8fe4232a33e0f0",
+  "source_manifest_sha256": "cd336fb6fd3bb723a6126c6ff65e46c5cddb7912a5b1ecf41ee0b600268801e7",
+  "exact_replayed_commands": 8640,
+  "guard_zone_calls": 792,
+  "guard_calls": [
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584,
+    585,
+    586,
+    587,
+    866,
+    5186,
+    6338,
+    6339,
+    6340,
+    6626,
+    6627,
+    8354,
+    8355,
+    8356,
+    8357,
+    8358
+  ],
+  "exogenous_observations_exact": true,
+  "raw": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.npz",
+  "method": "official full feedback with full own-history command replay"
+}

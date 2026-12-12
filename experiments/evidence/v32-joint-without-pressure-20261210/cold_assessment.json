@@ -1,0 +1,11 @@
+{
+  "baseline_v22_score": 0.04939168370582239,
+  "no_pressure_score": 0.046639045101875984,
+  "with_pressure_score": 0.048922955516969874,
+  "relative_reduction_vs_v22": 0.05573081129084734,
+  "relative_reduction_vs_with_pressure": 0.04668381930240639,
+  "comfort_delta_vs_v22": -0.00026311340766213,
+  "passes_cold_prescreen_gate": true,
+  "raw_sources_exogenous_reward_verified": true,
+  "whole_panel_qualification": false
+}

@@ -1,0 +1,124 @@
+{
+  "integrity_passes": true,
+  "verified_cases": 10,
+  "rows": [
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "score": 0.006017846174769922,
+      "baseline": 0.006557105898818244,
+      "gain": 0.08224050859778098,
+      "source_sha256": "3974328563f0c81d7bbc8262f59cd26f490103a52798e3092ceab10774859974",
+      "baseline_sha256": "8c251178543699dc5fe4aff598101ce3ea3e24fe740c37b8511a154ba1791d12"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "denver_5"
+      ],
+      "score": 0.004290959339703106,
+      "baseline": 0.004341530779193245,
+      "gain": 0.011648296893920995,
+      "source_sha256": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+      "baseline_sha256": "016df2d59d2750e774a49c95fb576905068cc1d5198cb918791a8442367a65dd"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "fairbanks_7"
+      ],
+      "score": 0.007247565414575176,
+      "baseline": 0.007907383596095012,
+      "gain": 0.08344329998682254,
+      "source_sha256": "50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038",
+      "baseline_sha256": "5b91a1bbaad30ef6b66b1ffeabf3ba1ef2ee4e7a295a86f2fa344fd013879f90"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "phoenix_3"
+      ],
+      "score": 0.00560731939724856,
+      "baseline": 0.005691200978507941,
+      "gain": 0.014738819025395311,
+      "source_sha256": "7b7d0c3fda826e50ff85e4369e002659a5f4d8368786f9895bdf48a60b4d669a",
+      "baseline_sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "singapore_6"
+      ],
+      "score": 0.005599971217701068,
+      "baseline": 0.005687106513046703,
+      "gain": 0.01532155150351755,
+      "source_sha256": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1",
+      "baseline_sha256": "391d087464d5cc35b841d7ea2d27bd3b50780045e0732b1ccb3dc24e0f5eace1"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "atlanta_1"
+      ],
+      "score": 0.004016886770455972,
+      "baseline": 0.004700259871119501,
+      "gain": 0.145390493164533,
+      "source_sha256": "334acda32715ee1b466e6c3c5ee0ab7acde37a315f0adce433c847e0726a4dae",
+      "baseline_sha256": "4c8bd25bde856d428cfe372cd1e51a0d5caaa58bb24c57784ca5a4c52e605407"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "denver_6"
+      ],
+      "score": 0.0032118973402593502,
+      "baseline": 0.00328826269367255,
+      "gain": 0.02322361700607012,
+      "source_sha256": "23ff82043199341b8e14865a68daa9d470b2bca5214cf0c51e2a69d8be5fed20",
+      "baseline_sha256": "b6fb9998eaa8d40cb35e60326ebcacb18fc346a0c4c6146814a24829a9d06966"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "fairbanks_8"
+      ],
+      "score": 0.020086001728107778,
+      "baseline": 0.022816785620276885,
+      "gain": 0.11968311126797393,
+      "source_sha256": "aa79eeabc455499e1f166460fb425d5bf5f28ef40594e7d4977dd1f013117721",
+      "baseline_sha256": "c206957ab849c865faa79fe751879f205bb75b0ac4adeeb8765343759a97e12b"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "score": 0.009433206113583658,
+      "baseline": 0.009548394374107419,
+      "gain": 0.012063626198360544,
+      "source_sha256": "fc9a487877ffb9e3ed03b1c123e3e31af1c9c57907f782c0a602879ec63fdad6",
+      "baseline_sha256": "ad18c66cd4ff849bdbd0614dda9cc05e28023adac8bf56494571747f45382d85"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "singapore_7"
+      ],
+      "score": 0.005368849841276865,
+      "baseline": 0.005467615069000502,
+      "gain": 0.018063676114216887,
+      "source_sha256": "46f3aaa75c23f5b852a7f19a943849be5063a9ae8f58d062b3d20bf3ad1b8955",
+      "baseline_sha256": "109f76e068365c26def17e714401301d87296168caecc5bea24320feefa43b80"
+    }
+  ],
+  "mean_gain": 0.06743107080532806,
+  "wins": 10,
+  "worst_relative_regression": -0.011648296893920995,
+  "worst_loo": -0.00026603979599860447,
+  "qualification_passes": false,
+  "panel_sha256": "5ec76833f8b3865acb1e2dfa4f69f3b0be23f19500a137c68ec93faebc58b2c5",
+  "script_sha256": "0ac8ab3a4ab4b991f5c2739696ff00374484dd38b545f6e516bf7666dfbe28c7",
+  "scope": "Reused local development10, fully paired monthly official rewards. Independent raw/source/metadata/input and reward algebra checks. Own command replay performed by frozen runner. No unseen Kaggle evidence."
+}

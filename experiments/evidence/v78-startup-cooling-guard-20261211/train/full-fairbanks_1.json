@@ -1,0 +1,41 @@
+{
+  "pair": [
+    "building_train_1",
+    "fairbanks_1"
+  ],
+  "steps": 8640,
+  "method": "exact V63 full command replay reuse",
+  "source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+  "source_hash": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+  "score": 0.042054280236423575,
+  "components": [
+    0.0009339962896373126,
+    0.011774929621170587,
+    0.029345354321798103
+  ],
+  "references": {
+    "v22": [
+      0.04489411922375573,
+      0.0014023069907569958
+    ],
+    "aligned": [
+      0.04415077105003278,
+      0.0006545891456011709
+    ]
+  },
+  "first_nonmatching_v63_step": null,
+  "exact_replayed_commands": 8640,
+  "config_sha256": "18872a7300fc599b1df82f265fa4e1fc644977c7870da1b06d4e63ce19f7f318",
+  "train_manifest_sha256": "6694bf182badf956dfa5badf00bc39c77e97cfef2ac64bbd4546be6f24cb4e98",
+  "canonical_metadata_sha256": "77dc4abf6795ad4f81fb4cf176a9dd5fb6494cd1a9491a61a66cc35f31de2837",
+  "prescreen_bindings": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-panel.json": "0d44a91cee97d60d6ef341c781c76fd9c5844c6535fe091208df06ce443f1e6c",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.json": "b063876ca85030004dfb8c475c65e9302710f587c80ada612e9dbf5980544221",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.json": "12fb3023fde3d80bc5849ce84b65985dbae125174882c076b6e0e33969fbff1d",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-denver_5.npz": "0f2d759f602590b23bcabeb0bb97b939e9e9c0bf2812e12586508908299a6953",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.npz": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1"
+  },
+  "official_full_episode": true,
+  "previous_v63_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+  "previous_v63_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+}

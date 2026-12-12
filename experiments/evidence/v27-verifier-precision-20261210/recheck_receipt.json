@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "directory": "experiments/evidence/v27-filtered-mass-20261210",
+      "model_metrics_and_gate_exactly_unchanged": true,
+      "new_verified_report": "experiments/evidence/v27-filtered-mass-20261210/forecast_report_ulp_verified.json"
+    },
+    {
+      "directory": "experiments/evidence/v27-filtered-mass-stress-20261210",
+      "model_metrics_and_gate_exactly_unchanged": true,
+      "new_verified_report": "experiments/evidence/v27-filtered-mass-stress-20261210/forecast_report_ulp_verified.json"
+    }
+  ]
+}

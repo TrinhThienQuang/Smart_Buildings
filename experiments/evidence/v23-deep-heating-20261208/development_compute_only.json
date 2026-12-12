@@ -1,0 +1,38 @@
+{
+  "declared_utc": "2026-12-09T07:57:35.285742+00:00",
+  "purpose": "Compute fixed candidate development rollouts ahead of train adjudication to use available CPU. No source or option change. Do not certify or select from these scores until full train gate is assessed.",
+  "needed_rollouts": [
+    [
+      "building_train_8",
+      "fairbanks_8"
+    ],
+    [
+      "building_train_7",
+      "fairbanks_7"
+    ],
+    [
+      "building_train_8",
+      "atlanta_1"
+    ],
+    [
+      "building_train_7",
+      "atlanta_8"
+    ]
+  ],
+  "other_six_pairs": "All 8640 actions verified identical; reuse evidence explicitly identified, not new rollouts.",
+  "options": {
+    "setback_k": 30.0,
+    "pump_reset": true,
+    "full_precondition": true,
+    "water_temperature": 350,
+    "comfort_margin": 0.1,
+    "cooling_setback_k": 15,
+    "demand_water": true,
+    "recovery_hours": 3,
+    "storage_k": 2.5,
+    "vacancy_grace_steps": 12,
+    "heating_recovery": true,
+    "heating_recovery_gap_k": 4.0,
+    "startup_setback_k": 15.0
+  }
+}

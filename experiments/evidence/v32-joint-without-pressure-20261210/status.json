@@ -1,0 +1,118 @@
+{
+  "active_workers": 0,
+  "jobs": [
+    {
+      "label": "building_train_1-fairbanks_1",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_1",
+        "--weather",
+        "fairbanks_1",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_1-fairbanks_1"
+      ],
+      "output": "results/v32-joint-without-pressure-20261210/screen-building_train_1-fairbanks_1",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210/logs/building_train_1-fairbanks_1.log",
+      "status": "complete",
+      "priority": 100
+    },
+    {
+      "label": "building_train_1-phoenix_5",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_1",
+        "--weather",
+        "phoenix_5",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_1-phoenix_5"
+      ],
+      "output": "results/v32-joint-without-pressure-20261210/screen-building_train_1-phoenix_5",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210/logs/building_train_1-phoenix_5.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 619826,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_2-singapore_1",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_2",
+        "--weather",
+        "singapore_1",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_2-singapore_1"
+      ],
+      "output": "results/v32-joint-without-pressure-20261210/screen-building_train_2-singapore_1",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210/logs/building_train_2-singapore_1.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 619827,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_4-denver_2",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_4",
+        "--weather",
+        "denver_2",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_4-denver_2"
+      ],
+      "output": "results/v32-joint-without-pressure-20261210/screen-building_train_4-denver_2",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210/logs/building_train_4-denver_2.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 619828,
+      "exit_code": 0
+    },
+    {
+      "label": "building_train_5-atlanta_6",
+      "argv": [
+        ".venv/bin/python",
+        "scripts/run_joint_energy.py",
+        "--building",
+        "building_train_5",
+        "--weather",
+        "atlanta_6",
+        "--steps",
+        "4608",
+        "--options",
+        "{\"setback_k\": 15, \"pump_reset\": true, \"full_precondition\": true, \"water_temperature\": 350, \"comfort_margin\": 0.1, \"cooling_setback_k\": 15, \"demand_water\": true, \"recovery_hours\": 3, \"storage_k\": 2.5, \"vacancy_grace_steps\": 3, \"align_bands\": true, \"calibrate_margins\": true, \"margin_history\": 144, \"margin_min_samples\": 72, \"margin_recent_samples\": 12, \"margin_settle_steps\": 36, \"minimum_margin_k\": 0.01, \"margin_padding_k\": 0.01, \"heating_timing\": \"ramp_one_hour\", \"pressure_frontier\": false}",
+        "--output",
+        "results/v32-joint-without-pressure-20261210/screen-building_train_5-atlanta_6"
+      ],
+      "output": "results/v32-joint-without-pressure-20261210/screen-building_train_5-atlanta_6",
+      "log": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v32-joint-without-pressure-20261210/logs/building_train_5-atlanta_6.log",
+      "status": "complete",
+      "priority": 100,
+      "pid": 644661,
+      "exit_code": 0
+    }
+  ]
+}

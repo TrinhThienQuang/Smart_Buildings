@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-12-10T16:05:13.843212+00:00",
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress_then_user_paused",
+  "goal_resumed_by_user": true,
+  "public_best": 0.01028,
+  "public_target": 0.0095,
+  "public_target_verified": false,
+  "new_submission_exported": false,
+  "prior_terminal_decisions": {
+    "aligned_train5_stress4_development10_pass": true,
+    "aligned_development_mean": 0.007439642909620475,
+    "aligned_development_reduction": 0.021172325940984837,
+    "final10percent_target_met": false,
+    "oracle_earlier_heating_bank_mean_local_gain": 0.014824246895938375,
+    "calibrated_margin_pass": false,
+    "held_cooling_pass": false,
+    "triggered_heating_16day_pass": false,
+    "triggered_full_train_started": false,
+    "pressure_frontier_proxy_gain": 0.004286567225782134,
+    "pressure_frontier_proxy_screen_pass": false
+  },
+  "live_workers": [],
+  "queue_directory": "experiments/evidence/v30-heating-queue-20261210",
+  "pending_jobs": [],
+  "research_logs": [
+    "experiments/2026-12-10-v29-research.md",
+    "experiments/2026-12-10-v30-research.md"
+  ],
+  "diary_through_milestone": 43,
+  "diary_receipt": "experiments/evidence/diary-20261210-followup/update_receipt.json",
+  "next_steps": [
+    "Poll exact-state diagnostic worker actual command/progress/report; preserve frozen source and RNG/reference requirements. Do not restart merely for observation timeout.",
+    "When terminal, independently validate every60one-step branch raw/reward/action/source/exogenous record and recompute oracle selection versus unchanged baseline. This is a privileged diagnostic, not deployable or month score.",
+    "All4timing screens failed comfort budgets despite2.58%/3.07% panel gains; do not promote or mix profiles per pair. Pressure and room-vacancy classifier prescreens also fail. No fulltrain/export for them.",
+    "Update Google Docs diary with finalized V30 results and its current active-goal status. Prior diary milestones33–43 remain correct historical records.",
+    "Only meaningful oracle headroom would justify more causal thermal-model work. Maintain final10% combined/development and Public<0.0095 requirements; never substitute these sampled oracle gains for either. No Kaggle action, no external solution code."
+  ],
+  "queue_terminal": true,
+  "heating_timing_passing_modes": [],
+  "zone_vacancy_signal_gate_pass": false,
+  "exact_allocation_headroom_directory": "experiments/evidence/v30-exact-allocation-headroom-20261210",
+  "superseded_by": "experiments/evidence/v31-continuation-20261210/state.json",
+  "exact_allocation_worker_terminal": "complete; independent verification passed, sampled headroom gate failed"
+}

@@ -1,0 +1,19 @@
+{"pending": [], "verified_aligned_rows": 5}
+{"label": "fairbanks_1-light", "status": "running", "pid": 94291}
+{"label": "fairbanks_1-heavy", "status": "running", "pid": 94292}
+{"label": "phoenix_5-light", "status": "running", "pid": 94293}
+{"label": "phoenix_5-light", "status": "complete"}
+{"label": "phoenix_5-heavy", "status": "running", "pid": 107063}
+{"label": "fairbanks_1-light", "status": "complete"}
+{"label": "fairbanks_1-heavy", "status": "complete"}
+{"label": "phoenix_5-heavy", "status": "complete"}
+Traceback (most recent call last):
+  File "/home/sora/Downloads/Smart_Buildings/scripts/finish_aligned_train.py", line 80, in <module>
+    main()
+  File "/home/sora/Downloads/Smart_Buildings/scripts/finish_aligned_train.py", line 65, in main
+    baseline, comfort = compare_inputs(m, o, ROOT/reference['profile'])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sora/Downloads/Smart_Buildings/scripts/assess_predictive_trials.py", line 60, in compare_inputs
+    assert meta[field] == base_meta[field] == base_summary[field], field
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: building

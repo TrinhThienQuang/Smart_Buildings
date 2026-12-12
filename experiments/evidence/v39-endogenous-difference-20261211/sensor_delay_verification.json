@@ -1,0 +1,31 @@
+{
+  "two_call_room_sensor_alignment_checked_all5origins": true,
+  "rows": [
+    {
+      "origin": 564,
+      "first_next_room_sensor_exact_and_unchanged_by_first_command": true,
+      "normalized_later_sensor_max_abs_error": 6.079673767089844e-06
+    },
+    {
+      "origin": 852,
+      "first_next_room_sensor_exact_and_unchanged_by_first_command": true,
+      "normalized_later_sensor_max_abs_error": 5.9604644775390625e-06
+    },
+    {
+      "origin": 1140,
+      "first_next_room_sensor_exact_and_unchanged_by_first_command": true,
+      "normalized_later_sensor_max_abs_error": 5.841255187988281e-06
+    },
+    {
+      "origin": 2292,
+      "first_next_room_sensor_exact_and_unchanged_by_first_command": true,
+      "normalized_later_sensor_max_abs_error": 6.079673767089844e-06
+    },
+    {
+      "origin": 4308,
+      "first_next_room_sensor_exact_and_unchanged_by_first_command": true,
+      "normalized_later_sensor_max_abs_error": 6.079673767089844e-06
+    }
+  ],
+  "targets_used_for_assessment_only": true
+}

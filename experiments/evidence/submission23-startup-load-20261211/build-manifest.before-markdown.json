@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-11T08:57:08.196201+00:00",
+  "notebook": "/home/sora/Downloads/Smart_Buildings/notebooks/23_candidate_startup_load.ipynb",
+  "notebook_sha256": "35f9dd0cef20eff5d8f1a3b6bf8383b3d1df3e653809633ce8d5f8106007fc0e",
+  "controller_sha256": "8cb9614d894772a5f1936cf75529734d66887dd6c34db46fa0add74333af205f",
+  "gateway_sha256": "636e46bd6c45565341f348a63ffc10cd3452f3f09542632ff9077013570dfb77",
+  "sources": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/runtime-portability/standalone_core.py": "e2ae5ba3a2477ed2f9efb3676b775c5bedc7d0115309b3a3300a3f70a28a06b1",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v94-causal-opening-load-20261211/policy.py": "46414d8ecc1f04dcb1da0106ded74ce518a2899490f92ef25faafad8940ce38b",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/policy.py": "a71e6ad67b866c08c6ebb4534d0d0df31f8d641a397498b3196a2913cd434bef",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/submission23-startup-load-20261211/build.py": "d571cd02fa3263e96086e19223bc16313bc162517f9c7bfa7f826a71ca64c454"
+  },
+  "selection": "User requested one approximate candidate now, relaxed further extensive local testing, and will submit manually. Combine fully exercised V78 base, V94 opening correction, and V91 observed-presence heating guard. Separate component results are not added or claimed as the combined score.",
+  "combined_fullpanel_tested": false,
+  "public_score_verified": false,
+  "kaggle_submission_performed": false
+}

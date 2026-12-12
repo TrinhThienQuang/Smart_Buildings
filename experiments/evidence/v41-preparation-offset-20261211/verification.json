@@ -1,0 +1,7 @@
+{
+  "all_sources_rawhash_shape_and_difference_rechecked": true,
+  "known_room_calls": 9828,
+  "nonzero_target_differences": 0,
+  "coverage_gate_failed": true,
+  "no_controller_or_rollout_created": true
+}

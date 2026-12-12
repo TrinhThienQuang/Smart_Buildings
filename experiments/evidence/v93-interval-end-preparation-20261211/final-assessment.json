@@ -1,0 +1,39 @@
+{
+  "status": "Rejected unchanged candidate at original mechanism screen",
+  "pooled_gain_vs_v78": 0.0007276100175329647,
+  "threshold": 0.005,
+  "passes": false,
+  "case_gains": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "gain_vs_v78": 0.0014487878063170756
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "gain_vs_v78": -0.0016682744098293067
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "gain_vs_v78": 0.0015302946941797568
+    }
+  ],
+  "notebook_created": false,
+  "kaggle_action": false,
+  "evidence": {
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v93-interval-end-preparation-20261211/policy.py": "685e99ce086313fc6b067ce488abd0a03b7318f5bc1bb875b6c341c3371eee29",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v93-interval-end-preparation-20261211/protocol.json": "31b0d02b6eec97960cc581ce888abe15f6348746546caa7c4054ac8f6f7d70dd",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v93-interval-end-preparation-20261211/manifest.json": "ed6b6ef566676aabff645f3bb2bc0da35f958526e426bcff7b5279fb4b37aa09",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v93-interval-end-preparation-20261211/check.json": "c358de588d2019f26c4b050eae375e86075bef64b47db8919ac13e2bf86574ee",
+    "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v93-interval-end-preparation-20261211/report.json": "2aa0a7b62083b95d4c858aad573d8f39b1cb77e3845c910fe9953ce8bd4c286c"
+  },
+  "scope": "All three fullmonthly official feedback episodes completed, inputs/rewards/source hashes independently checked and all8640owncommands replayed percase. Original0.5%pooledgate remains unmet. Components can inform a separately preregistered joint hypothesis, not promotion of this unchanged variant. No Kaggle score inferred."
+}

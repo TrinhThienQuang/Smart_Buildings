@@ -1,0 +1,20 @@
+{
+  "experiments/evidence/v58-selective-recovery-20261211/protocol.json": "e8886dff0542629456e6486f1b86f7908b91843edf9d7a367a35f3238a52b0b2",
+  "experiments/evidence/v58-selective-recovery-20261211/model.json": "c30fedfefb41f03d9811a0c285c26ca61306808c1551fc12503f44d64b9af136",
+  "experiments/evidence/v58-selective-recovery-20261211/model_receipt.json": "0294a57734fa7ef2fe1d5227b10251d5d21014ec658acefa5ba363b70efee94a",
+  "scripts/screen_selective_recovery.py": "fc78f9b4c0ec3dc30512f4589b5c59708d09c29eae30a88eb76ad7e794f71352",
+  "scripts/freeze_recovery_risk.py": "8fbdba0f7fe4281ee5954dbb96361de45a664ad75ffe6d1a6e6c20388feb70c7",
+  "smart_buildings/learning/selective_recovery_policy.py": "610e521efec7a132bc9568f9f06b82c76e28e7b390ab6fbf7070ade2d0f73304",
+  "smart_buildings/learning/timed_vacant_floor_policy.py": "62a0bbe09ccc0d58c51c02dc7d4aec69e4c14e3f5c251e4e25245239a4c6b8d2",
+  "experiments/evidence/v56-attended-repayment-20261211/manifest.json": "5fcb9bfe98f1a3426807d12c26a0af37d72cba4d9e4c12117527ae9d3b38bb81",
+  "scripts/run_layout_recovery.py": "0571c634f593c1118258bf13cc50c4183e2dcf18fd24bc6ce83cf746754d7fd1",
+  "experiments/evidence/v60-layout-load-recovery-20261211/protocol.json": "9429cd9479fb89a7855301317b9c4c4f144579f9027587906172729a21ba0bdc",
+  "experiments/evidence/v60-layout-load-recovery-20261211/model.json": "3b415f17339aef3b06808159b325942cf39e58613f0e610e0af99a53c2664889",
+  "smart_buildings/learning/layout_recovery_policy.py": "b8b0df8eeb95565014472f285b40bbf5f7182d0b4516ee0381d1fed73c67ce28",
+  "scripts/assess_layout_recovery.py": "597595437479f51aad8f8c7972db4e614f72e8b941155718a56adc540bf3ae6f",
+  "experiments/evidence/v59-layout-recovery-20261211/report.json": "fa08d7ea88846d90f5e79c3ff1fab4d39c29ed3445494a17ce1e96d86e208ec2",
+  "experiments/evidence/v59-layout-recovery-20261211/test_predictions.npz": "01103267039b54d2fa4a3a0c7f30a3b2e2277f608cc86b8c2007e52357e648e2",
+  "experiments/evidence/v63-layout-panel-20261211/protocol.json": "33a0a505333a299df520bb294cd3cf074cc79be593b934a6f73ee260ef4682ea",
+  "scripts/qualify_layout_panel.py": "388f118a171c34d2b60a7dcc539a9fd660453e1c762285dd89429397144d4425",
+  "experiments/evidence/v60-layout-load-recovery-20261211/verification.json": "26659763848a8225abf78cf1d9cd408fe7387426a89c95c177279f9aef72baf8"
+}

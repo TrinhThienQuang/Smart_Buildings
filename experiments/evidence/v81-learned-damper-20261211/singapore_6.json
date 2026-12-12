@@ -1,0 +1,22 @@
+{
+  "pair": [
+    "building_train_7",
+    "singapore_6"
+  ],
+  "steps": 2880,
+  "score": 0.0053746637751929584,
+  "baseline": 0.0053746637751929584,
+  "gain": 0.0,
+  "component_deltas": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "evaluated": 726,
+  "changed": 0,
+  "exact_replayed_commands": 2880,
+  "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/prescreen-singapore_6.npz",
+  "baseline_sha256": "53f768b59040c258ffe36af74427efcfa1d0f8d1052802e5a9239caa5eeb88d1",
+  "raw_sha256": "33381843201a2b2bb14246c9d78d952f6c68b3c06e8bff23a89c88112d45d541",
+  "manifest_sha256": "f34295b1454e2ea2eb47d66e59b0acb999f1f1eb70d76550c8c549893ae3ed46"
+}

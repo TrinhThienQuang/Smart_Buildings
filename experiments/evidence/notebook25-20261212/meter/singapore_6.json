@@ -1,0 +1,14 @@
+{
+  "weather": "singapore_6",
+  "steps": 8640,
+  "base_sha": "9a65ad277ae0923a6e1df2dbdae82e0a70c47596ebe6fc8af5a4f4474453a5db",
+  "controller_sha256": "f1ca974627004eb72c3156ecc79205eda4a28ac5ea4f414427a091616403453f",
+  "changed": 237,
+  "only_recirculation_changed": true,
+  "min_gap_K": 0.2000121772289276,
+  "excluded_last_step_changes": 0,
+  "before": 0.005482448718467046,
+  "meter_delta": 3.3886334130196177e-06,
+  "estimated_score": 0.005479060085054026,
+  "kind": "Recalculated fan and compressor power on recorded balanced thermal history, not an independent rollout."
+}

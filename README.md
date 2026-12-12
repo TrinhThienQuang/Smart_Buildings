@@ -1,3 +1,17 @@
+# Smart Buildings — INT3405E2_PNQ
+
+Kho mã lưu quá trình phát triển bộ điều khiển HVAC của nhóm và starter kit của cuộc thi.
+
+Bản cuối của Quang là [notebook 25](notebooks/25_submit_thermal_control.ipynb).
+Bản 24 có Public Score 0,00958. Bản 25 chưa có điểm Kaggle được xác nhận,
+ước lượng khoảng 0,00949 từ các phép so sánh local.
+
+- [Các notebook và hướng dẫn chạy](notebooks/README.md).
+- [Quá trình thử nghiệm](experiments/README.md) và [nhật ký kết quả](experiments/results_log.md).
+- [Kiểm thử](tests/) và [mã điều khiển, huấn luyện](smart_buildings/learning/).
+
+Các phần sau mô tả simulator và giao diện gốc của cuộc thi.
+
 # Smart Buildings Foundation Model Competition — Starter Kit
 
 Develop a single control policy that operates the HVAC systems of commercial

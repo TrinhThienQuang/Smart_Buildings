@@ -1,0 +1,252 @@
+{
+  "held_development": {
+    "baseline": {
+      "0": {
+        "rooms": 3180,
+        "severe": 406,
+        "selected": 183,
+        "hits": 178,
+        "recall": 0.43842364532019706,
+        "precision": 0.9726775956284153,
+        "deficit_mass_covered": 0.2082285488337426
+      },
+      "7": {
+        "rooms": 1620,
+        "severe": 128,
+        "selected": 73,
+        "hits": 71,
+        "recall": 0.5546875,
+        "precision": 0.9726027397260274,
+        "deficit_mass_covered": 0.1890866803267121
+      },
+      "8": {
+        "rooms": 1560,
+        "severe": 278,
+        "selected": 110,
+        "hits": 107,
+        "recall": 0.38489208633093525,
+        "precision": 0.9727272727272728,
+        "deficit_mass_covered": 0.2217524535789072
+      }
+    },
+    "enhanced": {
+      "0": {
+        "rooms": 3180,
+        "severe": 406,
+        "selected": 213,
+        "hits": 206,
+        "recall": 0.5073891625615764,
+        "precision": 0.9671361502347418,
+        "deficit_mass_covered": 0.2577624090746157
+      },
+      "7": {
+        "rooms": 1620,
+        "severe": 128,
+        "selected": 84,
+        "hits": 81,
+        "recall": 0.6328125,
+        "precision": 0.9642857142857143,
+        "deficit_mass_covered": 0.21746706115296036
+      },
+      "8": {
+        "rooms": 1560,
+        "severe": 278,
+        "selected": 129,
+        "hits": 125,
+        "recall": 0.44964028776978415,
+        "precision": 0.9689922480620154,
+        "deficit_mass_covered": 0.2862314400245244
+      }
+    }
+  },
+  "matched_v54": [
+    {
+      "issue": 552,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 0,
+        "selected": 8,
+        "hits": 0,
+        "recall": null,
+        "precision": 0.0,
+        "deficit_mass_covered": 0.40578098312414346
+      },
+      "mean_predicted_k": 0.3059490286678799,
+      "mean_actual_k": 0.070453872729061,
+      "above_threshold": 8,
+      "tied_at_quota": 3,
+      "session_peak_count": 72.0
+    },
+    {
+      "issue": 840,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 0,
+        "selected": 8,
+        "hits": 0,
+        "recall": null,
+        "precision": 0.0,
+        "deficit_mass_covered": 0.3707282316348911
+      },
+      "mean_predicted_k": 0.41351147030818264,
+      "mean_actual_k": 0.09117765514514385,
+      "above_threshold": 15,
+      "tied_at_quota": 2,
+      "session_peak_count": 73.0
+    },
+    {
+      "issue": 1128,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 4,
+        "selected": 6,
+        "hits": 2,
+        "recall": 0.5,
+        "precision": 0.3333333333333333,
+        "deficit_mass_covered": 0.378130062446535
+      },
+      "mean_predicted_k": 0.48447236573578123,
+      "mean_actual_k": 0.1533414392899244,
+      "above_threshold": 17,
+      "tied_at_quota": 8,
+      "session_peak_count": 72.0
+    },
+    {
+      "issue": 1416,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 5,
+        "selected": 8,
+        "hits": 5,
+        "recall": 1.0,
+        "precision": 0.625,
+        "deficit_mass_covered": 0.689594297058671
+      },
+      "mean_predicted_k": 0.5291952293297201,
+      "mean_actual_k": 0.22347996129184708,
+      "above_threshold": 20,
+      "tied_at_quota": 8,
+      "session_peak_count": 74.0
+    },
+    {
+      "issue": 2280,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 32,
+        "selected": 3,
+        "hits": 3,
+        "recall": 0.09375,
+        "precision": 1.0,
+        "deficit_mass_covered": 0.1001833010680564
+      },
+      "mean_predicted_k": 2.1641347102658477,
+      "mean_actual_k": 2.4902252466378045,
+      "above_threshold": 39,
+      "tied_at_quota": 8,
+      "session_peak_count": 74.0
+    },
+    {
+      "issue": 2568,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 1,
+        "selected": 8,
+        "hits": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "deficit_mass_covered": 0.39199402236347364
+      },
+      "mean_predicted_k": 0.5413432658328359,
+      "mean_actual_k": 0.13015016665061313,
+      "above_threshold": 18,
+      "tied_at_quota": 6,
+      "session_peak_count": 69.0
+    },
+    {
+      "issue": 2856,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 4,
+        "selected": 8,
+        "hits": 4,
+        "recall": 1.0,
+        "precision": 0.5,
+        "deficit_mass_covered": 0.5969980158641289
+      },
+      "mean_predicted_k": 0.5227454453710353,
+      "mean_actual_k": 0.1697425529615492,
+      "above_threshold": 17,
+      "tied_at_quota": 7,
+      "session_peak_count": 74.0
+    },
+    {
+      "issue": 3144,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 5,
+        "selected": 9,
+        "hits": 4,
+        "recall": 0.8,
+        "precision": 0.4444444444444444,
+        "deficit_mass_covered": 0.6591822987754243
+      },
+      "mean_predicted_k": 0.5703988975529831,
+      "mean_actual_k": 0.30976868019654197,
+      "above_threshold": 23,
+      "tied_at_quota": 2,
+      "session_peak_count": 74.0
+    },
+    {
+      "issue": 3432,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 0,
+        "selected": 4,
+        "hits": 0,
+        "recall": null,
+        "precision": 0.0,
+        "deficit_mass_covered": 0.1826643078470363
+      },
+      "mean_predicted_k": 0.44959934778535793,
+      "mean_actual_k": 0.09093990514421058,
+      "above_threshold": 16,
+      "tied_at_quota": 8,
+      "session_peak_count": 60.0
+    },
+    {
+      "issue": 4296,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 39,
+        "selected": 6,
+        "hits": 6,
+        "recall": 0.15384615384615385,
+        "precision": 1.0,
+        "deficit_mass_covered": 0.19953612327566073
+      },
+      "mean_predicted_k": 1.7849947331727731,
+      "mean_actual_k": 6.5710399675573035,
+      "above_threshold": 39,
+      "tied_at_quota": 9,
+      "session_peak_count": 0.0
+    },
+    {
+      "issue": 4584,
+      "selected_metrics": {
+        "rooms": 39,
+        "severe": 27,
+        "selected": 3,
+        "hits": 3,
+        "recall": 0.1111111111111111,
+        "precision": 1.0,
+        "deficit_mass_covered": 0.1465922029168876
+      },
+      "mean_predicted_k": 1.822252465709023,
+      "mean_actual_k": 1.8695390568329737,
+      "above_threshold": 39,
+      "tied_at_quota": 8,
+      "session_peak_count": 69.0
+    }
+  ],
+  "scope": "Fixed threshold, quota and tie handling from V58. Per-room diagnostic on untreated V54 outcomes. The actual official reward remains the intervention test."
+}

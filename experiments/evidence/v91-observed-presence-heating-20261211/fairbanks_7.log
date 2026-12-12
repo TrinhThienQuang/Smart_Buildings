@@ -1,0 +1,16 @@
+fairbanks_7 576 0
+fairbanks_7 1152 36
+fairbanks_7 1728 36
+fairbanks_7 2304 36
+fairbanks_7 2880 36
+fairbanks_7 3456 36
+fairbanks_7 4032 36
+fairbanks_7 4608 36
+fairbanks_7 5184 72
+fairbanks_7 5760 180
+fairbanks_7 6336 180
+fairbanks_7 6912 252
+fairbanks_7 7488 252
+fairbanks_7 8064 432
+fairbanks_7 8640 792
+{'pair': ['building_train_7', 'fairbanks_7'], 'steps': 8640, 'score': 0.007153348958244082, 'baseline': 0.007247565414575176, 'gain': 0.012999738662809568, 'component_deltas': [-0.00013657196383128282, 8.90084074921145e-06, 3.345467290543011e-05], 'guard_zone_calls': 792, 'exact_replayed_commands': 8640, 'baseline_source': '/home/sora/Downloads/Smart_Buildings/experiments/evidence/v78-startup-cooling-guard-20261211/transfer/dev-fairbanks_7-candidate.npz', 'baseline_sha256': '50f673a3402f62f543ef3c53c6c517d219b847f51dcb321b5d8b70ebc2acd038', 'raw_sha256': '84bb7f975de087f7f2c3ef1aa0e04e823682def1adeee5ddd4abf881a675cf2f', 'manifest_sha256': 'b746108619caff9fedf24a2d41b938cd76028346ea456166321bed7dafed61b5'}

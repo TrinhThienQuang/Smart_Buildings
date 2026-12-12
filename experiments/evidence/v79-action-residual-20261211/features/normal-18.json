@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "normal-18",
+    "kind": "normal",
+    "split": "train",
+    "building": "building_train_4",
+    "profile_index": 18,
+    "metadata": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_4-phoenix_8/metadata.json",
+    "trajectory": "/home/sora/Downloads/Smart_Buildings/results/v23-additional-reference-20261208/full-building_train_4-phoenix_8/trajectory.npz"
+  },
+  "rows": 64422,
+  "rooms": 54,
+  "issues": 1193,
+  "features": 42,
+  "sha256": "93ea1bf8dd3faac0a9b92fbab99237a7fa878ff7a24045392cc429aaee004920",
+  "elapsed_s": 6.082283246998486,
+  "matured_queue_all_steps_exact": true,
+  "source_sha256": "85cdcb5f8849077ab26769254bf71048cfb5df3e7ccac31a384241e3d6557bd0"
+}

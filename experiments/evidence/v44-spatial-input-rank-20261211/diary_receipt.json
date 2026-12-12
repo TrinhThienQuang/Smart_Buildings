@@ -1,0 +1,9 @@
+{
+  "verified_utc": "2026-12-11T02:43:01.244271+00:00",
+  "milestone": 76,
+  "saved_to_drive": true,
+  "old_prefix_preserved": true,
+  "before_sha256": "df06bac889e842111e09ed555d0d4bb2470f53e3cb5baa6d8d51b377918c2bb4",
+  "after_sha256": "3101409e41e28c6f015b278347808b8f91aba6c0af54ed1a6f49ab4283bae2d5",
+  "new_section": "## **Mốc 76 (11/12) — Dữ liệu cũ chưa đủ để tách ảnh hưởng của van sưởi và van gió giữa 39 phòng**\n\nV44 kiểm tra 108 bước tại ba thời điểm bắt đầu của tập huấn luyện V35 (564, 852 và 1140). Mỗi bước có 78 lệnh cho 39 phòng. Phép kiểm dùng chênh lệch giữa nhánh kích thích và nhánh đối chứng. Trước khi tính, đã ấn định ngưỡng giữ một hướng biến thiên là 0,1% giá trị kỳ dị lớn nhất sau khi chuẩn hóa từng cột. Để chuyển sang ước lượng riêng cả 78 tác động, cả ma trận lệnh và ma trận nguồn nhiệt đều phải đạt hạng hiệu dụng 78\\.\n\nChỉ 36 trong 108 bước có lệnh khác đối chứng. Có 37 trong 39 van sưởi thay đổi, tạo ra 27 hướng độc lập theo ngưỡng đã chọn. Cả 39 van gió nhận lệnh giống đối chứng. Hai nguồn nhiệt thực tế có biến thiên ở đủ 78 cột nhưng chỉ đạt hạng hiệu dụng 46/78. Từ những dữ liệu này chưa thể phân biệt tác động của từng van gió lên các phòng.\n\nQuyết định: dừng việc khớp mô hình đầy đủ trên bộ dữ liệu cũ. Thí nghiệm kế tiếp cần điều khiển van gió và van sưởi độc lập, rồi đo lại hạng ở cả lệnh và nguồn nhiệt. V44 chỉ kiểm tra đầu vào của tập huấn luyện, chưa chạy bộ điều khiển mới hay đo điểm mới. Điểm Public đã xác nhận vẫn là 0,01028. Mục tiêu dưới 0,0095 còn mở.\n\nBằng chứng tái lập nằm trong experiments/evidence/v44-spatial-input-rank-20261211, gồm protocol.json, audit.py và report.json."
+}

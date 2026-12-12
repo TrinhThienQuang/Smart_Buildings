@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/tmp/baseline-command-forecast-audit/verify.py", line 40, in <module>
+    np.testing.assert_allclose(np.asarray(output),s['arx_end'],rtol=0,atol=5e-12)
+  File "/home/sora/Downloads/Smart_Buildings/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1684, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/sora/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/sora/Downloads/Smart_Buildings/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 885, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=5e-12
+
+Mismatched elements: 7 / 6240 (0.112%)
+Max absolute difference among violations: 5.1159077e-12
+Max relative difference among violations: 1.74567352e-14
+ ACTUAL: array([[288.212043, 291.567078, 291.630395, ..., 294.198754, 290.532469,
+        291.480407],
+       [288.56588 , 291.786598, 291.847481, ..., 294.324033, 290.801461,...
+ DESIRED: array([[288.212043, 291.567078, 291.630395, ..., 294.198754, 290.532469,
+        291.480407],
+       [288.56588 , 291.786598, 291.847481, ..., 294.324033, 290.801461,...

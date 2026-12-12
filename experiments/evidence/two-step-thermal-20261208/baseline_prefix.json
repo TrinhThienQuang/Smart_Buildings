@@ -1,0 +1,12 @@
+{
+  "profile": "results/vacancy-thermal-20261208/full-building_train_1-fairbanks_1",
+  "steps": 2016,
+  "score": 0.04106489824394769,
+  "components": [
+    0.0004966186029681315,
+    0.011523134540512396,
+    0.029045145086950344
+  ],
+  "trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23",
+  "scope": "Same first2016steps of completed own full episode"
+}

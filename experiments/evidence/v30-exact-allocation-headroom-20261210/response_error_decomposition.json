@@ -1,0 +1,80 @@
+{
+  "scope": "Response error always uses nominal effective gain, even for commands deliberately generated with0.8/1.2gain. Earlier independent_verification RMSE uses each command design gain and combines deliberate perturbations; do not interpret that pooled number as nominal-model accuracy. Actual reward/choices/gates unchanged.",
+  "rows": [
+    {
+      "gain_scale": 0.8,
+      "nominal_gain_response_rmse_k": 0.031320570039527526,
+      "nominal_gain_response_p95_k": 0.04943761141078651,
+      "largest_errors": [
+        [
+          0.36535603591323706,
+          2592,
+          8,
+          3e-05
+        ],
+        [
+          0.2470489531924045,
+          2598,
+          25,
+          0.00033381250718658034
+        ],
+        [
+          0.2319110310216388,
+          2604,
+          18,
+          0.0003533145235985829
+        ]
+      ]
+    },
+    {
+      "gain_scale": 1.0,
+      "nominal_gain_response_rmse_k": 0.022042873906050534,
+      "nominal_gain_response_p95_k": 0.015305373383412757,
+      "largest_errors": [
+        [
+          0.2974143603523771,
+          2592,
+          8,
+          3e-05
+        ],
+        [
+          0.21145434754822645,
+          2598,
+          25,
+          0.00033381250718658034
+        ],
+        [
+          0.19523395220682005,
+          2604,
+          18,
+          0.0003533145235985829
+        ]
+      ]
+    },
+    {
+      "gain_scale": 1.2,
+      "nominal_gain_response_rmse_k": 0.0236464128711206,
+      "nominal_gain_response_p95_k": 0.036832049683908956,
+      "largest_errors": [
+        [
+          0.24813107099311082,
+          2592,
+          8,
+          3e-05
+        ],
+        [
+          0.18155832507835612,
+          2598,
+          25,
+          0.00033381250718658034
+        ],
+        [
+          0.1686156848379028,
+          2604,
+          18,
+          0.0003533145235985829
+        ]
+      ]
+    }
+  ]
+}

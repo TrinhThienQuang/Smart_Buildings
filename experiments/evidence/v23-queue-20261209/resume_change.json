@@ -1,0 +1,5 @@
+{
+  "recorded_utc": "2026-12-09T08:09:25.300983+00:00",
+  "old_dispatcher_pid": 56774,
+  "reason": "Add explicit resumption/adoption and dynamically accept declared pending experiments. Worker processes are left running; partial experiments are not restarted or overwritten."
+}

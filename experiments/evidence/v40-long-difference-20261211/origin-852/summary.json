@@ -1,0 +1,47 @@
+{
+  "origin": 852,
+  "hours": 24,
+  "baseline_observations_commands_reward_all_exact": true,
+  "occupancy_labels_actual_branch_exact": true,
+  "fixed_temperature": {
+    "rmse": 8.762586236312341e-06,
+    "max_abs": 1.572676001160289e-05
+  },
+  "fixed_water": {
+    "rmse": 0.0,
+    "max_abs": 0.0
+  },
+  "fixed_reward": {
+    "rmse": 7.463504423804151e-09,
+    "max_abs": 1.1920928955078125e-07
+  },
+  "fixed_total_reward_rmse": 3.699329771043418e-09,
+  "fixed_terminal_air": {
+    "rmse": 1.6931897206465994e-08,
+    "max_abs": 5.466505770268526e-08
+  },
+  "fixed_terminal_mass": {
+    "rmse": 2.0871143244106013e-08,
+    "max_abs": 6.928614394025034e-08
+  },
+  "feedback_temperature": {
+    "rmse": 2.123736901441906e-05,
+    "max_abs": 0.00021958898378215963
+  },
+  "feedback_water": {
+    "rmse": 0.0,
+    "max_abs": 0.0
+  },
+  "feedback_mean_loss_abs_error": 1.2158933582195885e-09,
+  "feedback_max_action_error": 0.0001640915870666504,
+  "feedback_discrete_mismatch_commands": 0,
+  "actual_branch_mean_loss": 0.06791018439515836,
+  "shadow_feedback_mean_loss": 0.06791018561105172,
+  "passes_fixed_gate": true,
+  "passes_feedback_gate": true,
+  "result_hashes": {
+    "baseline": "1c369b2334040e5a0032bc528b907ced28187d37f8dc13a96e33e86a3ddb397d",
+    "excited_feedback": "c64f82c998fb0ebfefd37aca24b9619f0ade3a2d5e3784d8febc77c2a0e8c088",
+    "shadow": "74388cb7cf0dbcd040802f3deb01facb3c5256307e8c470449446a8e83d8bfb7"
+  }
+}

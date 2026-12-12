@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-08T05:19:01.086164+00:00",
+  "decision": "rejected; no full score claimed; do not export",
+  "completed_steps": 1728,
+  "planned_steps": 2016,
+  "partial_score": 0.05182974319171552,
+  "optimistic_final_score_lower_bound": 0.04442549416432759,
+  "baseline_same2016steps": 0.04172329965504538,
+  "required_screen_score": 0.03963713467229311,
+  "reason": "All future loss is nonnegative. Even zero future loss cannot pass the declared screen gate.",
+  "terminated_pid": 344888,
+  "scope": "Our own existing1K heat-charge option only; main candidate unaffected"
+}

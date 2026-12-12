@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-12-11T07:24:54.413261+00:00",
+  "candidate": "Frozen V78 startup cooling guard over V60",
+  "train_gain": 0.05022990040074182,
+  "stress_gain": 0.06171181039646345,
+  "development_gain": 0.06743107080532806,
+  "development_wins": 10,
+  "passes_final_gate": false,
+  "limitation": "Ten-case development is repeatedly used local research evidence. It does not establish a Kaggle score. Fixed10%development gate fails. No notebook created.",
+  "baseline_public": 0.01028,
+  "target_strictly_below": 0.0095,
+  "required_relative_public_reduction": 0.07587548638132291,
+  "hypothetical_public_under_equal_relative_gain": 0.009586808592121228,
+  "hypothetical_scope": "Arithmetic sensitivity only. Local relative gain need not equal the Public gain.",
+  "verified_files": {
+    "train/full-panel.json": "203d9c7777fafc73353a9b1c358f445e5f96db89c260dae03f367593b879d94e",
+    "transfer/stress-panel.json": "ceb02fff1bda5224eaad7394ac9ea1f613a312fa6d7f1e84e1fa7182f6d4b5bd",
+    "transfer/dev-panel.json": "5ec76833f8b3865acb1e2dfa4f69f3b0be23f19500a137c68ec93faebc58b2c5",
+    "development-raw-audit.json": "ee9ba0f297dcefa78696defd083c16bf376565e433ec9f8957407c0132e241c5",
+    "stress-raw-audit.json": "08b2768ba5d50dd52e8d89fa52460d8d5fe2842ab0c5f775838e05d8f03b7546"
+  }
+}

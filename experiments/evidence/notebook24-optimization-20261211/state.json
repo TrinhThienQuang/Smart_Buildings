@@ -1,0 +1,120 @@
+{
+  "objective": "Optimize notebook24 with persuasive local physical evidence for Kaggle below 0.0095 before handing over a replacement.",
+  "submission_untouched": false,
+  "baseline_notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+  "baseline_kaggle_anchor_v22": 0.01028,
+  "baseline24_informal_kaggle_estimate": 0.0096,
+  "baseline24_not_a_confirmed_score": true,
+  "completed": [
+    {
+      "study": "v96-online-adaptation-20261211",
+      "outcome": "Rejected both forgetting coefficients: neither achieved useful active forecast improvement."
+    },
+    {
+      "study": "v97-bounded-adaptation-20261211",
+      "outcome": "Bounded covariance prevents the fast filter catastrophic numerical error, but no forecast improvement; rejected."
+    },
+    {
+      "study": "v98-economic-effort-20261211",
+      "outcome": "Four seven-day official physical runs completed: neither price setting improves either climate. Full assessment saved."
+    },
+    {
+      "study": "v99-normalized-effort-20261211",
+      "outcome": "Naive room-count scaling worsens tropical loss0.2086%. Rationale corrected to account for AHU energy normalizers; this does not test/reject the correct scaling."
+    },
+    {
+      "study": "v100-joint-schedule-search-20261211",
+      "outcome": "Four cold14-day and two hot7-day runs finished. Joint3 wins both by0.2197%/0.2216% but misses fixed1%mean screen; others fail. No validation promotion or notebook."
+    },
+    {
+      "study": "v101-cooling-curve-20261211",
+      "outcome": "Late-cooling power0.5 gains0.334% hot7days; early power2 regresses0.626%; both miss0.5%screen. No further expansion."
+    },
+    {
+      "study": "v102-synchronized-cooling-20261211",
+      "outcome": "Both pressure-limited group cooling depths fail: loss+3.374%/+6.994%, AHU running fraction exactly unchanged. Reject mechanism without wider tests."
+    },
+    {
+      "study": "v103-area-pooled-gain-20261211",
+      "outcome": "Direct cold14day gain0.0172%, hot7day gain0.0443%; neither meaningful for target. Reject further unchanged model expansion."
+    },
+    {
+      "study": "v104-notebook24-panel-fill-20261211",
+      "outcome": "Two actual fullmonth notebook24 results: B8/Fairbanks8=0.0200766825140; B7/Atlanta8=0.0057737726760. New rough mixed-panel estimate0.00957;4measured and6oldV78proxy rows, still not below target."
+    },
+    {
+      "study": "v105-zone-heating-gap-20261211 / v106-heating-allocation-union-20261211",
+      "outcome": "Both cold14day outputs/trajectory SHA exactly match, loss0.0487706007999 vs24 0.0491105032964, gain0.6921%. Hot2016commands both exactly baseline. Standalone1%screen not passed; genuinely promising partial improvement retained for a separately frozen combined experiment."
+    },
+    {
+      "study": "v107-unbound-supply-budget-20261211",
+      "outcome": "Optimistic fixed-trajectory electrical metering opportunity <0.22% on all6profiles; no physical policy trial, no claimed actual gain."
+    },
+    {
+      "study": "v108-combined-allocation-20261211",
+      "outcome": "All3fullmonth runs complete: pooled0.7167%gain vs24. Tropical7day regresses0.1217%; hot7day gains0.3342% by exact action reuse. Partial historical projection0.009585 remains above target."
+    },
+    {
+      "study": "v109-early-zonal-heat-20261211",
+      "outcome": "B8/Fairbanks8 fullmonth loss0.0201432967795 vs24 0.0200766825140: regression0.3318%. Hot2016commands exact24. Reject earlier-heating expansion; session49928 terminal exit0."
+    },
+    {
+      "study": "v110-ready-cooling-20261211",
+      "outcome": "Actual7day hot gain0.3233% vs24, tropical regression0.2369%; both worse than V108. Reject promotion."
+    },
+    {
+      "study": "v111-measured-panel-20261211",
+      "outcome": "All10actual selected-controller fullmonths complete, no proxies; localmean0.00698461109931 vsV22 0.00760056453938, gain8.104%. Every scenario and all5weather groups improvevs22. Rough Kaggle projections direct0.00944690 / historical0.00953459 straddle target; not qualified."
+    },
+    {
+      "study": "v112-late-heating-20261211",
+      "outcome": "B1/Fairbanks1 fullmonth loss0.0419663453209 vs parent0.0417345404112; regression0.5554%, comfort increase0.000358697. Fails both declared gates. No case1 expansion."
+    },
+    {
+      "study": "v113-schedule-confirmation-20261211",
+      "outcome": "Read-only schedule helper screen on11actual monthly trajectories finds0eligible calls where previously expected opening is<1h away but rawsoon false and countzero. No physical runs or candidate notebook; drop this mechanism."
+    }
+  ],
+  "running": {},
+  "export_requirement": "A local pass alone does not establish high probability. Require meaningful total-loss gain, full duration and separate weather/seed checks, all directly on the selected controller before projecting Kaggle.",
+  "does_not_authorize": "No automatic Kaggle submission, no external solution downloads.",
+  "last_progress": "Updated notebook24 to exactly the best measuredV108controller; retained readable Vietnamese presentation and confirmed6048saved-historycommands plusreset parity. Final artifact ready for user submission.",
+  "next_required": "No further optimization. User will import and submit the final notebook manually.",
+  "latest_baseline_projection": {
+    "point": 0.009570010609292986,
+    "measured_month_rows": 4,
+    "remaining_v78_proxy_rows": 6,
+    "public_target_verified": false
+  },
+  "latest_kaggle_status": {
+    "source": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/submissions",
+    "observed_date": "2026-12-11",
+    "method": "Authenticated Chrome visible submissions page, read only",
+    "notebook23": "exp-quang-thermal-v23-startup-guard - Version1; Notebook Running;6h ago; no public score",
+    "notebook22": 0.01028,
+    "previous_thermal_anchor": 0.01269,
+    "submission_or_selection_modified": false
+  },
+  "user_clarification": "User asks whether best current rough estimate is around0.0095 and explicitly does not need an exact forecast. Report central~0.00949 from direct0.0094469 and history-adjusted0.0095346; distinguish this from a measured Kaggle score. Current final notebook file remains unchanged; research source isV108.",
+  "optimization_stopped_at_user_request": true,
+  "selected_final_controller": {
+    "study": "v108-combined-allocation-20261211 with v111 fullpanel",
+    "controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+    "actual_monthly_development_cases": 10,
+    "gain_vs_v22": 0.08104048546409126,
+    "direct_projection": 0.009446903809429141,
+    "historical_projection": 0.009534587653326211,
+    "notebook_qualified": true,
+    "handoff_basis": "User explicitly accepted current best with a rough forecast around0.0095 and instructed stopping optimization and updating notebook24 for manual submission. No claim of verified Kaggle score."
+  },
+  "handoff": {
+    "notebook": "notebooks/24_submit_adaptive_opening.ipynb",
+    "notebook_sha256": "4ee9235a59b3c7ad24755da1723d967ab1527b0c7ccd72ea3d9fead698ea7874",
+    "evidence": "experiments/evidence/notebook24-handoff-20261211",
+    "manual_kaggle_title": "exp-quang-thermal-v24-final",
+    "input": "Smart Buildings Competition (neurips-2026-smart-buildings)",
+    "accelerator": "None / CPU",
+    "internet": "Off",
+    "kaggle_submission_performed": false
+  }
+}

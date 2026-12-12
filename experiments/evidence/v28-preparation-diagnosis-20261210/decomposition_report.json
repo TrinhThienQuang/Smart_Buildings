@@ -1,0 +1,484 @@
+{
+  "scope": "Validate forecast qualification using only matured, actually executed history.\n\nOld parameters and exogenous forecasts are frozen at issue time. The replay\ndoes not occur until the executed commands and delayed room target exist.\nNo future command, room sensor or simulator state is supplied to the guard.\nThis is conditional model qualification, not reward improvement.\n",
+  "sources": {
+    "smart_buildings/learning/bounded_mass_observer.py": "99b2747ac97c2ead066a5db97785bcb38c55c6f52b63b2f79875483fc497b19c",
+    "smart_buildings/learning/historical_forcing_forecast.py": "15388c43cfb2e158a4e8b52ee02d7e234c913b9e4d78ce5ad497815c35459fff",
+    "smart_buildings/learning/adaptive_plant_policy.py": "1b243673f716b37349b70fc7e34cb866c4e21f31284236d689ef7eca28644cb7",
+    "scripts/decompose_preparation_forecasts.py": "b98f5d673a54f912dcffc292aaef819239d99578ccb2c818d5c79a813f2f33f4",
+    "smart_buildings/learning/thermal_fast_policy.py": "e4bdea5a4613a8c9e899aca406bdbedc85200c488c479e0928f88b5a2e3e4f85",
+    "scripts/assess_predictive_trials.py": "e26c6e44bd60a86c20ae8e25d6b5e4fdc4683b9e1a5d9e486cb3b759c17aba31",
+    "smart_buildings/learning/filtered_hybrid_forecast.py": "6fbae78803f2aa1d69fb66c407a3edb8e2423413e794fcbd2e0c754b09f9872f",
+    "smart_buildings/learning/rolling_forecast_guard.py": "9f8c4607916949cb72ffab0e1299f809463f6984c17fd255770ab3aae5396abe",
+    "smart_buildings/learning/thermal_load_policy.py": "9e8023dc04c271c37804fcfcf94006773baee473577aa0b8bebb039e9747b42f",
+    "scripts/diagnose_preparation_forecasts.py": "69d4cb23d490ec547e2f8240fc4fdd54fd64721432214a4f4e2987ce12366274",
+    "smart_buildings/learning/filtered_mass_observer.py": "b12f5fd125d031e1670a1a0d823d714caa2d8d97490be32a56a90dd7dd474c8d"
+  },
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "preparation_origins": 32,
+      "eligible_preparation_origins": 0,
+      "eligible_preparation_days": 0,
+      "eligibility_fraction": 0.0,
+      "metrics": {
+        "12": null,
+        "36": null
+      },
+      "passes_guard_gate": false,
+      "preparation_phase_diagnostics": {
+        "12": {
+          "all_preparation_p95_k": 0.7998867749599325,
+          "top_zone_p95_k": [
+            {
+              "zone": "VAV_36",
+              "p95_k": 1.7537629074484573
+            },
+            {
+              "zone": "VAV_37",
+              "p95_k": 1.4566013295899625
+            },
+            {
+              "zone": "VAV_19",
+              "p95_k": 1.445065582279824
+            },
+            {
+              "zone": "VAV_26",
+              "p95_k": 1.3806824135181301
+            },
+            {
+              "zone": "VAV_7",
+              "p95_k": 1.3439148114154165
+            }
+          ]
+        },
+        "36": {
+          "all_preparation_p95_k": 0.8357412772583016,
+          "top_zone_p95_k": [
+            {
+              "zone": "VAV_7",
+              "p95_k": 6.593021722296113
+            },
+            {
+              "zone": "VAV_26",
+              "p95_k": 6.5436095139560555
+            },
+            {
+              "zone": "VAV_19",
+              "p95_k": 6.483914145618498
+            },
+            {
+              "zone": "VAV_36",
+              "p95_k": 3.8754411350609863
+            },
+            {
+              "zone": "VAV_9",
+              "p95_k": 3.42841776058797
+            }
+          ]
+        }
+      },
+      "retrospective_matches_original_causal_audit": {
+        "12": {
+          "rmse_k": 0.23231410348248505,
+          "absolute_error_p95_k": 0.4246243229816059,
+          "samples": 275
+        },
+        "36": {
+          "rmse_k": 0.4653386202877758,
+          "absolute_error_p95_k": 0.8725401080467349,
+          "samples": 275
+        }
+      },
+      "preparation_decision_trace": [
+        {
+          "origin": 2280,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 0,
+            "36": 0
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 2292,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 0,
+            "36": 0
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 2568,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 2,
+            "36": 2
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 2580,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 2,
+            "36": 2
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 2856,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 4,
+            "36": 4
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 2868,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 4,
+            "36": 4
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 3144,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 6,
+            "36": 6
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 3156,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 6,
+            "36": 6
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 3432,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 8,
+            "36": 8
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 3444,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 8,
+            "36": 8
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 4296,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 10,
+            "36": 10
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 4308,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 10,
+            "36": 10
+          },
+          "maximum_radius_k": {}
+        },
+        {
+          "origin": 4584,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 12,
+            "36": 12
+          },
+          "maximum_radius_k": {
+            "12": 4.0798617969833915,
+            "36": 8.284893553059256
+          }
+        },
+        {
+          "origin": 4596,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 12,
+            "36": 12
+          },
+          "maximum_radius_k": {
+            "12": 4.0798617969833915,
+            "36": 8.284893553059256
+          }
+        },
+        {
+          "origin": 4872,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 14,
+            "36": 14
+          },
+          "maximum_radius_k": {
+            "12": 3.7148934167550536,
+            "36": 8.260809735509595
+          }
+        },
+        {
+          "origin": 4884,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 14,
+            "36": 14
+          },
+          "maximum_radius_k": {
+            "12": 3.7148934167550536,
+            "36": 8.260809735509595
+          }
+        },
+        {
+          "origin": 5160,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 16,
+            "36": 16
+          },
+          "maximum_radius_k": {
+            "12": 3.3499250365267157,
+            "36": 8.236725917959934
+          }
+        },
+        {
+          "origin": 5172,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 16,
+            "36": 16
+          },
+          "maximum_radius_k": {
+            "12": 3.3499250365267157,
+            "36": 8.236725917959934
+          }
+        },
+        {
+          "origin": 5448,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 18,
+            "36": 18
+          },
+          "maximum_radius_k": {
+            "12": 2.9849566562983716,
+            "36": 8.212642100410273
+          }
+        },
+        {
+          "origin": 5460,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 18,
+            "36": 18
+          },
+          "maximum_radius_k": {
+            "12": 2.9849566562983716,
+            "36": 8.212642100410273
+          }
+        },
+        {
+          "origin": 6312,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 20,
+            "36": 20
+          },
+          "maximum_radius_k": {
+            "12": 2.7871994629102925,
+            "36": 8.188558282860612
+          }
+        },
+        {
+          "origin": 6324,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 20,
+            "36": 20
+          },
+          "maximum_radius_k": {
+            "12": 2.7871994629102925,
+            "36": 8.188558282860612
+          }
+        },
+        {
+          "origin": 6600,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 22,
+            "36": 22
+          },
+          "maximum_radius_k": {
+            "12": 2.6228540908202818,
+            "36": 8.037107769377629
+          }
+        },
+        {
+          "origin": 6612,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 22,
+            "36": 22
+          },
+          "maximum_radius_k": {
+            "12": 2.6228540908202818,
+            "36": 8.037107769377629
+          }
+        },
+        {
+          "origin": 6888,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 24,
+            "36": 24
+          },
+          "maximum_radius_k": {
+            "12": 2.4590358541459145,
+            "36": 7.7582905599613206
+          }
+        },
+        {
+          "origin": 6900,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 24,
+            "36": 24
+          },
+          "maximum_radius_k": {
+            "12": 2.4590358541459145,
+            "36": 7.7582905599613206
+          }
+        },
+        {
+          "origin": 7176,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 26,
+            "36": 26
+          },
+          "maximum_radius_k": {
+            "12": 2.295217617471553,
+            "36": 7.479473350545024
+          }
+        },
+        {
+          "origin": 7188,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 26,
+            "36": 26
+          },
+          "maximum_radius_k": {
+            "12": 2.295217617471553,
+            "36": 7.479473350545024
+          }
+        },
+        {
+          "origin": 7464,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 28,
+            "36": 28
+          },
+          "maximum_radius_k": {
+            "12": 2.131399380797186,
+            "36": 7.200656141128717
+          }
+        },
+        {
+          "origin": 7476,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 28,
+            "36": 28
+          },
+          "maximum_radius_k": {
+            "12": 2.131399380797186,
+            "36": 7.200656141128717
+          }
+        },
+        {
+          "origin": 8328,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 30,
+            "36": 30
+          },
+          "maximum_radius_k": {
+            "12": 1.9675811441228188,
+            "36": 6.92183893171241
+          }
+        },
+        {
+          "origin": 8340,
+          "phase": "preparation",
+          "eligible": false,
+          "counts": {
+            "12": 30,
+            "36": 30
+          },
+          "maximum_radius_k": {
+            "12": 1.9675811441228188,
+            "36": 6.92183893171241
+          }
+        }
+      ],
+      "reference_trajectory_sha256": "78bec18c32f484df68710704cf1bc4b9ed26487c397ba4db8537ca5843fedc23"
+    }
+  ],
+  "diagnostic_pair_gate_pass": false,
+  "old_unconditional_model_gate_still_failed": true,
+  "reward_improvement_proven": false,
+  "public_target_verified": false
+}

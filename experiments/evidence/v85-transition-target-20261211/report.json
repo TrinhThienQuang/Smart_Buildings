@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 2880,
+      "score": 0.04823615570187738,
+      "baseline": 0.04828628425160686,
+      "gain": 0.001038152976697737,
+      "component_deltas": [
+        4.12585526584644e-05,
+        -3.2451103745390064e-05,
+        -5.893589395176147e-05
+      ],
+      "evaluated": 470,
+      "changed": 320,
+      "exact_replayed_commands": 2880,
+      "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-fairbanks_1.npz",
+      "baseline_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+      "raw_sha256": "db8d017a27efa7e0c2e3ba42c64aad84980b8ba7216afd18f22c3c8c469f83e1",
+      "manifest_sha256": "cb14e31b7f57b46128885b5075f41cd7857018be810115bf3dd86ce8b809f7c4"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2880,
+      "score": 0.01328965658960644,
+      "baseline": 0.013292042567789193,
+      "gain": 0.0001795042538107472,
+      "component_deltas": [
+        1.0982964616677773e-05,
+        -1.1195546572302651e-05,
+        -2.1733729388670463e-06
+      ],
+      "evaluated": 504,
+      "changed": 498,
+      "exact_replayed_commands": 2880,
+      "baseline_source": "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v63-layout-panel-20261211/full-phoenix_5.npz",
+      "baseline_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77",
+      "raw_sha256": "cc1f5eb7859f62bbe6097fc94e6c00bf8f3298ec413106d2299c3953afd5d399",
+      "manifest_sha256": "cb14e31b7f57b46128885b5075f41cd7857018be810115bf3dd86ce8b809f7c4"
+    }
+  ],
+  "pooled_gain": 0.0008528086199265372,
+  "worst_pair_regression": -0.0001795042538107472,
+  "checks": {
+    "pooled_gain": false,
+    "pair_regression": true
+  },
+  "passes": false,
+  "scope": "Ten-day local official feedback screen, no notebook or Kaggle qualification",
+  "verifier_sha256": "a4d5668195b6473104ed365f3865965fb8ec10034c4f1da022888812324abc19"
+}

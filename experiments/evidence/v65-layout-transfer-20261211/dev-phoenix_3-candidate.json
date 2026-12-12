@@ -1,0 +1,27 @@
+{
+  "label": "dev-phoenix_3-candidate",
+  "case": "phoenix_3",
+  "pair": [
+    "building_train_7",
+    "phoenix_3"
+  ],
+  "steps": 8640,
+  "sha256": "0f98cf7d6459343e9859230f85efeb20b7704f4672bab0d9bf2ba5732b7fb60a",
+  "config_sha256": "e1baa451f480fb133605faf891cb6de284b7c3be3c5515fe2c55167e9749466d",
+  "score": 0.005689578237383507,
+  "components": [
+    0.00016081627495837203,
+    0.0044372263099969,
+    0.0010915356554882978
+  ],
+  "control": "candidate",
+  "replayed_commands": 8640,
+  "baseline": 0.005691200978507941,
+  "baseline_sha256": "1ec7ddf28f41a445944cc5ca247d63ff8945585cab5f9f8e82ef0fd8d4a62306",
+  "gain": 0.00028513157953169443,
+  "component_deltas": [
+    3.78324152466547e-05,
+    -3.187570382444209e-05,
+    -7.579453338419501e-06
+  ]
+}

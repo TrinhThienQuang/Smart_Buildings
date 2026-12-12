@@ -1,0 +1,25 @@
+{
+  "variant": "23",
+  "pair": [
+    "building_train_7",
+    "atlanta_8"
+  ],
+  "steps": 4032,
+  "seed": 42,
+  "score": 0.005053833814339929,
+  "components": [
+    5.429823376471312e-05,
+    0.001416932799155268,
+    0.003582602778980857
+  ],
+  "notebook_sha256": "79f5042a41de4fd402c697ce8a7c33260420f56ec99ec9b5b967bc564fc2ce35",
+  "scenario_sha256": "dc5c1f96b7f5c2cf1948fb1ce8c5dd3a387e7178d8aa935fe79bd75b3dce686c",
+  "runner_sha256": "11d1bf9c5a4a31f34f0db4f4d94033c6d31f189d1500ff9f989b84404033bca1",
+  "raw_sha256": "e9c7f98f46afd6e736ee70cca391700817e67566f575fa374b53a8c129f7c44a",
+  "elapsed_seconds": 661.2727639090001,
+  "phase_zone_calls": 0,
+  "phase_matured_calls": 0,
+  "phase_raw_sse": 0.0,
+  "phase_corrected_sse": 0.0,
+  "public_score": false
+}

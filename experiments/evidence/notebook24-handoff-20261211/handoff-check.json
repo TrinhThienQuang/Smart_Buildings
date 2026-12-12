@@ -1,0 +1,39 @@
+{
+  "notebook_sha256": "4ee9235a59b3c7ad24755da1723d967ab1527b0c7ccd72ea3d9fead698ea7874",
+  "executable_controller_ast_equal": true,
+  "cell_compilation_and_sequential_controller_execution_passed": true,
+  "action_replays": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "exact_saved_commands": 4032,
+      "reset_matches_first_command": true,
+      "raw_sha256": "9bec06ac1b5286a36e5b156c8db97d5aaaa2da249971d2ac5fdfb6e35eecd563"
+    },
+    {
+      "pair": [
+        "building_train_8",
+        "phoenix_4"
+      ],
+      "exact_saved_commands": 2016,
+      "reset_matches_first_command": true,
+      "raw_sha256": "1427fe9dfd781fa4ca4d0d6a2bf57e1c9fefd8b9d491fb05b83e924ded66a4aa"
+    }
+  ],
+  "notebook_format": "not installed; retained original notebook schema",
+  "controller_imports": [
+    "__future__",
+    "collections",
+    "dataclasses",
+    "json",
+    "numpy",
+    "pathlib",
+    "re",
+    "typing"
+  ],
+  "external_models_or_network_required_for_controller": false,
+  "kaggle_gateway_unchanged": true,
+  "kaggle_submission_performed": false
+}

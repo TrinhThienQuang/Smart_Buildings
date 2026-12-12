@@ -1,0 +1,70 @@
+{
+  "hypothesis": "Search interactions among night heat retention, cooling preparation and stored cooling instead of adding single tiny heuristic corrections.",
+  "sampling": "Four Latin-hypercube points, fixed RNG seed20261211; no development scores enter candidate generation.",
+  "bounds": {
+    "recovery_hours": [
+      1.0,
+      5.0
+    ],
+    "storage_k": [
+      0.0,
+      4.0
+    ],
+    "setback_k": [
+      5.0,
+      25.0
+    ]
+  },
+  "settings": {
+    "joint1": {
+      "recovery_hours": 3.8572,
+      "storage_k": 3.897,
+      "setback_k": 7.0656
+    },
+    "joint2": {
+      "recovery_hours": 4.8748,
+      "storage_k": 1.9249,
+      "setback_k": 24.0472
+    },
+    "joint3": {
+      "recovery_hours": 2.0531,
+      "storage_k": 0.015,
+      "setback_k": 13.6844
+    },
+    "joint4": {
+      "recovery_hours": 1.5063,
+      "storage_k": 2.6444,
+      "setback_k": 17.9389
+    }
+  },
+  "seed": 42,
+  "cases": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 4032
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016
+    }
+  ],
+  "selection": "Use actual weighted loss and all costs to the episode end. Compare each case with the same-duration notebook24 reference. Select best mean relative gain only if >=1%, neither case regresses over1%, comfort component delta <=0.0003 on either case. All failures remain recorded.",
+  "next": "Any selected setting must pass longer separate-layout/weather/seed comparisons directly against notebook24 and V22. A Kaggle projection must retain a margin below0.0095, not just a rounded point estimate. No automatic notebook build.",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "wrapper_sha256": "0e6ca760f607d6e61abdfa408f2582fe5b635bdd2743c442fa30a043bdc736ff",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "sources": {
+    "experiments/evidence/v100-joint-schedule-search-20261211/controller-joint1.py": "220c18964869f18bac3207187c699bd4cf9b99fd4a9b3d484d916ada0a82b112",
+    "experiments/evidence/v100-joint-schedule-search-20261211/controller-joint2.py": "d8ebed558d3f07406da681cad488942288e5cd567111b43e14c8db79fe0546ed",
+    "experiments/evidence/v100-joint-schedule-search-20261211/controller-joint3.py": "ae52347af64afec4edc68a8e2cad9578e2d78337120eff65bb21eb31de94edae",
+    "experiments/evidence/v100-joint-schedule-search-20261211/controller-joint4.py": "63652eb9cacf2e80b9e3423230a63d68a4c9bacfe6881fc27cf573bbe36ed7dd"
+  },
+  "submission_modified": false,
+  "public_score": false
+}

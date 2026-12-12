@@ -1,0 +1,6 @@
+{
+ "parent":"experiments/evidence/v32-joint-without-pressure-20261210/protocol.json",
+ "hypothesis":"V32 1h heating preparation plus a time-limited deep floor can conserve overnight heat without carrying all deep setback into morning recovery. Outside occupancy only, past opening phase required, weekday adjusted as in V32. Extra 15K when >=6h to next nominal weekday opening, linearly removed between 6h and 3h, zero throughout the final 3h. Keep the original cooling and recovery rules. Timings not tuned on candidate results.",
+ "steps":4608,"gate":{"minimum_reduction_vs_joint_cold":0.01,"minimum_reduction_vs_v22_cold":0.05,"maximum_weighted_comfort_delta_vs_joint":0.00002,"minimum_changed_nights":2},
+ "scope":"Always enabled including final day, both weekend returns and at least 24h after last weekend. First Fairbanks with the real simulator. If cold passes, open remaining four V32 train cases and keep the original V32 full-panel, full-month, stress and final 10% gates. No Public submission."
+}

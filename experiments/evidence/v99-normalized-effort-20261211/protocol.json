@@ -1,0 +1,23 @@
+{
+  "hypothesis": "Correct the total-power versus summed-room-comfort objective for layout size under uniform expected per-room occupancy.",
+  "formula": "Multiply both electricity and coil-heat proxy prices by N/39; N is the number of metadata-mapped rooms. The 39-room layout remains algebraically unchanged.",
+  "parameters": "No fitted parameter, building-specific lookup, new model weights or occupancy labels.",
+  "primary_case": [
+    [
+      "building_train_2",
+      "singapore_1"
+    ]
+  ],
+  "steps": 2016,
+  "seed": 42,
+  "selection": "Direct seven-day tropical training loss must improve by at least 0.5%, with comfort component increase <=0.0002. A pass leads to a longer, separate-layout comparison, never immediate export.",
+  "next": "Test separate larger and smaller layouts with the same formula, then full-month actual notebook24 comparisons and seed/weather diversity before a Kaggle projection.",
+  "base_sha256": "af8be351eb186557c3409ca3c5b3960b551d0d37f073028fe029b8dfca575a9f",
+  "runner_sha256": "abc115c9f21a7c213d359e56b2d2490120907f1cabf5729c68bef406f3e44a9a",
+  "wrapper_sha256": "56f3a24a6ae65dfb6345bac71dc3048a21829251fb8d94f5cf605851f425b6c3",
+  "sources": {
+    "experiments/evidence/v99-normalized-effort-20261211/controller-scaled.py": "d2e3ae61e03e870c1f77729560aa315ed601933b262bc140329e6a105080f7ac"
+  },
+  "submission_modified": false,
+  "public_score": false
+}

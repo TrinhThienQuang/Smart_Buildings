@@ -1,0 +1,132 @@
+{
+  "rows": 794518,
+  "features": 42,
+  "receipts": [
+    {
+      "case": "normal-00",
+      "rows": 46527,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-01",
+      "rows": 46527,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-02",
+      "rows": 101405,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-03",
+      "rows": 64422,
+      "unscaled_mass": 0.09375
+    },
+    {
+      "case": "normal-04",
+      "rows": 94247,
+      "unscaled_mass": 0.09375
+    },
+    {
+      "case": "normal-15",
+      "rows": 101405,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-16",
+      "rows": 46527,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-17",
+      "rows": 101405,
+      "unscaled_mass": 0.0625
+    },
+    {
+      "case": "normal-18",
+      "rows": 64422,
+      "unscaled_mass": 0.09375
+    },
+    {
+      "case": "normal-19",
+      "rows": 94247,
+      "unscaled_mass": 0.09375
+    },
+    {
+      "case": "v35-564-baseline",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v35-564-excited",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v35-852-baseline",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v35-852-excited",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v35-1140-baseline",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v35-1140-excited",
+      "rows": 1404,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v45-216-baseline",
+      "rows": 6240,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v45-216-excited",
+      "rows": 6240,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v45-468-baseline",
+      "rows": 6240,
+      "unscaled_mass": 0.025
+    },
+    {
+      "case": "v45-468-excited",
+      "rows": 6240,
+      "unscaled_mass": 0.025
+    }
+  ],
+  "sample_weight_sum": 794518.0000000007,
+  "sample_weight_mean": 1.0000000000000009,
+  "models_sha256": "75afdc4bef4610cb4c3055a2852b33474087530551037fef24cc4c4e6b49673f",
+  "fit": {
+    "full": {
+      "fit_s": 13.274049655999988,
+      "features": 42
+    },
+    "ablation": {
+      "fit_s": 9.945669450000423,
+      "features": 27
+    }
+  },
+  "candidate_residual_sensitivity": {
+    "full": {
+      "changed_residual_rooms": 39,
+      "rooms": 39,
+      "max_residual_change_k": 0.4476801859705289
+    },
+    "ablation": {
+      "changed_residual_rooms": 0,
+      "rooms": 39,
+      "max_residual_change_k": 0.0
+    }
+  },
+  "target_tail_fraction_over2": 0.0
+}

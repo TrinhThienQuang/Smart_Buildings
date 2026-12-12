@@ -1,0 +1,7 @@
+{
+  "building": "building_train_1",
+  "weather": "fairbanks_1",
+  "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88",
+  "features_sha256": "46bd920da3a4b3796e61e429653b6510a7aa436eff152fc11eb7aa4565279f6a",
+  "rows": 325728
+}

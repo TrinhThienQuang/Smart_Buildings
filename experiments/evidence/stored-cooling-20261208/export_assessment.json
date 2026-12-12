@@ -1,0 +1,7 @@
+{
+  "scope": "StoredCooling completed development10; comparison passes_gate applied train5%rule in old supervisor, not the25% export gate. Export builder separately enforces25%.",
+  "actual_reduction": 0.19190534027943573,
+  "required_export_reduction": 0.25,
+  "passes_export": false,
+  "next_candidate": "VacancyAwareThermalPolicy, own12step observed-vacancy rule"
+}

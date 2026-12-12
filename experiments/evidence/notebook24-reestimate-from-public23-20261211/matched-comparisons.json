@@ -1,0 +1,59 @@
+{
+  "public23": 0.00965,
+  "selected_controller_sha256": "1d2f2c2f3913db31b504b3eb317b7b5318d2e07d0a7173a4a7a2493db55252cc",
+  "comparisons": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "steps": 8640,
+      "score23": 0.04208479707793871,
+      "score24final": 0.041734540411248924,
+      "relative_gain": 0.008322641215095627,
+      "projection_from_public23": 0.009569686512274328,
+      "baseline_receipt": "experiments/evidence/submission24-phase-load-20261211/screen-23-building_train_1-fairbanks_1.json",
+      "final_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-0.json"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "steps": 2016,
+      "score23": 0.012197056855444633,
+      "score24final": 0.012150044883402723,
+      "relative_gain": 0.003854370164793064,
+      "projection_from_public23": 0.009612805327909748,
+      "baseline_receipt": "experiments/evidence/submission24-phase-load-20261211/screen-23-building_train_1-phoenix_5.json",
+      "final_receipt": "experiments/evidence/v101-cooling-curve-20261211/late-0.json"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "steps": 2016,
+      "score23": 0.004339720793694372,
+      "score24final": 0.004337568390087293,
+      "relative_gain": 0.0004959774394257543,
+      "projection_from_public23": 0.009645213817709542,
+      "baseline_receipt": "experiments/evidence/submission27-opening-reserve-20261211/screen-23-building_train_2-singapore_1.json",
+      "final_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-3.json"
+    },
+    {
+      "pair": [
+        "building_train_7",
+        "atlanta_8"
+      ],
+      "steps": 4032,
+      "score23": 0.005053833814339929,
+      "score24final": 0.004966908357304751,
+      "relative_gain": 0.017199904118044507,
+      "projection_from_public23": 0.00948402092526087,
+      "baseline_receipt": "experiments/evidence/submission24-phase-load-20261211/screen-23-building_train_7-atlanta_8.json",
+      "final_receipt": "experiments/evidence/v108-combined-allocation-20261211/combined-2.json"
+    }
+  ],
+  "scope": "Only actual same-horizon paired scores. Do not pool7/14/30day losses or label these as the whole monthly notebook23 panel. Phoenix7day physical result belongs to V101but is reusable for V108 after its recorded exact2016command induction."
+}

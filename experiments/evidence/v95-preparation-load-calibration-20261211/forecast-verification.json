@@ -1,0 +1,45 @@
+{
+  "passes": true,
+  "rows": [
+    {
+      "pair": [
+        "building_train_1",
+        "fairbanks_1"
+      ],
+      "exact_reference_commands": 8640,
+      "forecast_metrics_exact": true,
+      "coverage_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 22386,
+      "source_sha256": "6e54ea49f8060628fad1e5f3983a5dfdefdb109293b0e9068bfb4338e2714a88"
+    },
+    {
+      "pair": [
+        "building_train_1",
+        "phoenix_5"
+      ],
+      "exact_reference_commands": 8640,
+      "forecast_metrics_exact": true,
+      "coverage_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 23790,
+      "source_sha256": "4510fd8ce9225f1f5b2733859905c70a4e01d8852344b25c0bed0f57d9e23a77"
+    },
+    {
+      "pair": [
+        "building_train_2",
+        "singapore_1"
+      ],
+      "exact_reference_commands": 8640,
+      "forecast_metrics_exact": true,
+      "coverage_exact": true,
+      "past_issue_plus2_le_current_only": true,
+      "room_calls": 51850,
+      "source_sha256": "b8010cc57c0d3775bf829cd0e868825606590adedb7ddaf77c26ff3053c06d98"
+    }
+  ],
+  "check_sha256": "f7f93963f6b81de3beac8a5663315c40e73090f2b977a323ce3a9f9ac0890953",
+  "script_sha256": "4ee5bc782f85bf3aeba2fedfb2639b7d3c277ad1e538a4c637f86adea2d57427",
+  "policy_sha256": "7f0f30c652e5988f2a88a3f06fdc1e27690937e86d7215b0ca9a7feeb0367743",
+  "scope": "Independent V78event replay, exact metric/coverage and timestamp reconstruction without importing V95. Current/future labels are grader-only and cannot enter the deployed policy. No score inference."
+}
