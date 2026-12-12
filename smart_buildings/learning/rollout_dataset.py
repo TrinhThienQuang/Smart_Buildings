@@ -31,34 +31,36 @@ def safe_child(root, relative):
     return result
 
 
-def _is_direct_rollout_root(root):
+def _is_direct_rollout_root(root, expected_policy='pid_water'):
     root = Path(root)
     if not root.is_dir() or (root / 'collection_manifest.json').is_file():
         return False
-    for meta_path in root.glob('building_*/*/pid_water/rollout_metadata.json'):
+    for meta_path in root.glob(f'building_*/*/{expected_policy}/rollout_metadata.json'):
         if meta_path.is_file():
             return True
     return False
 
 
-def find_collection(input_root, explicit=None):
+def find_collection(input_root, explicit=None, expected_policy='pid_water'):
     if explicit is not None:
         root = Path(explicit)
-        if (root / 'collection_manifest.json').is_file() or _is_direct_rollout_root(root):
+        if (expected_policy == 'pid_water' and (root / 'collection_manifest.json').is_file()) or _is_direct_rollout_root(root, expected_policy=expected_policy):
             return root
         raise ValueError(
             'DATASET_INPUT must contain collection_manifest.json or direct '
-            '<building>/<weather>/pid_water/rollout_metadata.json directories'
+            f'<building>/<weather>/{expected_policy}/rollout_metadata.json directories'
         )
     input_path = Path(input_root)
-    manifest_roots = sorted({
-        p.parent.resolve()
-        for p in input_path.rglob('collection_manifest.json')
-        if read_json(p).get('purpose') == 'train-starter'
-    })
+    manifest_roots = []
+    if expected_policy == 'pid_water':
+        manifest_roots = sorted({
+            p.parent.resolve()
+            for p in input_path.rglob('collection_manifest.json')
+            if read_json(p).get('purpose') == 'train-starter'
+        })
     direct_roots = set()
     for meta_path in input_path.rglob('rollout_metadata.json'):
-        if meta_path.parent.name != 'pid_water' or len(meta_path.parents) < 4:
+        if meta_path.parent.name != expected_policy or len(meta_path.parents) < 4:
             continue
         building_dir = meta_path.parents[2]
         candidate_root = meta_path.parents[3].resolve()
@@ -73,7 +75,7 @@ def find_collection(input_root, explicit=None):
     if len(candidates) != 1:
         listed = [str(c) for c in candidates]
         raise ValueError(
-            f'Expected one train dataset; found {len(candidates)} ({listed}). '
+            f'Expected one train dataset for policy {expected_policy!r}; found {len(candidates)} ({listed}). '
             'Set DATASET_INPUT explicitly or attach only one train rollout dataset.'
         )
     return candidates[0]
@@ -90,7 +92,7 @@ def temporal_indices(steps, train_fraction=.8, purge_steps=288, stride=1):
     return fit, valid
 
 
-def _load_validated_episode(folder, building, weather, expected_steps, entry, source_files=None, expected_policy="pid_water"):
+def _load_validated_episode(folder, building, weather, expected_steps, entry, source_files=None, expected_policy='pid_water'):
     if building not in TRAIN_BUILDINGS:
         raise ValueError(f'Not an allowed train building: {building}')
     meta = read_json(folder / 'rollout_metadata.json')
@@ -138,12 +140,13 @@ def _load_validated_episode(folder, building, weather, expected_steps, entry, so
             used.add(index)
     occupancy = [float(row['occupancy']) for row in rows]
     return {'entry': entry, 'metadata': meta, 'observations': obs,
-            'continuous_actions': actions, 'occupancy_max': max(occupancy),
+            'continuous_actions': actions, 'rewards': rewards,
+            'occupancy_max': max(occupancy),
             'file_hashes': {name: sha256(folder / name) for name in (
                 'rollout.npz', 'rollout_metadata.json', 'summary.json', 'timeseries.csv')}}
 
 
-def _load_direct_collection(root, expected_steps=8640):
+def _load_direct_collection(root, expected_steps=8640, expected_policy='pid_water'):
     root = Path(root)
     if not root.is_dir():
         raise ValueError(f'Dataset root does not exist: {root}')
@@ -158,7 +161,7 @@ def _load_direct_collection(root, expected_steps=8640):
     for meta_path in meta_files:
         folder = meta_path.parent
         rel_parts = folder.relative_to(root).parts
-        if len(rel_parts) != 3 or rel_parts[2] != 'pid_water':
+        if len(rel_parts) != 3 or rel_parts[2] != expected_policy:
             raise ValueError(f'Unexpected direct rollout directory layout: {folder.relative_to(root)}')
         building, weather = rel_parts[0], rel_parts[1]
         if building not in TRAIN_BUILDINGS:
@@ -172,9 +175,12 @@ def _load_direct_collection(root, expected_steps=8640):
             'building': building,
             'weather': weather,
             'steps': meta_peek.get('num_steps'),
-            'relative_directory': f'{building}/{weather}/pid_water',
+            'relative_directory': f'{building}/{weather}/{expected_policy}',
         }
-        episode = _load_validated_episode(folder, building, weather, expected_steps, entry, source_files=None)
+        episode = _load_validated_episode(
+            folder, building, weather, expected_steps, entry,
+            source_files=None, expected_policy=expected_policy,
+        )
         eval_sha = episode['metadata'].get('source', {}).get('evaluate_sha256')
         if eval_sha:
             eval_hashes.add(eval_sha)
@@ -184,6 +190,7 @@ def _load_direct_collection(root, expected_steps=8640):
     manifest = {
         'schema_version': 1,
         'format': 'direct_rollouts',
+        'policy_key': expected_policy,
         'dataset_version': root.name,
         'purpose': 'direct-train-rollouts',
         'source_commit': 'external-direct-rollouts',
@@ -194,18 +201,24 @@ def _load_direct_collection(root, expected_steps=8640):
         'smoke': [],
         'environment': {
             'format': 'direct_rollouts',
+            'policy_key': expected_policy,
             'note': 'Collected via evaluate.py --save-rollouts without 02_collect manifest wrapper',
         },
     }
     return manifest, episodes
 
 
-def load_collection(root, expected_steps=8640, expected_commit=None):
+def load_collection(root, expected_steps=8640, expected_commit=None, expected_policy='pid_water'):
     root = Path(root)
     manifest_path = root / 'collection_manifest.json'
     if not manifest_path.is_file():
-        return _load_direct_collection(root, expected_steps=expected_steps)
+        return _load_direct_collection(root, expected_steps=expected_steps, expected_policy=expected_policy)
     manifest = read_json(manifest_path)
+    if expected_policy != 'pid_water':
+        manifest_policy = manifest.get('policy_key') or manifest.get('policy')
+        if manifest.get('purpose') != 'train-starter' and manifest_policy == expected_policy:
+            return _load_direct_collection(root, expected_steps=expected_steps, expected_policy=expected_policy)
+        raise ValueError(f'collection_manifest.json only supports pid_water, got {expected_policy!r}')
     if manifest.get('schema_version') != 1 or manifest.get('purpose') != 'train-starter':
         raise ValueError('Training requires train-starter output, not smoke-only')
     source = read_json(root / 'source_manifest.json')

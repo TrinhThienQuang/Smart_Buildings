@@ -39,6 +39,13 @@ Mã này kiểm tra nguồn và giữ đúng nội dung của notebook đã th�
 
 # Kaggle collection and training notebooks
 
+> **Nhánh Ridge (`feat/ridge`):** Toàn bộ các notebook Ridge đã được tổ chức theo từng phiên bản trong [`notebooks/ridge/`](ridge/README.md):
+> - [`ridge/01_ridge_zone/`](ridge/01_ridge_zone/README.md): `03_train_baseline.ipynb`, `04_submission.ipynb` (Gen-1A Ridge Zone V1/V2/V3)
+> - [`ridge/02_ridge_plant/`](ridge/02_ridge_plant/README.md): `05_plant_optimization.ipynb`, `04_submission_plant_final.ipynb` (Gen-1B Plant Final `0.05173` LB)
+> - [`ridge/03_adaptive_ridge/`](ridge/03_adaptive_ridge/README.md): `06_eval_adaptive_ridge.ipynb`, `06_submission_adaptive_ridge.ipynb` (Gen-2 Adaptive Ridge V4.1 `0.02120` LB)
+> - [`ridge/04_thermal_ridge/`](ridge/04_thermal_ridge/README.md): `07_collect_thermal_rollouts.ipynb`, `08_train_eval_ridge_v5.ipynb`, `08_submission_ridge_v5.ipynb` (Gen-3 Thermal Ridge V5 `0.01261` LB)
+> - [`ridge/05_ridge_thermal_vacancy/`](ridge/05_ridge_thermal_vacancy/README.md): `09_eval_ridge_vacancy_zeroshot.ipynb`, `10_collect_thermal_vacancy_rollouts.ipynb`, `10_train_eval_ridge_thermal_vacancy.ipynb`, `10_submission_ridge_thermal_vacancy.ipynb` (Gen-3.5 CV10 `0.0075403`)
+
 `02_collect.ipynb` collects teacher observation/action/reward data with the new
 evaluator. It does not train a model or submit to the competition.
 
@@ -226,6 +233,12 @@ Rebuild notebook từ các module đã kiểm thử:
 Notebook chứa sẵn các module cần thiết; người dùng Kaggle chỉ cần import file
 ipynb. Hai episode building1 là dataset khởi đầu. Thu thêm building2/4/5 bằng
 notebook02 khi cần tăng độ đa dạng.
+
+Các công tắc cấu hình **Ridge V3** ngay ở cell đầu của `03_train_baseline.ipynb`:
+
+- `FEATURE_VERSION = 'zone-v1' | 'zone-v2'`: chọn 18 đặc trưng gốc (`zone-v1`) hoặc 25 đặc trưng mở rộng (`zone-v2`: $\Delta T$, ngữ cảnh cùng AHU, sai số bậc 2, `supply_minus_zone_k`).
+- `REWARD_WEIGHT_MODE = 'none' | 'exp' | 'inv'` (kèm `REWARD_WEIGHT_STRENGTH`, `REWARD_WEIGHT_MIN`): bật nghiệm đóng **Reward-Weighted Ridge** gán trọng số mẫu theo `reward` của từng bước thời gian.
+- `zone_ridge.npz` tự lưu `feature_version` nên `04_submission.ipynb` và `05_plant_optimization.ipynb` đọc tự động cả bản `zone-v1` lẫn `zone-v2`.
 
 ## Notebook 04: đóng gói submission độc lập (`04_submission.ipynb`)
 
@@ -442,3 +455,27 @@ Kaggle thật. Rủi ro còn lại: buổi đến muộn/thưa khác lịch sử
 
 Evidence: `experiments/evidence/final24-local-audit-20261211/` gồm environment,
 hai kết quả fullmonth, `prediction.json`, `review.json`, `summary.json`.
+
+## Cập nhật từ nhánh Ridge
+
+Khi cần đóng gói kèm cấu hình tầng Plant (`--plant-preset` hoặc `--plant-config`), truyền thêm cờ:
+
+```powershell
+python scripts/build_submission_policy.py --plant-preset sensor_band_worst_zone --model-sha256 v2
+# hoặc từ file JSON sau bước tune:
+python scripts/build_submission_policy.py --plant-config results/plant_tune/plant_config.json --model-sha256 v2
+```
+
+## Notebook 05: tối ưu & đối chứng tầng Plant (`05_plant_optimization.ipynb`)
+
+`notebooks/05_plant_optimization.ipynb` chạy mô phỏng nền trên Kaggle CPU (tự động tiếp tục từ `receipts/` nếu bị ngắt), điều khiển qua `RUN_MODE`:
+
+- `RUN_MODE = 'smoke'`: kiểm tra nhanh 288 bước trên 2 kịch bản.
+- `RUN_MODE = 'tune'`: chạy coordinate search trên `TUNE_SCENARIOS` thuộc tập train (`buildings 1, 2, 4, 5`; chặn cứng `buildings 7, 8`) → xuất `plant_config.json`, `tuning_summary.csv`, `tuning_report.json`.
+- `RUN_MODE = 'evaluate'`: đánh giá đối chứng các preset trong `CANDIDATE_PRESETS` (kèm `TUNED_CONFIG_PATH` nếu có) trên `EVAL_SCENARIOS` (`buildings 7, 8`), tách đủ 4 cột `Score`, `Comfort`, `Energy`, `Carbon` → xuất `evaluation_summary.csv`, `evaluation_results.csv`, `evaluation_report.json`.
+
+Sinh lại notebook sau khi cập nhật `smart_buildings/learning/plant_tuning.py`:
+
+```powershell
+python scripts/build_plant_tuning_notebook.py
+```
