@@ -433,7 +433,7 @@ def build_notebook():
     Đây là tập con holdout local, không phải điểm leaderboard chính thức. Đổi sang
     số bước ngắn chỉ kiểm tra pipeline, báo cáo sẽ ghi `smoke_only`.
     ''')
-    collection = json.loads((ROOT / 'notebooks/02_collect.ipynb').read_text(encoding='utf-8'))
+    collection = json.loads((ROOT / 'notebooks/shared/02_collect.ipynb').read_text(encoding='utf-8'))
     for tag in ('source-helpers', 'runtime-helpers'):
         cell = next(c for c in collection['cells'] if tag in c.get('metadata', {}).get('tags', []))
         code('validation-' + tag, ''.join(cell['source']))

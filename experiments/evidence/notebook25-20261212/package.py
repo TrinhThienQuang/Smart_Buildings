@@ -5,8 +5,8 @@ import hashlib, json, re, sys
 import numpy as np
 D=Path(__file__).resolve().parent
 ROOT=D.parents[2]
-parent=ROOT/'notebooks/24_submit_adaptive_opening.ipynb'
-dest=ROOT/'notebooks/25_submit_thermal_control.ipynb'
+parent=ROOT/'notebooks/thermal_control/24_submit_adaptive_opening.ipynb'
+dest=ROOT/'notebooks/thermal_control/25_submit_thermal_control.ipynb'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 assert sha(parent)=='4ee9235a59b3c7ad24755da1723d967ab1527b0c7ccd72ea3d9fead698ea7874'
 source=json.loads(parent.read_text())

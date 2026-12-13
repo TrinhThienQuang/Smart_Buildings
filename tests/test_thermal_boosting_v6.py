@@ -307,10 +307,10 @@ class ThermalBoostingV6Tests(unittest.TestCase):
 
         root = Path(__file__).resolve().parents[1]
         nb_paths = [
-            root / "notebooks/27_collect_thermal_vacancy_rollouts.ipynb",
-            root / "notebooks/28_train_thermal_boosting_v6.ipynb",
-            root / "notebooks/29_validate_thermal_boosting_v6.ipynb",
-            root / "notebooks/30_submission_thermal_boosting_v6.ipynb",
+            root / "notebooks/boosting/27_collect_thermal_vacancy_rollouts.ipynb",
+            root / "notebooks/boosting/28_train_thermal_boosting_v6.ipynb",
+            root / "notebooks/boosting/29_validate_thermal_boosting_v6.ipynb",
+            root / "notebooks/boosting/30_submission_thermal_boosting_v6.ipynb",
         ]
         for path in nb_paths:
             self.assertTrue(path.is_file(), f"Missing generated notebook {path}")

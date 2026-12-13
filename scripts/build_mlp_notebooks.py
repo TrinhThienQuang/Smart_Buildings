@@ -415,7 +415,7 @@ SmartBuildingsInferenceServer(TransferPolicy).run(competition_data_folder=str(CO
 
 
 def main() -> None:
-    notebooks_dir = ROOT / "notebooks"
+    notebooks_dir = ROOT / "notebooks" / "mlp"
     notebooks_dir.mkdir(parents=True, exist_ok=True)
     train_nb = build_train_notebook()
     sub_nb = build_submission_notebook()
@@ -425,7 +425,7 @@ def main() -> None:
     (notebooks_dir / "06_submission_mlp.ipynb").write_text(
         json.dumps(sub_nb, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    print("Generated notebooks/05_train_mlp.ipynb and notebooks/06_submission_mlp.ipynb")
+    print("Generated notebooks/mlp/05_train_mlp.ipynb and notebooks/mlp/06_submission_mlp.ipynb")
 
 
 if __name__ == "__main__":

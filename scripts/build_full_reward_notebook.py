@@ -104,6 +104,6 @@ else:
 
 
 if __name__ == "__main__":
-    path=ROOT/"notebooks/20_search_full_reward.ipynb"
+    path=ROOT/"notebooks/thermal_control/20_search_full_reward.ipynb"
     path.write_text(json.dumps(build(),indent=1,ensure_ascii=False)+"\n")
     print(path)

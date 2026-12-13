@@ -7,12 +7,12 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / 'notebooks/23_candidate_startup_load.ipynb'
+BASE = ROOT / 'notebooks/thermal_control/23_candidate_startup_load.ipynb'
 PHASE = ROOT / 'experiments/evidence/submission24-phase-load-20261211'
 RESERVE = ROOT / 'experiments/evidence/submission27-opening-reserve-20261211'
 ADAPTIVE = ROOT / 'experiments/evidence/submission28-adaptive-opening-20261211'
 OUT = ROOT / 'experiments/evidence/submission24-adaptive-opening-final-20261211'
-TARGET = ROOT / 'notebooks/24_submit_adaptive_opening.ipynb'
+TARGET = ROOT / 'notebooks/thermal_control/24_submit_adaptive_opening.ipynb'
 
 
 def read(path):

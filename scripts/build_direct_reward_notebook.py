@@ -202,8 +202,8 @@ smart_buildings_inference_server.SmartBuildingsInferenceServer(TransferPolicy).r
 
 
 def main() -> None:
-    nb11 = ROOT / "notebooks/11_optimize_and_validate_plant.ipynb"
-    nb12 = ROOT / "notebooks/12_submit_adaptive_policy.ipynb"
+    nb11 = ROOT / "notebooks/thermal_control/11_optimize_and_validate_plant.ipynb"
+    nb12 = ROOT / "notebooks/thermal_control/12_submit_adaptive_policy.ipynb"
     nb11.write_text(json.dumps(build_optimize_and_validate(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     nb12.write_text(json.dumps(build_submission(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(nb11)

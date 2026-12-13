@@ -143,6 +143,6 @@ smart_buildings_inference_server.SmartBuildingsInferenceServer(TransferPolicy).r
 
 
 if __name__=='__main__':
-    path=ROOT/'notebooks/17_submit_adaptive_zone_mlp.ipynb'
+    path=ROOT/'notebooks/mlp/17_submit_adaptive_zone_mlp.ipynb'
     path.write_text(json.dumps(build_notebook(),ensure_ascii=False,indent=1)+'\n')
     print(path)

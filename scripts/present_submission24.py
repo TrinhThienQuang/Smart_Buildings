@@ -9,7 +9,7 @@ import re
 import tokenize
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT / 'notebooks/24_submit_adaptive_opening.ipynb'
+TARGET = ROOT / 'notebooks/thermal_control/24_submit_adaptive_opening.ipynb'
 EVIDENCE = ROOT / 'experiments/evidence/notebook24-editorial-20261211'
 
 

@@ -55,7 +55,7 @@ class EfficiencyNotebookTests(unittest.TestCase):
                 if cell["cell_type"] == "code":
                     compile("".join(cell["source"]), cell["id"], "exec")
         for name in ("18_optimize_efficiency.ipynb", "19_submit_efficiency.ipynb"):
-            notebook = json.loads((ROOT / "notebooks" / name).read_text())
+            notebook = json.loads((ROOT / "notebooks" / "thermal_control" / name).read_text())
             self.assertTrue(all(cell.get("outputs", []) == [] for cell in notebook["cells"]))
 
 

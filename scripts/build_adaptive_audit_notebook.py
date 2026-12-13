@@ -78,6 +78,6 @@ print("Generalization pairs are excluded from notebook11's optimization panel; t
 
 
 if __name__ == "__main__":
-    path = ROOT / "notebooks/13_audit_frozen_adaptive.ipynb"
+    path = ROOT / "notebooks/thermal_control/13_audit_frozen_adaptive.ipynb"
     path.write_text(json.dumps(build_notebook(), indent=1, ensure_ascii=False) + "\n")
     print(path)

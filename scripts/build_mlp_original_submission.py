@@ -35,8 +35,8 @@ def build_notebook():
 
 if __name__ == "__main__":
     notebook = build_notebook()
-    path = ROOT / "notebooks/08_submission_mlp_v2_original_plant.ipynb"
+    path = ROOT / "notebooks/mlp/08_submission_mlp_v2_original_plant.ipynb"
     path.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     script = "\n\n".join("".join(c["source"]) for c in notebook["cells"] if c["cell_type"] == "code")
-    (ROOT / "notebooks/08_submission_browser_cell.py").write_text(script, encoding="utf-8")
+    (ROOT / "notebooks/mlp/08_submission_browser_cell.py").write_text(script, encoding="utf-8")
     print(path)

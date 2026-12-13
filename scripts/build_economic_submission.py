@@ -161,7 +161,7 @@ Giảm tải khi count0 liên tục một giờ trong giờ comfort; phục hồ
 Chỉ dùng metadata và quan sát hợp lệ. Không ghép solution code bên ngoài.
 '''
     cells=[_md_cell('economic-instructions',instructions),_code_cell('economic-controller',source),_code_cell('economic-server',gateway)]
-    target=ROOT/'notebooks'/('22_candidate_vacancy_thermal.ipynb' if args.candidate_only else '22_submit_economic_thermal.ipynb')
+    target=ROOT/'notebooks'/'thermal_control'/('22_candidate_vacancy_thermal.ipynb' if args.candidate_only else '22_submit_economic_thermal.ipynb')
     target.write_text(json.dumps(_notebook(cells),ensure_ascii=False,indent=1)+'\n')
     evidence={'notebook_sha256':sha(target),'source_sha256':hashlib.sha256(source.encode()).hexdigest(),
               'selected_sha256':sha(EVIDENCE/'selected.json'),'options':selected['options'],

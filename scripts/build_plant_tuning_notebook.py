@@ -158,7 +158,7 @@ def build_notebook() -> dict:
         + "\n'''\n",
     )
 
-    collection = json.loads((ROOT / "notebooks/02_collect.ipynb").read_text(encoding="utf-8"))
+    collection = json.loads((ROOT / "notebooks/shared/02_collect.ipynb").read_text(encoding="utf-8"))
     for tag in ("source-helpers", "runtime-helpers"):
         cell = next(c for c in collection["cells"] if tag in c.get("metadata", {}).get("tags", []))
         code("env-" + tag, "".join(cell["source"]))

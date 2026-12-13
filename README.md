@@ -2,13 +2,13 @@
 
 Kho mã lưu quá trình phát triển bộ điều khiển HVAC của nhóm và starter kit của cuộc thi.
 
-Bản cuối của Quang là [notebook 25](notebooks/25_submit_thermal_control.ipynb).
-Bản 24 có Public Score 0,00958. Bản 25 chưa có điểm Kaggle được xác nhận,
-ước lượng khoảng 0,00949 từ các phép so sánh local.
+Bản cuối của Quang là [notebook 25](notebooks/thermal_control/25_submit_thermal_control.ipynb).
+Bản 24 có Public Score `0.00958`. Bản 25 chưa có điểm Kaggle được xác nhận,
+ước lượng khoảng `0.00949` từ các phép so sánh local.
+Bản cuối nhánh Ridge của Phong là [Ridge V7.1 Unified On-Policy](notebooks/ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) (`0.00959` Public LB / `0.0070087` CV10).
+Bản cuối nhánh Boosting của Nguyên là [Thermal Boosting V6](notebooks/boosting/30_submission_thermal_boosting_v6.ipynb) (`0.01019` Public LB / `0.0075302` CV10).
 
-- [Các notebook và hướng dẫn chạy của nhóm](notebooks/README.md).
-- [Quá trình phát triển Ridge](notebooks/ridge/README.md), từ baseline đến V7.1 Unified.
-- [Boosting V6 — bản nộp](notebooks/30_submission_thermal_boosting_v6.ipynb), cùng các notebook thu thập, huấn luyện và đánh giá 27–29.
+- [Các notebook theo từng nhánh và hướng dẫn chạy](notebooks/README.md): [`shared/`](notebooks/shared/README.md) · [`thermal_control/`](notebooks/thermal_control/README.md) · [`ridge/`](notebooks/ridge/README.md) · [`boosting/`](notebooks/boosting/README.md) · [`mlp/`](notebooks/mlp/README.md).
 - [Quá trình thử nghiệm](experiments/README.md) và [nhật ký kết quả](experiments/results_log.md).
 - [Kiểm thử](tests/) và [mã điều khiển, huấn luyện](smart_buildings/learning/).
 
@@ -200,10 +200,10 @@ This writes `smart_buildings/results/<building>/<weather>/<policy>/summary.json`
 
 For a ready-to-import Kaggle collection notebook and shared source packaging,
 see [notebooks/README.md](notebooks/README.md) and
-[`02_collect.ipynb`](notebooks/02_collect.ipynb).
+[`02_collect.ipynb`](notebooks/shared/02_collect.ipynb).
 
 Train a portable zone-action Ridge baseline from the saved collection output
-with [`03_train_baseline.ipynb`](notebooks/03_train_baseline.ipynb). It includes
+with [`03_train_baseline.ipynb`](notebooks/shared/03_train_baseline.ipynb). It includes
 fit-only preprocessing, temporal imitation diagnostics, model export/reload and
 optional simulator comparison against `pid_water` on reserved buildings.
 

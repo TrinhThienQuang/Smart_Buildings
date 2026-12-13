@@ -1,39 +1,36 @@
-# Các notebook của nhóm
+# Các notebook của nhóm (tổ chức theo từng nhánh)
 
-| Hướng phát triển | Bản nộp cuối trong kho mã | Quá trình thực hiện |
-| --- | --- | --- |
-| MLP và điều khiển nhiệt của Quang | [25_submit_thermal_control.ipynb](25_submit_thermal_control.ipynb) | Các notebook 02–25 ở thư mục này, hướng dẫn bên dưới |
-| Ridge của Phong | [13_submission_ridge_v71_unified.ipynb](ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) | [Các thế hệ Ridge và hướng dẫn](ridge/README.md) |
-| Boosting | [30_submission_thermal_boosting_v6.ipynb](30_submission_thermal_boosting_v6.ipynb) | [Baseline](07_train_boosting.ipynb), [Adaptive V2](13_train_adaptive_boosting.ipynb), [Adaptive V3](18_train_adaptive_boosting_v3.ipynb), [Thermal V4](21_train_thermal_boosting_v4.ipynb), [V5](24_ablate_thermal_boosting_v5.ipynb), [V5.1](26_ablate_thermal_boosting_v51.ipynb), V6 [thu thập](27_collect_thermal_vacancy_rollouts.ipynb), [huấn luyện](28_train_thermal_boosting_v6.ipynb), [đánh giá](29_validate_thermal_boosting_v6.ipynb) |
+Toàn bộ notebook đã được phân tách gọn theo từng nhánh phát triển để tránh trùng số thứ tự và dễ kiểm tra tái lập:
 
-Mỗi hướng có cách đánh số riêng. Hai notebook cùng số nhưng khác tên thuộc
-các thí nghiệm khác nhau. Các bản 03 và 04 ở thư mục gốc được giữ để đọc lại
-quá trình ban đầu; bản Ridge được cập nhật nằm trong thư mục `ridge/`.
+| Thư mục | Hướng phát triển | Bản nộp cuối trong kho mã | Điểm Public LB | Hướng dẫn chi tiết |
+| --- | --- | --- | ---: | --- |
+| [`shared/`](shared/README.md) | Starter & thu thập rollout chung (02–04) | [`04_submission.ipynb`](shared/04_submission.ipynb) | `0.06535` (mốc đầu) | [`shared/README.md`](shared/README.md) |
+| [`thermal_control/`](thermal_control/README.md) | Điều khiển nhiệt / Plant / Adaptive (Quang, 11–25) | [`25_submit_thermal_control.ipynb`](thermal_control/25_submit_thermal_control.ipynb) (bản 24: `0.00958`) | `0.00958` (NB24) | [`thermal_control/README.md`](thermal_control/README.md) |
+| [`ridge/`](ridge/README.md) | Nhánh Ridge 8 thế hệ Gen-1 → Gen-4.5 (Phong, 01–08) | [`13_submission_ridge_v71_unified.ipynb`](ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) | **`0.00959`** | [`ridge/README.md`](ridge/README.md) |
+| [`boosting/`](boosting/README.md) | Nhánh Tree / Adaptive / Thermal Boosting (Nguyên, 07–30) | [`30_submission_thermal_boosting_v6.ipynb`](boosting/30_submission_thermal_boosting_v6.ipynb) | `0.01019` | [`boosting/README.md`](boosting/README.md) |
+| [`mlp/`](mlp/README.md) | Nhánh MLP / Anchored MLP / Adaptive Zone MLP (05–10, 14–17) | [`17_submit_adaptive_zone_mlp.ipynb`](mlp/17_submit_adaptive_zone_mlp.ipynb) | `0.02210` | [`mlp/README.md`](mlp/README.md) |
 
-## MLP và điều khiển nhiệt
+## Điều khiển nhiệt của Quang (`thermal_control/`)
 
-Bản cuối của Quang là [25_submit_thermal_control.ipynb](25_submit_thermal_control.ipynb).
+Bản cuối của Quang là [`thermal_control/25_submit_thermal_control.ipynb`](thermal_control/25_submit_thermal_control.ipynb).
 Notebook có sẵn bộ điều khiển và mô hình cây. Trên Kaggle, gắn dữ liệu
 Smart Buildings Competition, dùng CPU, tắt Internet rồi Save & Run All.
 Người dùng tự thực hiện Submit to Competition.
 
 | Bản | Điểm Public đã xác nhận |
 | --- | --- |
-| [22](22_candidate_vacancy_thermal.ipynb) | 0,01028 |
-| [23](23_candidate_startup_load.ipynb) | 0,00965 |
-| [24 final](24_submit_adaptive_opening.ipynb) | 0,00958 |
-| [25 final](25_submit_thermal_control.ipynb) | Chưa có điểm xác nhận, dự đoán khoảng 0,00949 |
+| [22](thermal_control/22_candidate_vacancy_thermal.ipynb) | 0,01028 |
+| [23](thermal_control/23_candidate_startup_load.ipynb) | 0,00965 |
+| [24 final](thermal_control/24_submit_adaptive_opening.ipynb) | 0,00958 |
+| [25 final](thermal_control/25_submit_thermal_control.ipynb) | Chưa có điểm xác nhận, dự đoán khoảng 0,00949 |
 
 ## Đọc theo quá trình phát triển
 
-- 02–04 thu thập dữ liệu, huấn luyện baseline và đóng gói bản nộp đầu.
-- 05–10 thử MLP và hiệu chỉnh quanh Ridge.
-- 11–17 tối ưu bộ điều khiển adaptive và học lại từ dữ liệu của bộ điều khiển.
-- 18–20 thử giảm năng lượng và tìm tham số theo tổng reward.
-- 21–22 chuyển sang nhận dạng tải nhiệt trực tuyến và điều khiển khi vắng người.
-- 23 thêm bù tải, bảo vệ nhiệt độ đầu giờ.
-- 24 thêm học theo giai đoạn, phân phối sưởi theo phòng và chỉnh quỹ đạo làm mát.
-- 25 điều chỉnh nước theo tải, nghỉ đúng bước đóng cửa và dùng gió ngoài khi giảm điện.
+- `shared/` (02–04): thu thập dữ liệu, huấn luyện baseline và đóng gói bản nộp đầu.
+- `mlp/` (05–10, 14–17): thử MLP, hiệu chỉnh quanh Ridge và chưng cất Adaptive Zone MLP.
+- `thermal_control/` (11–13, 18–25): tối ưu bộ điều khiển adaptive, hiệu suất năng lượng, tải nhiệt trực tuyến, mở cửa thích nghi và điều khiển nhiệt bản 25.
+- `ridge/` (`01_ridge_zone/` → `08_ridge_v71_unified/`): 8 thế hệ Ridge từ `0.06535` → **`0.00959` Public LB** (đã đóng băng).
+- `boosting/` (07–30): Tree Boosting, Adaptive Boosting V2/V3, Thermal Boosting V4/V5/V5.1/V6 (`0.01019` Public LB).
 
 Giữ cả hai file 24 để thấy bản ứng viên và bản cuối. Các mục bên dưới ghi lại
 hướng dẫn tại thời điểm tạo từng notebook. Điểm dự đoán và lệnh đóng gói cũ

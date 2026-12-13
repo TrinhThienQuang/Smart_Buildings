@@ -222,15 +222,15 @@ class SimpleAdaptiveBoostingTests(unittest.TestCase):
 
     def test_notebooks_syntax_and_zero_ml_imports_in_submission(self) -> None:
         for nb_path in (
-            ROOT / "notebooks/13_train_adaptive_boosting.ipynb",
-            ROOT / "notebooks/14_submission_adaptive_boosting.ipynb",
+            ROOT / "notebooks/boosting/13_train_adaptive_boosting.ipynb",
+            ROOT / "notebooks/boosting/14_submission_adaptive_boosting.ipynb",
         ):
             nb = json.loads(nb_path.read_text(encoding="utf-8"))
             for cell in nb["cells"]:
                 if cell["cell_type"] == "code":
                     ast.parse("".join(cell["source"]))
 
-        nb14 = json.loads((ROOT / "notebooks/14_submission_adaptive_boosting.ipynb").read_text(encoding="utf-8"))
+        nb14 = json.loads((ROOT / "notebooks/boosting/14_submission_adaptive_boosting.ipynb").read_text(encoding="utf-8"))
         imported: set[str] = set()
         for cell in nb14["cells"]:
             if cell["cell_type"] == "code":

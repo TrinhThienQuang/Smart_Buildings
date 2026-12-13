@@ -10,7 +10,7 @@ import re
 from present_submission24 import controller_source, WithoutDocumentation, code, md
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT/'notebooks/24_submit_adaptive_opening.ipynb'
+TARGET = ROOT/'notebooks/thermal_control/24_submit_adaptive_opening.ipynb'
 SELECTED = ROOT/'experiments/evidence/v108-combined-allocation-20261211/controller-combined.py'
 PANEL = ROOT/'experiments/evidence/v111-measured-panel-20261211/assessment.json'
 OUT = ROOT/'experiments/evidence/notebook24-handoff-20261211'

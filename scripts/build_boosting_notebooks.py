@@ -1,9 +1,9 @@
 """Generate standalone Kaggle notebooks for Gradient Boosted Trees (07 & 08).
 
 Single source of truth:
-- `notebooks/07_train_boosting.ipynb`: embeds `zone_boosting.py`, `rollout_dataset.py`,
+- `notebooks/boosting/07_train_boosting.ipynb`: embeds `zone_boosting.py`, `rollout_dataset.py`,
   `validate_boosting_policy.py`, and the Python 3.12 runtime helpers from `02_collect.ipynb`.
-- `notebooks/08_submission_boosting.ipynb`: pure-NumPy standalone Kaggle submission
+- `notebooks/boosting/08_submission_boosting.ipynb`: pure-NumPy standalone Kaggle submission
   notebook embedding `pid.py`, `pid_plus.py`, and the inference-only portion of
   `zone_boosting.py` (zero scikit-learn / LightGBM / Internet dependencies at submit time).
 """
@@ -16,8 +16,8 @@ import re
 from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
-TRAIN_NOTEBOOK_PATH = ROOT / 'notebooks/07_train_boosting.ipynb'
-SUBMISSION_NOTEBOOK_PATH = ROOT / 'notebooks/08_submission_boosting.ipynb'
+TRAIN_NOTEBOOK_PATH = ROOT / 'notebooks/boosting/07_train_boosting.ipynb'
+SUBMISSION_NOTEBOOK_PATH = ROOT / 'notebooks/boosting/08_submission_boosting.ipynb'
 TRAIN_HELPER_MARKER = '# === Training & Compilation Helpers (stripped from standalone submission notebook) ==='
 
 
@@ -418,7 +418,7 @@ def build_train_notebook() -> dict:
     - So sánh trực tiếp `boosting_zone` vs `pid_water` trên đúng 10 kịch bản holdout (`buildings 7, 8 × 8.640 bước, seed 42`) để đối chiếu với mốc **Ridge v2 (`0.04505`)**.
     ''')
 
-    collection = json.loads((ROOT / 'notebooks/02_collect.ipynb').read_text(encoding='utf-8'))
+    collection = json.loads((ROOT / 'notebooks/shared/02_collect.ipynb').read_text(encoding='utf-8'))
     for tag in ('source-helpers', 'runtime-helpers'):
         cell = next(c for c in collection['cells'] if tag in c.get('metadata', {}).get('tags', []))
         code('validation-' + tag, ''.join(cell['source']))

@@ -1,18 +1,18 @@
 """Generate standalone Kaggle notebooks 21 (train), 22 (validate 10 holdout), and 23 (submit) for Thermal Boosting V4.
 
 Single source of truth: `smart_buildings/learning/thermal_boosting_v4.py`.
-- `notebooks/21_train_thermal_boosting_v4.ipynb`:
+- `notebooks/boosting/21_train_thermal_boosting_v4.ipynb`:
   Attaches ONLY `fmongnguyn/collect-thermal-rollouts` (20 Gen-3 train scenarios x 8640 steps).
   Trains 3 unweighted 1-output Residual-Load GBDT models (`LightGBM L2`, `LightGBM Huber`,
   `HistGBM L2`) on 30 strictly causal physical features (`zone-v4-thermal`), compiles each to
   pure-NumPy `.npz` (`allow_pickle=False`), verifies SHA-256 of `teacher/best_config.json`,
   and writes `thermal_boosting_v4_training_report.json` with Val MAE/RMSE/R2 & Feature Splits.
-- `notebooks/22_validate_thermal_boosting_v4.ipynb`:
+- `notebooks/boosting/22_validate_thermal_boosting_v4.ipynb`:
   Attaches `neurips-2026-smart-buildings` + output of Notebook 21 (`ngynkibi/21-train-thermal-boosting-v4`).
   Evaluates 5 candidates (`thermal_teacher`, `lgbm_l2_s100_d075`, `lgbm_l2_s075_d075`,
   `lgbm_huber_s100_d075`, `hgb_l2_s100_d075`) across all 10 holdout scenarios (`buildings 7, 8`
   x 8640 steps, `seed=42`) in parallel on 4 CPU workers with atomic resume receipts.
-- `notebooks/23_submission_thermal_boosting_v4.ipynb`:
+- `notebooks/boosting/23_submission_thermal_boosting_v4.ipynb`:
   Pure-NumPy standalone submission (`Accelerator: None (CPU)`, `Internet: Off`, zero
   `sklearn`/`lightgbm`/`torch` imports) pinning winning V4 `.npz`, `RESIDUAL_SCALE`,
   `MAX_DELTA_K`, and `EXPECTED_MODEL_SHA256`.
@@ -25,12 +25,12 @@ from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_PATH = ROOT / "smart_buildings/learning/thermal_boosting_v4.py"
-NB21_PATH = ROOT / "notebooks/21_train_thermal_boosting_v4.ipynb"
-NB22_PATH = ROOT / "notebooks/22_validate_thermal_boosting_v4.ipynb"
-NB23_PATH = ROOT / "notebooks/23_submission_thermal_boosting_v4.ipynb"
-NB24_PATH = ROOT / "notebooks/24_ablate_thermal_boosting_v5.ipynb"
-NB25_PATH = ROOT / "notebooks/25_submission_thermal_boosting_v5.ipynb"
-NB26_PATH = ROOT / "notebooks/26_ablate_thermal_boosting_v51.ipynb"
+NB21_PATH = ROOT / "notebooks/boosting/21_train_thermal_boosting_v4.ipynb"
+NB22_PATH = ROOT / "notebooks/boosting/22_validate_thermal_boosting_v4.ipynb"
+NB23_PATH = ROOT / "notebooks/boosting/23_submission_thermal_boosting_v4.ipynb"
+NB24_PATH = ROOT / "notebooks/boosting/24_ablate_thermal_boosting_v5.ipynb"
+NB25_PATH = ROOT / "notebooks/boosting/25_submission_thermal_boosting_v5.ipynb"
+NB26_PATH = ROOT / "notebooks/boosting/26_ablate_thermal_boosting_v51.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 23) ==="
 
 # Pinned NB 25 V5 submission winner from NB 24 Holdout 10 ablation

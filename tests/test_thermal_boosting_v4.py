@@ -356,12 +356,12 @@ class ThermalBoostingV4Tests(unittest.TestCase):
         self.assertFalse(g_lucky["passes_improvement_gate"])
 
         for nb_name in (
-            "notebooks/21_train_thermal_boosting_v4.ipynb",
-            "notebooks/22_validate_thermal_boosting_v4.ipynb",
-            "notebooks/23_submission_thermal_boosting_v4.ipynb",
-            "notebooks/24_ablate_thermal_boosting_v5.ipynb",
-            "notebooks/25_submission_thermal_boosting_v5.ipynb",
-            "notebooks/26_ablate_thermal_boosting_v51.ipynb",
+            "notebooks/boosting/21_train_thermal_boosting_v4.ipynb",
+            "notebooks/boosting/22_validate_thermal_boosting_v4.ipynb",
+            "notebooks/boosting/23_submission_thermal_boosting_v4.ipynb",
+            "notebooks/boosting/24_ablate_thermal_boosting_v5.ipynb",
+            "notebooks/boosting/25_submission_thermal_boosting_v5.ipynb",
+            "notebooks/boosting/26_ablate_thermal_boosting_v51.ipynb",
         ):
             nb = json.loads((ROOT / nb_name).read_text(encoding="utf-8"))
             for cell in nb["cells"]:
@@ -369,8 +369,8 @@ class ThermalBoostingV4Tests(unittest.TestCase):
                     ast.parse("".join(cell["source"]))
 
         for sub_nb_name in (
-            "notebooks/23_submission_thermal_boosting_v4.ipynb",
-            "notebooks/25_submission_thermal_boosting_v5.ipynb",
+            "notebooks/boosting/23_submission_thermal_boosting_v4.ipynb",
+            "notebooks/boosting/25_submission_thermal_boosting_v5.ipynb",
         ):
             sub_nb = json.loads((ROOT / sub_nb_name).read_text(encoding="utf-8"))
             imported: set[str] = set()

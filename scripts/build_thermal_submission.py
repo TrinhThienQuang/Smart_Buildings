@@ -160,7 +160,7 @@ def build(folder,*,optimized=False):
               'config':cfg,'validation':reports,'public_score_verified':False,
               'implementation':'vectorized exact-equivalent allocation' if optimized else 'reference',
               'equivalence':equivalence}
-    target=ROOT/'notebooks/21_submit_thermal_load.ipynb'
+    target=ROOT/'notebooks/thermal_control/21_submit_thermal_load.ipynb'
     cells=[_md_cell('thermal-instructions',f'''# 21 — Nộp controller nhận dạng tải nhiệt
 
 Đây là **notebook submission mới**, đã chứa controller và cấu hình cố định.

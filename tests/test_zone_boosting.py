@@ -154,7 +154,7 @@ class ZoneBoostingTests(unittest.TestCase):
 
     def test_generated_notebooks_are_valid_json(self) -> None:
         for nb_name in ('07_train_boosting.ipynb', '08_submission_boosting.ipynb'):
-            path = REPO_ROOT / 'notebooks' / nb_name
+            path = REPO_ROOT / 'notebooks' / 'boosting' / nb_name
             self.assertTrue(path.is_file(), f'Missing generated notebook: {path}')
             nb = json.loads(path.read_text(encoding='utf-8'))
             self.assertIn('cells', nb)

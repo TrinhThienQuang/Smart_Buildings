@@ -143,7 +143,7 @@ def build_browser_cell(notebook):
 
 if __name__ == "__main__":
     notebook = build_notebook()
-    destination = ROOT / "notebooks/07_validate_mlp_ablation.ipynb"
+    destination = ROOT / "notebooks/mlp/07_validate_mlp_ablation.ipynb"
     destination.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    (ROOT / "notebooks/07_validation_browser_cell.py").write_text(build_browser_cell(notebook), encoding="utf-8")
+    (ROOT / "notebooks/mlp/07_validation_browser_cell.py").write_text(build_browser_cell(notebook), encoding="utf-8")
     print(destination)

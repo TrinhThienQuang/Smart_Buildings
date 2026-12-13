@@ -11,7 +11,7 @@ root=D.parents[2]
 src=root/'artifacts/kaggle-contract/smart_buildings_inference_server.py'
 target=Path(sys.argv[1]) if len(sys.argv)>1 else D/'final/draft.ipynb'
 b=json.loads(target.read_text())
-orig=json.loads((root/'notebooks/24_submit_adaptive_opening.ipynb').read_text())
+orig=json.loads((root/'notebooks/thermal_control/24_submit_adaptive_opening.ipynb').read_text())
 assert b['cells'][-1]['source']==orig['cells'][-1]['source']
 assert '\n\n'.join(''.join(c['source']) for c in b['cells'] if 'controller' in c['metadata'].get('tags',[]))+'\n'==(D/'final/controller.py').read_text()
 assert b['nbformat']==4 and b['nbformat_minor']==5

@@ -1,17 +1,17 @@
 """Generate standalone Kaggle notebooks 18 (train), 19 (validate 10 holdout), and 20 (submit) for Boosting V3.
 
 Single source of truth: `smart_buildings/learning/adaptive_boosting_v3.py`.
-- `notebooks/18_train_adaptive_boosting_v3.ipynb`:
+- `notebooks/boosting/18_train_adaptive_boosting_v3.ipynb`:
   Attaches ONLY Quang's `exp-quang-adaptive-rollouts` output (20 train scenarios x 8640 steps).
   Trains unweighted HistGBM & LightGBM on 27 physically consistent causal features (`zone-v3-phys`),
   compiles both to pure-NumPy `.npz`, copies the hash-verified frozen `teacher/` files into the
   output folder, and writes `boosting_v3_training_report.json` with Feature Split Counts & SHA-256.
-- `notebooks/19_validate_adaptive_boosting_v3.ipynb`:
+- `notebooks/boosting/19_validate_adaptive_boosting_v3.ipynb`:
   Attaches `Smart Buildings Competition` + output of Notebook 18.
   Evaluates `adaptive_teacher`, `hgb_direct`, `lgbm_direct`, and `lgbm_cold_gated` across all
   10 holdout scenarios (`buildings 7, 8` x 8640 steps) in parallel on 4 CPU workers with atomic
   resume receipts, reporting Score/Comfort/Energy/Carbon, `tree_active_steps`, and both gates.
-- `notebooks/20_submission_adaptive_boosting_v3.ipynb`:
+- `notebooks/boosting/20_submission_adaptive_boosting_v3.ipynb`:
   Pure-NumPy standalone submission (`Accelerator: None (CPU)`, `Internet: Off`, zero ML library
   imports) locking frozen teacher SHA-256s + chosen V3 model SHA-256.
 """
@@ -23,9 +23,9 @@ from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_PATH = ROOT / "smart_buildings/learning/adaptive_boosting_v3.py"
-NB18_PATH = ROOT / "notebooks/18_train_adaptive_boosting_v3.ipynb"
-NB19_PATH = ROOT / "notebooks/19_validate_adaptive_boosting_v3.ipynb"
-NB20_PATH = ROOT / "notebooks/20_submission_adaptive_boosting_v3.ipynb"
+NB18_PATH = ROOT / "notebooks/boosting/18_train_adaptive_boosting_v3.ipynb"
+NB19_PATH = ROOT / "notebooks/boosting/19_validate_adaptive_boosting_v3.ipynb"
+NB20_PATH = ROOT / "notebooks/boosting/20_submission_adaptive_boosting_v3.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 20) ==="
 
 

@@ -7,21 +7,21 @@ Single source of truth:
   multi-forest trainer, Holdout 10 evaluator, and 2D superset allocator)
 
 Notebooks generated:
-1. `notebooks/27_collect_thermal_vacancy_rollouts.ipynb`:
+1. `notebooks/boosting/27_collect_thermal_vacancy_rollouts.ipynb`:
    Collects all 20 training scenarios (`buildings 1, 2, 4, 5`, 0% holdout leakage) under exact
    bit-for-bit `VacancyAwareThermalPolicy` (`InstrumentedVacancyTeacherV6`), saving observations,
    rewards, metadata, and exact 2-step `r_free_target` residuals across 4 CPU workers.
-2. `notebooks/28_train_thermal_boosting_v6.ipynb`:
+2. `notebooks/boosting/28_train_thermal_boosting_v6.ipynb`:
    Mounts output of NB 27 (`ngynkibi/27-collect-thermal-vacancy-rollouts`). Extracts 33-feature
    `zone-v6-vacancy` dataset (strict temporal 80/20 + `purge_steps=288`, `stride=2`), trains 3
    diverse GBDTs (`v6_hgb_l2.npz`, `v6_lgbm_l2.npz`, `v6_lgbm_huber.npz`), compiles each to flat
    pure-NumPy `.npz` (`allow_pickle=False`), and writes `thermal_boosting_v6_training_report.json`.
-3. `notebooks/29_validate_thermal_boosting_v6.ipynb`:
+3. `notebooks/boosting/29_validate_thermal_boosting_v6.ipynb`:
    Mounts competition + output of NB 28 (`ngynkibi/28-train-thermal-boosting-v6`). Benchmarks 8
    candidates on all 10 Holdout scenarios (`buildings 7, 8` x 8640 steps, `seed=42`) across 4 CPUs:
    `v22_vacancy_teacher`, `v22_m005_g6`, Pure ML V6 (`grace=12, margin=0.10`), Tuned V6
    (`grace=6, margin=0.05`, `s=1.0` & `s=1.25`), Huber V6, and V6 + Upgraded 2D Allocator.
-4. `notebooks/30_submission_thermal_boosting_v6.ipynb`:
+4. `notebooks/boosting/30_submission_thermal_boosting_v6.ipynb`:
    Pure-NumPy standalone submission (`Accelerator: None (CPU)`, `Internet: Off`, ZERO
    `sklearn`/`lightgbm`/`torch`/`scipy` imports) with SHA-256 verification for NB 29 winner.
 """
@@ -38,10 +38,10 @@ VACANCY_TEACHER_PATH = ROOT / "smart_buildings/learning/vacancy_teacher.py"
 V4_MODULE_PATH = ROOT / "smart_buildings/learning/thermal_boosting_v4.py"
 V6_MODULE_PATH = ROOT / "smart_buildings/learning/thermal_boosting_v6.py"
 
-NB27_PATH = ROOT / "notebooks/27_collect_thermal_vacancy_rollouts.ipynb"
-NB28_PATH = ROOT / "notebooks/28_train_thermal_boosting_v6.ipynb"
-NB29_PATH = ROOT / "notebooks/29_validate_thermal_boosting_v6.ipynb"
-NB30_PATH = ROOT / "notebooks/30_submission_thermal_boosting_v6.ipynb"
+NB27_PATH = ROOT / "notebooks/boosting/27_collect_thermal_vacancy_rollouts.ipynb"
+NB28_PATH = ROOT / "notebooks/boosting/28_train_thermal_boosting_v6.ipynb"
+NB29_PATH = ROOT / "notebooks/boosting/29_validate_thermal_boosting_v6.ipynb"
+NB30_PATH = ROOT / "notebooks/boosting/30_submission_thermal_boosting_v6.ipynb"
 
 V4_STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 23) ==="
 V6_STRIP_MARKER = "# === Collection, Training & Validation Helpers (stripped from submission notebook 30) ==="

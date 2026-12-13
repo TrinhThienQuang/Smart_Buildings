@@ -293,16 +293,16 @@ class AdaptiveBoostingV3Tests(unittest.TestCase):
         self.assertFalse(g_lucky["passes_improvement_gate"])
 
         for nb_name in (
-            "notebooks/18_train_adaptive_boosting_v3.ipynb",
-            "notebooks/19_validate_adaptive_boosting_v3.ipynb",
-            "notebooks/20_submission_adaptive_boosting_v3.ipynb",
+            "notebooks/boosting/18_train_adaptive_boosting_v3.ipynb",
+            "notebooks/boosting/19_validate_adaptive_boosting_v3.ipynb",
+            "notebooks/boosting/20_submission_adaptive_boosting_v3.ipynb",
         ):
             nb = json.loads((ROOT / nb_name).read_text(encoding="utf-8"))
             for cell in nb["cells"]:
                 if cell["cell_type"] == "code":
                     ast.parse("".join(cell["source"]))
 
-        nb20 = json.loads((ROOT / "notebooks/20_submission_adaptive_boosting_v3.ipynb").read_text(encoding="utf-8"))
+        nb20 = json.loads((ROOT / "notebooks/boosting/20_submission_adaptive_boosting_v3.ipynb").read_text(encoding="utf-8"))
         imported: set[str] = set()
         for cell in nb20["cells"]:
             if cell["cell_type"] == "code":

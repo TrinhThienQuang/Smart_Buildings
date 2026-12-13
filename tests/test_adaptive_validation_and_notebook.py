@@ -56,7 +56,7 @@ class AdaptiveValidationAndNotebookTests(unittest.TestCase):
 
     def test_generated_notebooks_parse_and_compile(self):
         for name in ("11_optimize_and_validate_plant.ipynb", "12_submit_adaptive_policy.ipynb"):
-            nb = json.loads((REPO_ROOT / "notebooks" / name).read_text(encoding="utf-8"))
+            nb = json.loads((REPO_ROOT / "notebooks" / "thermal_control" / name).read_text(encoding="utf-8"))
             self.assertGreaterEqual(len(nb["cells"]), 3)
             for cell in nb["cells"]:
                 if cell["cell_type"] == "code":

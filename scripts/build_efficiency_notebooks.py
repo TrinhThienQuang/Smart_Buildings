@@ -206,7 +206,7 @@ smart_buildings_inference_server.SmartBuildingsInferenceServer(TransferPolicy).r
 
 def main():
     for name, notebook in zip(("18_optimize_efficiency.ipynb", "19_submit_efficiency.ipynb"), build()):
-        path=ROOT/"notebooks"/name
+        path=ROOT/"notebooks"/"thermal_control"/name
         path.write_text(json.dumps(notebook,indent=1,ensure_ascii=False)+"\n")
         print(path)
 

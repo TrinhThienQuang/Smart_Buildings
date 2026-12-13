@@ -1,7 +1,7 @@
 """Generate clean, report-ready Kaggle notebooks 13 (train/ablation) & 14 (submission).
 
 Single source of truth:
-- `notebooks/13_train_adaptive_boosting.ipynb`: 3 simple modes:
+- `notebooks/boosting/13_train_adaptive_boosting.ipynb`: 3 simple modes:
   1. `smoke` (~2 min): verify bit-for-bit parity with Quang's `AdaptivePlantPolicy` (0.02128)
      and preview the 3 simple contextual knobs on `fairbanks_8` & `phoenix_4`.
   2. `train_boosting` (~20–30 min CPU): collect leak-free train rollouts from
@@ -11,7 +11,7 @@ Single source of truth:
   3. `validate_holdout_10`: evaluate clean 1-variable ablations (`anchor`, `occ_only`,
      `climate_only`, `occ_climate`, `boosting_distilled`, `ctx_plus_boosting`) on all
      10 holdout scenarios (`buildings 7, 8` × 8,640 steps) with Score/Comfort/Energy/Carbon.
-- `notebooks/14_submission_adaptive_boosting.ipynb`: Pure-NumPy standalone Kaggle submission
+- `notebooks/boosting/14_submission_adaptive_boosting.ipynb`: Pure-NumPy standalone Kaggle submission
   (`Internet: Off`, zero `sklearn`/`lightgbm`/`torch` imports).
 """
 from __future__ import annotations
@@ -22,8 +22,8 @@ from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_PATH = ROOT / "smart_buildings/learning/adaptive_contextual.py"
-TRAIN_NOTEBOOK_PATH = ROOT / "notebooks/13_train_adaptive_boosting.ipynb"
-SUBMISSION_NOTEBOOK_PATH = ROOT / "notebooks/14_submission_adaptive_boosting.ipynb"
+TRAIN_NOTEBOOK_PATH = ROOT / "notebooks/boosting/13_train_adaptive_boosting.ipynb"
+SUBMISSION_NOTEBOOK_PATH = ROOT / "notebooks/boosting/14_submission_adaptive_boosting.ipynb"
 STRIP_MARKER = "# === Training & Validation Helpers (stripped from submission notebook 14) ==="
 
 

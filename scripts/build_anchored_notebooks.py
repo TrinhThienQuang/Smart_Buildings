@@ -155,6 +155,6 @@ POLICY_SOURCE_SHA256 = hashlib.sha256((POLICY_SOURCE_SHA256 + REFERENCE_SOURCE).
 if __name__ == "__main__":
     for name, notebook in (("09_train_anchored_mlp", build_train()),
                            ("10_validate_anchored_mlp", build_validation())):
-        path = ROOT / "notebooks" / (name + ".ipynb")
+        path = ROOT / "notebooks" / "mlp" / (name + ".ipynb")
         path.write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n")
         print(path)

@@ -108,7 +108,7 @@ class AblationTests(unittest.TestCase):
 
     def test_generated_notebook_cells_compile_and_inference_has_no_torch_import(self):
         root = Path(__file__).resolve().parents[1]
-        notebook = json.loads((root / "notebooks/07_validate_mlp_ablation.ipynb").read_text())
+        notebook = json.loads((root / "notebooks/mlp/07_validate_mlp_ablation.ipynb").read_text())
         for cell in notebook["cells"]:
             if cell["cell_type"] == "code":
                 compile("".join(cell["source"]), cell["id"], "exec")

@@ -207,18 +207,18 @@ class ZoneMLPTests(unittest.TestCase):
 
     def test_generated_notebooks_are_valid_json(self) -> None:
         for nb_name in ("05_train_mlp.ipynb", "06_submission_mlp.ipynb"):
-            nb_path = ROOT / "notebooks" / nb_name
+            nb_path = ROOT / "notebooks" / "mlp" / nb_name
             self.assertTrue(nb_path.is_file(), f"Missing {nb_path}")
             nb = json.loads(nb_path.read_text(encoding="utf-8"))
             self.assertEqual(nb["nbformat"], 4)
             self.assertGreaterEqual(len(nb["cells"]), 3)
 
         # Verify embedded core cells execute cleanly without NameError (e.g. forward refs)
-        train_nb = json.loads((ROOT / "notebooks" / "05_train_mlp.ipynb").read_text(encoding="utf-8"))
+        train_nb = json.loads((ROOT / "notebooks" / "mlp" / "05_train_mlp.ipynb").read_text(encoding="utf-8"))
         ns_train: dict = {}
         exec("".join(train_nb["cells"][2]["source"]), ns_train)
         self.assertIn("apply_heating_only_pump_fix", ns_train)
-        sub_nb = json.loads((ROOT / "notebooks" / "06_submission_mlp.ipynb").read_text(encoding="utf-8"))
+        sub_nb = json.loads((ROOT / "notebooks" / "mlp" / "06_submission_mlp.ipynb").read_text(encoding="utf-8"))
         ns_sub: dict = {}
         exec("".join(sub_nb["cells"][1]["source"]), ns_sub)
         self.assertIn("apply_heating_only_pump_fix", ns_sub)

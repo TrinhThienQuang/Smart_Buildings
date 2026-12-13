@@ -8,8 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / 'experiments/evidence/submission24-phase-load-20261211'
-PARENT = ROOT / 'notebooks/23_candidate_startup_load.ipynb'
-TARGET = ROOT / 'notebooks/24_candidate_phase_load.ipynb'
+PARENT = ROOT / 'notebooks/thermal_control/23_candidate_startup_load.ipynb'
+TARGET = ROOT / 'notebooks/thermal_control/24_candidate_phase_load.ipynb'
 
 
 def sha(path):

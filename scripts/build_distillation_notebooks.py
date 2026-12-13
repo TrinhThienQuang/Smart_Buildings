@@ -86,6 +86,6 @@ print(json.dumps(report,indent=2))
 
 if __name__=='__main__':
     for n,name in [(14,'collect_adaptive_rollouts'),(15,'train_adaptive_zone_mlp'),(16,'validate_adaptive_zone_mlp')]:
-        path=ROOT/'notebooks'/f'{n}_{name}.ipynb'
+        path=ROOT/'notebooks'/'mlp'/f'{n}_{name}.ipynb'
         path.write_text(json.dumps(build(n),indent=1,ensure_ascii=False)+'\n')
         print(path)

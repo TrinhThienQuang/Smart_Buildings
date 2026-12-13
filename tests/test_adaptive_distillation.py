@@ -92,7 +92,7 @@ class DistillationTests(unittest.TestCase):
 
     def test_standalone_notebook_cells_compile(self):
         for n in (14,15,16):
-            path=next((ROOT/'notebooks').glob(f'{n}_*.ipynb'))
+            path=next((ROOT/'notebooks'/'mlp').glob(f'{n}_*.ipynb'))
             nb=json.loads(path.read_text())
             for i,c in enumerate(nb['cells']):
                 if c['cell_type']=='code':compile(''.join(c['source']),f'{path.name}:{i}','exec')
