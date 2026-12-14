@@ -1,6 +1,6 @@
 # Nhánh Điều khiển nhiệt / Plant / Adaptive (`notebooks/thermal_control/`)
 
-Toàn bộ quá trình tối ưu trực tiếp tầng Plant, điều khiển nhiệt trực tuyến và mở cửa thích nghi của Quang — chốt **`0.00958` Public LB** (NB 24) và ứng viên NB 25:
+Toàn bộ quá trình tối ưu trực tiếp tầng Plant, nhận dạng nhiệt RLS, lịch vắng và mở cửa thích nghi của Quang — chốt **`0.00952` Public Score** ở bản 25 (phương án chính `#1` của nhóm):
 
 | Giai đoạn | Notebook | Ghi chú / Public LB |
 | --- | --- | --- |
@@ -9,4 +9,4 @@ Toàn bộ quá trình tối ưu trực tiếp tầng Plant, điều khiển nhi
 | **Thermal Load & Vacancy** | `21_submit_thermal_load.ipynb`, `22_candidate_vacancy_thermal.ipynb` | Nhận dạng tải nhiệt trực tuyến & vắng người (`0.01028` LB) |
 | **Startup & Phase Load** | `23_candidate_startup_load.ipynb`, `24_candidate_phase_load.ipynb` | Bù tải & bảo vệ đầu giờ (`0.00965` LB) |
 | **Adaptive Opening (NB 24)** | `24_submit_adaptive_opening.ipynb` | Học thời điểm mở cửa & phân phối sưởi (**`0.00958` LB**) |
-| **Thermal Control (NB 25)** | `25_submit_thermal_control.ipynb` | Điều chỉnh nước theo tải, nghỉ đúng bước đóng cửa, gió ngoài |
+| **Thermal Control (NB 25)** | `25_submit_thermal_control.ipynb` | Điều chỉnh nước kinh tế, nghỉ đúng bước đóng cửa, gió ngoài (**`0.00952` LB — Bản chính #1**) |

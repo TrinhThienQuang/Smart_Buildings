@@ -1,18 +1,33 @@
 # Smart Buildings — INT3405E2_PNQ
 
-Kho mã lưu quá trình phát triển bộ điều khiển HVAC của nhóm và starter kit của cuộc thi.
+Kho mã nguồn và thực nghiệm bài toán **NeurIPS 2026 Smart Buildings** của nhóm **INT3405E2_PNQ** (Nguyễn Quốc Phong — `24021595`, Tạ Đình Nguyên — `24021587`, Trịnh Thiên Quang — `24021611`), môn Học máy (`INT3405E`).
 
-Bản cuối của Quang là [notebook 25](notebooks/thermal_control/25_submit_thermal_control.ipynb).
-Bản 24 có Public Score `0.00958`. Bản 25 chưa có điểm Kaggle được xác nhận,
-ước lượng khoảng `0.00949` từ các phép so sánh local.
-Bản cuối nhánh Ridge của Phong là [Ridge V7.1 Unified On-Policy](notebooks/ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) (`0.00959` Public LB / `0.0070087` CV10).
-Bản cuối nhánh Boosting của Nguyên là [Thermal Boosting V6](notebooks/boosting/30_submission_thermal_boosting_v6.ipynb) (`0.01019` Public LB / `0.0075302` CV10).
+## Phương án chốt nộp và kết quả chính
 
-- [Các notebook theo từng nhánh và hướng dẫn chạy](notebooks/README.md): [`shared/`](notebooks/shared/README.md) · [`thermal_control/`](notebooks/thermal_control/README.md) · [`ridge/`](notebooks/ridge/README.md) · [`boosting/`](notebooks/boosting/README.md) · [`mlp/`](notebooks/mlp/README.md).
-- [Quá trình thử nghiệm](experiments/README.md) và [nhật ký kết quả](experiments/results_log.md).
-- [Kiểm thử](tests/) và [mã điều khiển, huấn luyện](smart_buildings/learning/).
+| Phương án | Vai trò | Thành viên phụ trách | Điểm mô phỏng (10 ca) | Kaggle Public Score | So với PID gốc (`0.07414`) | Notebook nộp độc lập (`Internet: Off`) |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| **Bản 25 — Thermal Control (RLS + cây hồi nhiệt + tối ưu thiết bị)** | **Bản chính (#1)** | Trịnh Thiên Quang | `0.006912`* | **`0.00952`** | `-87.16%` | [`25_submit_thermal_control.ipynb`](notebooks/thermal_control/25_submit_thermal_control.ipynb) |
+| **Ridge V7.1 — Bù nhiệt 1 bước On-Policy + MPC làm mát** | **Bản thứ hai (#2)** | Nguyễn Quốc Phong | `0.007009` | **`0.00959`** | `-87.06%` | [`13_submission_ridge_v71_unified.ipynb`](notebooks/ridge/08_ridge_v71_unified/13_submission_ridge_v71_unified.ipynb) |
+| **Thermal Boosting V6 — Tổ hợp LGBM Huber + HGB L2** | Đối chứng nhánh cây | Tạ Đình Nguyên | `0.007530` | `0.01019` | `-86.26%` | [`30_submission_thermal_boosting_v6.ipynb`](notebooks/boosting/30_submission_thermal_boosting_v6.ipynb) |
 
-Các phần sau mô tả simulator và giao diện gốc của cuộc thi.
+*\*Bản 25: trung bình 10 kịch bản phát triển gồm 5 ca mô phỏng lại trực tiếp, 1 ca trùng đủ 8.640 lệnh (`denver_6`) và 4 ca tính lại điện quạt/máy nén; bản 24 đạt `0.006985` mô phỏng và `0.00958` Kaggle.*
+
+## Ranh giới mã nguồn và cấu trúc thư mục
+
+- **Thành phần kế thừa từ Starter Kit cuộc thi:** `smart_buildings/smart_control/` (simulator & reward), `smart_buildings/baselines/` (`TransferPolicy`, `pid_water`), `smart_buildings/buildings/`, `weather/`, `training_scenarios/`, `smart_buildings/evaluate.py`, `score_leaderboard.py`, `check_scales.py`.
+- **Mã lõi điều khiển & học máy do nhóm xây dựng (`smart_buildings/learning/`):**
+  - *Thu dữ liệu:* `rollout_dataset.py`
+  - *Giai đoạn 1 (PID + 3 nhánh):* `zone_baseline.py`, `plant_tuning.py`, `zone_mlp.py`, `zone_boosting.py`
+  - *Giai đoạn 2 (Nền Adaptive):* `adaptive_plant_policy.py`, `direct_reward_optimizer.py`, `adaptive_ridge.py`, `adaptive_boosting_v3.py`, `adaptive_distillation.py`
+  - *Giai đoạn 3 (Nhận dạng nhiệt RLS & bù phần dư):* `thermal_load_policy.py`, `thermal_ridge.py`, `thermal_boosting_v4.py`
+  - *Giai đoạn 4 (Lịch vắng, hồi nhiệt, MPC & Bản 22–25):* `vacancy_aware_thermal_policy.py`, `aligned_band_policy.py`, `deep_heating_recovery_policy.py`, `thermal_v6.py`, `thermal_v7_econ.py`, `thermal_v7_mpc.py`, `thermal_boosting_v6.py`
+  - Các module còn lại trong `smart_buildings/learning/` cùng `scripts/` và `experiments/` lưu các thử nghiệm đối chứng, kiểm tra vật lý và phương án bị loại được phân tích trong báo cáo.
+- **Notebook thực nghiệm và nộp bài (`notebooks/`):** xem mục lục chi tiết tại [`notebooks/README.md`](notebooks/README.md) — phân theo 5 thư mục [`shared/`](notebooks/shared/README.md), [`thermal_control/`](notebooks/thermal_control/README.md), [`ridge/`](notebooks/ridge/README.md), [`boosting/`](notebooks/boosting/README.md), [`mlp/`](notebooks/mlp/README.md).
+- **Kiểm thử tự động (`tests/`):** kiểm tra ánh xạ phòng–AHU, nhất quán xuất `.npz`, miền lệnh `[-1, 1]`, khởi tạo lại trạng thái và đường ống đóng gói notebook (`pytest`).
+
+---
+
+Các phần bên dưới giữ nguyên tài liệu gốc của Starter Kit mô tả simulator và giao diện cuộc thi.
 
 # Smart Buildings Foundation Model Competition — Starter Kit
 
@@ -203,7 +218,7 @@ see [notebooks/README.md](notebooks/README.md) and
 [`02_collect.ipynb`](notebooks/shared/02_collect.ipynb).
 
 Train a portable zone-action Ridge baseline from the saved collection output
-with [`03_train_baseline.ipynb`](notebooks/shared/03_train_baseline.ipynb). It includes
+with [`03_train_baseline.ipynb`](notebooks/ridge/01_ridge_zone/03_train_baseline.ipynb). It includes
 fit-only preprocessing, temporal imitation diagnostics, model export/reload and
 optional simulator comparison against `pid_water` on reserved buildings.
 
