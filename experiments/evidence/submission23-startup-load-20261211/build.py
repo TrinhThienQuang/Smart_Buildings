@@ -1,4 +1,4 @@
-"""Package the user-requested candidate as one standalone Kaggle notebook."""
+"""Package the startup-load candidate as one standalone Kaggle notebook."""
 from pathlib import Path
 import json,hashlib,ast,datetime
 R=Path('/home/sora/Downloads/Smart_Buildings');D=Path(__file__).resolve().parent
@@ -80,5 +80,5 @@ notebook=dict(nbformat=4,nbformat_minor=5,metadata=dict(kernelspec=dict(display_
 target=R/'notebooks/23_candidate_startup_load.ipynb';assert not target.exists()
 target.write_text(json.dumps(notebook,ensure_ascii=False,indent=1)+'\n')
 (D/'candidate_controller.py').write_text(source);(D/'candidate_gateway.py').write_text(gateway)
-manifest=dict(created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),notebook=str(target),notebook_sha256=sha(target),controller_sha256=sha(D/'candidate_controller.py'),gateway_sha256=sha(D/'candidate_gateway.py'),sources={str(p):sha(p) for p in [base,V94/'policy.py',V91/'policy.py',Path(__file__)]},selection='User requested one approximate candidate now, relaxed further extensive local testing, and will submit manually. Combine fully exercised V78 base, V94 opening correction, and V91 observed-presence heating guard. Separate component results are not added or claimed as the combined score.',combined_fullpanel_tested=False,public_score_verified=False,kaggle_submission_performed=False)
+manifest=dict(created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),notebook=str(target),notebook_sha256=sha(target),controller_sha256=sha(D/'candidate_controller.py'),gateway_sha256=sha(D/'candidate_gateway.py'),sources={str(p):sha(p) for p in [base,V94/'policy.py',V91/'policy.py',Path(__file__)]},selection='Package startup-load candidate combining V78 base, V94 opening correction, and V91 observed-presence heating guard. Separate component results are not added or claimed as the combined score.',combined_fullpanel_tested=False,public_score_verified=False,kaggle_submission_performed=False)
 (D/'build-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n');print(target);print('notebook bytes',target.stat().st_size)

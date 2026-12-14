@@ -1,6 +1,6 @@
 {
   "recorded_utc": "2026-12-11T02:19:35.648431+00:00",
-  "reason": "User resumed explicitly paused goal; original worker terminal143 confirmed and /proc PID absent",
+  "reason": "Resumed paused V40 validation; original worker exit 143 confirmed and /proc PID absent",
   "completed_origins": [
     564
   ],

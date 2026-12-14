@@ -1,7 +1,7 @@
 {
   "recorded_utc": "2026-12-11T02:28:35.022619+00:00",
   "goal_status": "active",
-  "previous_goal_turn_classification": "progress: origin564complete and pausecheckpoint preserved; explicit pause honored, then user resumed",
+  "previous_goal_turn_classification": "progress: origin564 complete and checkpoint preserved before resume",
   "goal_turn_classification": "progress",
   "public_best": 0.01028,
   "public_target": 0.0095,

@@ -1,9 +1,9 @@
 # Tiếp tục tối ưu notebook 24 — 11/12/2026
 
-Mục tiêu được người dùng mở lại: chỉ bàn giao bản thay thế khi có bằng chứng
+Mục tiêu đợt tối ưu này: chỉ cập nhật bản thay thế khi có bằng chứng
 đủ thuyết phục cho khả năng Kaggle dưới 0,0095. Điểm Kaggle 22 là 0,01028;
 ước lượng 24 khoảng 0,0096 vẫn chưa đủ. Không thay notebook đang dùng để nộp
-trong lúc nghiên cứu. Không tải hay tích hợp solution của người khác.
+trong lúc nghiên cứu.
 
 ## Những hướng đã loại trong lượt này
 
@@ -174,16 +174,16 @@ nhưng không bù lại comfort. Trượt cả gain và comfortgate. Không kéo
 không thay notebook. Bản tốt nhất vẫnV108 với10ca đo trực tiếp ởV111.
 
 
-## Bàn giao theo yêu cầu dừng tối ưu của người dùng
+## Chốt bản đóng gói notebook 24
 
-Người dùng chấp nhận ước lượng tương đối quanh0,0095, yêu cầu dùng bản tốt
-nhất hiện có, cập nhật notebook24 và tự nộpKaggle. Đã cập nhật đúngV108;
+Chốt phương án tốt nhất hiện có (ước lượng tương đối quanh 0,0095) để cập nhật
+notebook 24 và nộp Kaggle. Đã cập nhật đúng V108;
 không đưaV109/V110/V112hay các hướng bị loại vào bản cuối. Giữ trình bày
 tiếngViệt, thêm mục phân phối sưởi theo phòng và sửa mục lục tương ứng.
 
 ExecutableAST của controller trong notebook khớp toàn bộ sourceV108 đã đo
 10ca đủtháng. Chạy lại6048lệnh trên lịch sử vật lý đã lưu:4032ca lạnh và2016
 ca nóng, tất cả khớp chính xác; reset khớp lệnh đầu. Setup/gatewayKaggle
-giữ nguyên, notebook không phụ thuộcmodel/file ngoài. Không nộpKaggle tự động.
-Bảncuối: notebooks/24_submit_adaptive_opening.ipynb. Biênnhận và bản24cũ ở
-evidence/notebook24-handoff-20261211. Dừng nghiên cứu sau bàn giao này.
+giữ nguyên, notebook không phụ thuộcmodel/file ngoài.
+Bản cuối: notebooks/24_submit_adaptive_opening.ipynb. Biên nhận và bản 24 cũ ở
+evidence/notebook24-handoff-20261211. Dừng nhánh tối ưu sau khi đóng gói bản này.

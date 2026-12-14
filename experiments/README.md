@@ -37,5 +37,4 @@ cũ cần khôi phục các đường dẫn đó trước khi chạy lại.
 - [Mã bộ điều khiển](evidence/notebook25-20261212/final/controller.py).
 - [Dữ liệu các ô notebook](evidence/notebook25-20261212/final/cells.json).
 
-Public đã xác nhận của 22, 23 và 24 lần lượt là 0,01028, 0,00965 và 0,00958.
-Dự đoán bản 25 khoảng 0,00949 vẫn chờ kết quả Kaggle.
+Public đã xác nhận của bản 22, 23, 24 và 25 lần lượt là `0,01028`, `0,00965`, `0,00958` và **`0,00952`**.

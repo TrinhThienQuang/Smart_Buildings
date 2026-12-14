@@ -123,7 +123,7 @@ chi phí thấp hơn. Phần ghép dưới đây áp dụng lựa chọn đó ch
         setup_and_kaggle_gateway_unchanged=True,
         projections=dict(direct=panel['direct_projection'], history_adjusted=panel['historical_adjusted_projection']),
         public_score_verified=False, kaggle_submission_performed=False,
-        selection='User explicitly requested the best measured version now, accepted a rough forecast around0.0095 and stopped further optimization. Package exactly V108, excluding all rejected later experiments.',
+        selection='Selected best measured V108 version (projected around 0.0095) and packaged notebook24, excluding all rejected later experiments.',
         build_script_sha256=sha(Path(__file__)))
     (OUT/'build-manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
     print(json.dumps(manifest, indent=2))

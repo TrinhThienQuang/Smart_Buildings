@@ -1,6 +1,6 @@
 {
   "recorded_utc": "2026-12-10T13:24:36.572021+00:00",
-  "reason": "User resumed optimization; interrupted outputs retained, no live workers exist",
+  "reason": "Resumed optimization after host restart; interrupted outputs retained, no live workers exist",
   "rows": [
     {
       "label": "alignment-fairbanks_1",

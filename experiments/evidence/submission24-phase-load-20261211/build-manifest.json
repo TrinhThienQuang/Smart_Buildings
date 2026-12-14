@@ -12,5 +12,5 @@
   "public_score_verified": false,
   "kaggle_submission_performed": false,
   "full_panel_run": false,
-  "scope": "User requested one best-effort next notebook, without extensive local sweeps or testing. Local forecast or runtime checks cannot establish a Kaggle score."
+  "scope": "Best-effort next candidate notebook without extensive local sweeps. Local forecast or runtime checks cannot establish a Kaggle score."
 }

@@ -1,6 +1,6 @@
 # Sau Public 0.02128: cố định cấu hình và kiểm chứng cơ chế
 
-Theo ảnh kết quả người dùng cung cấp ngày03/12/2026, `exp-quang-submit-adaptive` Version1 đạt Public **0.02128**, đã vượt mục tiêu0.05. Kết quả notebook11 ghi trong repo: `adaptive_optimized` mean validation10 **0.019837**, thắng Ridge10/10; `adaptive_default` **0.027047**, Ridge **0.047448**. Đây là các metric trên hai tập khác nhau, không thay thế cho nhau.
+Theo kết quả chấm Kaggle ngày 03/12/2026, `exp-quang-submit-adaptive` Version1 đạt Public **0.02128**, đã vượt mục tiêu0.05. Kết quả notebook11 ghi trong repo: `adaptive_optimized` mean validation10 **0.019837**, thắng Ridge10/10; `adaptive_default` **0.027047**, Ridge **0.047448**. Đây là các metric trên hai tập khác nhau, không thay thế cho nhau.
 
 Mục tiêu tiếp theo là xác nhận cấu hình và có bằng chứng cho report trước khi tối ưu thêm. Bản thắng là **AdaptivePlantPolicy, tối ưu tham số theo reward bằng Evolution Strategies**, không dùng MLP. Kết quả MLP residual bất lợi trước đó vẫn là một phần thí nghiệm, không gán điểm0.02128 cho MLP.
 

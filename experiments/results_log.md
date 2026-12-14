@@ -249,9 +249,9 @@ Public vẫn0.01028, chưa xác nhận<0.0095; chưa xuất notebook mới. Chi 
 
 Oracle hồi nhiệt sớm: đủ15nhánh24h/5gốc, baseline/root khớp, mean mức giảm local1.4824%; không là điểm tháng hoặc cận vật lý. CalibratedMargin7ngày giảm0.5848%<gate1%; HeldCooling Phoenix tăng3.0502%; TriggeredHeating7ngày có false positive vì0lần hồi sớm. Lượt16ngày phủ hồi cuối tuần chỉ giảm1.3376%<2%, comfort Fairbanks tăng0.000322508>0.0002: loại, không chạy train tháng. Public vẫn0.01028, chưa xuất notebook mới.
 
-Nhật ký Quang đã bổ sung Mốc33–43, giữ nguyên toàn bộ nội dung cũ qua đối chiếu export. [Biên nhận](evidence/diary-20261210-followup/update_receipt.json); [nghiên cứu V29](2026-12-10-v29-research.md).
+Nhật ký Quang đã bổ sung Mốc 33–43; chi tiết xem [nghiên cứu V29](2026-12-10-v29-research.md).
 
-## V30: tiếp tục sau khi người thực hiện mở lại goal — 10/12/2026
+## V30: Pressure frontier và chuẩn bị sưởi muộn — 10/12/2026
 
 PressureFrontier replay đủ5train×8640bước: mọi action reference khớp; proxy allocation giảm0.4287%<gate2%, không mở rollout reward. Hai profile sưởi muộn0.5giờ/ramp1giờ đã khóa source và gate trước4screen16ngày trên Fairbanks/Denver. Hiện đang chạy, chưa có score cuối. Không coi energy trong giờ chuẩn bị là toàn bộ tiết kiệm. [Nghiên cứu V30](2026-12-10-v30-research.md); [trạng thái hiện hành](evidence/v30-continuation-20261210/state.json).
 
@@ -427,7 +427,7 @@ Hai đoạn huấn luyện và một đoạn chấm mới trên simulator có c�
 
 ## Notebook24 — chọn hướng đầu giờ thích nghi, 11/12/2026
 
-Đã tạo `notebooks/24_submit_adaptive_opening.ipynb` để người dùng nộp.
+Đã đóng gói `notebooks/24_submit_adaptive_opening.ipynb` để nộp Kaggle.
 Bù tải theo giai đoạn riêng lẻ thắng3ca nhưng chỉ giảm0,06876% trên hai ca
 trọn tháng, nên không coi đó là bước đủ mạnh tới mục tiêu. Hai hướng sàng
 nhanh được dừng: MPC làm lạnh hai bước không chọn lệnh nào; classifier phòng
@@ -450,8 +450,8 @@ tổng reward có trọng số tốt hơn; giữ đầy đủ component deltas.
 Source notebook cuối khớp toàn bộ command của các run lạnh/nóng/nhiệt đới
 được tái dùng; ca Atlanta chạy trực tiếp đúng bản ghép. Kiểm tra xuất chỉ gồm
 source/hash, syntax, tự chứa controller, gateway/setup giữ nguyên và Output
-trống. Không nộp Kaggle hộ. Public<0,0095 chưa được xác nhận, notebook23
-còn pending theo cập nhật người dùng. Evidence/receipt/handoff ở
+trống. Public<0,0095 chưa được xác nhận ở thời điểm này, notebook23
+còn pending trên Kaggle. Evidence và biên nhận ở
 `experiments/evidence/submission24-adaptive-opening-final-20261211/`.
 
 
@@ -485,7 +485,7 @@ hai kết quả fullmonth, `prediction.json`, `review.json`, `summary.json`.
 
 ## 12/12/2026 — Cập nhật Nhật ký Quang đến notebook 25
 
-Đã đọc lại thẻ Nhật ký Quang trên Google Docs, xác định nội dung cũ dừng ở Mốc 80 về thiết kế V47. Bổ sung Mốc 81–98, gồm kết quả V47 và các hướng V48–V95, ghép notebook 23, quá trình thử V96–V113 và chọn V108 cho notebook 24 final, hiệu chỉnh dự đoán theo điểm Public 23 = 0,00965 và Public 24 = 0,00958, nghiên cứu V114 và các lượt thử notebook 25. Phân biệt sáu ca có kết quả mô phỏng khớp với lệnh bản cuối và bốn ca tính lại điện trên lịch sử đã đo. Điểm notebook 25 khoảng 0,00949 là dự đoán, chưa có Public xác nhận. Đã lưu vào Drive và xuất đọc lại, bảo toàn chính xác nội dung cũ. [Biên nhận](evidence/diary-20261212-complete/update_receipt.json).
+Đã tổng hợp Mốc 81–98 vào Nhật ký Quang, gồm kết quả V47 và các hướng V48–V95, ghép notebook 23, quá trình thử V96–V113 và chọn V108 cho notebook 24 final, hiệu chỉnh dự đoán theo điểm Public 23 = 0,00965 và Public 24 = 0,00958, nghiên cứu V114 và các lượt thử notebook 25. Phân biệt sáu ca có kết quả mô phỏng khớp với lệnh bản cuối và bốn ca tính lại điện trên lịch sử đã đo. Điểm notebook 25 ước lượng khoảng 0,00949 (sau khi nộp Kaggle đạt **0,00952**).
 
 ## Cập nhật từ nhánh Ridge
 

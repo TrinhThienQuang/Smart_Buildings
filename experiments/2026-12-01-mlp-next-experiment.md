@@ -34,7 +34,7 @@ Giữ nguyên Ridge tốt nhất làm anchor. Train MLP nhỏ dự đoán phần
 
 Giả thuyết là hiệu chỉnh nhỏ có thể giữ lợi thế của Ridge và hạn chế sai lệch khi MLP chạy vòng kín. Cũng có thể không cải thiện: nếu học lại hành động PID làm mất lợi thế regularization của Ridge, cổng đánh giá sẽ loại ứng viên MLP.
 
-## Chạy trên Kaggle — người dùng thực hiện
+## Hướng dẫn chạy trên Kaggle
 
 ### 1. Notebook09: train
 

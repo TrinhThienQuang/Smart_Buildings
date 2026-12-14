@@ -14,18 +14,18 @@ Thư mục `notebooks/` chứa toàn bộ notebook thu dữ liệu, huấn luy�
 
 ## Mốc phát triển theo bốn giai đoạn
 
-1. **Giai đoạn 1 — Học lệnh từ PID nước nóng (`0.07414` $\rightarrow$ `0.05173`):**
+1. **Giai đoạn 1 — Học lệnh từ PID nước nóng (`0.07414` → `0.05173`):**
    - Thu 20 rollout train dùng chung: [`shared/02_collect.ipynb`](shared/02_collect.ipynb)
    - Ba nhánh học lệnh tầng phòng và tối ưu tầng Plant/AHU: [`ridge/01_ridge_zone/`](ridge/01_ridge_zone/README.md), [`ridge/02_ridge_plant/`](ridge/02_ridge_plant/README.md), [`mlp/05..10`](mlp/README.md), [`boosting/07..08`](boosting/README.md).
-2. **Giai đoạn 2 — Tối ưu bộ điều khiển Adaptive (`0.02128` $\rightarrow$ `0.02120`):**
+2. **Giai đoạn 2 — Tối ưu bộ điều khiển Adaptive (`0.02128` → `0.02120`):**
    - Tối ưu 26 tham số theo reward: [`thermal_control/11..13`](thermal_control/README.md)
    - Đối chứng lại ba họ mô hình trên cùng nền Adaptive: [`ridge/03_adaptive_ridge/`](ridge/03_adaptive_ridge/README.md), [`mlp/14..17`](mlp/README.md), [`boosting/18..20`](boosting/README.md).
-3. **Giai đoạn 3 — Nhận dạng nhiệt trực tuyến RLS & bù phần dư nền (`0.01269` $\rightarrow$ `0.01261`):**
+3. **Giai đoạn 3 — Nhận dạng nhiệt trực tuyến RLS & bù phần dư nền (`0.01269` → `0.01261`):**
    - Nền điều khiển nhiệt & bộ phân phối tải: [`thermal_control/18..21`](thermal_control/README.md)
    - Bù phần dư nhiệt độ nền: [`ridge/04_thermal_ridge/`](ridge/04_thermal_ridge/README.md), [`boosting/21..26`](boosting/README.md).
-4. **Giai đoạn 4 — Lịch vắng, hồi nhiệt, MPC làm mát & tối ưu thiết bị (`0.01028` $\rightarrow$ `0.00952`):**
+4. **Giai đoạn 4 — Lịch vắng, hồi nhiệt, MPC làm mát & tối ưu thiết bị (`0.01028` → `0.00952`):**
    - Lịch vắng, bảo vệ đầu buổi, cây hồi nhiệt và điều chỉnh nước nóng/đóng cửa/gió ngoài (bản 22–25): [`thermal_control/22..25`](thermal_control/README.md)
-   - Bù nhiệt 1 bước On-Policy kết hợp chi phí kinh tế và MPC làm mát: [`ridge/05_ridge_thermal_vacancy/`](ridge/05_ridge_thermal_vacancy/README.md) $\rightarrow$ [`ridge/08_ridge_v71_unified/`](ridge/08_ridge_v71_unified/README.md)
+   - Bù nhiệt 1 bước On-Policy kết hợp chi phí kinh tế và MPC làm mát: [`ridge/05_ridge_thermal_vacancy/`](ridge/05_ridge_thermal_vacancy/README.md) → [`ridge/08_ridge_v71_unified/`](ridge/08_ridge_v71_unified/README.md)
    - Tổ hợp hai cây bù nhiệt trên nền vắng (`LGBM Huber + HGB L2`): [`boosting/27..30`](boosting/README.md).
 
 ## Hướng dẫn chạy hai bản nộp cuối trên Kaggle

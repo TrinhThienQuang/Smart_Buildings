@@ -59,12 +59,12 @@ Bằng chứng: [report](evidence/thermal-controller/development_report.json),
 [biểu đồ](evidence/thermal-controller/development30.png),
 [bằng chứng đóng gói](evidence/thermal-controller/submission_evidence.json).
 **Đã đạt khoảng0.01 trên mean development local; Public mới chưa được chấm.**
-Public được người dùng cung cấp vẫn0.02122. Không suy điểm Public từ mean local.
+Public hiện tại vẫn là 0.02122. Không suy điểm Public từ mean local.
 
 Các phần tiếp theo ghi lại quá trình nghiên cứu theo thời điểm, gồm những thử
 nghiệm đã bị loại và các trạng thái đang chờ ở thời điểm cũ.
 
-Mục tiêu người dùng đã xác nhận: Public score khoảng **0,01**. Ảnh Kaggle cung cấp trong chat hiển thị **0,02122**; cần giảm khoảng **52,9%**. Ảnh là bằng chứng của điểm hiện tại, chưa cung cấp toàn bộ Output của lần train V5.
+Mục tiêu đề ra: Public score khoảng **0,01**. Điểm Kaggle hiện tại là **0,02122**; cần giảm khoảng **52,9%**. Chưa có toàn bộ Output của lần train V5 ở thời điểm ghi chú này.
 
 ## Điều tra động lực nhiệt sau notebook20
 
@@ -227,7 +227,7 @@ Rebuild: `.venv/bin/python scripts/build_efficiency_notebooks.py`.
 
 ## Kết quả và bàn giao đợt này
 
-Người dùng chọn **bàn giao notebook để chạy trên Kaggle** sau khi đo tốc độ local. Các lượt full local đã được dừng; episode hoàn tất được giữ trong `results/efficiency-screen-v1/` và `results/heat-authority-screen-v1/`. Không coi chúng là một panel hoàn chỉnh.
+Chuyển sang **chạy notebook trên Kaggle** sau khi đo tốc độ local. Các lượt full local đã được dừng; episode hoàn tất được giữ trong `results/efficiency-screen-v1/` và `results/heat-authority-screen-v1/`. Không coi chúng là một panel hoàn chỉnh.
 
 | Policy | Scenario | Bước | Score | Ý nghĩa |
 | --- | --- | ---: | ---: | --- |
@@ -281,14 +281,14 @@ Tái dùng10 episode champion/pressure từ notebook18 chỉ khi126 hash file si
 
 Input cho notebook20: Competition + toàn bộ Output notebook18 V1/run378309374. CPU/None,Internet Off,4 worker. Chạy smoke rồi MODE=full trong session mới, Save & Run All. Chỉ khi có `reward-search-full/efficiency_submission.json` mới dùng notebook19 với Output20 để nộp. Hướng dẫn đầy đủ ở `notebooks/README.md`.
 
-Đã qua62 kiểm thử và smoke entry script bằng simulator thật (4 episode ×288 bước). Các test kiểm tra cache, receipt, lấy mẫu, lựa chọn chỉ trên train, resume và từ chối smoke/bundle chưa đạt gate; không chứng minh khả năng cải thiện score. **Chưa chạy notebook20 full trên Kaggle; chưa có điểm Public mới hoặc bằng chứng đạt0,01.** Không khởi động lượt full local vì người dùng đã chọn chạy full trên Kaggle.
+Đã qua62 kiểm thử và smoke entry script bằng simulator thật (4 episode ×288 bước). Các test kiểm tra cache, receipt, lấy mẫu, lựa chọn chỉ trên train, resume và từ chối smoke/bundle chưa đạt gate; không chứng minh khả năng cải thiện score. **Chưa chạy notebook20 full trên Kaggle; chưa có điểm Public mới hoặc bằng chứng đạt0,01.** Không khởi động lượt full local vì chuyển sang chạy full trên Kaggle.
 
 ## Notebook20 V1/run378359282 hoàn tất — 05/12/2026
 
 [Output Kaggle](https://www.kaggle.com/code/soraking2k6/exp-quang-reward-search/output?scriptVersionId=378359282)
 ghi `complete_full_episodes`,8640 bước,5 train pairs;8 trial được sàng lọc trên2
 pairs. Promote pressure_reset,trial_03,trial_05; bảng cuối có hai đối chứng và
-hai trial mới trên đủ5 pairs. Runtime theo ảnh người dùng cung cấp1h48m55s.
+hai trial mới trên đủ5 pairs. Runtime ghi nhận trên Kaggle: 1h48m55s.
 Report ghi22 episode mới,18 cache hits,evidence_reused=true. Theo thiết kế,
 10 episode baseline cũ được nhập; cache hits là số lượt truy cập, không phải
 số episode cũ duy nhất.

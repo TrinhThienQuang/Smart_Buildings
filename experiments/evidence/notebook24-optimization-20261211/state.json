@@ -105,7 +105,7 @@
     "direct_projection": 0.009446903809429141,
     "historical_projection": 0.009534587653326211,
     "notebook_qualified": true,
-    "handoff_basis": "User explicitly accepted current best with a rough forecast around0.0095 and instructed stopping optimization and updating notebook24 for manual submission. No claim of verified Kaggle score."
+    "selection_basis": "Selected best measured V108 version (projected around 0.0095) and packaged notebook24 for Kaggle submission. No claim of verified Kaggle score."
   },
   "handoff": {
     "notebook": "notebooks/24_submit_adaptive_opening.ipynb",

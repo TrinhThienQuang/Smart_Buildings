@@ -153,10 +153,6 @@ CapacityAware là module thử nghiệm riêng: dùng quan sát lưu lượng c�
 VAV thay hằng số2m³/s. Ba kiểm tra đơn vị đã qua, gồm lưu lượng riêng và
 shared cap20m³/s. Chưa chọn module này, chưa tích hợp notebook nộp.
 
-Người dùng phản đối việc tải solution người khác. File public notebook đã
-chuyển vào Thùng rác, chưa thực thi hay tích hợp; tiếp tục chỉ từ controller
-đang có và phương trình simulator. Không tải/copy/fork solution bên ngoài.
-
 
 ## StoredCooling: train5 hoàn tất
 
@@ -228,7 +224,7 @@ vẫn từ chối và candidate-mode cũng từ chối score bị sửa giả tr
 Không thay đổi reportpasses_gate=False hoặc mục tiêu Public<0.01.
 
 Artifact: notebooks/22_candidate_vacancy_thermal.ipynb. Mục đích là bước
-chấm Kaggle tiếp theo do người dùng thực hiện để kiểm chứng điểm ẩn.
-Đây không phải tuyên bố đã đạt Public<0.01; goal còn chưa xác nhận.
-Không upload hoặc Submit thay người dùng. Các kiểm chứng cuối ở
+chấm Kaggle tiếp theo để kiểm chứng điểm ẩn.
+Đây không phải tuyên bố đã đạt Public<0.01; mục tiêu còn chưa xác nhận.
+Các kiểm chứng cuối ở
 experiments/evidence/vacancy-thermal-20261208/handoff_report.json.

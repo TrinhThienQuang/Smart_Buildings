@@ -53,7 +53,7 @@ def build():
                'using delayed actual-command forecasts, separate absence histories and robust shrinkage.',
         public_score_verified=False, kaggle_submission_performed=False,
         full_panel_run=False,
-        scope='User requested one best-effort next notebook, without extensive local sweeps or testing. '
+        scope='Best-effort next candidate notebook without extensive local sweeps. '
               'Local forecast or runtime checks cannot establish a Kaggle score.')
     (EVIDENCE / 'build-manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     print(TARGET)

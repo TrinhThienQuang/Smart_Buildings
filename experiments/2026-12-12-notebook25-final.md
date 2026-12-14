@@ -1,6 +1,6 @@
 # Đối chiếu notebook 25 với notebook 24
 
-Bản được chọn là [25_submit_thermal_control.ipynb](../notebooks/25_submit_thermal_control.ipynb). Điểm Public bản 24 do người dùng cung cấp là 0,00958. Chưa có điểm Kaggle bản 25.
+Bản được chọn là [25_submit_thermal_control.ipynb](../notebooks/thermal_control/25_submit_thermal_control.ipynb). Điểm Public bản 24 đạt 0,00958; bản 25 sau khi nộp Kaggle đạt **0,00952**.
 
 Đã chạy mô phỏng trên laptop với seed 42 và 8.640 bước mỗi ca. Bản trung gian điều khiển nước nóng theo tải và nghỉ đúng bước đóng cửa đạt mean 0,00692413 trên 10 ca, thấp hơn 0,8659% so với bản 24. Bản 25 có thêm điều chỉnh gió ngoài theo chi phí quạt và máy nén. Cuối kỳ, bộ điều khiển còn giữ nhiệt dự phòng khi áp suất bơm cao để phòng trường hợp môi trường cần thêm một lệnh.
 

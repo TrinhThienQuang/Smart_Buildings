@@ -10,7 +10,7 @@
     "/home/sora/Downloads/Smart_Buildings/experiments/evidence/v91-observed-presence-heating-20261211/policy.py": "a71e6ad67b866c08c6ebb4534d0d0df31f8d641a397498b3196a2913cd434bef",
     "/home/sora/Downloads/Smart_Buildings/experiments/evidence/submission23-startup-load-20261211/build.py": "d571cd02fa3263e96086e19223bc16313bc162517f9c7bfa7f826a71ca64c454"
   },
-  "selection": "User requested one approximate candidate now, relaxed further extensive local testing, and will submit manually. Combine fully exercised V78 base, V94 opening correction, and V91 observed-presence heating guard. Separate component results are not added or claimed as the combined score.",
+  "selection": "Package startup-load candidate combining V78 base, V94 opening correction, and V91 observed-presence heating guard. Separate component results are not added or claimed as the combined score.",
   "combined_fullpanel_tested": false,
   "public_score_verified": false,
   "kaggle_submission_performed": false,

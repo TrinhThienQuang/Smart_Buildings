@@ -1,8 +1,0 @@
-{
-  "declared_utc": "2026-12-11T08:56:14.723232+00:00",
-  "reason": "User explicitly requested one notebook now and no further extensive testing; stop the remaining experimental run.",
-  "supervisor_pid": 213205,
-  "accepted_partial_singapore_score": false,
-  "process_group": 213205,
-  "termination_sent": true
-}

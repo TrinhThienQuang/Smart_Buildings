@@ -1,7 +1,7 @@
 {
   "declared_utc": "2026-12-10T16:18:07.180890+00:00",
   "scope": "Prospective JOINT hypothesis selected on official weighted total reward. All prior standalone score/comfort/proxy gates remain failed as originally recorded. Not a relabeling or qualification of them; composition, shorter causal vacancy grace and whole-panel interaction are tested as new source. No sum of component gains is accepted.",
-  "rationale": "The user objective is the official total score. Earlier conservative standalone comfort gates rejected real total-score gains. A joint policy must now clear a stronger5% whole-train score screen, unchanged10% final development target, pair/LOO checks and new robustness cases; all actual comfort regressions are explicitly reported, not hidden or called zero.",
+  "rationale": "The primary objective is the official total score. Earlier conservative standalone comfort gates rejected real total-score gains. A joint policy must now clear a stronger5% whole-train score screen, unchanged10% final development target, pair/LOO checks and new robustness cases; all actual comfort regressions are explicitly reported, not hidden or called zero.",
   "options": {
     "setback_k": 15,
     "pump_reset": true,

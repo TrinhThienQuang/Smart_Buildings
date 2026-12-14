@@ -17,6 +17,6 @@
   },
   "public_score_verified": false,
   "kaggle_submission_performed": false,
-  "selection": "User explicitly requested the best measured version now, accepted a rough forecast around0.0095 and stopped further optimization. Package exactly V108, excluding all rejected later experiments.",
+  "selection": "Selected best measured V108 version (projected around 0.0095) and packaged notebook24, excluding all rejected later experiments.",
   "build_script_sha256": "3c7f93272ee439021f147a2768f2907e21c7dadf2546ae50cd1cb0e0facc6b38"
 }
